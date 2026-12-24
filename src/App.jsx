@@ -493,7 +493,7 @@ export default function App() {
                   NTA-Style CBT Portal
                 </span>
               </div>
-              <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Online MCQ Test Portal</h1>
+              <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Student Dashboard</h1>
               <p className="text-slate-300 text-sm sm:text-base mt-1.5">
                 {verifiedStudent
                   ? `Showing ${verifiedStudent.classLevel} tests for ${verifiedStudent.name} (${verifiedStudent.rollNo})`
@@ -588,7 +588,10 @@ export default function App() {
                             : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
                         }`}
                       >
-                        <Award className="w-3.5 h-3.5" /> My Past Reports ({studentReports.length})
+                        <Award className="w-3.5 h-3.5" /> My Past Reports
+                        {((studentReports.length + (hubReport?.subjectiveTests?.length || 0)) > 0)
+                          ? ` (${studentReports.length + (hubReport?.subjectiveTests?.length || 0)})`
+                          : ''}
                       </button>
                     </div>
                     <button
