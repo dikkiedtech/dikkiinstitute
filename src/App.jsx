@@ -95,6 +95,15 @@ export default function App() {
   const [syncStatus, setSyncStatus] = useState('idle'); // idle | saved | local
   const [reviewFilter, setReviewFilter] = useState('all'); // all | correct | incorrect | unattempted
   const [topicFilter, setTopicFilter] = useState('all');
+  const [rosterMap, setRosterMap] = useState(null);
+  const [verifyError, setVerifyError] = useState('');
+
+  useEffect(() => {
+    fetch('/tests/roster-verify.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => { if (data) setRosterMap(data); })
+      .catch(() => {});
+  }, []);
 
   useEffect(() => {
     fetch('/tests/index.json')
@@ -396,7 +405,42 @@ export default function App() {
   if (!started) {
     const maxMarks = testData.questions.length * testData.positiveMarks;
     const scheme = `+${testData.positiveMarks} / ${testData.negativeMarks}`;
-    const canStart = studentName.trim().length > 0 && studentClass.trim().length > 0;
+    const canStart =
+      studentName.trim().length > 0 &&
+      studentClass.trim().length > 0 &&
+      rollNo.trim().length > 0;
+
+    const verifyAndStart = async () => {
+      setVerifyError('');
+      const rollNorm = rollNo.trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+      const nameNorm = studentName.trim().toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+      const firstNorm = nameNorm.split(' ')[0] || nameNorm;
+
+      if (rosterMap) {
+        const rec = rosterMap[rollNorm];
+        if (!rec) {
+          setVerifyError(`Roll Number "${rollNorm}" was not found in Dikki Institute records. Check your Roll Number (e.g., C1203).`);
+          return;
+        }
+        if (rec.c && rec.c !== studentClass) {
+          setVerifyError(`Roll Number "${rollNorm}" belongs to ${rec.c}, not ${studentClass}. Please select the correct Class.`);
+          return;
+        }
+        const sha24 = async (txt) => {
+          const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(txt));
+          return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 24);
+        };
+        const hFull = await sha24(`${rollNorm}:${nameNorm}`);
+        const hFirst = await sha24(`${rollNorm}:${firstNorm}`);
+        if (!rec.h.includes(hFull) && !rec.h.includes(hFirst)) {
+          setVerifyError(`Name "${studentName.trim()}" does not match Roll Number "${rollNorm}". Please enter your registered name.`);
+          return;
+        }
+      }
+
+      setVisited({ [testData.questions[0].id]: true });
+      setStarted(true);
+    };
 
     return (
       <div className="min-h-screen bg-slate-50 py-6 sm:py-10 px-4 sm:px-6">
@@ -514,30 +558,33 @@ export default function App() {
                   </label>
                   <label className="block space-y-1.5">
                     <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
-                      <Hash className="w-3.5 h-3.5 text-slate-400" /> Roll Number <span className="text-slate-400 font-normal">(Optional)</span>
+                      <Hash className="w-3.5 h-3.5 text-slate-400" /> Roll Number <span className="text-rose-500">*</span>
                     </span>
                     <input
                       type="text"
                       value={rollNo}
-                      onChange={(e) => setRollNo(e.target.value)}
-                      placeholder="e.g., C1203 (Optional)"
-                      className="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                      onChange={(e) => { setRollNo(e.target.value); setVerifyError(''); }}
+                      placeholder="e.g., C1203"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 uppercase"
                     />
                   </label>
                 </div>
+                {verifyError && (
+                  <div className="flex items-start gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-800">
+                    <AlertTriangle className="w-4 h-4 shrink-0 text-rose-600 mt-0.5" />
+                    <span>{verifyError}</span>
+                  </div>
+                )}
               </div>
 
               {/* Start Button */}
               <button
                 disabled={!canStart}
-                onClick={() => {
-                  setVisited({ [testData.questions[0].id]: true });
-                  setStarted(true);
-                }}
+                onClick={verifyAndStart}
                 className="w-full inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold text-lg py-4 rounded-2xl shadow-lg transition cursor-pointer"
               >
                 <Play className="w-5 h-5 fill-current" />
-                {canStart ? 'Start Examination' : 'Enter Name & Select Class to Start'}
+                {canStart ? 'Verify & Start Examination' : 'Enter Name, Class & Roll Number to Start'}
               </button>
             </div>
           </div>
