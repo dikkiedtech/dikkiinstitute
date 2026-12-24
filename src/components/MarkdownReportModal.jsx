@@ -14,16 +14,17 @@ export default function MarkdownReportModal({
   pct,
   content,
   loading,
+  initialTab = 'report',
   answerKeyPath,
   answerKeyType,
   onClose,
 }) {
-  const [activeTab, setActiveTab] = useState('report'); // report | key
+  const [activeTab, setActiveTab] = useState(initialTab); // report | key
   const [keyMd, setKeyMd] = useState('');
   const [loadingKey, setLoadingKey] = useState(false);
 
   useEffect(() => {
-    setActiveTab('report');
+    setActiveTab(initialTab || 'report');
     setKeyMd('');
     if (answerKeyPath && answerKeyType === 'md') {
       setLoadingKey(true);
@@ -33,7 +34,7 @@ export default function MarkdownReportModal({
         .catch(() => setKeyMd(''))
         .finally(() => setLoadingKey(false));
     }
-  }, [answerKeyPath, answerKeyType]);
+  }, [answerKeyPath, answerKeyType, initialTab]);
 
   const renderMarkdown = (rawText) => {
     const lines = String(rawText || '').replace(/\r\n/g, '\n').split('\n');
@@ -160,7 +161,7 @@ export default function MarkdownReportModal({
                 : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-100'
             }`}
           >
-            <BookOpen className="w-3.5 h-3.5" /> Evaluation Report
+            <BookOpen className="w-3.5 h-3.5" /> View Detailed Report
           </button>
           {answerKeyPath && (
             <button

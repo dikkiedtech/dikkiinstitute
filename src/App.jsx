@@ -114,7 +114,7 @@ export default function App() {
   const [loadingHubReport, setLoadingHubReport] = useState(false);
   const [offlineModal, setOfflineModal] = useState(null); // { title, subject, date, marks, maxMarks, pct, content, loading }
 
-  const openOfflineReport = (t) => {
+  const openOfflineReport = (t, startTab = 'report') => {
     if (!t?.reportDetailKey && !t?.answerKeyPath) return;
     setOfflineModal({
       title: t.title,
@@ -125,6 +125,7 @@ export default function App() {
       pct: t.pct,
       content: '',
       loading: Boolean(t.reportDetailKey),
+      initialTab: startTab,
       answerKeyPath: t.answerKeyPath || '',
       answerKeyType: t.answerKeyType || '',
     });
@@ -1022,13 +1023,22 @@ export default function App() {
                                   )}
                                   {(t.reportDetailKey || t.answerKeyPath) && (
                                     <div className="pt-1 flex flex-wrap gap-2">
-                                      <button
-                                        onClick={() => openOfflineReport(t)}
-                                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer"
-                                      >
-                                        <BookOpen className="w-3.5 h-3.5" />
-                                        {t.answerKeyPath ? 'Report & Marking Scheme' : 'View Detailed Report'}
-                                      </button>
+                                      {t.reportDetailKey && (
+                                        <button
+                                          onClick={() => openOfflineReport(t, 'report')}
+                                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer"
+                                        >
+                                          <BookOpen className="w-3.5 h-3.5" /> View Detailed Report
+                                        </button>
+                                      )}
+                                      {t.answerKeyPath && (
+                                        <button
+                                          onClick={() => openOfflineReport(t, 'key')}
+                                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 text-xs font-bold transition cursor-pointer"
+                                        >
+                                          <BookOpen className="w-3.5 h-3.5" /> Question Paper &amp; Marking Scheme
+                                        </button>
+                                      )}
                                     </div>
                                   )}
                                 </div>
