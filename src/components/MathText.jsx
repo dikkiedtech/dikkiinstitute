@@ -1,8 +1,9 @@
 import React from 'react';
 import katex from 'katex';
 
-// Renders Typora-style LaTeX: $$...$$ (display) and $...$ (inline) alongside plain text/Unicode.
+// Renders Typora-style LaTeX ($$...$$ and $...$) plus **bold**, *italic*, and `code` cleanly.
 const MATH_REGEX = /(\$\$[\s\S]+?\$\$|\$(?!\$)(?:\\.|[^$\\])+\$)/g;
+const INLINE_MD_REGEX = /(\*\*[^*]+\*\*|\*[^*\n]+\*|`[^`\n]+`)/g;
 
 function renderFormula(expr, displayMode) {
   try {
@@ -14,6 +15,27 @@ function renderFormula(expr, displayMode) {
   } catch {
     return expr;
   }
+}
+
+function renderPlainWithMarkdown(segment, keyPrefix) {
+  const chunks = segment.split(INLINE_MD_REGEX);
+  return chunks.map((chunk, i) => {
+    const key = `${keyPrefix}-${i}`;
+    if (chunk.startsWith('**') && chunk.endsWith('**') && chunk.length > 4) {
+      return <strong key={key} className="font-bold text-slate-900">{chunk.slice(2, -2)}</strong>;
+    }
+    if (chunk.startsWith('*') && chunk.endsWith('*') && chunk.length > 2) {
+      return <em key={key} className="italic">{chunk.slice(1, -1)}</em>;
+    }
+    if (chunk.startsWith('`') && chunk.endsWith('`') && chunk.length > 2) {
+      return (
+        <code key={key} className="px-1 py-0.5 rounded bg-slate-100 text-slate-800 text-[0.92em] font-mono">
+          {chunk.slice(1, -1)}
+        </code>
+      );
+    }
+    return <React.Fragment key={key}>{chunk}</React.Fragment>;
+  });
 }
 
 export default function MathText({ text, className = '' }) {
@@ -41,7 +63,11 @@ export default function MathText({ text, className = '' }) {
             />
           );
         }
-        return <React.Fragment key={idx}>{part}</React.Fragment>;
+        return (
+          <React.Fragment key={idx}>
+            {renderPlainWithMarkdown(part, idx)}
+          </React.Fragment>
+        );
       })}
     </span>
   );

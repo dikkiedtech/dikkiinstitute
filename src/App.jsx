@@ -764,13 +764,41 @@ export default function App() {
                             </p>
                           )}
                           {Array.isArray(hubReport.weeklyFunnels[0].tasks) && hubReport.weeklyFunnels[0].tasks.length > 0 && (
-                            <ul className="space-y-1.5 pt-1">
-                              {hubReport.weeklyFunnels[0].tasks.slice(0, 6).map((tk, idx) => (
-                                <li key={idx} className="text-xs text-slate-800 bg-white rounded-xl border border-indigo-100 px-3 py-2 flex items-start gap-2">
-                                  <CheckCircle2 className="w-3.5 h-3.5 text-indigo-500 shrink-0 mt-0.5" />
-                                  <span>{typeof tk === 'string' ? tk : (tk.task || tk.title || tk.action || JSON.stringify(tk))}</span>
-                                </li>
-                              ))}
+                            <ul className="space-y-2 pt-1">
+                              {hubReport.weeklyFunnels[0].tasks.slice(0, 8).map((tk, idx) => {
+                                const isObj = tk && typeof tk === 'object';
+                                const label = isObj ? (tk.label || tk.task || tk.title || tk.action || '') : String(tk || '');
+                                const detail = isObj ? (tk.detail || tk.description || '') : '';
+                                const phase = isObj && tk.phase ? String(tk.phase).toUpperCase() : '';
+                                const done = isObj && Boolean(tk.done);
+                                const phaseCls = phase === 'REVISION'
+                                  ? 'bg-amber-100 text-amber-800 border-amber-200'
+                                  : phase === 'PRACTICE'
+                                  ? 'bg-indigo-100 text-indigo-800 border-indigo-200'
+                                  : phase === 'DOUBT'
+                                  ? 'bg-rose-100 text-rose-800 border-rose-200'
+                                  : 'bg-emerald-100 text-emerald-800 border-emerald-200';
+                                return (
+                                  <li key={idx} className="bg-white rounded-xl border border-indigo-100 px-3.5 py-2.5 flex items-start gap-2.5 shadow-xs">
+                                    <CheckCircle2 className={`w-4 h-4 shrink-0 mt-0.5 ${done ? 'text-emerald-600' : 'text-indigo-500'}`} />
+                                    <div className="min-w-0 flex-1 space-y-0.5">
+                                      <div className="flex flex-wrap items-center gap-1.5">
+                                        <span className={`text-xs font-bold text-slate-900 ${done ? 'line-through text-slate-400' : ''}`}>
+                                          {label}
+                                        </span>
+                                        {phase && (
+                                          <span className={`px-1.5 py-0.5 rounded-full text-[9.5px] font-bold border ${phaseCls}`}>
+                                            {phase}
+                                          </span>
+                                        )}
+                                      </div>
+                                      {detail && (
+                                        <p className="text-[11.5px] text-slate-600 leading-relaxed">{detail}</p>
+                                      )}
+                                    </div>
+                                  </li>
+                                );
+                              })}
                             </ul>
                           )}
                         </div>
