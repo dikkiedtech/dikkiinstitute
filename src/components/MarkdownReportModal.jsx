@@ -36,81 +36,211 @@ export default function MarkdownReportModal({
     }
   }, [answerKeyPath, answerKeyType, initialTab]);
 
+  const isPipeRow = (s) => s.startsWith('|') && s.endsWith('|') && s.length > 2;
+  const isAlignRow = (s) =>
+    isPipeRow(s) &&
+    s
+      .slice(1, -1)
+      .split('|')
+      .every((cell) => /^:?-{2,}:?$/.test(cell.trim()));
+  const splitCells = (s) =>
+    s
+      .slice(1, -1)
+      .split('|')
+      .map((c) => c.trim());
+
   const renderMarkdown = (rawText) => {
-    const lines = String(rawText || '').replace(/\r\n/g, '\n').split('\n');
-    return lines.map((rawLine, idx) => {
-      const line = rawLine.trim();
-      if (!line) return <div key={idx} className="h-2" />;
-      if (line === '---' || line === '***') {
-        return <hr key={idx} className="border-slate-200 my-3" />;
+    // Strip YAML frontmatter cleanly if present
+    let cleaned = String(rawText || '').replace(/\r\n/g, '\n');
+    if (cleaned.startsWith('---\n')) {
+      const endFm = cleaned.indexOf('\n---', 4);
+      if (endFm !== -1) cleaned = cleaned.slice(endFm + 4).replace(/^\n+/, '');
+    }
+    const lines = cleaned.split('\n');
+    const nodes = [];
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].trim();
+      if (!line) {
+        nodes.push(<div key={`sp-${i}`} className="h-1.5" />);
+        continue;
       }
-      if (line.startsWith('<svg') && line.includes('</svg>')) {
-        return (
+
+      // 1. Multi-line or single-line inline <svg>...</svg>
+      if (line.startsWith('<svg')) {
+        let svgBuf = lines[i];
+        while (!svgBuf.includes('</svg>') && i + 1 < lines.length) {
+          i++;
+          svgBuf += '\n' + lines[i];
+        }
+        nodes.push(
           <div
-            key={idx}
+            key={`svg-${i}`}
             className="my-3 flex justify-center overflow-x-auto"
-            dangerouslySetInnerHTML={{ __html: line }}
+            dangerouslySetInnerHTML={{ __html: svgBuf }}
           />
         );
+        continue;
+      }
+
+      // 2. Skip stray <style> blocks inside older markdown files
+      if (/^<style\b/i.test(line)) {
+        while (i < lines.length && !/<\/style>/i.test(lines[i])) i++;
+        continue;
+      }
+
+      // 3. Markdown pipe tables (also tolerates blank lines between rows!)
+      if (isPipeRow(line)) {
+        const tableRows = [];
+        let j = i;
+        while (j < lines.length) {
+          const cur = lines[j].trim();
+          if (isPipeRow(cur)) {
+            tableRows.push(cur);
+            j++;
+          } else if (!cur) {
+            // peek ahead: continue table if next non-empty line is also a pipe row
+            let k = j + 1;
+            while (k < lines.length && !lines[k].trim()) k++;
+            if (k < lines.length && isPipeRow(lines[k].trim())) {
+              j = k;
+            } else {
+              break;
+            }
+          } else {
+            break;
+          }
+        }
+        if (tableRows.length >= 2) {
+          const hasHeader = isAlignRow(tableRows[1]);
+          const headers = hasHeader ? splitCells(tableRows[0]) : [];
+          const aligns = hasHeader
+            ? splitCells(tableRows[1]).map((c) =>
+                c.startsWith(':') && c.endsWith(':')
+                  ? 'text-center'
+                  : c.endsWith(':')
+                  ? 'text-right'
+                  : 'text-left'
+              )
+            : [];
+          const bodyRows = (hasHeader ? tableRows.slice(2) : tableRows).filter((r) => !isAlignRow(r));
+          nodes.push(
+            <div key={`tbl-${i}`} className="my-3 overflow-x-auto rounded-xl border border-slate-200 shadow-xs">
+              <table className="w-full border-collapse text-xs sm:text-sm">
+                {hasHeader && (
+                  <thead>
+                    <tr className="bg-slate-100 border-b border-slate-200">
+                      {headers.map((h, ci) => (
+                        <th
+                          key={ci}
+                          className={`px-3 py-2 font-bold text-slate-800 border-r last:border-r-0 border-slate-200 ${aligns[ci] || 'text-left'}`}
+                        >
+                          <MathText text={h} />
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                )}
+                <tbody>
+                  {bodyRows.map((rowStr, ri) => (
+                    <tr key={ri} className={ri % 2 === 1 ? 'bg-slate-50/70' : 'bg-white'}>
+                      {splitCells(rowStr).map((cell, ci) => (
+                        <td
+                          key={ci}
+                          className={`px-3 py-2 text-slate-700 border-t border-r last:border-r-0 border-slate-200 align-top ${aligns[ci] || 'text-left'}`}
+                        >
+                          <MathText text={cell} />
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+          i = j - 1;
+          continue;
+        }
+      }
+
+      if (line === '---' || line === '***') {
+        nodes.push(<hr key={i} className="border-slate-200 my-3" />);
+        continue;
+      }
+      if (line.startsWith('> ')) {
+        nodes.push(
+          <div key={i} className="my-1.5 pl-3.5 py-1.5 border-l-3 border-indigo-400 bg-indigo-50/50 rounded-r-lg text-sm text-slate-800 leading-relaxed">
+            <MathText text={line.slice(2)} />
+          </div>
+        );
+        continue;
       }
       if (line.startsWith('### ')) {
-        return (
-          <h3 key={idx} className="text-base font-extrabold text-indigo-900 pt-3 pb-1 border-b border-indigo-100">
+        nodes.push(
+          <h3 key={i} className="text-base font-extrabold text-indigo-900 pt-3 pb-1 border-b border-indigo-100">
             <MathText text={line.slice(4)} />
           </h3>
         );
+        continue;
       }
       if (line.startsWith('## ')) {
-        return (
-          <h2 key={idx} className="text-lg font-extrabold text-slate-900 pt-3 pb-1 border-b border-slate-200">
+        nodes.push(
+          <h2 key={i} className="text-lg font-extrabold text-slate-900 pt-3 pb-1 border-b border-slate-200">
             <MathText text={line.slice(3)} />
           </h2>
         );
+        continue;
       }
       if (line.startsWith('# ')) {
-        return (
-          <h1 key={idx} className="text-xl font-extrabold text-slate-900 pt-2 pb-1">
+        nodes.push(
+          <h1 key={i} className="text-xl font-extrabold text-slate-900 pt-2 pb-1">
             <MathText text={line.slice(2)} />
           </h1>
         );
+        continue;
       }
       if (/^\*\*Question\s+\d+[:.]?\*\*$/i.test(line) || /^Question\s+\d+[:.]?$/i.test(line)) {
-        return (
-          <div key={idx} className="mt-4 pt-2 border-t border-slate-100 text-sm font-extrabold text-indigo-800">
+        nodes.push(
+          <div key={i} className="mt-4 pt-2 border-t border-slate-100 text-sm font-extrabold text-indigo-800">
             <MathText text={line} />
           </div>
         );
+        continue;
       }
       if (/^[-*]\s+/.test(line)) {
-        return (
-          <div key={idx} className="flex items-start gap-2 pl-2 text-sm text-slate-700 leading-relaxed">
+        nodes.push(
+          <div key={i} className="flex items-start gap-2 pl-2 text-sm text-slate-700 leading-relaxed">
             <span className="text-indigo-500 font-bold mt-0.5">•</span>
             <div className="min-w-0 flex-1">
               <MathText text={line.replace(/^[-*]\s+/, '')} />
             </div>
           </div>
         );
+        continue;
       }
       if (/^\*\*Marks Awarded:\*\*/i.test(line)) {
-        return (
-          <div key={idx} className="inline-flex items-center px-2.5 py-1 my-1 rounded-lg bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-800">
+        nodes.push(
+          <div key={i} className="inline-flex items-center px-2.5 py-1 my-1 rounded-lg bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-800">
             <MathText text={line} />
           </div>
         );
+        continue;
       }
       if (/^\*\*(Feedback|Mistake|Improvement|Strengths|Weakness|Remarks?):\*\*/i.test(line)) {
-        return (
-          <p key={idx} className="text-sm text-slate-800 bg-slate-50 border border-slate-100 rounded-xl px-3.5 py-2 leading-relaxed my-1">
+        nodes.push(
+          <p key={i} className="text-sm text-slate-800 bg-slate-50 border border-slate-100 rounded-xl px-3.5 py-2 leading-relaxed my-1">
             <MathText text={line} />
           </p>
         );
+        continue;
       }
-      return (
-        <p key={idx} className="text-sm text-slate-800 leading-relaxed">
+      nodes.push(
+        <p key={i} className="text-sm text-slate-800 leading-relaxed">
           <MathText text={line} />
         </p>
       );
-    });
+    }
+    return nodes;
   };
 
   return (
