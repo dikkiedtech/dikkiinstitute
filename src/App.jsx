@@ -97,8 +97,54 @@ export default function App() {
   const [topicFilter, setTopicFilter] = useState('all');
   const [rosterMap, setRosterMap] = useState(null);
   const [verifyError, setVerifyError] = useState('');
-  const [verifiedStudent, setVerifiedStudent] = useState(null); // { name, classLevel, rollNo, subjects }
+  const [verifiedStudent, setVerifiedStudent] = useState(() => {
+    try {
+      const saved = localStorage.getItem('dikki_verified_student');
+      return saved ? JSON.parse(saved) : null;
+    } catch {
+      return null;
+    }
+  }); // { name, classLevel, rollNo, subjects }
   const [catalogSubject, setCatalogSubject] = useState('all');
+  const [homeTab, setHomeTab] = useState('tests'); // tests | reports
+  const [studentReports, setStudentReports] = useState([]);
+  const [loadingReports, setLoadingReports] = useState(false);
+
+  useEffect(() => {
+    if (!verifiedStudent) { setStudentReports([]); return; }
+    setStudentName(verifiedStudent.name || '');
+    setStudentClass(verifiedStudent.classLevel || '');
+    setRollNo(verifiedStudent.rollNo || '');
+    const key = `dikki_test_history_${verifiedStudent.rollNo}`;
+    let localList = [];
+    try {
+      const raw = localStorage.getItem(key);
+      if (raw) localList = JSON.parse(raw);
+    } catch {}
+    setStudentReports(Array.isArray(localList) ? localList : []);
+
+    if (SHEET_WEBHOOK_URL) {
+      setLoadingReports(true);
+      fetch(SHEET_WEBHOOK_URL)
+        .then((r) => r.json())
+        .then((data) => {
+          const remote = Array.isArray(data.reports) ? data.reports : [];
+          const mine = remote.filter((rep) => normRoll(rep.rollNo) === normRoll(verifiedStudent.rollNo));
+          const mergedMap = new Map();
+          [...localList, ...mine].forEach((rep) => {
+            const sig = `${rep.testId}::${String(rep.submittedAt || '').slice(0, 19)}`;
+            mergedMap.set(sig, rep);
+          });
+          const merged = Array.from(mergedMap.values()).sort((a, b) =>
+            String(b.submittedAt || '').localeCompare(String(a.submittedAt || ''))
+          );
+          setStudentReports(merged);
+          try { localStorage.setItem(key, JSON.stringify(merged)); } catch {}
+        })
+        .catch(() => {})
+        .finally(() => setLoadingReports(false));
+    }
+  }, [verifiedStudent]);
 
   useEffect(() => {
     fetch('/tests/roster-verify.json')
@@ -157,6 +203,7 @@ export default function App() {
       subjects: Array.isArray(rec.s) ? rec.s.map(normSubj) : [],
     };
     setVerifiedStudent(verified);
+    try { localStorage.setItem('dikki_verified_student', JSON.stringify(verified)); } catch {}
     setCatalogSubject('all');
     return verified;
   };
@@ -362,6 +409,16 @@ export default function App() {
       submittedAt: new Date().toISOString(),
     } : null;
 
+    if (reportPayload) {
+      const rKey = `dikki_test_history_${normRoll(reportPayload.rollNo)}`;
+      try {
+        const prev = JSON.parse(localStorage.getItem(rKey) || '[]');
+        const next = [reportPayload, ...(Array.isArray(prev) ? prev : [])];
+        localStorage.setItem(rKey, JSON.stringify(next));
+        setStudentReports(next);
+      } catch {}
+    }
+
     if (SHEET_WEBHOOK_URL && reportPayload) {
       fetch(SHEET_WEBHOOK_URL, {
         method: 'POST',
@@ -493,81 +550,213 @@ export default function App() {
                 </div>
               ) : (
                 <>
+                  {/* Tabs: My Tests | My Past Reports */}
                   <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5 mr-1">
-                        <ListChecks className="w-4 h-4 text-indigo-600" />
-                        {verifiedStudent.classLevel} Tests ({visibleTests.length})
-                      </span>
+                    <div className="flex items-center gap-2">
                       <button
-                        onClick={() => setCatalogSubject('all')}
-                        className={`px-3 py-1 rounded-full text-xs font-semibold border transition cursor-pointer ${
-                          catalogSubject === 'all'
+                        onClick={() => setHomeTab('tests')}
+                        className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                          homeTab === 'tests'
+                            ? 'bg-slate-900 text-white border-slate-900'
+                            : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                        }`}
+                      >
+                        <ListChecks className="w-3.5 h-3.5" /> My Tests ({studentTests.length})
+                      </button>
+                      <button
+                        onClick={() => setHomeTab('reports')}
+                        className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                          homeTab === 'reports'
                             ? 'bg-indigo-600 text-white border-indigo-600'
                             : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
                         }`}
                       >
-                        All My Subjects
+                        <Award className="w-3.5 h-3.5" /> My Past Reports ({studentReports.length})
                       </button>
-                      {verifiedStudent.subjects.map((sub) => (
-                        <button
-                          key={sub}
-                          onClick={() => setCatalogSubject(sub)}
-                          className={`px-3 py-1 rounded-full text-xs font-semibold border transition cursor-pointer ${
-                            catalogSubject === sub
-                              ? 'bg-indigo-600 text-white border-indigo-600'
-                              : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
-                          }`}
-                        >
-                          {sub}
-                        </button>
-                      ))}
                     </div>
                     <button
-                      onClick={() => { setVerifiedStudent(null); setVerifyError(''); }}
+                      onClick={() => {
+                        setVerifiedStudent(null);
+                        setVerifyError('');
+                        setHomeTab('tests');
+                        try { localStorage.removeItem('dikki_verified_student'); } catch {}
+                      }}
                       className="text-xs font-semibold text-slate-500 hover:text-indigo-700 underline cursor-pointer"
                     >
                       Switch Student
                     </button>
                   </div>
 
-                  {loadingCatalog || loadingTest ? (
-                    <div className="py-12 text-center text-slate-500 text-sm">Loading your tests...</div>
-                  ) : visibleTests.length === 0 ? (
-                    <div className="py-12 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
-                      No tests assigned yet for <strong>{verifiedStudent.classLevel}</strong>
-                      {catalogSubject !== 'all' ? ` · ${catalogSubject}` : ' in your enrolled subjects'}.
-                    </div>
+                  {/* Opted Subject Filter Pills */}
+                  <div className="flex flex-wrap items-center gap-2">
+                    <button
+                      onClick={() => setCatalogSubject('all')}
+                      className={`px-3 py-1 rounded-full text-xs font-semibold border transition cursor-pointer ${
+                        catalogSubject === 'all'
+                          ? 'bg-indigo-600 text-white border-indigo-600'
+                          : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                      }`}
+                    >
+                      All My Subjects
+                    </button>
+                    {verifiedStudent.subjects.map((sub) => (
+                      <button
+                        key={sub}
+                        onClick={() => setCatalogSubject(sub)}
+                        className={`px-3 py-1 rounded-full text-xs font-semibold border transition cursor-pointer ${
+                          catalogSubject === sub
+                            ? 'bg-indigo-600 text-white border-indigo-600'
+                            : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                        }`}
+                      >
+                        {sub}
+                      </button>
+                    ))}
+                  </div>
+
+                  {homeTab === 'tests' ? (
+                    loadingCatalog || loadingTest ? (
+                      <div className="py-12 text-center text-slate-500 text-sm">Loading your tests...</div>
+                    ) : visibleTests.length === 0 ? (
+                      <div className="py-12 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
+                        No tests assigned yet for <strong>{verifiedStudent.classLevel}</strong>
+                        {catalogSubject !== 'all' ? ` · ${catalogSubject}` : ' in your enrolled subjects'}.
+                      </div>
+                    ) : (
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        {visibleTests.map((t) => {
+                          const prevAttempt = studentReports.find((r) => r.testId === t.id);
+                          return (
+                            <button
+                              key={t.id}
+                              onClick={() => loadTest(t.id)}
+                              className="group text-left p-5 rounded-2xl border border-slate-200 bg-white hover:border-indigo-500 hover:shadow-md transition cursor-pointer"
+                            >
+                              <div className="flex items-start justify-between gap-2 mb-2">
+                                <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-100">
+                                  {t.level}
+                                </span>
+                                {prevAttempt ? (
+                                  <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                    Done · {prevAttempt.percentage}%
+                                  </span>
+                                ) : (
+                                  <span className="text-xs text-slate-400 font-medium">{t.createdAt}</span>
+                                )}
+                              </div>
+                              <div className="font-bold text-slate-900 group-hover:text-indigo-700 transition leading-snug">
+                                {t.title}
+                              </div>
+                              <div className="flex flex-wrap items-center gap-3 mt-3 text-xs text-slate-500 font-medium">
+                                <span className="inline-flex items-center gap-1">
+                                  <BookOpen className="w-3.5 h-3.5" /> {t.classLevel} · {t.subject}
+                                </span>
+                                <span className="inline-flex items-center gap-1">
+                                  <Target className="w-3.5 h-3.5" /> {t.questionCount} Qs
+                                </span>
+                                <span className="inline-flex items-center gap-1">
+                                  <Clock className="w-3.5 h-3.5" /> {t.timeMinutes > 0 ? `${t.timeMinutes} min` : 'Untimed'}
+                                </span>
+                              </div>
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )
                   ) : (
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      {visibleTests.map((t) => (
-                        <button
-                          key={t.id}
-                          onClick={() => loadTest(t.id)}
-                          className="group text-left p-5 rounded-2xl border border-slate-200 bg-white hover:border-indigo-500 hover:shadow-md transition cursor-pointer"
-                        >
-                          <div className="flex items-start justify-between gap-2 mb-2">
-                            <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-100">
-                              {t.level}
-                            </span>
-                            <span className="text-xs text-slate-400 font-medium">{t.createdAt}</span>
+                    /* MY PAST REPORTS VIEW */
+                    <div className="space-y-5">
+                      {/* Subject-wise Summary Cards for All Opted Subjects */}
+                      <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                        {verifiedStudent.subjects.map((sub) => {
+                          const subReps = studentReports.filter((r) => normSubj(r.subject) === sub);
+                          const avg = subReps.length
+                            ? Math.round(subReps.reduce((acc, r) => acc + Number(r.percentage || 0), 0) / subReps.length)
+                            : null;
+                          return (
+                            <div key={sub} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4">
+                              <div className="text-xs font-bold text-slate-500 uppercase tracking-wide">{sub}</div>
+                              <div className="text-2xl font-extrabold text-slate-900 mt-1">
+                                {avg !== null ? `${avg}%` : '—'}
+                              </div>
+                              <div className="text-[11px] text-slate-500 mt-0.5">
+                                {subReps.length} test{subReps.length === 1 ? '' : 's'} attempted
+                              </div>
+                            </div>
+                          );
+                        })}
+                      </div>
+
+                      {loadingReports ? (
+                        <div className="py-8 text-center text-xs text-slate-500">Syncing your latest reports...</div>
+                      ) : (() => {
+                        const filteredReps = studentReports.filter(
+                          (r) => catalogSubject === 'all' || normSubj(r.subject) === catalogSubject
+                        );
+                        if (filteredReps.length === 0) {
+                          return (
+                            <div className="py-10 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
+                              No completed test reports yet
+                              {catalogSubject !== 'all' ? ` for ${catalogSubject}` : ''}. Attempt a test from <strong>My Tests</strong>!
+                            </div>
+                          );
+                        }
+                        return (
+                          <div className="space-y-3">
+                            {filteredReps.map((r, idx) => {
+                              const weak = Array.isArray(r.topicStats)
+                                ? r.topicStats.filter((t) => t.accuracy < 60 && (t.wrong > 0 || t.skipped > 0))
+                                : [];
+                              return (
+                                <div key={`${r.testId}-${idx}`} className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2.5">
+                                  <div className="flex flex-wrap items-start justify-between gap-2">
+                                    <div>
+                                      <div className="flex flex-wrap items-center gap-1.5 mb-1">
+                                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">
+                                          {r.subject}
+                                        </span>
+                                        {r.examType && (
+                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 text-slate-600">
+                                            {r.examType}
+                                          </span>
+                                        )}
+                                        <span className="text-[11px] text-slate-400">
+                                          {String(r.submittedAt || '').slice(0, 10)}
+                                        </span>
+                                      </div>
+                                      <h3 className="text-sm font-bold text-slate-900">{r.testTitle || r.testId}</h3>
+                                    </div>
+                                    <div className="text-right">
+                                      <div className="text-lg font-extrabold text-indigo-700">
+                                        {r.score} / {r.max}
+                                      </div>
+                                      <div className="text-[11px] font-semibold text-slate-500">
+                                        {r.percentage}% · Acc {r.accuracy}%
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+                                    <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                      Correct: {r.correct}
+                                    </span>
+                                    <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200">
+                                      Wrong: {r.wrong}
+                                    </span>
+                                    <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
+                                      Skipped: {r.unanswered}
+                                    </span>
+                                  </div>
+                                  {weak.length > 0 && (
+                                    <div className="text-[11px] text-rose-700 bg-rose-50/70 border border-rose-100 rounded-lg px-3 py-1.5">
+                                      <strong>Focus Topics:</strong> {weak.map((t) => `${t.topic} (${t.accuracy}%)`).join(', ')}
+                                    </div>
+                                  )}
+                                </div>
+                              );
+                            })}
                           </div>
-                          <div className="font-bold text-slate-900 group-hover:text-indigo-700 transition leading-snug">
-                            {t.title}
-                          </div>
-                          <div className="flex flex-wrap items-center gap-3 mt-3 text-xs text-slate-500 font-medium">
-                            <span className="inline-flex items-center gap-1">
-                              <BookOpen className="w-3.5 h-3.5" /> {t.classLevel} · {t.subject}
-                            </span>
-                            <span className="inline-flex items-center gap-1">
-                              <Target className="w-3.5 h-3.5" /> {t.questionCount} Qs
-                            </span>
-                            <span className="inline-flex items-center gap-1">
-                              <Clock className="w-3.5 h-3.5" /> {t.timeMinutes > 0 ? `${t.timeMinutes} min` : 'Untimed'}
-                            </span>
-                          </div>
-                        </button>
-                      ))}
+                        );
+                      })()}
                     </div>
                   )}
                 </>
