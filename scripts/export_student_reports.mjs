@@ -27,7 +27,11 @@ const OFFLINE_REPORTS_ROOTS = [
   '/Users/gagandeepwadhawan/Library/CloudStorage/GoogleDrive-venus.wadhawan@gmail.com/My Drive/Dikki Institute Hub/Test_Grading/Dikki Institue Student Reports',
 ];
 const ACADEMICS_ROOT = '/Users/gagandeepwadhawan/Library/Mobile Documents/com~apple~CloudDocs/Typora Document/Academics';
-const SOLUTION_PDFS_DIR = '/Users/gagandeepwadhawan/Desktop/Test_Grading/Solution pdfs';
+const NUMERICALS_ROOT = '/Users/gagandeepwadhawan/Library/Mobile Documents/com~apple~CloudDocs/Typora Document/Numericals';
+const SOLUTION_PDFS_DIRS = [
+  '/Users/gagandeepwadhawan/Desktop/Test_Grading/Solution pdfs',
+  '/Users/gagandeepwadhawan/Library/CloudStorage/GoogleDrive-venus.wadhawan@gmail.com/My Drive/Dikki Institute Hub/Test_Grading/Solution pdfs',
+];
 
 const db = new DatabaseSync(DB_PATH, { readOnly: true });
 
@@ -65,29 +69,148 @@ for (const f of fs.readdirSync(KEYS_DIR)) {
   if (f.endsWith('.md') || f.endsWith('.pdf')) fs.unlinkSync(path.join(KEYS_DIR, f));
 }
 
-// Build index of available Question Paper + Marking Scheme files (.md preferred, then .pdf)
-const tokenize = (s) =>
-  String(s || '')
-    .toLowerCase()
-    .replace(/\.(md|pdf|txt)$/i, '')
-    .replace(/[^a-z0-9\s]+/g, ' ')
-    .split(/\s+/)
-    .filter((t) => t.length >= 2 && !new Set(['test', 'class', 'the', 'and', 'for', 'of', 'in', 'full', 'syllabus', 'pdf', 'md', 'set', 'cbse']).has(t));
+// Build index of available Question Paper + Marking Scheme files (.md/.markdown preferred, then .pdf)
+const MONTHS = new Set(['jan', 'january', 'feb', 'february', 'mar', 'march', 'apr', 'april', 'may', 'jun', 'june', 'jul', 'july', 'aug', 'august', 'sep', 'sept', 'september', 'oct', 'october', 'nov', 'november', 'dec', 'december']);
+const NOISE = new Set([
+  'test', 'class', 'the', 'and', 'for', 'of', 'in', 'to', 'on', 'with', 'from',
+  'pdf', 'md', 'markdown', 'txt', 'set', 'cbse', 'hbse', 'ncert', 'code', 'paper',
+  'practice', 'session', 'mock', 'exam', 'theory', 'combined', 'retest', 'retake',
+  'final', 'chated', 'board', 'standard', 'basic', 'print', 'solution', 'solutions',
+  'key', 'marking', 'scheme', 'answer', 'dikki', 'institute', 'questions', 'question',
+  '11c', '12c', '11p', '12p', '11m', '12m', '11b', '12b', 'c9', 'c10', 'c11', 'c12',
+  '041', '042', '043', '044', '086', '087', '2023', '2024', '2025', '2026', '2027',
+  'physics', 'chemistry', 'maths', 'mathematics', 'biology', 'science', 'english', 'social', 'sst',
+  'bio', 'chem', 'phy', 'math', 'his', 'eco',
+]);
+
+function normalizeText(raw) {
+  let s = String(raw || '').toLowerCase()
+    .replace(/\.(md|markdown|pdf|txt)$/i, '')
+    .replace(/_print$/i, '');
+
+  // Strip obvious dates like "Aug 21", "Nov 04", "22_12_26", "10 Oct", "2026-12-21"
+  s = s.replace(/\b20\d{2}[-_/]\d{1,2}[-_/]\d{1,2}\b/g, ' ');
+  s = s.replace(/\b\d{1,2}[-_/]\d{1,2}[-_/]20?\d{2}\b/g, ' ');
+  s = s.replace(/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\s*\d{1,2}\b/g, ' ');
+  s = s.replace(/\b\d{1,2}\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\b/g, ' ');
+
+  // Fix common typos & abbreviations
+  s = s
+    .replace(/\bmedtals\b/g, 'metals')
+    .replace(/\btrigono\w*/g, 'trigonometry')
+    .replace(/\bcoordinate\b|\bcoordination\b/g, (m) => m)
+    .replace(/\bmid[\s-]*term\b/g, 'midterm')
+    .replace(/\bfull[\s-]*syllabus\b/g, 'fullsyllabus')
+    .replace(/\bpre[\s-]*board\b/g, 'preboard')
+    .replace(/\bhalf[\s-]*yearly\b/g, 'halfyearly')
+    .replace(/\b(chapter|chap|ch|unit|lesson)\.?\s*/g, 'ch ')
+    .replace(/\bexercise\b|\bex\.?\b/g, 'ex ')
+    .replace(/\bnlm\b/g, 'laws motion newton')
+    .replace(/\bwpe\b/g, 'work power energy')
+    .replace(/\bemi\b/g, 'electromagnetic induction')
+    .replace(/\blpp\b/g, 'linear programming')
+    .replace(/\bmot\b/g, 'molecular orbital')
+    .replace(/\bap\b/g, 'arithmetic progression')
+    .replace(/\b3d\b/g, '3dgeometry')
+    .replace(/\bd[\s-]*and[\s-]*f[\s-]*block\b|\bd[\s-]*f[\s-]*block\b/g, 'dblock fblock')
+    .replace(/\bd[\s-]*block\b/g, 'dblock')
+    .replace(/\bf[\s-]*block\b/g, 'fblock')
+    .replace(/\bhydrocarbons\b/g, 'hydrocarbon')
+    .replace(/\bsolutions\b/g, 'solution')
+    .replace(/\bdeterminants\b/g, 'determinant')
+    .replace(/\bmatrices\b/g, 'matrix')
+    .replace(/\bcomplex\s+numbers?\b/g, 'complexnumber')
+    .replace(/\bwork\s+power\s+(?:and\s+)?energy\b/g, 'work power energy')
+    .replace(/\bwork\s+energy\s+(?:and\s+)?power\b/g, 'work power energy')
+    .replace(/\bstructure\s+of\s+(?:the\s+)?atom\b/g, 'structure atom')
+    .replace(/\bmole\s+concept\b/g, 'mole concept some basic concepts')
+    .replace(/\bsome\s+basic\s+concepts\b/g, 'some basic concepts mole concept')
+    .replace(/\bhaloalkanes?\b/g, 'haloalkane')
+    .replace(/\balcohols?\b/g, 'alcohol')
+    .replace(/\bphenols?\b/g, 'phenol')
+    .replace(/\bethers?\b/g, 'ether')
+    .replace(/\bsemiconductors?\b/g, 'semiconductor')
+    .replace(/\bcirculations?\b/g, 'circulation')
+    .replace(/\bfluids?\b/g, 'fluid')
+    .replace(/\bgroups?\b/g, 'group')
+    .replace(/\bpoems?\b/g, 'poem')
+    .replace(/\bliterature\b/g, 'literature')
+    .replace(/\barea\s+under\s+curve\b/g, 'area under curve integration');
+
+  return s.replace(/[^a-z0-9.]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function tokenize(s) {
+  const cleaned = normalizeText(s);
+  const raw = cleaned.split(/\s+/).filter(Boolean);
+  const out = [];
+  for (let i = 0; i < raw.length; i++) {
+    const t = raw[i];
+    if (NOISE.has(t) || MONTHS.has(t)) continue;
+    // Drop standalone decimals? Keep exercise decimals like 6.1, 7.1, 7.4
+    if (/^\d+\.\d+$/.test(t)) {
+      out.push(t);
+      continue;
+    }
+    // Keep chapter numbers (1..16) only if small or preceded by ch/ex
+    if (/^\d+$/.test(t)) {
+      const n = Number(t);
+      if (n >= 1 && n <= 20) out.push(`#${n}`);
+      continue;
+    }
+    if (t === 'ch' || t === 'ex') continue;
+    if (t.length >= 2) out.push(t);
+  }
+  return [...new Set(out)];
+}
+
+function extractTags(s) {
+  const low = String(s || '').toLowerCase();
+  return {
+    isFullSyllabus: /full[\s_-]*syllabus|pre[\s_-]*board|final\s+exam|mock\s+test|sample\s+paper/.test(low),
+    isMidTerm: /mid[\s_-]*term|half[\s_-]*yearly/.test(low),
+    is2026: /2026|2027|26-27|2026-27/.test(low),
+  };
+}
+
+function walkFiles(dir, out = [], allowNoExt = false) {
+  if (!dir || !fs.existsSync(dir)) return out;
+  let entries;
+  try { entries = fs.readdirSync(dir, { withFileTypes: true }); } catch { return out; }
+  for (const e of entries) {
+    if (e.name.startsWith('.')) continue;
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) {
+      walkFiles(p, out, allowNoExt);
+    } else if (/\.(md|markdown|pdf)$/i.test(e.name) || (allowNoExt && path.extname(e.name) === '')) {
+      out.push(p);
+    }
+  }
+  return out;
+}
 
 const keyCandidates = [];
+const keySeen = new Set();
 const keyCopiedCache = new Map(); // srcAbsPath -> { answerKeyPath, answerKeyType }
 
-function addCandidate(absPath, cls, subj, label) {
+function addCandidate(absPath, cls, subj, label, priority = 2) {
   if (!absPath || !fs.existsSync(absPath)) return;
-  const ext = path.extname(absPath).toLowerCase().replace('.', '');
-  if (ext !== 'md' && ext !== 'pdf') return;
+  const dedupKey = `${absPath}::${cls}::${label}`;
+  if (keySeen.has(dedupKey)) return;
+  keySeen.add(dedupKey);
+  const rawExt = path.extname(absPath).toLowerCase().replace('.', '');
+  if (rawExt !== 'md' && rawExt !== 'markdown' && rawExt !== 'pdf' && rawExt !== '') return;
+  const ext = rawExt === 'pdf' ? 'pdf' : 'md';
+  const relLabel = label || path.basename(absPath);
   keyCandidates.push({
     absPath,
     ext,
     cls: cls || '',
     subj: normSubj(subj || ''),
-    tokens: tokenize(label || path.basename(absPath)),
-    baseNorm: path.basename(absPath, path.extname(absPath)).toLowerCase().replace(/[^a-z0-9]+/g, ''),
+    priority, // 4 = grading_jobs exact, 3 = 04_Tests, 2 = Solution pdfs, 1 = 03_Worksheets/02_Topic_Practice/Numericals
+    tokens: tokenize(relLabel),
+    rawText: `${relLabel} ${absPath}`.toLowerCase(),
+    tags: extractTags(`${absPath} ${relLabel}`),
   });
 }
 
@@ -95,20 +218,21 @@ function addCandidate(absPath, cls, subj, label) {
 try {
   const jobs = db.prepare("SELECT class_tab, subject, test_unit, answer_key_path FROM grading_jobs WHERE answer_key_path != ''").all();
   for (const j of jobs) {
-    addCandidate(j.answer_key_path, j.class_tab, j.subject, j.test_unit);
+    addCandidate(j.answer_key_path, j.class_tab, j.subject, j.test_unit, 4);
   }
 } catch {}
 
-// 2. From Solution pdfs/
-if (fs.existsSync(SOLUTION_PDFS_DIR)) {
-  for (const f of fs.readdirSync(SOLUTION_PDFS_DIR)) {
-    if (!f.toLowerCase().endsWith('.pdf')) continue;
+// 2. From Solution pdfs/ (Desktop + Google Drive)
+for (const solDir of SOLUTION_PDFS_DIRS) {
+  for (const absPath of walkFiles(solDir)) {
+    if (!absPath.toLowerCase().endsWith('.pdf')) continue;
+    const f = path.basename(absPath);
     const cm = f.match(/C(9|10|11|12)/i);
-    addCandidate(path.join(SOLUTION_PDFS_DIR, f), cm ? `Class ${cm[1]}` : '', f, f);
+    addCandidate(absPath, cm ? `Class ${cm[1]}` : '', f, f, 2.5);
   }
 }
 
-// 3. From Academics/Class <NN>/<Subject>/04_Tests/*.md
+// 3. Recursively from Academics/Class <NN>/<Subject>/04_Tests/** (captures 2026/, 2026-27/, Sample Papers/, School Guess Papers/, etc.)
 if (fs.existsSync(ACADEMICS_ROOT)) {
   for (const clsDir of fs.readdirSync(ACADEMICS_ROOT)) {
     const cm = clsDir.match(/^Class\s*0?(9|10|11|12)$/i);
@@ -117,11 +241,39 @@ if (fs.existsSync(ACADEMICS_ROOT)) {
     const clsPath = path.join(ACADEMICS_ROOT, clsDir);
     if (!fs.statSync(clsPath).isDirectory()) continue;
     for (const subjDir of fs.readdirSync(clsPath)) {
-      const testsDir = path.join(clsPath, subjDir, '04_Tests');
-      if (!fs.existsSync(testsDir)) continue;
-      for (const f of fs.readdirSync(testsDir)) {
-        if (!f.toLowerCase().endsWith('.md')) continue;
-        addCandidate(path.join(testsDir, f), clsName, subjDir, f);
+      const subjPath = path.join(clsPath, subjDir);
+      if (!fs.statSync(subjPath).isDirectory()) continue;
+      // 04_Tests (high priority; allow extensionless Markdown test files like "Amines Test")
+      const testsDir = path.join(subjPath, '04_Tests');
+      for (const absPath of walkFiles(testsDir, [], true)) {
+        const subFolderHint = path.relative(testsDir, absPath);
+        const effSubj = subjDir === 'Science' && /physics/i.test(subFolderHint) ? 'Science' : subjDir;
+        addCandidate(absPath, clsName, effSubj, path.basename(absPath), 3);
+      }
+      // 03_Worksheets & 02_Topic_Practice (fallback only)
+      for (const fallbackFolder of ['03_Worksheets', '02_Topic_Practice']) {
+        const fbDir = path.join(subjPath, fallbackFolder);
+        for (const absPath of walkFiles(fbDir)) {
+          addCandidate(absPath, clsName, subjDir, path.basename(absPath), 1);
+        }
+      }
+    }
+  }
+}
+
+// 4. Fallback from Numericals/Class <NN>/<Subject>/**
+if (fs.existsSync(NUMERICALS_ROOT)) {
+  for (const clsDir of fs.readdirSync(NUMERICALS_ROOT)) {
+    const cm = clsDir.match(/^Class\s*0?(9|10|11|12)$/i);
+    if (!cm) continue;
+    const clsName = `Class ${cm[1]}`;
+    const clsPath = path.join(NUMERICALS_ROOT, clsDir);
+    if (!fs.statSync(clsPath).isDirectory()) continue;
+    for (const subjDir of fs.readdirSync(clsPath)) {
+      const subjPath = path.join(clsPath, subjDir);
+      if (!fs.statSync(subjPath).isDirectory()) continue;
+      for (const absPath of walkFiles(subjPath)) {
+        addCandidate(absPath, clsName, subjDir, path.basename(absPath), 1);
       }
     }
   }
@@ -129,7 +281,10 @@ if (fs.existsSync(ACADEMICS_ROOT)) {
 
 function findAnswerKeyForTest(cls, subj, title) {
   const tTokens = tokenize(title);
-  if (!tTokens.length) return { answerKeyPath: '', answerKeyType: '' };
+  const tTags = extractTags(title);
+  if (!tTokens.length && !tTags.isFullSyllabus && !tTags.isMidTerm) {
+    return { answerKeyPath: '', answerKeyType: '' };
+  }
   const tSet = new Set(tTokens);
   const normSub = normSubj(subj);
   let best = null;
@@ -138,26 +293,52 @@ function findAnswerKeyForTest(cls, subj, title) {
   for (const cand of keyCandidates) {
     if (cand.cls && cand.cls !== cls) continue;
     if (cand.subj && normSub && cand.subj !== normSub) continue;
-    if (!cand.tokens.length) continue;
+    if (!cand.tokens.length && !cand.tags.isFullSyllabus && !cand.tags.isMidTerm) continue;
+
     let inter = 0;
     for (const tok of cand.tokens) {
       if (tSet.has(tok)) inter++;
     }
     const union = new Set([...cand.tokens, ...tTokens]).size;
-    let score = union > 0 ? inter / union : 0;
-    if (cand.ext === 'md') score += 0.05; // slightly prefer Typora Markdown when tied
+    const jaccard = union > 0 ? inter / union : 0;
+    const queryCov = tTokens.length > 0 ? inter / tTokens.length : 0;
+    const candCov = cand.tokens.length > 0 ? inter / cand.tokens.length : 0;
+
+    // Require meaningful overlap unless both are exact fullsyllabus/midterm
+    const bothFull = tTags.isFullSyllabus && cand.tags.isFullSyllabus;
+    const bothMid = tTags.isMidTerm && cand.tags.isMidTerm;
+    if (inter === 0 && !bothFull && !bothMid) continue;
+
+    // Prevent full-syllabus tests from matching single-chapter files and vice versa
+    if (tTags.isFullSyllabus !== cand.tags.isFullSyllabus && inter < 2) continue;
+    if (tTags.isMidTerm && !cand.tags.isMidTerm && inter < 2) continue;
+
+    let score = 0.45 * jaccard + 0.35 * queryCov + 0.20 * candCov;
+    if (bothFull) score = Math.max(score, 0.72);
+    if (bothMid) score = Math.max(score, 0.72);
+
+    // Priority & recency bonuses
+    if (cand.priority === 4) score += 0.35; // exact grading_jobs selection
+    else if (cand.priority === 3) score += 0.12; // 04_Tests
+    else if (cand.priority === 2.5) score += 0.08; // Solution pdfs
+    else score -= 0.12; // penalize worksheet/practice fallbacks
+
+    if (cand.ext === 'md') score += 0.04;
+    if (cand.tags.is2026) score += 0.05;
+
     if (score > bestScore) {
       bestScore = score;
       best = cand;
     }
   }
 
-  if (!best || bestScore < 0.45) return { answerKeyPath: '', answerKeyType: '' };
+  const threshold = best && best.priority >= 2.5 ? 0.50 : 0.62;
+  if (!best || bestScore < threshold) return { answerKeyPath: '', answerKeyType: '' };
   if (keyCopiedCache.has(best.absPath)) return keyCopiedCache.get(best.absPath);
 
   try {
     const stat = fs.statSync(best.absPath);
-    if (stat.size > 4 * 1024 * 1024) return { answerKeyPath: '', answerKeyType: '' }; // keep repo snappy (<4 MB per key)
+    if (stat.size === 0 || stat.size > 4 * 1024 * 1024) return { answerKeyPath: '', answerKeyType: '' };
     const keyHash = sha24(`dikki_key:${best.absPath}`);
     const outName = `${keyHash}.${best.ext}`;
     fs.copyFileSync(best.absPath, path.join(KEYS_DIR, outName));
