@@ -150,9 +150,21 @@ export default function App() {
     setStudentReports(Array.isArray(localList) ? localList : []);
 
     // Load Coaching Hub Subjective Reports, Weekly Plan & Complete Analysis
-    if (verifiedStudent.reportKey) {
+    // Always resolve the latest reportKey from live rosterMap so cached localStorage logins NEVER go stale!
+    const liveRec = rosterMap ? rosterMap[normRoll(verifiedStudent.rollNo)] : null;
+    const activeReportKey = (liveRec && liveRec.r) ? liveRec.r : verifiedStudent.reportKey;
+    if (liveRec && Array.isArray(liveRec.s) && liveRec.r && liveRec.r !== verifiedStudent.reportKey) {
+      const refreshed = {
+        ...verifiedStudent,
+        classLevel: liveRec.c || verifiedStudent.classLevel,
+        subjects: liveRec.s.map(normSubj),
+        reportKey: liveRec.r,
+      };
+      try { localStorage.setItem('dikki_verified_student', JSON.stringify(refreshed)); } catch {}
+    }
+    if (activeReportKey) {
       setLoadingHubReport(true);
-      fetch(`/reports/${verifiedStudent.reportKey}.json`)
+      fetch(`/reports/${activeReportKey}.json`)
         .then((r) => (r.ok ? r.json() : null))
         .then((data) => setHubReport(data))
         .catch(() => setHubReport(null))
@@ -180,7 +192,7 @@ export default function App() {
         .catch(() => {})
         .finally(() => setLoadingReports(false));
     }
-  }, [verifiedStudent]);
+  }, [verifiedStudent, rosterMap]);
 
   useEffect(() => {
     fetch('/tests/roster-verify.json')
