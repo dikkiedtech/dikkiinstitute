@@ -19,7 +19,12 @@ import { DatabaseSync } from 'node:sqlite';
 const DB_PATH = '/Users/gagandeepwadhawan/.gemini/antigravity/scratch/coaching-hub/data/coaching_hub.db';
 const PORTAL_ROOT = '/Users/gagandeepwadhawan/Library/Mobile Documents/com~apple~CloudDocs/Typora Document/dikki-test-portal';
 const REPORTS_DIR = path.join(PORTAL_ROOT, 'public', 'reports');
+const DETAIL_DIR = path.join(REPORTS_DIR, 'detail');
 const ROSTER_PATH = path.join(PORTAL_ROOT, 'public', 'tests', 'roster-verify.json');
+const OFFLINE_REPORTS_ROOTS = [
+  '/Users/gagandeepwadhawan/Desktop/Test_Grading/Dikki Institue Student Reports',
+  '/Users/gagandeepwadhawan/Library/CloudStorage/GoogleDrive-venus.wadhawan@gmail.com/My Drive/Dikki Institute Hub/Test_Grading/Dikki Institue Student Reports',
+];
 
 const db = new DatabaseSync(DB_PATH, { readOnly: true });
 
@@ -43,10 +48,31 @@ const normSubj = (s) => {
 };
 
 fs.mkdirSync(REPORTS_DIR, { recursive: true });
+fs.mkdirSync(DETAIL_DIR, { recursive: true });
 
-// Clean old exported report JSONs so stale hashes don't linger
+// Clean old exported report JSONs & detail MDs so stale hashes don't linger
 for (const f of fs.readdirSync(REPORTS_DIR)) {
   if (f.endsWith('.json')) fs.unlinkSync(path.join(REPORTS_DIR, f));
+}
+for (const f of fs.readdirSync(DETAIL_DIR)) {
+  if (f.endsWith('.md')) fs.unlinkSync(path.join(DETAIL_DIR, f));
+}
+
+function readOfflineReportFile(relPath) {
+  if (!relPath) return null;
+  for (const base of OFFLINE_REPORTS_ROOTS) {
+    const full = path.join(base, relPath);
+    if (fs.existsSync(full)) {
+      try {
+        const raw = fs.readFileSync(full, 'utf-8');
+        // Strip internal Student File line for cleanliness & privacy
+        return raw.replace(/^\*\*Student File:\*\*.*$/gim, '').trim();
+      } catch {
+        continue;
+      }
+    }
+  }
+  return null;
 }
 
 const students = db.prepare(`
@@ -76,9 +102,9 @@ const skillsStmt = db.prepare(`
 
 const testsStmt = db.prepare(`
   SELECT t.title, t.subject, t.date, t.max_marks, t.source,
-         tr.marks, tr.is_absent, tr.max_marks_override, tr.report_pct,
+         tr.id AS tr_id, tr.marks, tr.is_absent, tr.max_marks_override, tr.report_pct,
          tr.wrong_count, tr.unattempted_count, tr.total_questions,
-         tr.strengths_json, tr.improvements_json, tr.overall_remarks
+         tr.strengths_json, tr.improvements_json, tr.overall_remarks, tr.report_file
   FROM test_results tr
   JOIN tests t ON t.id = tr.test_id
   WHERE tr.student_id = ?
@@ -87,6 +113,7 @@ const testsStmt = db.prepare(`
 
 const rosterOut = {};
 let exportedCount = 0;
+let detailFilesExported = 0;
 
 for (const s of students) {
   const roll = normRoll(s.roll_no);
@@ -145,6 +172,15 @@ for (const s of students) {
     const pct = tr.report_pct !== null && tr.report_pct !== undefined
       ? Math.round(tr.report_pct * 10) / 10
       : (maxM > 0 && tr.marks !== null ? Math.round((tr.marks / maxM) * 1000) / 10 : null);
+    let detailKey = '';
+    if (tr.report_file) {
+      const mdText = readOfflineReportFile(tr.report_file);
+      if (mdText) {
+        detailKey = sha24(`dikki_detail:${roll}:${tr.tr_id}:${tr.report_file}`);
+        fs.writeFileSync(path.join(DETAIL_DIR, `${detailKey}.md`), mdText, 'utf-8');
+        detailFilesExported++;
+      }
+    }
     return {
       title: tr.title,
       subject: normSubj(tr.subject),
@@ -160,6 +196,7 @@ for (const s of students) {
       strengths: safeJson(tr.strengths_json, []),
       improvements: safeJson(tr.improvements_json, []),
       remarks: tr.overall_remarks || '',
+      reportDetailKey: detailKey,
     };
   });
 
@@ -189,5 +226,5 @@ for (const s of students) {
 }
 
 fs.writeFileSync(ROSTER_PATH, JSON.stringify(rosterOut, null, 2));
-console.log(`EXPORTED: ${exportedCount} private student report(s) -> public/reports/`);
+console.log(`EXPORTED: ${exportedCount} private student report(s) + ${detailFilesExported} offline Typora Markdown report(s) -> public/reports/`);
 console.log(`UPDATED: ${ROSTER_PATH}`);

@@ -28,6 +28,7 @@ import {
   ArrowLeft,
 } from 'lucide-react';
 import MathText from './components/MathText.jsx';
+import MarkdownReportModal from './components/MarkdownReportModal.jsx';
 
 // Optional Google Apps Script Web App URL to sync student results to Google Sheets
 const SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxW4tfVcS6GV9282gDsFfnHVlnfr7biUeZ3oLOb1pa61H_Du8rNykHXhCN_QWdwePgh/exec';
@@ -111,6 +112,25 @@ export default function App() {
   const [loadingReports, setLoadingReports] = useState(false);
   const [hubReport, setHubReport] = useState(null);
   const [loadingHubReport, setLoadingHubReport] = useState(false);
+  const [offlineModal, setOfflineModal] = useState(null); // { title, subject, date, marks, maxMarks, pct, content, loading }
+
+  const openOfflineReport = (t) => {
+    if (!t?.reportDetailKey) return;
+    setOfflineModal({
+      title: t.title,
+      subject: t.subject,
+      date: t.date,
+      marks: t.marks,
+      maxMarks: t.maxMarks,
+      pct: t.pct,
+      content: '',
+      loading: true,
+    });
+    fetch(`/reports/detail/${t.reportDetailKey}.md`)
+      .then((r) => (r.ok ? r.text() : ''))
+      .then((txt) => setOfflineModal((prev) => (prev ? { ...prev, content: txt, loading: false } : null)))
+      .catch(() => setOfflineModal((prev) => (prev ? { ...prev, content: '', loading: false } : null)));
+  };
 
   useEffect(() => {
     if (!verifiedStudent) {
@@ -984,6 +1004,16 @@ export default function App() {
                                       <strong>Revise / Fix:</strong> {t.improvements.join(' · ')}
                                     </div>
                                   )}
+                                  {t.reportDetailKey && (
+                                    <div className="pt-1">
+                                      <button
+                                        onClick={() => openOfflineReport(t)}
+                                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer"
+                                      >
+                                        <BookOpen className="w-3.5 h-3.5" /> View Detailed Report
+                                      </button>
+                                    </div>
+                                  )}
                                 </div>
                               ))}
                             </div>
@@ -1108,6 +1138,12 @@ export default function App() {
             </div>
           </div>
         </div>
+        {offlineModal && (
+          <MarkdownReportModal
+            {...offlineModal}
+            onClose={() => setOfflineModal(null)}
+          />
+        )}
       </div>
     );
   }
