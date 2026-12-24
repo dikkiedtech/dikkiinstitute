@@ -62,12 +62,10 @@ python3 .agents/skills/create-mcq-test/scripts/validate_test.py public/tests/<sl
 ```
 Fix any reported issue until it exits `0` and prints `PASS`.
 
-### 7. Publish & Output
-Never modify `src/App.jsx` when creating tests. Stage **only** `public/tests/`:
+### 7. Auto-Publish & Auto-Sync (Zero Manual Hosting)
+Never modify `src/App.jsx` when creating tests. Run the one-command publisher (validates JSON, pushes **only** `public/tests/` to GitHub `main` so Vercel auto-deploys in ~30 seconds, and auto-syncs the permanent link into **Dikki Coaching Hub → Content Library → Online MCQ Links**):
 ```bash
-git add public/tests/
-git commit -m "Add test: <title>"
-git push
+python3 scripts/publish_test.py <slug> <expected_count> "<Test Title>"
 ```
 Output:
 1. Live mobile student link (`https://<your-domain>/?test=<slug>`)
