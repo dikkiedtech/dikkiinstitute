@@ -843,6 +843,88 @@ export default function App() {
                   ) : (
                     /* MY PAST REPORTS VIEW */
                     <div className="space-y-5">
+                      {/* 0. Cumulative Class Rank Card (All Tests — Privacy-Safe) */}
+                      {hubReport?.classRank && (
+                        <div className="rounded-2xl border border-amber-200 bg-gradient-to-r from-amber-50 via-yellow-50/60 to-orange-50/50 p-4 sm:p-5 space-y-3">
+                          <div className="flex flex-wrap items-center justify-between gap-3">
+                            <div className="flex items-center gap-3">
+                              <div className="w-12 h-12 rounded-2xl bg-amber-500 text-white flex items-center justify-center shadow-sm shrink-0">
+                                <Award className="w-6 h-6" />
+                              </div>
+                              <div>
+                                <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800">
+                                  Cumulative Class Rank · {hubReport.classLevel}
+                                </div>
+                                <div className="flex items-baseline gap-2 flex-wrap">
+                                  <span className="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                                    Rank #{hubReport.classRank.rank}
+                                  </span>
+                                  <span className="text-xs font-semibold text-slate-600">
+                                    of {hubReport.classRank.totalStudents} students
+                                  </span>
+                                  {hubReport.classRank.rank === 1 && (
+                                    <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500 text-white">
+                                      Class Topper
+                                    </span>
+                                  )}
+                                </div>
+                              </div>
+                            </div>
+                            <div className="flex items-center gap-2 sm:gap-3 flex-wrap">
+                              <div className="rounded-xl bg-white border border-amber-200 px-3 py-1.5 text-center">
+                                <div className="text-[10px] uppercase font-bold text-slate-500">Cumulative</div>
+                                <div className="text-sm font-extrabold text-indigo-700">
+                                  {hubReport.classRank.cumulativePct}%
+                                </div>
+                              </div>
+                              <div className="rounded-xl bg-white border border-amber-200 px-3 py-1.5 text-center">
+                                <div className="text-[10px] uppercase font-bold text-slate-500">Total Marks</div>
+                                <div className="text-sm font-extrabold text-slate-800">
+                                  {hubReport.classRank.totalScored} / {hubReport.classRank.totalMax}
+                                </div>
+                              </div>
+                              <div className="rounded-xl bg-white border border-amber-200 px-3 py-1.5 text-center">
+                                <div className="text-[10px] uppercase font-bold text-slate-500">Percentile</div>
+                                <div className="text-sm font-extrabold text-emerald-700">
+                                  {hubReport.classRank.percentile}th
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div className="space-y-1">
+                            <div className="flex items-center justify-between text-[11px] font-medium text-slate-600">
+                              <span>Based on {hubReport.classRank.testsCount} attempted test(s) across all subjects</span>
+                              <span>
+                                {hubReport.classRank.gapToFirst === 0
+                                  ? 'Leading your class!'
+                                  : `${hubReport.classRank.gapToFirst}% behind Class Topper (${hubReport.classRank.topPct}%)`}
+                              </span>
+                            </div>
+                            <div className="relative h-2.5 rounded-full bg-white border border-amber-200 overflow-hidden">
+                              <div
+                                className="h-full bg-gradient-to-r from-indigo-500 to-emerald-500 rounded-full transition-all duration-500"
+                                style={{ width: `${Math.min(100, Math.max(0, hubReport.classRank.cumulativePct))}%` }}
+                              />
+                            </div>
+                          </div>
+                          {hubReport.classRank.subjectRanks && Object.keys(hubReport.classRank.subjectRanks).length > 0 && (
+                            <div className="flex flex-wrap gap-2 pt-1">
+                              {Object.entries(hubReport.classRank.subjectRanks).map(([subjName, sr]) => (
+                                <span
+                                  key={subjName}
+                                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white border border-amber-200 text-slate-700"
+                                >
+                                  <span className="text-slate-900">{subjName}:</span>
+                                  <span className="text-amber-700 font-extrabold">#{sr.rank}</span>
+                                  <span className="text-slate-400">/{sr.totalStudents}</span>
+                                  <span className="text-indigo-600">({sr.pct}%)</span>
+                                </span>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      )}
+
                       {/* 1. Complete Coaching Hub Analysis */}
                       {loadingHubReport ? (
                         <div className="py-4 text-center text-xs text-slate-500">Loading your Coaching Hub analysis...</div>

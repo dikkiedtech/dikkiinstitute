@@ -420,6 +420,89 @@ const testsStmt = db.prepare(`
   ORDER BY t.date DESC, tr.id DESC
 `);
 
+// Pre-compute privacy-safe cumulative Class Rank & Subject-wise Class Ranks across ALL tests (offline + online_mcq)
+const rankRows = db.prepare(`
+  SELECT tr.student_id, b.name AS cls, t.subject,
+         tr.marks, tr.is_absent, tr.max_marks_override, t.max_marks
+  FROM test_results tr
+  JOIN tests t ON t.id = tr.test_id
+  JOIN students s ON s.id = tr.student_id
+  JOIN batches b ON b.id = s.batch_id
+  WHERE tr.is_absent = 0 AND tr.marks IS NOT NULL
+`).all();
+
+const classOverallTotals = new Map(); // cls -> Map(student_id -> { scored, max, count })
+const classSubjectTotals = new Map(); // `${cls}||${subj}` -> Map(student_id -> { scored, max, count })
+
+for (const r of rankRows) {
+  const maxM = Number(r.max_marks_override || r.max_marks || 0);
+  const scored = Number(r.marks || 0);
+  if (maxM <= 0) continue;
+
+  if (!classOverallTotals.has(r.cls)) classOverallTotals.set(r.cls, new Map());
+  const cmap = classOverallTotals.get(r.cls);
+  const cur = cmap.get(r.student_id) || { scored: 0, max: 0, count: 0 };
+  cur.scored += scored;
+  cur.max += maxM;
+  cur.count += 1;
+  cmap.set(r.student_id, cur);
+
+  const subj = normSubj(r.subject);
+  if (subj) {
+    const skey = `${r.cls}||${subj}`;
+    if (!classSubjectTotals.has(skey)) classSubjectTotals.set(skey, new Map());
+    const smap = classSubjectTotals.get(skey);
+    const scur = smap.get(r.student_id) || { scored: 0, max: 0, count: 0 };
+    scur.scored += scored;
+    scur.max += maxM;
+    scur.count += 1;
+    smap.set(r.student_id, scur);
+  }
+}
+
+function buildRankingMap(totalsMap) {
+  const entries = [...totalsMap.entries()].map(([sid, v]) => ({
+    sid,
+    scored: Math.round(v.scored * 10) / 10,
+    max: Math.round(v.max * 10) / 10,
+    count: v.count,
+    pct: Math.round((v.scored / v.max) * 1000) / 10,
+  }));
+  entries.sort((a, b) => (b.pct - a.pct) || (b.count - a.count) || (b.scored - a.scored));
+  const totalStudents = entries.length;
+  const topPct = totalStudents ? entries[0].pct : 0;
+  const out = new Map();
+  let lastRank = 0;
+  entries.forEach((e, idx) => {
+    const isTie = idx > 0 && e.pct === entries[idx - 1].pct && e.count === entries[idx - 1].count;
+    const rank = isTie ? lastRank : idx + 1;
+    lastRank = rank;
+    const belowCount = totalStudents - idx - 1;
+    const percentile = totalStudents > 1 ? Math.round((belowCount / (totalStudents - 1)) * 100) : 100;
+    out.set(e.sid, {
+      rank,
+      totalStudents,
+      percentile,
+      pct: e.pct,
+      totalScored: e.scored,
+      totalMax: e.max,
+      testsCount: e.count,
+      topPct,
+      gapToFirst: Math.max(0, Math.round((topPct - e.pct) * 10) / 10),
+    });
+  });
+  return out;
+}
+
+const overallRankByClass = new Map();
+for (const [cls, cmap] of classOverallTotals.entries()) {
+  overallRankByClass.set(cls, buildRankingMap(cmap));
+}
+const subjectRankByKey = new Map();
+for (const [skey, smap] of classSubjectTotals.entries()) {
+  subjectRankByKey.set(skey, buildRankingMap(smap));
+}
+
 const rosterOut = {};
 let exportedCount = 0;
 let detailFilesExported = 0;
@@ -514,10 +597,37 @@ for (const s of students) {
     };
   });
 
+  const oRank = overallRankByClass.get(s.cls)?.get(s.id) || null;
+  const subjectRanks = {};
+  for (const subjName of subjList) {
+    const sr = subjectRankByKey.get(`${s.cls}||${subjName}`)?.get(s.id);
+    if (sr) {
+      subjectRanks[subjName] = {
+        rank: sr.rank,
+        totalStudents: sr.totalStudents,
+        pct: sr.pct,
+        testsCount: sr.testsCount,
+      };
+    }
+  }
+  const classRank = oRank ? {
+    rank: oRank.rank,
+    totalStudents: oRank.totalStudents,
+    percentile: oRank.percentile,
+    cumulativePct: oRank.pct,
+    totalScored: oRank.totalScored,
+    totalMax: oRank.totalMax,
+    testsCount: oRank.testsCount,
+    topPct: oRank.topPct,
+    gapToFirst: oRank.gapToFirst,
+    subjectRanks,
+  } : null;
+
   const payload = {
     classLevel: s.cls,
     subjects: subjList,
     updatedAt: new Date().toISOString().slice(0, 10),
+    classRank,
     analysis: plan ? {
       testsAnalyzed: plan.tests_analyzed,
       overallAvg: plan.overall_avg !== null ? Math.round(plan.overall_avg * 10) / 10 : null,
