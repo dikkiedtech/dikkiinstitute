@@ -520,7 +520,7 @@ export default function App() {
                       type="text"
                       value={rollNo}
                       onChange={(e) => setRollNo(e.target.value)}
-                      placeholder="Optional"
+                      placeholder="e.g., C1203 (Optional)"
                       className="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
                     />
                   </label>
