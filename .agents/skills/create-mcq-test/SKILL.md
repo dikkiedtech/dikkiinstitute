@@ -35,8 +35,8 @@ Extract:
 - **Fill Remaining / Online PYQ Search:** If more questions are needed (or if `source: online` / `hybrid`), use web search (or `/browser`) to fetch authentic chapter-wise PYQs for the target exam. Record the real exam year/shift in `pyqTag` (**never invent fake years** — if unsure, tag as `"<Exam> PYQ Pattern"`).
 - **Deduplicate:** Never repeat the same question across Notes Creator and online sources.
 
-### 3. Mandatory Syllabus Audit
-Discard any question or pre-2024 PYQ that falls under the deleted topics listed in `references/exam-profiles.md` and replace it with a strictly in-syllabus question.
+### 3. Mandatory Syllabus & Exam-Parity Audit
+Discard any question or pre-2024 PYQ that falls under the deleted topics listed in `references/exam-profiles.md` and replace it with a strictly in-syllabus question. Verify the test hits the target **Easy / Medium / Hard %** and **archetype quotas** (Statement I/II, Assertion–Reason, Match-the-Following, multi-concept numericals, inline `<svg>` diagrams) defined for the requested exam, and include the 3-line **Pre-Publish Exam Parity Audit** in the final reply.
 
 ### 4. Python Verification & Diagrams
 Run an inline Python script to verify **every** numerical calculation, unit conversion, chemical equation, and confirm `options[correct]` is 100% accurate. Use **Typora-style KaTeX LaTeX** (`$...$` inline, `$$...$$` display — remember to escape backslashes in JSON as `\\`, e.g., `$\\text{H}_2\\text{SO}_4$`, `$\\dfrac{a}{b}$`) so equations render identically to Typora on both desktop and mobile. For any diagram-based MCQ, embed a crisp responsive inline `"svg"` string (**zero `$` signs**, explicit `viewBox`, dark strokes) or save a local image under `public/images/` and reference it via `"image": "/images/<name>.png"`.
