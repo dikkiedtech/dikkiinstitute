@@ -68,6 +68,6 @@ Never modify `src/App.jsx` when creating tests. Run the one-command publisher (v
 python3 scripts/publish_test.py <slug> <expected_count> "<Test Title>"
 ```
 Output:
-1. Live mobile student link (`https://dikkiinstitute-n5lr-p1ln6nhcw-dikkiedtech.vercel.app/?test=<slug>`)
+1. Live mobile student link (`https://dikkiinstitute.vercel.app/?test=<slug>`)
 2. Breakdown of how many questions came from **Notes Creator** vs. **Online PYQs**
 3. A **3-line WhatsApp-ready message** for the student batch.
