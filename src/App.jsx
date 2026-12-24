@@ -30,7 +30,7 @@ import {
 import MathText from './components/MathText.jsx';
 
 // Optional Google Apps Script Web App URL to sync student results to Google Sheets
-const SHEET_WEBHOOK_URL = '';
+const SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxW4tfVcS6GV9282gDsFfnHVlnfr7biUeZ3oLOb1pa61H_Du8rNykHXhCN_QWdwePgh/exec';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
