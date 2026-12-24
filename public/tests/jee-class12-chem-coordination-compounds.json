@@ -1,0 +1,808 @@
+{
+  "id": "jee-class12-chem-coordination-compounds",
+  "institute": "DIKKI INSTITUTE",
+  "title": "Class 12 Chemistry — Coordination Compounds (JEE Mains)",
+  "subtitle": "Strictly Aligned with JEE Mains 2026–27 Rationalised Syllabus",
+  "examType": "JEE Mains",
+  "classLevel": "Class 12",
+  "subject": "Chemistry",
+  "config": {
+    "timeMinutes": 120,
+    "positiveMarks": 4,
+    "negativeMarks": 1,
+    "allowInstantCheck": false,
+    "requireStudentInfo": true
+  },
+  "topics": [
+    {
+      "id": 1,
+      "short": "T1",
+      "name": "Werner's Theory & Conductivity"
+    },
+    {
+      "id": 2,
+      "short": "T2",
+      "name": "IUPAC, Denticity & Chelation"
+    },
+    {
+      "id": 3,
+      "short": "T3",
+      "name": "Isomerism (Structural & Stereo)"
+    },
+    {
+      "id": 4,
+      "short": "T4",
+      "name": "VBT, Hybridisation & Magnetism"
+    },
+    {
+      "id": 5,
+      "short": "T5",
+      "name": "Crystal Field Theory & Colour"
+    },
+    {
+      "id": 6,
+      "short": "T6",
+      "name": "Metal Carbonyls & Stability"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "topic": "Werner's Theory & Conductivity",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "One mole of $\\text{CoCl}_3 \\cdot 4\\text{NH}_3$ on treatment with excess $\\text{AgNO}_3$ precipitates $1\\text{ mol}$ of $\\text{AgCl}$. What is the coordination formula and total number of ions produced per formula unit in water?",
+      "options": [
+        "$[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]\\text{Cl}$, $2$ ions",
+        "$[\\text{Co}(\\text{NH}_3)_4\\text{Cl}]\\text{Cl}_2$, $3$ ions",
+        "$[\\text{Co}(\\text{NH}_3)_4]\\text{Cl}_3$, $4$ ions",
+        "$[\\text{Co}(\\text{NH}_3)_3\\text{Cl}_3] \\cdot \\text{NH}_3$, $1$ ion"
+      ],
+      "correct": 0,
+      "explanation": "$1\\text{ mol}$ of $\\text{AgCl}$ means only $1$ ionisable $\\text{Cl}^-$ lies outside the coordination sphere. Since $\\text{Co}$ has coordination number $6$, the remaining $2\\text{ Cl}^-$ and $4\\text{ NH}_3$ are inside: $[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]\\text{Cl} \\to [\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]^+ + \\text{Cl}^-$ ($2$ ions)."
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "topic": "Werner's Theory & Conductivity",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "According to Werner's theory, the primary and secondary valencies of $\\text{Pt}$ in $[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_4]$ are respectively:",
+      "options": [
+        "$+4$ and $6$",
+        "$+2$ and $4$",
+        "$+4$ and $4$",
+        "$+6$ and $4$"
+      ],
+      "correct": 0,
+      "explanation": "Primary valency equals oxidation state: $x + 2(0) + 4(-1) = 0 \\implies x = +4$. Secondary valency equals coordination number: $2 + 4 = 6$."
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "topic": "Werner's Theory & Conductivity",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Arrange the following $0.001\\text{ M}$ aqueous solutions in **increasing** order of molar conductivity:\n(I) $[\\text{Pt}(\\text{NH}_3)_6]\\text{Cl}_4$  (II) $[\\text{Pt}(\\text{NH}_3)_4\\text{Cl}_2]\\text{Cl}_2$  (III) $[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_4]$  (IV) $[\\text{Pt}(\\text{NH}_3)_5\\text{Cl}]\\text{Cl}_3$",
+      "options": [
+        "III < II < IV < I",
+        "I < IV < II < III",
+        "III < IV < II < I",
+        "II < III < IV < I"
+      ],
+      "correct": 0,
+      "explanation": "Number of ions per formula unit: (III) $1$ (non-electrolyte) $<$ (II) $3$ ions $<$ (IV) $4$ ions $<$ (I) $5$ ions. Higher ion count gives higher molar conductivity: $\\text{III} < \\text{II} < \\text{IV} < \\text{I}$."
+    },
+    {
+      "id": 4,
+      "topicId": 1,
+      "topic": "Werner's Theory & Conductivity",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "A $100\\text{ mL}$ of $0.1\\text{ M}$ solution of $\\text{CrCl}_3 \\cdot 6\\text{H}_2\\text{O}$ reacts with excess $\\text{AgNO}_3$ to yield $2.87\\text{ g}$ of $\\text{AgCl}$ (molar mass $= 143.5\\text{ g mol}^{-1}$). The complex formula is:",
+      "options": [
+        "$[\\text{Cr}(\\text{H}_2\\text{O})_6]\\text{Cl}_3$",
+        "$[\\text{Cr}(\\text{H}_2\\text{O})_5\\text{Cl}]\\text{Cl}_2 \\cdot \\text{H}_2\\text{O}$",
+        "$[\\text{Cr}(\\text{H}_2\\text{O})_4\\text{Cl}_2]\\text{Cl} \\cdot 2\\text{H}_2\\text{O}$",
+        "$[\\text{Cr}(\\text{H}_2\\text{O})_3\\text{Cl}_3] \\cdot 3\\text{H}_2\\text{O}$"
+      ],
+      "correct": 1,
+      "explanation": "Moles of complex $= 0.1 \\times 0.1 = 0.01\\text{ mol}$. Moles of $\\text{AgCl} = \\dfrac{2.87}{143.5} = 0.02\\text{ mol}$. Ratio $= 2\\text{ Cl}^-$ outside the sphere $\\implies [\\text{Cr}(\\text{H}_2\\text{O})_5\\text{Cl}]\\text{Cl}_2 \\cdot \\text{H}_2\\text{O}$."
+    },
+    {
+      "id": 5,
+      "topicId": 1,
+      "topic": "Werner's Theory & Conductivity",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which of the following is a **double salt** that dissociates completely into simple ions in water?",
+      "options": [
+        "$\\text{K}_4[\\text{Fe}(\\text{CN})_6]$",
+        "$\\text{FeSO}_4 \\cdot (\\text{NH}_4)_2\\text{SO}_4 \\cdot 6\\text{H}_2\\text{O}$",
+        "$[\\text{Cu}(\\text{NH}_3)_4]\\text{SO}_4$",
+        "$\\text{Na}_3[\\text{Co}(\\text{NO}_2)_6]$"
+      ],
+      "correct": 1,
+      "explanation": "Mohr's salt $\\text{FeSO}_4 \\cdot (\\text{NH}_4)_2\\text{SO}_4 \\cdot 6\\text{H}_2\\text{O}$ is a double salt and yields $\\text{Fe}^{2+}$, $\\text{NH}_4^+$, and $\\text{SO}_4^{2-}$ ions completely in water."
+    },
+    {
+      "id": 6,
+      "topicId": 1,
+      "topic": "Werner's Theory & Conductivity",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "In the aqueous solution of $\\text{K}_2[\\text{PtCl}_6]$, the total number of moles of ions produced by $0.25\\text{ mol}$ of the complex (assuming $100\\%$ dissociation) is:",
+      "options": [
+        "$0.50\\text{ mol}$",
+        "$0.75\\text{ mol}$",
+        "$1.00\\text{ mol}$",
+        "$1.75\\text{ mol}$"
+      ],
+      "correct": 1,
+      "explanation": "$\\text{K}_2[\\text{PtCl}_6] \\to 2\\text{K}^+ + [\\text{PtCl}_6]^{2-}$ ($3$ ions per formula unit). Therefore, $0.25 \\times 3 = 0.75\\text{ mol}$ of ions."
+    },
+    {
+      "id": 7,
+      "topicId": 1,
+      "topic": "Werner's Theory & Conductivity",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "What is the freezing point depression ($\\Delta T_f$) of a $0.05\\text{ m}$ aqueous solution of $[\\text{Co}(\\text{NH}_3)_5\\text{Cl}]\\text{Cl}_2$ assuming $100\\%$ dissociation? ($K_f = 1.86\\text{ K kg mol}^{-1}$)",
+      "options": [
+        "$0.093\\text{ K}$",
+        "$0.186\\text{ K}$",
+        "$0.279\\text{ K}$",
+        "$0.372\\text{ K}$"
+      ],
+      "correct": 2,
+      "explanation": "$[\\text{Co}(\\text{NH}_3)_5\\text{Cl}]\\text{Cl}_2$ gives $3$ ions ($i = 3$). $$\\Delta T_f = i K_f m = 3 \\times 1.86 \\times 0.05 = 0.279\\text{ K}$$"
+    },
+    {
+      "id": 8,
+      "topicId": 2,
+      "topic": "IUPAC, Denticity & Chelation",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "The correct IUPAC name of $\\text{K}_3[\\text{Cr}(\\text{C}_2\\text{O}_4)_3]$ is:",
+      "options": [
+        "Potassium trioxalatechromium(III)",
+        "Potassium tris(oxalato)chromate(III)",
+        "Tripotassium trioxalatochromate(III)",
+        "Potassium trioxalatochromate(VI)"
+      ],
+      "correct": 1,
+      "explanation": "Cation is potassium, anionic complex ends in '-chromate', oxalato is a polydentate ligand taking 'tris' (or trioxalato), and oxidation state of $\\text{Cr}$ is $x + 3(-2) = -3 \\implies x = +3$."
+    },
+    {
+      "id": 9,
+      "topicId": 2,
+      "topic": "IUPAC, Denticity & Chelation",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "The coordination number and oxidation state of $\\text{Co}$ in $[\\text{Co}(\\text{en})_2\\text{Cl}_2]^+$ are respectively:",
+      "options": [
+        "$4$ and $+3$",
+        "$6$ and $+3$",
+        "$6$ and $+2$",
+        "$4$ and $+1$"
+      ],
+      "correct": 1,
+      "explanation": "Each `en` is bidentate, so CN $= 2(2) + 2(1) = 6$. Oxidation state: $x + 2(0) + 2(-1) = +1 \\implies x = +3$."
+    },
+    {
+      "id": 10,
+      "topicId": 2,
+      "topic": "IUPAC, Denticity & Chelation",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "The chemical formula of **tetraammineaquachloridocobalt(III) chloride** is:",
+      "options": [
+        "$[\\text{Co}(\\text{NH}_3)_4(\\text{H}_2\\text{O})\\text{Cl}]\\text{Cl}_2$",
+        "$[\\text{Co}(\\text{NH}_3)_4(\\text{H}_2\\text{O})\\text{Cl}_2]\\text{Cl}$",
+        "$[\\text{Co}(\\text{NH}_3)_4(\\text{H}_2\\text{O})]\\text{Cl}_3$",
+        "$[\\text{Co}(\\text{NH}_3)_3(\\text{H}_2\\text{O})\\text{Cl}_2]\\text{Cl}$"
+      ],
+      "correct": 0,
+      "explanation": "Inside the bracket: $4\\text{ NH}_3$, $1\\text{ H}_2\\text{O}$, $1\\text{ Cl}^-$. With $\\text{Co}^{3+}$, complex ion charge is $+3 + 0 + 0 - 1 = +2$, balanced by $2\\text{ Cl}^-$ outside."
+    },
+    {
+      "id": 11,
+      "topicId": 2,
+      "topic": "IUPAC, Denticity & Chelation",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "The denticity and charge of the ligand $\\text{EDTA}^{4-}$ are respectively:",
+      "options": [
+        "$4$ and $-4$",
+        "$6$ and $-4$",
+        "$6$ and $-2$",
+        "$5$ and $-4$"
+      ],
+      "correct": 1,
+      "explanation": "$\\text{EDTA}^{4-}$ (ethylenediaminetetraacetate) is a **hexadentate** ligand coordinating via $2\\text{ N}$ and $4\\text{ O}$ donor atoms with net charge $-4$."
+    },
+    {
+      "id": 12,
+      "topicId": 2,
+      "topic": "IUPAC, Denticity & Chelation",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The two coordination modes of the ligand $\\text{NO}_2^-$ shown below represent:",
+      "options": [
+        "Bidentate chelation",
+        "Ambidentate behaviour",
+        "Flexidentate behaviour",
+        "Bridging coordination"
+      ],
+      "correct": 1,
+      "explanation": "A unidentate ligand capable of donating through two different donor atoms ($\\text{N}$ in $-\\text{NO}_2$ or $\\text{O}$ in $-\\text{ONO}$) at a time is called an **ambidentate ligand**.",
+      "svg": "<svg viewBox='0 0 320 110' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><text x='20' y='52' font-size='13' font-weight='bold' fill='#1e1b4b' font-family='sans-serif'>M — N(=O)—O</text><text x='30' y='74' font-size='10' fill='#2563eb' font-family='sans-serif'>Mode I (via N atom)</text><line x1='160' y1='18' x2='160' y2='92' stroke='#cbd5e1' stroke-width='1.5' stroke-dasharray='4,3'/><text x='180' y='52' font-size='13' font-weight='bold' fill='#1e1b4b' font-family='sans-serif'>M — O — N=O</text><text x='188' y='74' font-size='10' fill='#dc2626' font-family='sans-serif'>Mode II (via O atom)</text></svg>"
+    },
+    {
+      "id": 13,
+      "topicId": 2,
+      "topic": "IUPAC, Denticity & Chelation",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "The correct IUPAC name of $[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}(\\text{NO}_2)]$ is:",
+      "options": [
+        "Diamminechloridonitroplatinum(II)",
+        "Diamminechloridonitrito-N-platinum(II)",
+        "Diamminechloridonitrito-O-platinum(IV)",
+        "Chloridodiamminenitrito-N-platinate(II)"
+      ],
+      "correct": 1,
+      "explanation": "Alphabetical order of ligands: ammine, chlorido, nitrito-N. Neutral complex $\\implies$ 'platinum'. Oxidation state: $x + 0 - 1 - 1 = 0 \\implies x = +2$."
+    },
+    {
+      "id": 14,
+      "topicId": 2,
+      "topic": "IUPAC, Denticity & Chelation",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which of the following is a **homoleptic** complex?",
+      "options": [
+        "$[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]^+$",
+        "$[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$",
+        "$\\text{K}_3[\\text{Fe}(\\text{C}_2\\text{O}_4)_3]$",
+        "$[\\text{Co}(\\text{NH}_3)_5\\text{CO}_3]\\text{Cl}$"
+      ],
+      "correct": 2,
+      "explanation": "Homoleptic complexes contain only one type of donor group/ligand bound to the metal atom. $\\text{K}_3[\\text{Fe}(\\text{C}_2\\text{O}_4)_3]$ has only $\\text{C}_2\\text{O}_4^{2-}$ ligands."
+    },
+    {
+      "id": 15,
+      "topicId": 2,
+      "topic": "IUPAC, Denticity & Chelation",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "How many $5$-membered chelate rings are formed in $[\\text{Co}(\\text{en})_3]^{3+}$?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$6$"
+      ],
+      "correct": 1,
+      "explanation": "Each ethylenediamine ($\\text{H}_2\\text{N}-\\text{CH}_2-\\text{CH}_2-\\text{NH}_2$) forms **one** $5$-membered ring ($\\text{Co}-\\text{N}-\\text{C}-\\text{C}-\\text{N}$). With $3$ `en` ligands, there are $3$ chelate rings."
+    },
+    {
+      "id": 16,
+      "topicId": 3,
+      "topic": "Isomerism (Structural & Stereo)",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "The pair $[\\text{Co}(\\text{NH}_3)_5\\text{Br}]\\text{SO}_4$ and $[\\text{Co}(\\text{NH}_3)_5\\text{SO}_4]\\text{Br}$ exhibits:",
+      "options": [
+        "Linkage isomerism",
+        "Ionisation isomerism",
+        "Coordination isomerism",
+        "Solvate isomerism"
+      ],
+      "correct": 1,
+      "explanation": "They produce different ions in solution ($\\text{SO}_4^{2-}$ gives white ppt with $\\text{BaCl}_2$, while $\\text{Br}^-$ gives pale yellow ppt with $\\text{AgNO}_3$)."
+    },
+    {
+      "id": 17,
+      "topicId": 3,
+      "topic": "Isomerism (Structural & Stereo)",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "Study the two isomers of $[\\text{Co}(\\text{en})_2\\text{Cl}_2]^+$ shown below. Which statement is correct?",
+      "options": [
+        "Only Complex A is optically active",
+        "Only Complex B is optically active",
+        "Both A and B are optically active",
+        "Neither A nor B is optically active"
+      ],
+      "correct": 0,
+      "explanation": "Complex A is the *cis* isomer ($90^\\circ$ $\\text{Cl}-\\text{Co}-\\text{Cl}$), which lacks a plane of symmetry and forms a non-superimposable enantiomeric pair. Complex B (*trans*) has a plane/centre of symmetry and is optically inactive.",
+      "svg": "<svg viewBox='0 0 320 135' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><polygon points='80,25 118,62 80,100 42,62' fill='#f8fafc' stroke='#64748b' stroke-width='1.4'/><circle cx='80' cy='62' r='10' fill='#e0e7ff' stroke='#3730a3' stroke-width='1.5'/><text x='73' y='66' font-size='10' font-weight='bold' fill='#1e1b4b' font-family='sans-serif'>Co</text><text x='74' y='20' font-size='10' font-weight='bold' fill='#15803d' font-family='sans-serif'>Cl</text><text x='122' y='66' font-size='10' font-weight='bold' fill='#15803d' font-family='sans-serif'>Cl</text><path d='M 42 62 Q 20 82 48 102 Q 66 112 80 100' fill='none' stroke='#7c3aed' stroke-width='2'/><text x='12' y='92' font-size='10' font-weight='bold' fill='#6d28d9' font-family='sans-serif'>en</text><text x='48' y='125' font-size='10' fill='#475569' font-family='sans-serif'>Complex A (90° Cl–Co–Cl)</text><polygon points='235,25 273,62 235,100 197,62' fill='#f8fafc' stroke='#64748b' stroke-width='1.4'/><circle cx='235' cy='62' r='10' fill='#e0e7ff' stroke='#3730a3' stroke-width='1.5'/><text x='228' y='66' font-size='10' font-weight='bold' fill='#1e1b4b' font-family='sans-serif'>Co</text><text x='229' y='20' font-size='10' font-weight='bold' fill='#15803d' font-family='sans-serif'>Cl</text><text x='229' y='113' font-size='10' font-weight='bold' fill='#15803d' font-family='sans-serif'>Cl</text><text x='178' y='66' font-size='10' font-weight='bold' fill='#6d28d9' font-family='sans-serif'>en</text><text x='277' y='66' font-size='10' font-weight='bold' fill='#6d28d9' font-family='sans-serif'>en</text><text x='194' y='125' font-size='10' fill='#475569' font-family='sans-serif'>Complex B (180° Cl–Co–Cl)</text></svg>"
+    },
+    {
+      "id": 18,
+      "topicId": 3,
+      "topic": "Isomerism (Structural & Stereo)",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The two geometrical isomers of $[\\text{Co}(\\text{NH}_3)_3\\text{Cl}_3]$ shown below are named:",
+      "options": [
+        "X = *mer*, Y = *fac*",
+        "X = *fac*, Y = *mer*",
+        "X = *cis*, Y = *trans*",
+        "X = *d*, Y = *l*"
+      ],
+      "correct": 1,
+      "explanation": "In X, the three $\\text{Cl}^-$ occupy adjacent positions forming one triangular face of the octahedron (*facial*, *fac*). In Y, they lie around a meridian (*meridional*, *mer*).",
+      "svg": "<svg viewBox='0 0 320 140' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><text x='62' y='20' font-size='11' font-weight='bold' fill='#0f172a' font-family='sans-serif'>Isomer X</text><polygon points='80,35 120,70 80,105 40,70' fill='#f8fafc' stroke='#64748b' stroke-width='1.5'/><circle cx='80' cy='70' r='10' fill='#e2e8f0' stroke='#334155' stroke-width='1.5'/><text x='73' y='74' font-size='10' font-weight='bold' fill='#0f172a' font-family='sans-serif'>Co</text><circle cx='80' cy='35' r='7' fill='#22c55e'/><text x='89' y='38' font-size='10' fill='#14532d' font-family='sans-serif'>Cl</text><circle cx='120' cy='70' r='7' fill='#22c55e'/><text x='128' y='74' font-size='10' fill='#14532d' font-family='sans-serif'>Cl</text><circle cx='80' cy='105' r='7' fill='#2563eb'/><text x='89' y='112' font-size='9' fill='#1e3a8a' font-family='sans-serif'>NH3</text><circle cx='40' cy='70' r='7' fill='#22c55e'/><text x='19' y='74' font-size='10' fill='#14532d' font-family='sans-serif'>Cl</text><text x='56' y='128' font-size='10' fill='#475569' font-family='sans-serif'>Adjacent face (90°)</text><text x='215' y='20' font-size='11' font-weight='bold' fill='#0f172a' font-family='sans-serif'>Isomer Y</text><polygon points='235,35 275,70 235,105 195,70' fill='#f8fafc' stroke='#64748b' stroke-width='1.5'/><circle cx='235' cy='70' r='10' fill='#e2e8f0' stroke='#334155' stroke-width='1.5'/><text x='228' y='74' font-size='10' font-weight='bold' fill='#0f172a' font-family='sans-serif'>Co</text><circle cx='235' cy='35' r='7' fill='#22c55e'/><text x='244' y='38' font-size='10' fill='#14532d' font-family='sans-serif'>Cl</text><circle cx='275' cy='70' r='7' fill='#2563eb'/><text x='284' y='74' font-size='9' fill='#1e3a8a' font-family='sans-serif'>NH3</text><circle cx='235' cy='105' r='7' fill='#22c55e'/><text x='244' y='112' font-size='10' fill='#14532d' font-family='sans-serif'>Cl</text><circle cx='195' cy='70' r='7' fill='#22c55e'/><text x='174' y='74' font-size='10' fill='#14532d' font-family='sans-serif'>Cl</text><text x='204' y='128' font-size='10' fill='#475569' font-family='sans-serif'>Around meridian (180°)</text></svg>"
+    },
+    {
+      "id": 19,
+      "topicId": 3,
+      "topic": "Isomerism (Structural & Stereo)",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The total number of **stereoisomers** (geometrical + optical) possible for $[\\text{Co}(\\text{en})_2\\text{Cl}_2]^+$ is:",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$6$"
+      ],
+      "correct": 1,
+      "explanation": "Geometrical isomers $= 2$ (*cis* and *trans*). The *cis* isomer exists as a pair of enantiomers ($d$ and $l$ = $2$), while *trans* is optically inactive ($1$). Total $= 2 + 1 = 3$."
+    },
+    {
+      "id": 20,
+      "topicId": 3,
+      "topic": "Isomerism (Structural & Stereo)",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "How many **geometrical isomers** exist for the square planar complex $[\\text{Pt}(\\text{NH}_3)(\\text{py})(\\text{Cl})(\\text{Br})]$ ($[\\text{Mabcd}]$ type)?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$6$"
+      ],
+      "correct": 1,
+      "explanation": "Fix ligand `a` ($\\text{NH}_3$); the ligand *trans* to it can be `b`, `c`, or `d` — giving **3** geometrical isomers."
+    },
+    {
+      "id": 21,
+      "topicId": 3,
+      "topic": "Isomerism (Structural & Stereo)",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which of the following pairs represents **solvate (hydrate) isomerism**?",
+      "options": [
+        "$[\\text{Cr}(\\text{H}_2\\text{O})_6]\\text{Cl}_3$ and $[\\text{Cr}(\\text{H}_2\\text{O})_5\\text{Cl}]\\text{Cl}_2 \\cdot \\text{H}_2\\text{O}$",
+        "$[\\text{Co}(\\text{NH}_3)_6][\\text{Cr}(\\text{CN})_6]$ and $[\\text{Cr}(\\text{NH}_3)_6][\\text{Co}(\\text{CN})_6]$",
+        "$[\\text{Co}(\\text{NH}_3)_5(\\text{NO}_2)]\\text{Cl}_2$ and $[\\text{Co}(\\text{NH}_3)_5(\\text{ONO})]\\text{Cl}_2$",
+        "$[\\text{Pt}(\\text{NH}_3)_4][\\text{CuCl}_4]$ and $[\\text{Cu}(\\text{NH}_3)_4][\\text{PtCl}_4]$"
+      ],
+      "correct": 0,
+      "explanation": "Solvate isomers differ in whether solvent molecules ($\\text{H}_2\\text{O}$) are directly bonded as ligands or present as free solvent molecules in the crystal lattice."
+    },
+    {
+      "id": 22,
+      "topicId": 3,
+      "topic": "Isomerism (Structural & Stereo)",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which of the following complexes shows **optical isomerism**?",
+      "options": [
+        "*trans*-$[\\text{Co}(\\text{en})_2\\text{Cl}_2]^+$",
+        "$[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]^+$",
+        "$[\\text{Co}(\\text{ox})_3]^{3-}$",
+        "$[\\text{Ni}(\\text{CN})_4]^{2-}$"
+      ],
+      "correct": 2,
+      "explanation": "$[\\text{Co}(\\text{ox})_3]^{3-}$ ($[\\text{M}(\\text{AA})_3]$ type) is chiral and forms a $d/l$ enantiomeric pair. All the others have planes of symmetry."
+    },
+    {
+      "id": 23,
+      "topicId": 3,
+      "topic": "Isomerism (Structural & Stereo)",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which isomer of $[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$ shown below is **cisplatin**, used as an anti-cancer drug?",
+      "options": [
+        "Cis-isomer",
+        "Trans-isomer",
+        "Both cis and trans",
+        "Neither — it is tetrahedral"
+      ],
+      "correct": 0,
+      "explanation": "Only the *cis* isomer (**cisplatin**) binds adjacent sites on DNA strands to inhibit cancer cell replication.",
+      "svg": "<svg viewBox='0 0 320 120' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><text x='58' y='18' font-size='11' font-weight='bold' fill='#0f172a' font-family='sans-serif'>Cis-isomer</text><rect x='55' y='35' width='56' height='56' fill='none' stroke='#64748b' stroke-width='1.5' stroke-dasharray='3,3'/><circle cx='83' cy='63' r='10' fill='#e2e8f0' stroke='#334155' stroke-width='1.5'/><text x='77' y='67' font-size='10' font-weight='bold' fill='#0f172a' font-family='sans-serif'>Pt</text><text x='36' y='34' font-size='10' font-weight='bold' fill='#15803d' font-family='sans-serif'>Cl</text><text x='114' y='34' font-size='10' font-weight='bold' fill='#15803d' font-family='sans-serif'>Cl</text><text x='28' y='103' font-size='10' font-weight='bold' fill='#1d4ed8' font-family='sans-serif'>NH3</text><text x='112' y='103' font-size='10' font-weight='bold' fill='#1d4ed8' font-family='sans-serif'>NH3</text><text x='205' y='18' font-size='11' font-weight='bold' fill='#0f172a' font-family='sans-serif'>Trans-isomer</text><rect x='208' y='35' width='56' height='56' fill='none' stroke='#64748b' stroke-width='1.5' stroke-dasharray='3,3'/><circle cx='236' cy='63' r='10' fill='#e2e8f0' stroke='#334155' stroke-width='1.5'/><text x='230' y='67' font-size='10' font-weight='bold' fill='#0f172a' font-family='sans-serif'>Pt</text><text x='189' y='34' font-size='10' font-weight='bold' fill='#15803d' font-family='sans-serif'>Cl</text><text x='267' y='34' font-size='10' font-weight='bold' fill='#1d4ed8' font-family='sans-serif'>NH3</text><text x='181' y='103' font-size='10' font-weight='bold' fill='#1d4ed8' font-family='sans-serif'>NH3</text><text x='267' y='103' font-size='10' font-weight='bold' fill='#15803d' font-family='sans-serif'>Cl</text></svg>"
+    },
+    {
+      "id": 24,
+      "topicId": 3,
+      "topic": "Isomerism (Structural & Stereo)",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Why do tetrahedral complexes of the type $[\\text{MA}_2\\text{B}_2]$ **not** exhibit geometrical isomerism?",
+      "options": [
+        "All ligands lie in one plane",
+        "All relative positions around the central atom are equivalent ($109.5^\\circ$)",
+        "They are always paramagnetic",
+        "They always show optical isomerism instead"
+      ],
+      "correct": 1,
+      "explanation": "In a tetrahedron, every pair of ligand positions is separated by the same bond angle ($109^\\circ 28'$), so *cis*/*trans* cannot be distinguished."
+    },
+    {
+      "id": 25,
+      "topicId": 4,
+      "topic": "VBT, Hybridisation & Magnetism",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "The hybridisation and magnetic character of $[\\text{Ni}(\\text{CO})_4]$ ($Z_{\\text{Ni}} = 28$) are:",
+      "options": [
+        "$dsp^2$, diamagnetic",
+        "$sp^3$, diamagnetic",
+        "$sp^3$, paramagnetic",
+        "$dsp^2$, paramagnetic"
+      ],
+      "correct": 1,
+      "explanation": "$\\text{Ni}(0)$ is $3d^8 4s^2$. Strong-field $\\text{CO}$ forces $4s$ electrons into $3d$ giving $3d^{10}$ (all paired). The empty $4s$ and $4p$ form **$sp^3$** tetrahedral, **diamagnetic**."
+    },
+    {
+      "id": 26,
+      "topicId": 4,
+      "topic": "VBT, Hybridisation & Magnetism",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "Using VBT, the hybridisation, geometry, and unpaired electrons in $[\\text{Ni}(\\text{CN})_4]^{2-}$ are:",
+      "options": [
+        "$sp^3$, tetrahedral, $2$",
+        "$dsp^2$, square planar, $0$",
+        "$dsp^2$, square planar, $2$",
+        "$sp^3d^2$, octahedral, $0$"
+      ],
+      "correct": 1,
+      "explanation": "$\\text{Ni}^{2+}$ is $3d^8$. Strong-field $\\text{CN}^-$ pairs the two unpaired electrons into $3d$, leaving one empty $3d$ orbital $\\implies$ **$dsp^2$**, square planar, $n = 0$ (diamagnetic)."
+    },
+    {
+      "id": 27,
+      "topicId": 4,
+      "topic": "VBT, Hybridisation & Magnetism",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The spin-only magnetic moment of $[\\text{FeF}_6]^{3-}$ ($Z_{\\text{Fe}} = 26$) is approximately:",
+      "options": [
+        "$1.73\\text{ BM}$",
+        "$3.87\\text{ BM}$",
+        "$4.90\\text{ BM}$",
+        "$5.92\\text{ BM}$"
+      ],
+      "correct": 3,
+      "explanation": "$\\text{Fe}^{3+}$ is $3d^5$. Weak-field $\\text{F}^-$ does not pair electrons, so $n = 5$. $$\\mu = \\sqrt{5(5+2)} = \\sqrt{35} \\approx 5.92\\text{ BM}$$"
+    },
+    {
+      "id": 28,
+      "topicId": 4,
+      "topic": "VBT, Hybridisation & Magnetism",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "Compare $[\\text{Fe}(\\text{CN})_6]^{3-}$ and $[\\text{FeF}_6]^{3-}$. Their spin-only magnetic moments (in BM) are respectively:",
+      "options": [
+        "$1.73$ and $5.92$",
+        "$5.92$ and $1.73$",
+        "$0$ and $4.90$",
+        "$2.83$ and $5.92$"
+      ],
+      "correct": 0,
+      "explanation": "In $[\\text{Fe}(\\text{CN})_6]^{3-}$ ($d^5$, strong field), $t_{2g}^5 e_g^0 \\implies n = 1 \\implies \\mu = \\sqrt{3} = 1.73\\text{ BM}$. In $[\\text{FeF}_6]^{3-}$ ($d^5$, weak field), $n = 5 \\implies \\mu = \\sqrt{35} = 5.92\\text{ BM}$."
+    },
+    {
+      "id": 29,
+      "topicId": 4,
+      "topic": "VBT, Hybridisation & Magnetism",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which of the following complexes is an **inner orbital ($d^2sp^3$)**, diamagnetic complex?",
+      "options": [
+        "$[\\text{CoF}_6]^{3-}$",
+        "$[\\text{Fe}(\\text{H}_2\\text{O})_6]^{2+}$",
+        "$[\\text{Co}(\\text{NH}_3)_6]^{3+}$",
+        "$[\\text{NiCl}_4]^{2-}$"
+      ],
+      "correct": 2,
+      "explanation": "$\\text{Co}^{3+}$ is $3d^6$. With $\\text{NH}_3$ (strong enough for $\\text{Co}^{3+}$), electrons pair to $t_{2g}^6 e_g^0$ freeing two $3d$ orbitals $\\implies d^2sp^3$, $n = 0$ (diamagnetic)."
+    },
+    {
+      "id": 30,
+      "topicId": 4,
+      "topic": "VBT, Hybridisation & Magnetism",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "A complex has spin-only magnetic moment $\\mu = 3.87\\text{ BM}$. How many unpaired electrons ($n$) does the central metal ion possess?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$5$"
+      ],
+      "correct": 1,
+      "explanation": "$$\\sqrt{n(n+2)} = 3.87 \\implies n(n+2) = 15 \\implies n = 3$$"
+    },
+    {
+      "id": 31,
+      "topicId": 4,
+      "topic": "VBT, Hybridisation & Magnetism",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "In the graph of spin-only magnetic moment $\\mu$ vs $d$-electron count for high-spin octahedral ions, the peak at $d^5$ corresponds to:",
+      "options": [
+        "$3.87\\text{ BM}$",
+        "$4.90\\text{ BM}$",
+        "$5.92\\text{ BM}$",
+        "$6.93\\text{ BM}$"
+      ],
+      "correct": 2,
+      "explanation": "At high-spin $d^5$, all five $d$-orbitals are singly occupied ($n = 5$), giving the maximum $\\mu = \\sqrt{5 \\times 7} = \\sqrt{35} = 5.92\\text{ BM}$.",
+      "svg": "<svg viewBox='0 0 320 155' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='40' y1='125' x2='300' y2='125' stroke='#0f172a' stroke-width='1.8'/><line x1='40' y1='125' x2='40' y2='15' stroke='#0f172a' stroke-width='1.8'/><text x='120' y='148' font-size='10' fill='#334155' font-family='sans-serif'>d-electron count (high spin)</text><text x='8' y='28' font-size='10' fill='#334155' font-family='sans-serif'>μ</text><text x='6' y='40' font-size='9' fill='#64748b' font-family='sans-serif'>(BM)</text><polyline points='60,100 86,80 112,62 138,44 164,25 190,44 216,62 242,80 268,100 294,125' fill='none' stroke='#4f46e5' stroke-width='2.5'/><circle cx='164' cy='25' r='4' fill='#dc2626'/><text x='150' y='17' font-size='10' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>d5 (Peak)</text><text x='56' y='136' font-size='9' fill='#475569' font-family='sans-serif'>1</text><text x='108' y='136' font-size='9' fill='#475569' font-family='sans-serif'>3</text><text x='160' y='136' font-size='9' fill='#475569' font-family='sans-serif'>5</text><text x='212' y='136' font-size='9' fill='#475569' font-family='sans-serif'>7</text><text x='264' y='136' font-size='9' fill='#475569' font-family='sans-serif'>9</text></svg>"
+    },
+    {
+      "id": 32,
+      "topicId": 4,
+      "topic": "VBT, Hybridisation & Magnetism",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which of the following pairs has the **same** spin-only magnetic moment?",
+      "options": [
+        "$[\\text{Fe}(\\text{CN})_6]^{4-}$ and $[\\text{Co}(\\text{NH}_3)_6]^{3+}$",
+        "$[\\text{FeF}_6]^{3-}$ and $[\\text{CoF}_6]^{3-}$",
+        "$[\\text{Ni}(\\text{CN})_4]^{2-}$ and $[\\text{NiCl}_4]^{2-}$",
+        "$[\\text{Cr}(\\text{H}_2\\text{O})_6]^{3+}$ and $[\\text{Mn}(\\text{CN})_6]^{3-}$"
+      ],
+      "correct": 0,
+      "explanation": "Both $[\\text{Fe}(\\text{CN})_6]^{4-}$ ($d^6$, low spin) and $[\\text{Co}(\\text{NH}_3)_6]^{3+}$ ($d^6$, low spin) have $n = 0$ unpaired electrons ($\\mu = 0\\text{ BM}$)."
+    },
+    {
+      "id": 33,
+      "topicId": 4,
+      "topic": "VBT, Hybridisation & Magnetism",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The geometry and number of unpaired electrons in $[\\text{CoCl}_4]^{2-}$ ($Z_{\\text{Co}} = 27$) are:",
+      "options": [
+        "Square planar, $1$",
+        "Tetrahedral, $3$",
+        "Tetrahedral, $1$",
+        "Square planar, $3$"
+      ],
+      "correct": 1,
+      "explanation": "$\\text{Co}^{2+}$ is $3d^7$. Weak-field $\\text{Cl}^-$ gives tetrahedral $sp^3$ with configuration $e^4 t_2^3 \\implies n = 3$ unpaired electrons ($\\mu = 3.87\\text{ BM}$)."
+    },
+    {
+      "id": 34,
+      "topicId": 4,
+      "topic": "VBT, Hybridisation & Magnetism",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The effective atomic number (EAN) of $\\text{Fe}$ ($Z = 26$) in $[\\text{Fe}(\\text{CN})_6]^{4-}$ is:",
+      "options": [
+        "$34$",
+        "$35$",
+        "$36$",
+        "$38$"
+      ],
+      "correct": 2,
+      "explanation": "$\\text{EAN} = Z - \\text{O.S.} + 2(\\text{CN}) = 26 - 2 + 2(6) = 36$ (equal to $\\text{Kr}$)."
+    },
+    {
+      "id": 35,
+      "topicId": 5,
+      "topic": "Crystal Field Theory & Colour",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "From the octahedral crystal field splitting diagram shown, what is the **CFSE** (ignoring pairing energy $P$) of a **high-spin $d^4$** complex?",
+      "options": [
+        "$-0.4\\,\\Delta_o$",
+        "$-0.6\\,\\Delta_o$",
+        "$-1.2\\,\\Delta_o$",
+        "$-1.6\\,\\Delta_o$"
+      ],
+      "correct": 1,
+      "explanation": "High-spin $d^4$ ($\\Delta_o < P$): configuration is $t_{2g}^3 e_g^1$. $$\\text{CFSE} = 3(-0.4\\,\\Delta_o) + 1(+0.6\\,\\Delta_o) = -0.6\\,\\Delta_o$$",
+      "svg": "<svg viewBox='0 0 320 170' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='20' y1='85' x2='90' y2='85' stroke='#334155' stroke-width='2.5'/><text x='22' y='105' font-size='11' fill='#334155' font-family='sans-serif'>Free ion d-orbitals</text><line x1='90' y1='85' x2='155' y2='85' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,3'/><text x='98' y='78' font-size='10' fill='#475569' font-family='sans-serif'>Barycenter</text><line x1='155' y1='85' x2='190' y2='38' stroke='#475569' stroke-width='1.5' stroke-dasharray='3,3'/><line x1='155' y1='85' x2='190' y2='118' stroke='#475569' stroke-width='1.5' stroke-dasharray='3,3'/><line x1='190' y1='38' x2='240' y2='38' stroke='#dc2626' stroke-width='2.5'/><line x1='248' y1='38' x2='298' y2='38' stroke='#dc2626' stroke-width='2.5'/><text x='218' y='26' font-size='11' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>eg  (+0.6 Δo)</text><line x1='190' y1='118' x2='222' y2='118' stroke='#2563eb' stroke-width='2.5'/><line x1='228' y1='118' x2='260' y2='118' stroke='#2563eb' stroke-width='2.5'/><line x1='266' y1='118' x2='298' y2='118' stroke='#2563eb' stroke-width='2.5'/><text x='210' y='138' font-size='11' font-weight='bold' fill='#1d4ed8' font-family='sans-serif'>t2g  (-0.4 Δo)</text><line x1='308' y1='38' x2='308' y2='118' stroke='#0f172a' stroke-width='1.5'/><text x='282' y='83' font-size='11' font-weight='bold' fill='#0f172a' font-family='sans-serif'>Δo</text></svg>"
+    },
+    {
+      "id": 36,
+      "topicId": 5,
+      "topic": "Crystal Field Theory & Colour",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "For a **low-spin $d^4$** octahedral complex ($\\Delta_o > P$), the electronic configuration and CFSE are:",
+      "options": [
+        "$t_{2g}^4 e_g^0$, $-1.6\\,\\Delta_o + P$",
+        "$t_{2g}^3 e_g^1$, $-0.6\\,\\Delta_o$",
+        "$t_{2g}^4 e_g^0$, $-0.8\\,\\Delta_o + P$",
+        "$t_{2g}^2 e_g^2$, $+0.4\\,\\Delta_o$"
+      ],
+      "correct": 0,
+      "explanation": "With $\\Delta_o > P$, the 4th electron pairs in $t_{2g}$: $t_{2g}^4 e_g^0$. $$\\text{CFSE} = 4(-0.4\\,\\Delta_o) + P = -1.6\\,\\Delta_o + P$$"
+    },
+    {
+      "id": 37,
+      "topicId": 5,
+      "topic": "Crystal Field Theory & Colour",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The exact relation between tetrahedral splitting energy ($\\Delta_t$) and octahedral splitting energy ($\\Delta_o$) for the same metal and ligands is:",
+      "options": [
+        "$\\Delta_t = \\dfrac{4}{9}\\Delta_o$",
+        "$\\Delta_t = \\dfrac{9}{4}\\Delta_o$",
+        "$\\Delta_t = \\dfrac{2}{3}\\Delta_o$",
+        "$\\Delta_t = \\dfrac{1}{2}\\Delta_o$"
+      ],
+      "correct": 0,
+      "explanation": "Because there are fewer ligands ($4$ vs $6$) and none point directly at the $d$-orbitals in a tetrahedron, $\\Delta_t = \\dfrac{4}{9}\\Delta_o$."
+    },
+    {
+      "id": 38,
+      "topicId": 5,
+      "topic": "Crystal Field Theory & Colour",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Using the tetrahedral crystal field splitting diagram, calculate the CFSE of a **$d^7$** tetrahedral ion:",
+      "options": [
+        "$-0.4\\,\\Delta_t$",
+        "$-0.8\\,\\Delta_t$",
+        "$-1.2\\,\\Delta_t$",
+        "$-1.8\\,\\Delta_t$"
+      ],
+      "correct": 2,
+      "explanation": "Tetrahedral complexes are always high-spin: $d^7 \\implies e^4 t_2^3$. $$\\text{CFSE} = 4(-0.6\\,\\Delta_t) + 3(+0.4\\,\\Delta_t) = -2.4 + 1.2 = -1.2\\,\\Delta_t$$",
+      "svg": "<svg viewBox='0 0 320 160' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='20' y1='80' x2='90' y2='80' stroke='#334155' stroke-width='2.5'/><text x='22' y='98' font-size='11' fill='#334155' font-family='sans-serif'>Spherical field</text><line x1='90' y1='80' x2='155' y2='80' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='155' y1='80' x2='185' y2='45' stroke='#475569' stroke-width='1.5' stroke-dasharray='3,3'/><line x1='155' y1='80' x2='185' y2='115' stroke='#475569' stroke-width='1.5' stroke-dasharray='3,3'/><line x1='185' y1='45' x2='218' y2='45' stroke='#dc2626' stroke-width='2.5'/><line x1='224' y1='45' x2='257' y2='45' stroke='#dc2626' stroke-width='2.5'/><line x1='263' y1='45' x2='296' y2='45' stroke='#dc2626' stroke-width='2.5'/><text x='212' y='32' font-size='11' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>t2 (+0.4 Δt)</text><line x1='195' y1='115' x2='240' y2='115' stroke='#2563eb' stroke-width='2.5'/><line x1='248' y1='115' x2='293' y2='115' stroke='#2563eb' stroke-width='2.5'/><text x='214' y='134' font-size='11' font-weight='bold' fill='#1d4ed8' font-family='sans-serif'>e (-0.6 Δt)</text><line x1='306' y1='45' x2='306' y2='115' stroke='#0f172a' stroke-width='1.5'/><text x='280' y='84' font-size='11' font-weight='bold' fill='#0f172a' font-family='sans-serif'>Δt</text></svg>"
+    },
+    {
+      "id": 39,
+      "topicId": 5,
+      "topic": "Crystal Field Theory & Colour",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Arrange the following ligands in **increasing** order of field strength (spectrochemical series):",
+      "options": [
+        "$\\text{CN}^- < \\text{NH}_3 < \\text{H}_2\\text{O} < \\text{F}^-$",
+        "$\\text{F}^- < \\text{H}_2\\text{O} < \\text{NH}_3 < \\text{CN}^-$",
+        "$\\text{H}_2\\text{O} < \\text{F}^- < \\text{CN}^- < \\text{NH}_3$",
+        "$\\text{F}^- < \\text{NH}_3 < \\text{H}_2\\text{O} < \\text{CN}^-$"
+      ],
+      "correct": 1,
+      "explanation": "Standard spectrochemical series: $\\text{F}^- < \\text{H}_2\\text{O} < \\text{NH}_3 < \\text{CN}^- < \\text{CO}$."
+    },
+    {
+      "id": 40,
+      "topicId": 5,
+      "topic": "Crystal Field Theory & Colour",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "$[\\text{Ti}(\\text{H}_2\\text{O})_6]^{3+}$ is purple/violet in colour whereas $[\\text{Sc}(\\text{H}_2\\text{O})_6]^{3+}$ is colourless because:",
+      "options": [
+        "$\\text{Ti}^{3+}$ is $d^1$ (undergoes $d$–$d$ transition); $\\text{Sc}^{3+}$ is $d^0$",
+        "$\\text{Sc}^{3+}$ is $d^{10}$; $\\text{Ti}^{3+}$ is $d^2$",
+        "$\\text{H}_2\\text{O}$ acts as a strong-field ligand only for $\\text{Sc}^{3+}$",
+        "$\\text{Ti}^{3+}$ is diamagnetic"
+      ],
+      "correct": 0,
+      "explanation": "$\\text{Ti}^{3+}$ ($3d^1$) absorbs green-yellow light for $t_{2g}^1 e_g^0 \\to t_{2g}^0 e_g^1$, transmitting violet. $\\text{Sc}^{3+}$ ($3d^0$) has no $d$-electrons for a $d$–$d$ transition."
+    },
+    {
+      "id": 41,
+      "topicId": 5,
+      "topic": "Crystal Field Theory & Colour",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The difference in CFSE (ignoring $P$) between low-spin and high-spin **$d^6$** octahedral complexes is:",
+      "options": [
+        "$1.0\\,\\Delta_o$",
+        "$1.6\\,\\Delta_o$",
+        "$2.0\\,\\Delta_o$",
+        "$2.4\\,\\Delta_o$"
+      ],
+      "correct": 2,
+      "explanation": "Low-spin $d^6$ ($t_{2g}^6 e_g^0$): $-2.4\\,\\Delta_o$. High-spin $d^6$ ($t_{2g}^4 e_g^2$): $4(-0.4) + 2(0.6) = -0.4\\,\\Delta_o$. Difference $= |-2.4 - (-0.4)| = 2.0\\,\\Delta_o$."
+    },
+    {
+      "id": 42,
+      "topicId": 5,
+      "topic": "Crystal Field Theory & Colour",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Why are tetrahedral complexes almost **always high-spin**?",
+      "options": [
+        "$\\Delta_t$ is larger than pairing energy $P$",
+        "$\\Delta_t \\approx \\dfrac{4}{9}\\Delta_o$ is always smaller than pairing energy $P$",
+        "Tetrahedral ions never contain $d$-electrons",
+        "Ligands always donate $\\pi$-electrons only"
+      ],
+      "correct": 1,
+      "explanation": "Since $\\Delta_t = \\dfrac{4}{9}\\Delta_o$, it is rarely large enough to overcome pairing energy $P$, so electrons occupy $t_2$ before pairing in $e$."
+    },
+    {
+      "id": 43,
+      "topicId": 5,
+      "topic": "Crystal Field Theory & Colour",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "If $\\Delta_o$ for an octahedral complex is $24{,}000\\text{ cm}^{-1}$, the wavelength of light absorbed for the $d$–$d$ transition is approximately:",
+      "options": [
+        "$240\\text{ nm}$",
+        "$417\\text{ nm}$",
+        "$580\\text{ nm}$",
+        "$650\\text{ nm}$"
+      ],
+      "correct": 1,
+      "explanation": "$$\\lambda = \\dfrac{1}{\\bar{\\nu}} = \\dfrac{1}{24{,}000\\text{ cm}^{-1}} = 4.167 \\times 10^{-5}\\text{ cm} = 417\\text{ nm}$$"
+    },
+    {
+      "id": 44,
+      "topicId": 5,
+      "topic": "Crystal Field Theory & Colour",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "For an octahedral complex with $d^8$ configuration (e.g., $[\\text{Ni}(\\text{H}_2\\text{O})_6]^{2+}$), the CFSE is:",
+      "options": [
+        "$-0.6\\,\\Delta_o$",
+        "$-0.8\\,\\Delta_o$",
+        "$-1.2\\,\\Delta_o$",
+        "$-1.8\\,\\Delta_o$"
+      ],
+      "correct": 2,
+      "explanation": "$d^8$ in octahedral field is always $t_{2g}^6 e_g^2$. $$\\text{CFSE} = 6(-0.4\\,\\Delta_o) + 2(+0.6\\,\\Delta_o) = -2.4 + 1.2 = -1.2\\,\\Delta_o$$"
+    },
+    {
+      "id": 45,
+      "topicId": 6,
+      "topic": "Metal Carbonyls & Stability",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "In the **synergic bonding** diagram of a metal carbonyl shown below, $\\pi$ back-donation from the metal $d$-orbital to the $\\pi^*$ orbital of $\\text{CO}$ causes:",
+      "options": [
+        "$M-C$ bond weakens and $C-O$ bond strengthens",
+        "$M-C$ bond strengthens and $C-O$ bond order decreases",
+        "Both $M-C$ and $C-O$ bonds weaken",
+        "No change in either bond order"
+      ],
+      "correct": 1,
+      "explanation": "Donating metal $d$-electron density into the **antibonding** $\\pi^*$ orbital of $\\text{CO}$ increases $M-C$ bond order while lowering $C-O$ bond order (longer $C-O$ bond).",
+      "svg": "<svg viewBox='0 0 320 120' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><circle cx='70' cy='60' r='22' fill='#e0e7ff' stroke='#3730a3' stroke-width='2'/><text x='63' y='65' font-size='14' font-weight='bold' fill='#1e1b4b' font-family='sans-serif'>M</text><circle cx='210' cy='60' r='16' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='204' y='65' font-size='13' font-weight='bold' fill='#78350f' font-family='sans-serif'>C</text><circle cx='275' cy='60' r='16' fill='#fee2e2' stroke='#b91c1c' stroke-width='2'/><text x='269' y='65' font-size='13' font-weight='bold' fill='#7f1d1d' font-family='sans-serif'>O</text><line x1='226' y1='56' x2='259' y2='56' stroke='#334155' stroke-width='2'/><line x1='226' y1='60' x2='259' y2='60' stroke='#334155' stroke-width='2'/><line x1='226' y1='64' x2='259' y2='64' stroke='#334155' stroke-width='2'/><path d='M 192 52 Q 140 28 94 52' fill='none' stroke='#2563eb' stroke-width='2'/><polygon points='94,52 103,44 101,55' fill='#2563eb'/><text x='110' y='30' font-size='11' font-weight='bold' fill='#1d4ed8' font-family='sans-serif'>σ donation (CO → M)</text><path d='M 94 68 Q 140 94 192 68' fill='none' stroke='#dc2626' stroke-width='2'/><polygon points='192,68 183,65 185,76' fill='#dc2626'/><text x='100' y='103' font-size='11' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>π back-bond (M → π* CO)</text></svg>"
+    },
+    {
+      "id": 46,
+      "topicId": 6,
+      "topic": "Metal Carbonyls & Stability",
+      "pyqTag": "Dikki Notes • Test Ch 5",
+      "text": "Which of the following coordination entities is **most stable** in aqueous solution?",
+      "options": [
+        "$[\\text{Co}(\\text{NH}_3)_6]^{3+}$",
+        "$[\\text{Co}(\\text{en})_3]^{3+}$",
+        "$[\\text{Co}(\\text{H}_2\\text{O})_6]^{3+}$",
+        "$[\\text{CoF}_6]^{3-}$"
+      ],
+      "correct": 1,
+      "explanation": "Because of the **chelate effect**, the bidentate ligand `en` forms three stable $5$-membered rings, making $[\\text{Co}(\\text{en})_3]^{3+}$ thermodynamically much more stable than $[\\text{Co}(\\text{NH}_3)_6]^{3+}$."
+    },
+    {
+      "id": 47,
+      "topicId": 6,
+      "topic": "Metal Carbonyls & Stability",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Arrange the following carbonyls in **increasing** order of **$C-O$ bond length**:\n(I) $[\\text{Ni}(\\text{CO})_4]$  (II) $[\\text{Co}(\\text{CO})_4]^-$  (III) $[\\text{Fe}(\\text{CO})_4]^{2-}$",
+      "options": [
+        "I < II < III",
+        "III < II < I",
+        "II < I < III",
+        "I < III < II"
+      ],
+      "correct": 0,
+      "explanation": "Greater negative charge on the metal increases $\\pi$ back-donation into $\\pi^*$ of $\\text{CO}$, lowering $C-O$ bond order and lengthening $C-O$: $\\text{I} < \\text{II} < \\text{III}$."
+    },
+    {
+      "id": 48,
+      "topicId": 6,
+      "topic": "Metal Carbonyls & Stability",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The geometry of $[\\text{Fe}(\\text{CO})_5]$ is:",
+      "options": [
+        "Square pyramidal",
+        "Trigonal bipyramidal",
+        "Octahedral",
+        "Pentagonal planar"
+      ],
+      "correct": 1,
+      "explanation": "$[\\text{Fe}(\\text{CO})_5]$ is a $5$-coordinate neutral carbonyl with $dsp^3$ hybridisation and **trigonal bipyramidal** geometry."
+    },
+    {
+      "id": 49,
+      "topicId": 6,
+      "topic": "Metal Carbonyls & Stability",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **Wilkinson's catalyst** used for selective hydrogenation of alkenes is:",
+      "options": [
+        "$[(\\text{Ph}_3\\text{P})_3\\text{RhCl}]$",
+        "$[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$",
+        "$\\text{Na}_2[\\text{EDTA}]$",
+        "$\\text{K}[\\text{Ag}(\\text{CN})_2]$"
+      ],
+      "correct": 0,
+      "explanation": "Wilkinson's catalyst is chloridotris(triphenylphosphine)rhodium(I), $[(\\text{Ph}_3\\text{P})_3\\text{RhCl}]$."
+    },
+    {
+      "id": 50,
+      "topicId": 6,
+      "topic": "Metal Carbonyls & Stability",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "If the stepwise stability constants of a complex $\\text{ML}_4$ are $K_1 = 10^4$, $K_2 = 10^3$, $K_3 = 10^2$, and $K_4 = 10^1$, then $\\log_{10} \\beta_4$ (overall stability constant) equals:",
+      "options": [
+        "$4$",
+        "$7$",
+        "$10$",
+        "$24$"
+      ],
+      "correct": 2,
+      "explanation": "$$\\beta_4 = K_1 K_2 K_3 K_4 = 10^{4+3+2+1} = 10^{10} \\implies \\log_{10} \\beta_4 = 10$$"
+    }
+  ]
+}

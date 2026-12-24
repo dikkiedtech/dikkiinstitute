@@ -8,5 +8,15 @@
     "questionCount": 45,
     "timeMinutes": 60,
     "createdAt": "2026-12-24"
+  },
+  {
+    "id": "jee-class12-chem-coordination-compounds",
+    "title": "Class 12 Chemistry — Coordination Compounds (JEE Mains)",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "level": "JEE Mains",
+    "questionCount": 50,
+    "timeMinutes": 120,
+    "createdAt": "2026-12-24"
   }
 ]
