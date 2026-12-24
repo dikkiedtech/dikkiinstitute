@@ -33,7 +33,7 @@ Extract:
   - Reuse existing MCQs directly, and convert high-value subjective questions/worked examples into crisp 4-option MCQs with realistic distractors.
   - Tag these in `pyqTag` as `"Dikki Notes • <Doc Name>"` (or `"JEE Main 2024 • Dikki Notes"` if it is a verified PYQ inside the notes).
 - **Fill Remaining / Online PYQ Search:** If more questions are needed (or if `source: online` / `hybrid`), use web search (or `/browser`) to fetch authentic chapter-wise PYQs for the target exam. Record the real exam year/shift in `pyqTag` (**never invent fake years** — if unsure, tag as `"<Exam> PYQ Pattern"`).
-- **Deduplicate:** Never repeat the same question across Notes Creator and online sources.
+- **Deduplicate & Anti-Repeat:** Never repeat the same question across Notes Creator and online sources. Before saving, scan existing `public/tests/*.json` files for the same Class + Subject + Chapter and **exclude previously used question stems or identical numerical values** (label subsequent tests as `Set B`, `Set C`, etc. with fresh Python-verified numbers).
 
 ### 3. Mandatory Syllabus & Exam-Parity Audit
 Discard any question or pre-2024 PYQ that falls under the deleted topics listed in `references/exam-profiles.md` and replace it with a strictly in-syllabus question. If the prompt specifies a **Selected Difficulty** (`Easy` = 70/25/5, `Medium` = 25/60/15, `Hard` = 10/35/55, `Mix` = 33/33/34), override the default split with that exact ratio; otherwise follow the default **Easy / Medium / Hard %** matrix in `references/exam-profiles.md`. Verify archetype quotas (Statement I/II, Assertion–Reason, Match-the-Following, multi-concept numericals, inline `<svg>` diagrams) and include the 3-line **Pre-Publish Exam Parity Audit** in the final reply.
