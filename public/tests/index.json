@@ -18,5 +18,15 @@
     "questionCount": 50,
     "timeMinutes": 120,
     "createdAt": "2026-12-24"
+  },
+  {
+    "id": "cbse-class11-chem-some-basic-concepts",
+    "title": "Class 11 Chemistry — Some Basic Concepts & Structure of Atom (CBSE)",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "level": "CBSE / School Practice",
+    "questionCount": 50,
+    "timeMinutes": 120,
+    "createdAt": "2026-12-24"
   }
 ]

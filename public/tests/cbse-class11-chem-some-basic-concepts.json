@@ -1,0 +1,806 @@
+{
+  "id": "cbse-class11-chem-some-basic-concepts",
+  "institute": "DIKKI INSTITUTE",
+  "title": "Class 11 Chemistry — Some Basic Concepts & Structure of Atom (CBSE)",
+  "subtitle": "Strictly Aligned with CBSE 2026–27 Rationalised Syllabus • Board Level",
+  "examType": "CBSE / School Practice",
+  "classLevel": "Class 11",
+  "subject": "Chemistry",
+  "config": {
+    "timeMinutes": 120,
+    "positiveMarks": 4,
+    "negativeMarks": 1,
+    "allowInstantCheck": false,
+    "requireStudentInfo": true
+  },
+  "topics": [
+    {
+      "id": 1,
+      "short": "T1",
+      "name": "Laws & Significant Figures"
+    },
+    {
+      "id": 2,
+      "short": "T2",
+      "name": "Mole Concept & Formulas"
+    },
+    {
+      "id": 3,
+      "short": "T3",
+      "name": "Stoichiometry & Solutions"
+    },
+    {
+      "id": 4,
+      "short": "T4",
+      "name": "Bohr Model & Photoelectric"
+    },
+    {
+      "id": 5,
+      "short": "T5",
+      "name": "de Broglie, Uncertainty & Spectra"
+    },
+    {
+      "id": 6,
+      "short": "T6",
+      "name": "Quantum Numbers & Orbitals"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "topic": "Laws & Significant Figures",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Which pair of compounds illustrates the **Law of Multiple Proportions**?",
+      "options": [
+        "$\\text{H}_2\\text{O}$ and $\\text{D}_2\\text{O}$",
+        "$\\text{CO}$ and $\\text{CO}_2$",
+        "$\\text{NaCl}$ and $\\text{NaBr}$",
+        "$\\text{CaCO}_3$ and $\\text{MgCO}_3$"
+      ],
+      "correct": 1,
+      "explanation": "In $\\text{CO}$ and $\\text{CO}_2$, fixed mass of carbon ($12\\text{ g}$) combines with oxygen in masses $16\\text{ g}$ and $32\\text{ g}$, a simple whole-number ratio of $1:2$."
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "topic": "Laws & Significant Figures",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "How many **significant figures** are present in $0.00250\\text{ g}$?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$5$",
+        "$6$"
+      ],
+      "correct": 1,
+      "explanation": "Leading zeros are never significant, whereas trailing zeros after a decimal point are significant. Thus $2, 5, 0$ give **$3$** significant figures."
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "topic": "Laws & Significant Figures",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The result of adding $2.56 + 1.2 + 0.034$ reported to the correct number of significant figures is:",
+      "options": [
+        "$3.794$",
+        "$3.79$",
+        "$3.8$",
+        "$4$"
+      ],
+      "correct": 2,
+      "explanation": "Sum $= 3.794$. For addition/subtraction, round to the least number of decimal places ($1.2$ has $1$ decimal place) $\\implies$ **$3.8$**."
+    },
+    {
+      "id": 4,
+      "topicId": 1,
+      "topic": "Laws & Significant Figures",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "According to **Gay-Lussac's Law of Gaseous Volumes**, what volume of $\\text{H}_2$ reacts completely with $10\\text{ L}$ of $\\text{N}_2$ at constant $T$ and $P$ to form $\\text{NH}_3$?",
+      "options": [
+        "$10\\text{ L}$",
+        "$20\\text{ L}$",
+        "$30\\text{ L}$",
+        "$15\\text{ L}$"
+      ],
+      "correct": 2,
+      "explanation": "$$\\text{N}_2(g) + 3\\text{H}_2(g) \\to 2\\text{NH}_3(g)$$ Volume ratio $\\text{N}_2 : \\text{H}_2 = 1 : 3$, so $10\\text{ L}$ $\\text{N}_2$ needs $3 \\times 10 = 30\\text{ L}$ $\\text{H}_2$."
+    },
+    {
+      "id": 5,
+      "topicId": 1,
+      "topic": "Laws & Significant Figures",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "**Assertion (A):** One atomic mass unit ($1\\text{ u}$) is defined as $\\dfrac{1}{12}$th the mass of one $^{12}\\text{C}$ atom.  **Reason (R):** Carbon-12 is chosen because it is the rarest isotope of carbon.",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correct": 2,
+      "explanation": "Assertion is true ($1\\text{ u} = 1.66 \\times 10^{-24}\\text{ g}$). Reason is false because $^{12}\\text{C}$ is the most abundant and stable reference standard, not the rarest."
+    },
+    {
+      "id": 6,
+      "topicId": 1,
+      "topic": "Laws & Significant Figures",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "A metal forms two oxides containing $50\\%$ and $40\\%$ oxygen by mass respectively. The ratio of oxygen combining with a fixed mass of the metal is:",
+      "options": [
+        "$1:2$",
+        "$3:2$",
+        "$2:1$",
+        "$4:3$"
+      ],
+      "correct": 1,
+      "explanation": "Oxide 1: $50\\text{ g O}$ per $50\\text{ g M} \\implies 1.0\\text{ g O/g M}$. Oxide 2: $40\\text{ g O}$ per $60\\text{ g M} \\implies 0.667\\text{ g O/g M}$. Ratio $= 1.0 : 0.667 = 3 : 2$."
+    },
+    {
+      "id": 7,
+      "topicId": 1,
+      "topic": "Laws & Significant Figures",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The temperature $25^\\circ\\text{C}$ expressed on the Fahrenheit scale is:",
+      "options": [
+        "$68^\\circ\\text{F}$",
+        "$77^\\circ\\text{F}$",
+        "$82^\\circ\\text{F}$",
+        "$98^\\circ\\text{F}$"
+      ],
+      "correct": 1,
+      "explanation": "$$^\\circ\\text{F} = \\dfrac{9}{5}(^\\circ\\text{C}) + 32 = \\dfrac{9}{5}(25) + 32 = 45 + 32 = 77^\\circ\\text{F}$$"
+    },
+    {
+      "id": 8,
+      "topicId": 1,
+      "topic": "Laws & Significant Figures",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "What is the SI unit of **luminous intensity**?",
+      "options": [
+        "Kelvin (K)",
+        "Candela (cd)",
+        "Mole (mol)",
+        "Ampere (A)"
+      ],
+      "correct": 1,
+      "explanation": "The seven SI base units include **candela (cd)** for luminous intensity."
+    },
+    {
+      "id": 9,
+      "topicId": 2,
+      "topic": "Mole Concept & Formulas",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The total number of **atoms** present in $4.4\\text{ g}$ of $\\text{CO}_2$ is ($N_A = 6.022 \\times 10^{23}$):",
+      "options": [
+        "$6.022 \\times 10^{22}$",
+        "$1.807 \\times 10^{23}$",
+        "$1.204 \\times 10^{23}$",
+        "$6.022 \\times 10^{23}$"
+      ],
+      "correct": 1,
+      "explanation": "Moles of $\\text{CO}_2 = \\dfrac{4.4}{44} = 0.1\\text{ mol}$. Each molecule has $3$ atoms ($1\\text{ C} + 2\\text{ O}$). Total atoms $= 0.1 \\times 3 \\times 6.022 \\times 10^{23} = 1.807 \\times 10^{23}$."
+    },
+    {
+      "id": 10,
+      "topicId": 2,
+      "topic": "Mole Concept & Formulas",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The **percentage of carbon** by mass in $\\text{CO}_2$ (molar mass $= 44\\text{ g mol}^{-1}$) is:",
+      "options": [
+        "$12.0\\%$",
+        "$27.3\\%$",
+        "$44.0\\%$",
+        "$72.7\\%$"
+      ],
+      "correct": 1,
+      "explanation": "$$\\%\\text{C} = \\dfrac{12}{44} \\times 100 = 27.27\\% \\approx 27.3\\%$$"
+    },
+    {
+      "id": 11,
+      "topicId": 2,
+      "topic": "Mole Concept & Formulas",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "A compound contains $40\\%\\text{ C}$, $6.67\\%\\text{ H}$, and $53.33\\%\\text{ O}$. If its molar mass is $180\\text{ g mol}^{-1}$, its **molecular formula** is:",
+      "options": [
+        "$\\text{CH}_2\\text{O}$",
+        "$\\text{C}_3\\text{H}_6\\text{O}_3$",
+        "$\\text{C}_6\\text{H}_{12}\\text{O}_6$",
+        "$\\text{C}_2\\text{H}_4\\text{O}_2$"
+      ],
+      "correct": 2,
+      "explanation": "Moles ratio $\\text{C}:\\text{H}:\\text{O} = \\frac{40}{12}:\\frac{6.67}{1}:\\frac{53.33}{16} = 3.33:6.67:3.33 = 1:2:1$. Empirical formula $= \\text{CH}_2\\text{O}$ ($30\\text{ g}$). $n = \\frac{180}{30} = 6 \\implies \\text{C}_6\\text{H}_{12}\\text{O}_6$."
+    },
+    {
+      "id": 12,
+      "topicId": 2,
+      "topic": "Mole Concept & Formulas",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Which of the following contains the **maximum number of molecules**?",
+      "options": [
+        "$1\\text{ g }\\text{H}_2$",
+        "$1\\text{ g }\\text{N}_2$",
+        "$1\\text{ g }\\text{CO}_2$",
+        "$1\\text{ g }\\text{CH}_4$"
+      ],
+      "correct": 0,
+      "explanation": "Number of molecules $\\propto \\dfrac{\\text{mass}}{\\text{molar mass}}$. Since $\\text{H}_2$ has the smallest molar mass ($2\\text{ g mol}^{-1}$), $1\\text{ g }\\text{H}_2$ ($0.5\\text{ mol}$) has the maximum molecules."
+    },
+    {
+      "id": 13,
+      "topicId": 2,
+      "topic": "Mole Concept & Formulas",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "What is the mass of **$0.5\\text{ mol}$** of $\\text{H}_2\\text{SO}_4$ ($M = 98\\text{ g mol}^{-1}$)?",
+      "options": [
+        "$24.5\\text{ g}$",
+        "$49\\text{ g}$",
+        "$98\\text{ g}$",
+        "$196\\text{ g}$"
+      ],
+      "correct": 1,
+      "explanation": "$$\\text{Mass} = n \\times M = 0.5 \\times 98 = 49\\text{ g}$$"
+    },
+    {
+      "id": 14,
+      "topicId": 2,
+      "topic": "Mole Concept & Formulas",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "At STP ($273.15\\text{ K}, 1\\text{ bar}$), $5.6\\text{ L}$ of an ideal gas weighs $11\\text{ g}$. What is its molar mass (taking $V_m = 22.4\\text{ L}$)?",
+      "options": [
+        "$22\\text{ g mol}^{-1}$",
+        "$32\\text{ g mol}^{-1}$",
+        "$44\\text{ g mol}^{-1}$",
+        "$64\\text{ g mol}^{-1}$"
+      ],
+      "correct": 2,
+      "explanation": "Moles $= \\dfrac{5.6}{22.4} = 0.25\\text{ mol}$. Molar mass $= \\dfrac{11}{0.25} = 44\\text{ g mol}^{-1}$."
+    },
+    {
+      "id": 15,
+      "topicId": 2,
+      "topic": "Mole Concept & Formulas",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "**Assertion (A):** Both $16\\text{ g}$ of $\\text{O}_2$ and $16\\text{ g}$ of $\\text{O}_3$ contain the same number of oxygen atoms.  **Reason (R):** They contain the same number of molecules.",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correct": 2,
+      "explanation": "$16\\text{ g O}_2 = 0.5\\text{ mol}$ molecules $= 1\\text{ mol O}$ atoms. $16\\text{ g O}_3 = \\frac{1}{3}\\text{ mol}$ molecules $= 1\\text{ mol O}$ atoms. So A is true, R is false."
+    },
+    {
+      "id": 16,
+      "topicId": 2,
+      "topic": "Mole Concept & Formulas",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "How many moles of electrons weigh **$1\\text{ kg}$**? ($m_e = 9.11 \\times 10^{-31}\\text{ kg}$, $N_A = 6.022 \\times 10^{23}$)",
+      "options": [
+        "$1.82 \\times 10^6\\text{ mol}$",
+        "$6.02 \\times 10^{23}\\text{ mol}$",
+        "$9.11 \\times 10^7\\text{ mol}$",
+        "$1.10 \\times 10^{30}\\text{ mol}$"
+      ],
+      "correct": 0,
+      "explanation": "Mass of $1\\text{ mol}$ electrons $= 9.11 \\times 10^{-31} \\times 6.022 \\times 10^{23} = 5.486 \\times 10^{-7}\\text{ kg}$. Moles in $1\\text{ kg} = \\dfrac{1}{5.486 \\times 10^{-7}} \\approx 1.82 \\times 10^6\\text{ mol}$."
+    },
+    {
+      "id": 17,
+      "topicId": 2,
+      "topic": "Mole Concept & Formulas",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Chlorine has two isotopes $^{35}\\text{Cl}$ ($75\\%$) and $^{37}\\text{Cl}$ ($25\\%$). The **average atomic mass** of chlorine is:",
+      "options": [
+        "$35.0\\text{ u}$",
+        "$35.5\\text{ u}$",
+        "$36.0\\text{ u}$",
+        "$36.5\\text{ u}$"
+      ],
+      "correct": 1,
+      "explanation": "$$M_{\\text{avg}} = \\dfrac{35(75) + 37(25)}{100} = \\dfrac{2625 + 925}{100} = 35.5\\text{ u}$$"
+    },
+    {
+      "id": 18,
+      "topicId": 3,
+      "topic": "Stoichiometry & Solutions",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "From the reaction bar chart shown ($2\\text{ mol }\\text{N}_2 + 3\\text{ mol }\\text{H}_2$), identify the **limiting reagent** and moles of $\\text{NH}_3$ formed:",
+      "options": [
+        "$\\text{N}_2$, $4\\text{ mol }\\text{NH}_3$",
+        "$\\text{H}_2$, $2\\text{ mol }\\text{NH}_3$",
+        "$\\text{H}_2$, $3\\text{ mol }\\text{NH}_3$",
+        "$\\text{N}_2$, $2\\text{ mol }\\text{NH}_3$"
+      ],
+      "correct": 1,
+      "explanation": "$\\text{N}_2 + 3\\text{H}_2 \\to 2\\text{NH}_3$. $2\\text{ mol N}_2$ needs $6\\text{ mol H}_2$, but only $3\\text{ mol H}_2$ is available. Thus **$\\text{H}_2$ is the limiting reagent** and produces **$2\\text{ mol NH}_3$**.",
+      "svg": "<svg viewBox='0 0 320 140' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='40' y1='110' x2='290' y2='110' stroke='#0f172a' stroke-width='1.8'/><rect x='70' y='65' width='55' height='45' fill='#3b82f6' rx='4'/><text x='74' y='58' font-size='10' font-weight='bold' fill='#1e40af' font-family='sans-serif'>3 mol H2</text><rect x='175' y='35' width='55' height='75' fill='#f59e0b' rx='4'/><text x='178' y='28' font-size='10' font-weight='bold' fill='#92400e' font-family='sans-serif'>2 mol N2</text><text x='92' y='128' font-size='10' fill='#334155' font-family='sans-serif'>N2 + 3H2 → 2NH3</text></svg>"
+    },
+    {
+      "id": 19,
+      "topicId": 3,
+      "topic": "Stoichiometry & Solutions",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "What is the **molarity** of a solution prepared by dissolving $4\\text{ g}$ of $\\text{NaOH}$ ($M = 40\\text{ g mol}^{-1}$) in water to make $250\\text{ mL}$ of solution?",
+      "options": [
+        "$0.1\\text{ M}$",
+        "$0.2\\text{ M}$",
+        "$0.4\\text{ M}$",
+        "$1.0\\text{ M}$"
+      ],
+      "correct": 2,
+      "explanation": "Moles $= \\dfrac{4}{40} = 0.1\\text{ mol}$. Volume $= 0.25\\text{ L}$. $$M = \\dfrac{0.1}{0.25} = 0.4\\text{ M}$$"
+    },
+    {
+      "id": 20,
+      "topicId": 3,
+      "topic": "Stoichiometry & Solutions",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Which concentration term is **independent of temperature**?",
+      "options": [
+        "Molarity",
+        "Normality",
+        "Molality",
+        "Volume percentage"
+      ],
+      "correct": 2,
+      "explanation": "**Molality** ($m = \\text{moles of solute / kg of solvent}$) depends only on mass, not volume, so it does not change with temperature."
+    },
+    {
+      "id": 21,
+      "topicId": 3,
+      "topic": "Stoichiometry & Solutions",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "**Assertion (A):** Molality of a solution does not change with temperature.  **Reason (R):** Mass of a substance does not vary with temperature.",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correct": 0,
+      "explanation": "Both A and R are true, and because molality involves only moles and mass (both temperature-independent), R correctly explains A."
+    },
+    {
+      "id": 22,
+      "topicId": 3,
+      "topic": "Stoichiometry & Solutions",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "If $500\\text{ mL}$ of a $5\\text{ M}$ solution is diluted to $1500\\text{ mL}$, the final **molarity** is:",
+      "options": [
+        "$1.50\\text{ M}$",
+        "$1.67\\text{ M}$",
+        "$2.50\\text{ M}$",
+        "$3.00\\text{ M}$"
+      ],
+      "correct": 1,
+      "explanation": "$$M_1 V_1 = M_2 V_2 \\implies M_2 = \\dfrac{5 \\times 500}{1500} = \\dfrac{5}{3} \\approx 1.67\\text{ M}$$"
+    },
+    {
+      "id": 23,
+      "topicId": 3,
+      "topic": "Stoichiometry & Solutions",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The **mole fraction** of solute in a solution containing $1\\text{ mol}$ of solute and $9\\text{ mol}$ of water is:",
+      "options": [
+        "$0.10$",
+        "$0.11$",
+        "$0.20$",
+        "$0.90$"
+      ],
+      "correct": 0,
+      "explanation": "$$X_{\\text{solute}} = \\dfrac{1}{1 + 9} = 0.10$$"
+    },
+    {
+      "id": 24,
+      "topicId": 3,
+      "topic": "Stoichiometry & Solutions",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "What mass of $\\text{CO}_2$ is produced on complete combustion of $16\\text{ g}$ of $\\text{CH}_4$ ($M = 16\\text{ g mol}^{-1}$) in excess oxygen?",
+      "options": [
+        "$22\\text{ g}$",
+        "$32\\text{ g}$",
+        "$44\\text{ g}$",
+        "$88\\text{ g}$"
+      ],
+      "correct": 2,
+      "explanation": "$$\\text{CH}_4 + 2\\text{O}_2 \\to \\text{CO}_2 + 2\\text{H}_2\\text{O}$$ $1\\text{ mol }\\text{CH}_4$ ($16\\text{ g}$) yields $1\\text{ mol }\\text{CO}_2$ ($44\\text{ g}$)."
+    },
+    {
+      "id": 25,
+      "topicId": 3,
+      "topic": "Stoichiometry & Solutions",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Calculate the **molality** of a solution containing $5.85\\text{ g}$ of $\\text{NaCl}$ ($M = 58.5\\text{ g mol}^{-1}$) dissolved in $500\\text{ g}$ of water:",
+      "options": [
+        "$0.1\\text{ m}$",
+        "$0.2\\text{ m}$",
+        "$0.5\\text{ m}$",
+        "$1.0\\text{ m}$"
+      ],
+      "correct": 1,
+      "explanation": "Moles of $\\text{NaCl} = \\dfrac{5.85}{58.5} = 0.1\\text{ mol}$. Mass of water $= 0.5\\text{ kg}$. $$m = \\dfrac{0.1}{0.5} = 0.2\\text{ m}$$"
+    },
+    {
+      "id": 26,
+      "topicId": 4,
+      "topic": "Bohr Model & Photoelectric",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "In the photoelectric effect graph ($KE_{\\max}$ vs frequency $\\nu$) shown below, the **slope** of the straight line and the **x-intercept** represent respectively:",
+      "options": [
+        "Planck's constant $h$ and threshold frequency $\\nu_0$",
+        "Work function $W_0$ and Planck's constant $h$",
+        "Threshold frequency $\\nu_0$ and $h$",
+        "Speed of light $c$ and wavelength $\\lambda$"
+      ],
+      "correct": 0,
+      "explanation": "Einstein's equation: $$KE_{\\max} = h\\nu - h\\nu_0$$ Comparing with $y = mx + c$, slope $= h$ and x-intercept (at $KE_{\\max} = 0$) $= \\nu_0$.",
+      "svg": "<svg viewBox='0 0 320 155' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='45' y1='125' x2='295' y2='125' stroke='#0f172a' stroke-width='1.8'/><line x1='45' y1='125' x2='45' y2='18' stroke='#0f172a' stroke-width='1.8'/><line x1='115' y1='125' x2='270' y2='28' stroke='#2563eb' stroke-width='2.5'/><circle cx='115' cy='125' r='4' fill='#dc2626'/><text x='106' y='142' font-size='11' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>ν0</text><text x='190' y='148' font-size='10' fill='#334155' font-family='sans-serif'>Frequency (ν)</text><text x='6' y='30' font-size='10' fill='#334155' font-family='sans-serif'>KE</text><text x='4' y='42' font-size='9' fill='#64748b' font-family='sans-serif'>max</text><text x='172' y='62' font-size='10' font-weight='bold' fill='#1d4ed8' font-family='sans-serif'>Slope = h</text></svg>"
+    },
+    {
+      "id": 27,
+      "topicId": 4,
+      "topic": "Bohr Model & Photoelectric",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Calculate the **frequency** and **energy** of a photon of wavelength $600\\text{ nm}$ ($c = 3 \\times 10^8\\text{ m s}^{-1}$, $h = 6.626 \\times 10^{-34}\\text{ J s}$):",
+      "options": [
+        "$5 \\times 10^{14}\\text{ Hz}$, $3.31 \\times 10^{-19}\\text{ J}$",
+        "$5 \\times 10^{14}\\text{ Hz}$, $6.62 \\times 10^{-19}\\text{ J}$",
+        "$2 \\times 10^{14}\\text{ Hz}$, $1.32 \\times 10^{-19}\\text{ J}$",
+        "$3 \\times 10^{14}\\text{ Hz}$, $3.31 \\times 10^{-19}\\text{ J}$"
+      ],
+      "correct": 0,
+      "explanation": "$$\\nu = \\dfrac{c}{\\lambda} = \\dfrac{3 \\times 10^8}{600 \\times 10^{-9}} = 5 \\times 10^{14}\\text{ Hz}$$ $$E = h\\nu = 6.626 \\times 10^{-34} \\times 5 \\times 10^{14} = 3.31 \\times 10^{-19}\\text{ J}$$"
+    },
+    {
+      "id": 28,
+      "topicId": 4,
+      "topic": "Bohr Model & Photoelectric",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Using the Bohr energy-level diagram for hydrogen shown below, what energy is absorbed when an electron jumps from **$n = 1$ to $n = 2$**?",
+      "options": [
+        "$1.89\\text{ eV}$",
+        "$3.40\\text{ eV}$",
+        "$10.2\\text{ eV}$",
+        "$13.6\\text{ eV}$"
+      ],
+      "correct": 2,
+      "explanation": "$$\\Delta E = E_2 - E_1 = -3.4 - (-13.6) = +10.2\\text{ eV}$$",
+      "svg": "<svg viewBox='0 0 320 140' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><circle cx='110' cy='70' r='12' fill='#fef3c7' stroke='#d97706' stroke-width='2'/><text x='104' y='74' font-size='10' font-weight='bold' fill='#92400e' font-family='sans-serif'>+</text><circle cx='110' cy='70' r='28' fill='none' stroke='#2563eb' stroke-width='1.6'/><circle cx='110' cy='70' r='48' fill='none' stroke='#dc2626' stroke-width='1.6'/><circle cx='158' cy='70' r='4' fill='#dc2626'/><text x='185' y='45' font-size='11' fill='#1d4ed8' font-family='sans-serif'>n = 1: -13.6 eV</text><text x='185' y='72' font-size='11' fill='#b91c1c' font-family='sans-serif'>n = 2: -3.4 eV</text><text x='185' y='99' font-size='11' fill='#047857' font-family='sans-serif'>n = 3: -1.51 eV</text></svg>"
+    },
+    {
+      "id": 29,
+      "topicId": 4,
+      "topic": "Bohr Model & Photoelectric",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The **radius of the 2nd Bohr orbit** ($n = 2$) of hydrogen atom ($a_0 = 0.529\\text{ \\AA}$) is:",
+      "options": [
+        "$0.529\\text{ \\AA}$",
+        "$1.058\\text{ \\AA}$",
+        "$2.116\\text{ \\AA}$",
+        "$4.761\\text{ \\AA}$"
+      ],
+      "correct": 2,
+      "explanation": "$$r_n = 0.529 \\times n^2\\text{ \\AA} = 0.529 \\times 4 = 2.116\\text{ \\AA}$$"
+    },
+    {
+      "id": 30,
+      "topicId": 4,
+      "topic": "Bohr Model & Photoelectric",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Which one of the following correctly expresses **angular momentum** of an electron in the $n$-th Bohr orbit?",
+      "options": [
+        "$mvr = \\dfrac{nh}{2\\pi}$",
+        "$mvr = \\dfrac{n^2 h}{2\\pi}$",
+        "$mvr = \\dfrac{h}{2\\pi n}$",
+        "$mvr = nh$"
+      ],
+      "correct": 0,
+      "explanation": "Bohr's quantization condition states $mvr = \\dfrac{nh}{2\\pi}$, where $n = 1, 2, 3, \\dots$"
+    },
+    {
+      "id": 31,
+      "topicId": 4,
+      "topic": "Bohr Model & Photoelectric",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "**Assertion (A):** Increasing the intensity of light above threshold frequency increases the number of emitted photoelectrons.  **Reason (R):** Increasing intensity increases the kinetic energy of each photoelectron.",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correct": 2,
+      "explanation": "Intensity controls the number of photons (hence photoelectrons emitted per second). Kinetic energy depends only on **frequency**, not intensity. So A is true, R is false."
+    },
+    {
+      "id": 32,
+      "topicId": 4,
+      "topic": "Bohr Model & Photoelectric",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The energy of an electron in the first orbit of **$\\text{He}^+$** ($Z = 2$) is:",
+      "options": [
+        "$-13.6\\text{ eV}$",
+        "$-27.2\\text{ eV}$",
+        "$-54.4\\text{ eV}$",
+        "$-3.4\\text{ eV}$"
+      ],
+      "correct": 2,
+      "explanation": "$$E_n = -13.6 \\times \\dfrac{Z^2}{n^2} = -13.6 \\times \\dfrac{4}{1} = -54.4\\text{ eV}$$"
+    },
+    {
+      "id": 33,
+      "topicId": 4,
+      "topic": "Bohr Model & Photoelectric",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Which observation proved that the **nuclear model** (Rutherford) has a tiny, dense, positively charged centre?",
+      "options": [
+        "Photoelectric emission",
+        "Most $\\alpha$-particles passed undeflected; a tiny fraction bounced back at $\\approx 180^\\circ$",
+        "Continuous black-body spectrum",
+        "Line spectrum of hydrogen"
+      ],
+      "correct": 1,
+      "explanation": "Only a very small, positively charged, dense nucleus could deflect a tiny fraction of heavy $\\alpha$-particles back by nearly $180^\\circ$."
+    },
+    {
+      "id": 34,
+      "topicId": 5,
+      "topic": "de Broglie, Uncertainty & Spectra",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "In the hydrogen emission spectrum diagram shown below, which series lies in the **visible region**?",
+      "options": [
+        "Lyman series",
+        "Balmer series",
+        "Paschen series",
+        "Brackett series"
+      ],
+      "correct": 1,
+      "explanation": "Transitions ending at **$n = 2$** (**Balmer series**) fall in the **visible** region. Lyman ($n=1$) is UV; Paschen ($n=3$) is IR.",
+      "svg": "<svg viewBox='0 0 320 155' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='35' y1='132' x2='295' y2='132' stroke='#334155' stroke-width='2'/><text x='8' y='136' font-size='10' fill='#0f172a' font-family='sans-serif'>n=1</text><line x1='35' y1='86' x2='295' y2='86' stroke='#334155' stroke-width='2'/><text x='8' y='90' font-size='10' fill='#0f172a' font-family='sans-serif'>n=2</text><line x1='35' y1='56' x2='295' y2='56' stroke='#334155' stroke-width='2'/><text x='8' y='60' font-size='10' fill='#0f172a' font-family='sans-serif'>n=3</text><line x1='35' y1='34' x2='295' y2='34' stroke='#334155' stroke-width='2'/><text x='8' y='38' font-size='10' fill='#0f172a' font-family='sans-serif'>n=4</text><line x1='90' y1='34' x2='90' y2='129' stroke='#7c3aed' stroke-width='2'/><polygon points='85,123 95,123 90,132' fill='#7c3aed'/><text x='72' y='24' font-size='10' font-weight='bold' fill='#6d28d9' font-family='sans-serif'>Lyman</text><line x1='175' y1='34' x2='175' y2='83' stroke='#dc2626' stroke-width='2'/><polygon points='170,77 180,77 175,86' fill='#dc2626'/><text x='155' y='24' font-size='10' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>Balmer</text><line x1='255' y1='34' x2='255' y2='53' stroke='#059669' stroke-width='2'/><polygon points='250,47 260,47 255,56' fill='#059669'/><text x='232' y='24' font-size='10' font-weight='bold' fill='#047857' font-family='sans-serif'>Paschen</text></svg>"
+    },
+    {
+      "id": 35,
+      "topicId": 5,
+      "topic": "de Broglie, Uncertainty & Spectra",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "What is the **de Broglie wavelength** of a $0.1\\text{ kg}$ ball moving at $100\\text{ m s}^{-1}$? ($h = 6.626 \\times 10^{-34}\\text{ J s}$)",
+      "options": [
+        "$6.626 \\times 10^{-35}\\text{ m}$",
+        "$6.626 \\times 10^{-34}\\text{ m}$",
+        "$6.626 \\times 10^{-33}\\text{ m}$",
+        "$6.626 \\times 10^{-36}\\text{ m}$"
+      ],
+      "correct": 0,
+      "explanation": "$$\\lambda = \\dfrac{h}{mv} = \\dfrac{6.626 \\times 10^{-34}}{0.1 \\times 100} = 6.626 \\times 10^{-35}\\text{ m}$$"
+    },
+    {
+      "id": 36,
+      "topicId": 5,
+      "topic": "de Broglie, Uncertainty & Spectra",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The minimum value of the product **$\\Delta x \\cdot \\Delta p_x$** according to Heisenberg's uncertainty principle is:",
+      "options": [
+        "$\\dfrac{h}{2\\pi}$",
+        "$\\dfrac{h}{4\\pi}$",
+        "$\\dfrac{h}{\\pi}$",
+        "$2\\pi h$"
+      ],
+      "correct": 1,
+      "explanation": "Heisenberg's uncertainty principle: $$\\Delta x \\cdot \\Delta p_x \\ge \\dfrac{h}{4\\pi}$$"
+    },
+    {
+      "id": 37,
+      "topicId": 5,
+      "topic": "de Broglie, Uncertainty & Spectra",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "**Assertion (A):** Heisenberg's uncertainty principle rules out well-defined circular paths for electrons.  **Reason (R):** It is impossible to simultaneously determine exact position and exact momentum of a microscopic particle.",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correct": 0,
+      "explanation": "Both A and R are true, and R directly explains why fixed classical trajectories cannot exist for electrons."
+    },
+    {
+      "id": 38,
+      "topicId": 5,
+      "topic": "de Broglie, Uncertainty & Spectra",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The maximum number of **emission lines** obtained when an excited electron drops from **$n = 4$** to the ground state ($n = 1$) in a sample of hydrogen atoms is:",
+      "options": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$10$"
+      ],
+      "correct": 2,
+      "explanation": "$$\\text{Lines} = \\dfrac{n(n-1)}{2} = \\dfrac{4 \\times 3}{2} = 6$$"
+    },
+    {
+      "id": 39,
+      "topicId": 5,
+      "topic": "de Broglie, Uncertainty & Spectra",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Which spectral transition of the hydrogen atom emits a photon of the **shortest wavelength**?",
+      "options": [
+        "$n = 2 \\to n = 1$",
+        "$n = 3 \\to n = 2$",
+        "$n = \\infty \\to n = 1$",
+        "$n = 4 \\to n = 3$"
+      ],
+      "correct": 2,
+      "explanation": "Shortest wavelength means **largest energy gap** ($\\Delta E = \\frac{hc}{\\lambda}$), which is the limiting line of the Lyman series: $n = \\infty \\to n = 1$."
+    },
+    {
+      "id": 40,
+      "topicId": 5,
+      "topic": "de Broglie, Uncertainty & Spectra",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "If a particle's momentum is doubled, its **de Broglie wavelength** becomes:",
+      "options": [
+        "Four times",
+        "Double",
+        "Half",
+        "One-fourth"
+      ],
+      "correct": 2,
+      "explanation": "Since $\\lambda = \\dfrac{h}{p}$, doubling $p$ cuts $\\lambda$ in **half**."
+    },
+    {
+      "id": 41,
+      "topicId": 5,
+      "topic": "de Broglie, Uncertainty & Spectra",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "**Assertion (A):** Wave nature of macroscopic objects like a cricket ball is not observed.  **Reason (R):** Their large mass makes their de Broglie wavelength negligibly small.",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correct": 0,
+      "explanation": "Because $\\lambda = h/(mv)$, large mass makes $\\lambda \\sim 10^{-34}\\text{ m}$, far too small to observe diffraction. Both A and R are true and R explains A."
+    },
+    {
+      "id": 42,
+      "topicId": 6,
+      "topic": "Quantum Numbers & Orbitals",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Which of the following sets of quantum numbers $(n, l, m_l, m_s)$ is **NOT possible**?",
+      "options": [
+        "$(3, 2, -2, +\\frac{1}{2})$",
+        "$(2, 2, 0, -\\frac{1}{2})$",
+        "$(4, 0, 0, +\\frac{1}{2})$",
+        "$(3, 1, +1, -\\frac{1}{2})$"
+      ],
+      "correct": 1,
+      "explanation": "For any principal shell $n$, the azimuthal quantum number $l$ can only take values $0$ to $n - 1$. For $n = 2$, $l = 2$ is **not allowed**."
+    },
+    {
+      "id": 43,
+      "topicId": 6,
+      "topic": "Quantum Numbers & Orbitals",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The radial probability distribution graph ($4\\pi r^2 \\psi^2$ vs $r$) shown below for a **$2s$ orbital** has how many **radial nodes**?",
+      "options": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "correct": 1,
+      "explanation": "Number of radial nodes $= n - l - 1 = 2 - 0 - 1 = 1$, visible as the single point where the curve touches zero between the two peaks.",
+      "svg": "<svg viewBox='0 0 320 145' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='35' y1='115' x2='295' y2='115' stroke='#0f172a' stroke-width='1.8'/><line x1='35' y1='115' x2='35' y2='15' stroke='#0f172a' stroke-width='1.8'/><path d='M 35 115 Q 60 55 95 115 Q 145 15 270 112' fill='none' stroke='#4f46e5' stroke-width='2.5'/><circle cx='95' cy='115' r='4' fill='#dc2626'/><text x='80' y='132' font-size='10' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>1 node</text><text x='190' y='135' font-size='10' fill='#334155' font-family='sans-serif'>Radius (r)</text><text x='6' y='28' font-size='10' fill='#334155' font-family='sans-serif'>4πr²ψ²</text><text x='170' y='38' font-size='11' font-weight='bold' fill='#3730a3' font-family='sans-serif'>2s orbital</text></svg>"
+    },
+    {
+      "id": 44,
+      "topicId": 6,
+      "topic": "Quantum Numbers & Orbitals",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The orbital diagram shown below represents a **$2p_x$ orbital**. Its **nodal plane** is:",
+      "options": [
+        "$xy$ plane",
+        "$yz$ plane",
+        "$xz$ plane",
+        "No nodal plane exists"
+      ],
+      "correct": 1,
+      "explanation": "For $2p_x$, electron density lies along the $x$-axis and is strictly zero along the perpendicular **$yz$ plane**.",
+      "svg": "<svg viewBox='0 0 320 130' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='160' y1='10' x2='160' y2='120' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,3'/><line x1='55' y1='65' x2='265' y2='65' stroke='#334155' stroke-width='1.2'/><ellipse cx='120' cy='65' rx='40' ry='24' fill='#dbeafe' stroke='#2563eb' stroke-width='2'/><ellipse cx='200' cy='65' rx='40' ry='24' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='115' y='70' font-size='12' font-weight='bold' fill='#1e3a8a' font-family='sans-serif'>+</text><text x='195' y='70' font-size='12' font-weight='bold' fill='#991b1b' font-family='sans-serif'>-</text><text x='166' y='22' font-size='10' font-weight='bold' fill='#475569' font-family='sans-serif'>yz nodal plane</text><text x='250' y='80' font-size='10' fill='#0f172a' font-family='sans-serif'>x-axis</text></svg>"
+    },
+    {
+      "id": 45,
+      "topicId": 6,
+      "topic": "Quantum Numbers & Orbitals",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The total number of **nodes** (radial + angular) in a **$4d$ orbital** is:",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "correct": 2,
+      "explanation": "Total nodes $= n - 1 = 4 - 1 = 3$ ($1$ radial node + $2$ angular nodes)."
+    },
+    {
+      "id": 46,
+      "topicId": 6,
+      "topic": "Quantum Numbers & Orbitals",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The correct ground-state electronic configuration of **chromium ($\\text{Cr}$, $Z = 24$)** is:",
+      "options": [
+        "$[\\text{Ar}]\\,3d^4 4s^2$",
+        "$[\\text{Ar}]\\,3d^5 4s^1$",
+        "$[\\text{Ar}]\\,3d^6 4s^0$",
+        "$[\\text{Ar}]\\,3d^3 4s^2 4p^1$"
+      ],
+      "correct": 1,
+      "explanation": "Half-filled $3d^5$ subshell gains extra stability due to symmetry and maximum exchange energy: **$[\\text{Ar}]\\,3d^5 4s^1$**."
+    },
+    {
+      "id": 47,
+      "topicId": 6,
+      "topic": "Quantum Numbers & Orbitals",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Which rule states that **pairing of electrons in degenerate orbitals does not take place until each orbital is singly occupied with parallel spins**?",
+      "options": [
+        "Aufbau principle",
+        "Pauli exclusion principle",
+        "Hund's rule of maximum multiplicity",
+        "Heisenberg principle"
+      ],
+      "correct": 2,
+      "explanation": "**Hund's rule of maximum multiplicity** maximizes parallel spins in degenerate orbitals ($p, d, f$) before pairing begins."
+    },
+    {
+      "id": 48,
+      "topicId": 6,
+      "topic": "Quantum Numbers & Orbitals",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "According to the **$(n + l)$ rule**, which orbital is filled **first**?",
+      "options": [
+        "$3d$",
+        "$4s$",
+        "$4p$",
+        "$4d$"
+      ],
+      "correct": 1,
+      "explanation": "$4s$: $n + l = 4 + 0 = 4$. $3d$: $n + l = 3 + 2 = 5$. Lower $(n + l)$ value fills first, so **$4s$ fills before $3d$**."
+    },
+    {
+      "id": 49,
+      "topicId": 6,
+      "topic": "Quantum Numbers & Orbitals",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "**Assertion (A):** No two electrons in an atom can have the exact same set of four quantum numbers.  **Reason (R):** An orbital can hold a maximum of two electrons with opposite spins.",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correct": 0,
+      "explanation": "Both statements express the **Pauli Exclusion Principle**, and R directly explains A."
+    },
+    {
+      "id": 50,
+      "topicId": 6,
+      "topic": "Quantum Numbers & Orbitals",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The **maximum number of electrons** that can be accommodated in a shell with $n = 3$ is:",
+      "options": [
+        "$8$",
+        "$18$",
+        "$32$",
+        "$50$"
+      ],
+      "correct": 1,
+      "explanation": "$$\\text{Max electrons} = 2n^2 = 2(3)^2 = 18$$ ($3s^2 + 3p^6 + 3d^{10}$)."
+    }
+  ]
+}
