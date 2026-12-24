@@ -109,9 +109,15 @@ export default function App() {
   const [homeTab, setHomeTab] = useState('tests'); // tests | reports
   const [studentReports, setStudentReports] = useState([]);
   const [loadingReports, setLoadingReports] = useState(false);
+  const [hubReport, setHubReport] = useState(null);
+  const [loadingHubReport, setLoadingHubReport] = useState(false);
 
   useEffect(() => {
-    if (!verifiedStudent) { setStudentReports([]); return; }
+    if (!verifiedStudent) {
+      setStudentReports([]);
+      setHubReport(null);
+      return;
+    }
     setStudentName(verifiedStudent.name || '');
     setStudentClass(verifiedStudent.classLevel || '');
     setRollNo(verifiedStudent.rollNo || '');
@@ -122,6 +128,16 @@ export default function App() {
       if (raw) localList = JSON.parse(raw);
     } catch {}
     setStudentReports(Array.isArray(localList) ? localList : []);
+
+    // Load Coaching Hub Subjective Reports, Weekly Plan & Complete Analysis
+    if (verifiedStudent.reportKey) {
+      setLoadingHubReport(true);
+      fetch(`/reports/${verifiedStudent.reportKey}.json`)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => setHubReport(data))
+        .catch(() => setHubReport(null))
+        .finally(() => setLoadingHubReport(false));
+    }
 
     if (SHEET_WEBHOOK_URL) {
       setLoadingReports(true);
@@ -201,6 +217,7 @@ export default function App() {
       classLevel: rec.c || studentClass,
       rollNo: rNorm,
       subjects: Array.isArray(rec.s) ? rec.s.map(normSubj) : [],
+      reportKey: rec.r || '',
     };
     setVerifiedStudent(verified);
     try { localStorage.setItem('dikki_verified_student', JSON.stringify(verified)); } catch {}
@@ -666,6 +683,188 @@ export default function App() {
                   ) : (
                     /* MY PAST REPORTS VIEW */
                     <div className="space-y-5">
+                      {/* 1. Complete Coaching Hub Analysis */}
+                      {loadingHubReport ? (
+                        <div className="py-4 text-center text-xs text-slate-500">Loading your Coaching Hub analysis...</div>
+                      ) : hubReport?.analysis && (
+                        <div className="rounded-2xl bg-gradient-to-br from-slate-900 via-blue-950 to-indigo-900 text-white p-5 space-y-4">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <span className="text-xs font-bold uppercase tracking-wider text-indigo-200 flex items-center gap-1.5">
+                              <TrendingUp className="w-4 h-4 text-emerald-300" />
+                              Complete Coaching Hub Analysis
+                            </span>
+                            <span className="text-[11px] text-slate-300">Updated: {hubReport.updatedAt}</span>
+                          </div>
+                          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                            <div className="rounded-xl bg-white/10 border border-white/15 p-3">
+                              <div className="text-[10px] uppercase text-indigo-200 font-semibold">Overall Avg</div>
+                              <div className="text-xl font-extrabold">{hubReport.analysis.overallAvg ?? '—'}%</div>
+                            </div>
+                            <div className="rounded-xl bg-white/10 border border-white/15 p-3">
+                              <div className="text-[10px] uppercase text-indigo-200 font-semibold">Tests Analyzed</div>
+                              <div className="text-xl font-extrabold">{hubReport.analysis.testsAnalyzed}</div>
+                            </div>
+                            <div className="rounded-xl bg-white/10 border border-white/15 p-3">
+                              <div className="text-[10px] uppercase text-emerald-300 font-semibold">Strongest</div>
+                              <div className="text-sm font-bold truncate mt-1">{hubReport.analysis.strongestSubject || '—'}</div>
+                            </div>
+                            <div className="rounded-xl bg-white/10 border border-white/15 p-3">
+                              <div className="text-[10px] uppercase text-rose-300 font-semibold">Needs Focus</div>
+                              <div className="text-sm font-bold truncate mt-1">{hubReport.analysis.weakestSubject || '—'}</div>
+                            </div>
+                          </div>
+                          {hubReport.analysis.executiveSummary && (
+                            <p className="text-xs leading-relaxed text-slate-200 bg-white/10 rounded-xl p-3 border border-white/10">
+                              {hubReport.analysis.executiveSummary}
+                            </p>
+                          )}
+                        </div>
+                      )}
+
+                      {/* 2. Weekly Plan & Funnel */}
+                      {hubReport?.weeklyFunnels?.length > 0 && (
+                        <div className="rounded-2xl border border-indigo-200 bg-indigo-50/50 p-5 space-y-3">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <h3 className="text-sm font-bold text-indigo-950 flex items-center gap-1.5">
+                              <Sparkles className="w-4 h-4 text-indigo-600" />
+                              Weekly Plan &amp; Study Funnel
+                            </h3>
+                            <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white text-indigo-700 border border-indigo-200">
+                              {hubReport.weeklyFunnels[0].weekLabel}
+                            </span>
+                          </div>
+                          <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+                            {hubReport.weeklyFunnels[0].stage && (
+                              <span className="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white">
+                                Stage: {hubReport.weeklyFunnels[0].stage}
+                              </span>
+                            )}
+                            {hubReport.weeklyFunnels[0].priority && (
+                              <span className="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200">
+                                Priority: {hubReport.weeklyFunnels[0].priority}
+                              </span>
+                            )}
+                            {hubReport.weeklyFunnels[0].worksheetTitle && (
+                              <span className="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+                                Worksheet: {hubReport.weeklyFunnels[0].worksheetTitle}
+                              </span>
+                            )}
+                          </div>
+                          {hubReport.weeklyFunnels[0].focusTopic && (
+                            <p className="text-xs font-bold text-slate-900">
+                              Focus This Week: {hubReport.weeklyFunnels[0].focusTopic}
+                            </p>
+                          )}
+                          {hubReport.weeklyFunnels[0].planSummary && (
+                            <p className="text-xs text-slate-700 leading-relaxed">
+                              {hubReport.weeklyFunnels[0].planSummary}
+                            </p>
+                          )}
+                          {Array.isArray(hubReport.weeklyFunnels[0].tasks) && hubReport.weeklyFunnels[0].tasks.length > 0 && (
+                            <ul className="space-y-1.5 pt-1">
+                              {hubReport.weeklyFunnels[0].tasks.slice(0, 6).map((tk, idx) => (
+                                <li key={idx} className="text-xs text-slate-800 bg-white rounded-xl border border-indigo-100 px-3 py-2 flex items-start gap-2">
+                                  <CheckCircle2 className="w-3.5 h-3.5 text-indigo-500 shrink-0 mt-0.5" />
+                                  <span>{typeof tk === 'string' ? tk : (tk.task || tk.title || tk.action || JSON.stringify(tk))}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+                      )}
+
+                      {/* 3. Issues to Fix: Weak Chapters & Skills */}
+                      {hubReport?.skillIssues?.length > 0 && (() => {
+                        const filteredIssues = hubReport.skillIssues.filter(
+                          (it) => catalogSubject === 'all' || normSubj(it.subject) === catalogSubject
+                        );
+                        if (filteredIssues.length === 0) return null;
+                        return (
+                          <div className="rounded-2xl border border-rose-200 bg-rose-50/40 p-5 space-y-3">
+                            <h3 className="text-sm font-bold text-rose-900 flex items-center gap-1.5">
+                              <AlertTriangle className="w-4 h-4 text-rose-600" />
+                              Issues to Improve ({filteredIssues.length})
+                            </h3>
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                              {filteredIssues.slice(0, 12).map((sk, idx) => (
+                                <div key={idx} className="rounded-xl bg-white border border-rose-100 p-3 space-y-1">
+                                  <div className="flex items-center justify-between gap-2 text-[10px] font-bold">
+                                    <span className="text-indigo-700">{sk.subject} · {sk.kind}</span>
+                                    <span className={`px-2 py-0.5 rounded-full ${sk.status === 'weak' ? 'bg-rose-100 text-rose-800' : 'bg-amber-100 text-amber-800'}`}>
+                                      {sk.avgPct !== null ? `${Math.round(sk.avgPct)}%` : sk.status}
+                                    </span>
+                                  </div>
+                                  <div className="text-xs font-bold text-slate-900">{sk.name}</div>
+                                  {sk.task && <div className="text-[11px] text-slate-500">{sk.task}</div>}
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        );
+                      })()}
+
+                      {/* 4. Subjective Test Reports (from Coaching Hub) */}
+                      {hubReport?.subjectiveTests?.length > 0 && (() => {
+                        const filteredSubj = hubReport.subjectiveTests.filter(
+                          (t) => catalogSubject === 'all' || normSubj(t.subject) === catalogSubject
+                        );
+                        if (filteredSubj.length === 0) return null;
+                        return (
+                          <div className="space-y-3">
+                            <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
+                              <BookOpen className="w-4 h-4 text-indigo-600" />
+                              Subjective &amp; Graded Test Reports ({filteredSubj.length})
+                            </h3>
+                            <div className="space-y-2.5">
+                              {filteredSubj.map((t, idx) => (
+                                <div key={idx} className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2">
+                                  <div className="flex flex-wrap items-start justify-between gap-2">
+                                    <div className="min-w-0">
+                                      <div className="flex flex-wrap items-center gap-1.5 mb-1">
+                                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                          {t.subject}
+                                        </span>
+                                        <span className="text-[11px] text-slate-400">{t.date}</span>
+                                        {t.isAbsent && (
+                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 text-rose-800">ABSENT</span>
+                                        )}
+                                      </div>
+                                      <div className="text-sm font-bold text-slate-900">{t.title}</div>
+                                    </div>
+                                    {!t.isAbsent && (
+                                      <div className="text-right shrink-0">
+                                        <div className="text-base font-extrabold text-slate-900">
+                                          {t.marks ?? '—'} / {t.maxMarks || '—'}
+                                        </div>
+                                        <div className="text-[11px] font-semibold text-indigo-700">
+                                          {t.pct !== null ? `${t.pct}%` : ''}
+                                        </div>
+                                      </div>
+                                    )}
+                                  </div>
+                                  {(t.wrong > 0 || t.unattempted > 0) && (
+                                    <div className="flex flex-wrap gap-1.5 text-[10.5px] font-semibold">
+                                      {t.wrong > 0 && <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700">Wrong: {t.wrong}</span>}
+                                      {t.unattempted > 0 && <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">Skipped: {t.unattempted}</span>}
+                                    </div>
+                                  )}
+                                  {t.remarks && (
+                                    <p className="text-[11px] text-slate-600 bg-slate-50 rounded-lg px-3 py-1.5 border border-slate-100">
+                                      {t.remarks}
+                                    </p>
+                                  )}
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        );
+                      })()}
+
+                      {/* 5. Online MCQ Test Reports */}
+                      <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5 pt-2">
+                        <Award className="w-4 h-4 text-indigo-600" />
+                        Online MCQ Test Reports
+                      </h3>
                       {/* Subject-wise Summary Cards for All Opted Subjects */}
                       <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
                         {verifiedStudent.subjects.map((sub) => {
