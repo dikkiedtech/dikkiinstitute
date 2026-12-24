@@ -504,6 +504,42 @@ export default function App() {
     }
   };
 
+  const openPastReport = (rep) => {
+    if (!rep?.testId) return;
+    setLoadingTest(true);
+    fetch(`/tests/${rep.testId}.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error('Test file not found');
+        return r.json();
+      })
+      .then((raw) => {
+        const data = normalizeTest(raw);
+        const OPT = { A: 0, B: 1, C: 2, D: 3 };
+        const wrongMap = new Map((rep.wrongQuestions || []).map((w) => [w.id, OPT[w.chosen]]));
+        const skipSet = new Set((rep.unattemptedQuestions || []).map((u) => u.id));
+        const reconstructed = {};
+        data.questions.forEach((q) => {
+          if (wrongMap.has(q.id) && wrongMap.get(q.id) !== undefined) {
+            reconstructed[q.id] = wrongMap.get(q.id);
+          } else if (!skipSet.has(q.id)) {
+            reconstructed[q.id] = q.correct;
+          }
+        });
+        setTestData(data);
+        setAnswers(reconstructed);
+        setMarked({});
+        setElapsedSeconds(Number(rep.timeTakenSeconds || 0));
+        setStarted(true);
+        setSubmitted(true);
+        setSyncStatus('saved');
+        setReviewFilter((rep.wrongQuestions || []).length > 0 ? 'incorrect' : 'all');
+        setTopicFilter('all');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      })
+      .catch(() => {})
+      .finally(() => setLoadingTest(false));
+  };
+
   const handleBackHome = () => {
     setTestData(null);
     const url = new URL(window.location.href);
@@ -938,6 +974,16 @@ export default function App() {
                                       {t.remarks}
                                     </p>
                                   )}
+                                  {Array.isArray(t.strengths) && t.strengths.length > 0 && (
+                                    <div className="text-[11px] text-emerald-800 bg-emerald-50/70 border border-emerald-100 rounded-lg px-3 py-1.5">
+                                      <strong>Strengths:</strong> {t.strengths.join(' · ')}
+                                    </div>
+                                  )}
+                                  {Array.isArray(t.improvements) && t.improvements.length > 0 && (
+                                    <div className="text-[11px] text-rose-800 bg-rose-50/70 border border-rose-100 rounded-lg px-3 py-1.5">
+                                      <strong>Revise / Fix:</strong> {t.improvements.join(' · ')}
+                                    </div>
+                                  )}
                                 </div>
                               ))}
                             </div>
@@ -1035,6 +1081,20 @@ export default function App() {
                                       <strong>Focus Topics:</strong> {weak.map((t) => `${t.topic} (${t.accuracy}%)`).join(', ')}
                                     </div>
                                   )}
+                                  <div className="flex flex-wrap items-center gap-2 pt-1">
+                                    <button
+                                      onClick={() => openPastReport(r)}
+                                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition cursor-pointer"
+                                    >
+                                      <BookOpen className="w-3.5 h-3.5" /> Review Mistakes &amp; Solutions
+                                    </button>
+                                    <button
+                                      onClick={() => loadTest(r.testId)}
+                                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold transition cursor-pointer"
+                                    >
+                                      <RotateCcw className="w-3.5 h-3.5" /> Retake Test
+                                    </button>
+                                  </div>
                                 </div>
                               );
                             })}
@@ -1271,12 +1331,25 @@ export default function App() {
                   ) : null}
                 </p>
               </div>
-              <button
-                onClick={() => resetExamState(testData)}
-                className="shrink-0 inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-900 font-bold text-sm px-5 py-3 rounded-xl shadow transition cursor-pointer"
-              >
-                <RotateCcw className="w-4 h-4" /> Restart / Retake
-              </button>
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                <button
+                  onClick={() => {
+                    setSubmitted(false);
+                    setStarted(false);
+                    setHomeTab('reports');
+                    handleBackHome();
+                  }}
+                  className="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold text-sm px-4 py-3 rounded-xl transition cursor-pointer"
+                >
+                  <ArrowLeft className="w-4 h-4" /> Dashboard
+                </button>
+                <button
+                  onClick={() => resetExamState(testData)}
+                  className="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-900 font-bold text-sm px-5 py-3 rounded-xl shadow transition cursor-pointer"
+                >
+                  <RotateCcw className="w-4 h-4" /> Restart / Retake
+                </button>
+              </div>
             </div>
 
             {/* 6-Column KPI Grid */}
