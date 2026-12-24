@@ -256,6 +256,58 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [started, submitted, testData]);
 
+  // Anti-cheat Fisher-Yates shuffle: randomizes question order inside each section
+  // and shuffles options (skipping Assertion-Reason & "All/None/Both" items so meaning stays exact).
+  const fisherYates = (arr) => {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  };
+
+  const canShuffleOptions = (q) => {
+    if (!Array.isArray(q.options) || q.options.length !== 4) return false;
+    const joined = q.options.join(' ').toLowerCase();
+    if (
+      joined.includes('both a and r') ||
+      joined.includes('both a and b') ||
+      joined.includes('all of the above') ||
+      joined.includes('none of the above') ||
+      joined.includes('neither a nor b') ||
+      joined.includes('both cis and trans') ||
+      joined.includes('both (a) and (b)')
+    ) {
+      return false;
+    }
+    return true;
+  };
+
+  const shuffleExam = (data) => {
+    const groups = new Map();
+    data.questions.forEach((origQ) => {
+      let q = origQ;
+      if (canShuffleOptions(origQ)) {
+        const indexed = origQ.options.map((text, idx) => ({ text, isCorrect: idx === origQ.correct }));
+        const mixed = fisherYates(indexed);
+        q = {
+          ...origQ,
+          options: mixed.map((o) => o.text),
+          correct: mixed.findIndex((o) => o.isCorrect),
+        };
+      }
+      const key = q.topic || 'General';
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(q);
+    });
+    const shuffledQuestions = [];
+    groups.forEach((list) => {
+      shuffledQuestions.push(...fisherYates(list));
+    });
+    return { ...data, questions: shuffledQuestions };
+  };
+
   const loadTest = (id) => {
     setLoadingTest(true);
     fetch(`/tests/${id}.json`)
@@ -264,9 +316,9 @@ export default function App() {
         return r.json();
       })
       .then((raw) => {
-        const data = normalizeTest(raw);
+        const data = shuffleExam(normalizeTest(raw));
         setTestData(data);
-        resetExamState(data);
+        resetExamState(data, false);
         const url = new URL(window.location.href);
         url.searchParams.set('test', id);
         window.history.replaceState({}, '', url);
@@ -275,14 +327,16 @@ export default function App() {
       .finally(() => setLoadingTest(false));
   };
 
-  const resetExamState = (data) => {
+  const resetExamState = (data, reshuffle = true) => {
+    const activeData = reshuffle && data ? shuffleExam(data) : data;
+    if (reshuffle && activeData) setTestData(activeData);
     setAnswers({});
     setMarked({});
-    setVisited(data?.questions?.length ? { [data.questions[0].id]: true } : {});
+    setVisited(activeData?.questions?.length ? { [activeData.questions[0].id]: true } : {});
     setCurrentIdx(0);
     setStarted(false);
     setSubmitted(false);
-    setSecondsLeft((data?.timeMinutes || 0) * 60);
+    setSecondsLeft((activeData?.timeMinutes || 0) * 60);
     setElapsedSeconds(0);
     setPaletteOpen(false);
     setShowSubmitModal(false);
