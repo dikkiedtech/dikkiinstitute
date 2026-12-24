@@ -76,6 +76,7 @@ export default function App() {
 
   // Screen & Student state
   const [studentName, setStudentName] = useState('');
+  const [studentClass, setStudentClass] = useState('');
   const [rollNo, setRollNo] = useState('');
   const [started, setStarted] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -259,7 +260,8 @@ export default function App() {
         body: JSON.stringify({
           testId: testData.id,
           studentName: studentName.trim(),
-          rollNo: rollNo.trim(),
+          studentClass: studentClass.trim(),
+          rollNo: rollNo.trim() || 'Not assigned',
           score: results.score,
           max: results.maxMarks,
           correct: results.correct,
@@ -360,7 +362,7 @@ export default function App() {
   if (!started) {
     const maxMarks = testData.questions.length * testData.positiveMarks;
     const scheme = `+${testData.positiveMarks} / ${testData.negativeMarks}`;
-    const canStart = studentName.trim().length > 0 && rollNo.trim().length > 0;
+    const canStart = studentName.trim().length > 0 && studentClass.trim().length > 0;
 
     return (
       <div className="min-h-screen bg-slate-50 py-6 sm:py-10 px-4 sm:px-6">
@@ -446,11 +448,11 @@ export default function App() {
 
               {/* Student Details */}
               <div className="rounded-2xl border border-slate-200 bg-white p-5 space-y-4">
-                <div className="text-sm font-bold text-slate-900">Student Details (Required)</div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="text-sm font-bold text-slate-900">Student Details</div>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   <label className="block space-y-1.5">
                     <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
-                      <User className="w-3.5 h-3.5 text-slate-400" /> Student Full Name
+                      <User className="w-3.5 h-3.5 text-slate-400" /> Student Full Name <span className="text-rose-500">*</span>
                     </span>
                     <input
                       type="text"
@@ -462,13 +464,29 @@ export default function App() {
                   </label>
                   <label className="block space-y-1.5">
                     <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
-                      <Hash className="w-3.5 h-3.5 text-slate-400" /> Roll Number
+                      <GraduationCap className="w-3.5 h-3.5 text-slate-400" /> Class <span className="text-rose-500">*</span>
+                    </span>
+                    <select
+                      value={studentClass}
+                      onChange={(e) => setStudentClass(e.target.value)}
+                      className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                    >
+                      <option value="">Select Class</option>
+                      <option value="Class 9">Class 9</option>
+                      <option value="Class 10">Class 10</option>
+                      <option value="Class 11">Class 11</option>
+                      <option value="Class 12">Class 12</option>
+                    </select>
+                  </label>
+                  <label className="block space-y-1.5">
+                    <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
+                      <Hash className="w-3.5 h-3.5 text-slate-400" /> Roll Number <span className="text-slate-400 font-normal">(Optional)</span>
                     </span>
                     <input
                       type="text"
                       value={rollNo}
                       onChange={(e) => setRollNo(e.target.value)}
-                      placeholder="e.g., DI-12C-07"
+                      placeholder="Optional"
                       className="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
                     />
                   </label>
@@ -485,7 +503,7 @@ export default function App() {
                 className="w-full inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold text-lg py-4 rounded-2xl shadow-lg transition cursor-pointer"
               >
                 <Play className="w-5 h-5 fill-current" />
-                {canStart ? 'Start Examination' : 'Enter Name & Roll Number to Start'}
+                {canStart ? 'Start Examination' : 'Enter Name & Select Class to Start'}
               </button>
             </div>
           </div>
@@ -529,8 +547,13 @@ export default function App() {
                 </div>
                 <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight">{testData.title}</h1>
                 <p className="text-slate-300 text-sm">
-                  Student: <strong className="text-white">{studentName}</strong> &nbsp;·&nbsp; Roll No:{' '}
-                  <strong className="text-white">{rollNo}</strong>
+                  Student: <strong className="text-white">{studentName}</strong>
+                  {studentClass ? (
+                    <> &nbsp;·&nbsp; <strong className="text-white">{studentClass}</strong></>
+                  ) : null}
+                  {rollNo.trim() ? (
+                    <> &nbsp;·&nbsp; Roll No: <strong className="text-white">{rollNo.trim()}</strong></>
+                  ) : null}
                 </p>
               </div>
               <button
