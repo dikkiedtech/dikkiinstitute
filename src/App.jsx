@@ -97,6 +97,8 @@ export default function App() {
   const [topicFilter, setTopicFilter] = useState('all');
   const [rosterMap, setRosterMap] = useState(null);
   const [verifyError, setVerifyError] = useState('');
+  const [verifiedStudent, setVerifiedStudent] = useState(null); // { name, classLevel, rollNo, subjects }
+  const [catalogSubject, setCatalogSubject] = useState('all');
 
   useEffect(() => {
     fetch('/tests/roster-verify.json')
@@ -104,6 +106,60 @@ export default function App() {
       .then((data) => { if (data) setRosterMap(data); })
       .catch(() => {});
   }, []);
+
+  const normText = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+  const normRoll = (s) => String(s || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+  const normSubj = (s) => {
+    const low = String(s || '').toLowerCase().trim();
+    if (low.includes('math')) return 'Mathematics';
+    if (low.includes('phys')) return 'Physics';
+    if (low.includes('chem')) return 'Chemistry';
+    if (low.includes('bio')) return 'Biology';
+    if (low.includes('sci')) return 'Science';
+    if (low.includes('eng')) return 'English';
+    if (low.includes('sst') || low.includes('social')) return 'Social Science';
+    return String(s || '').trim();
+  };
+
+  const verifyStudentIdentity = async () => {
+    setVerifyError('');
+    const rNorm = normRoll(rollNo);
+    const nNorm = normText(studentName);
+    const fNorm = nNorm.split(' ')[0] || nNorm;
+    if (!nNorm || !studentClass.trim() || !rNorm) {
+      setVerifyError('Please enter your Name, Class, and Roll Number.');
+      return null;
+    }
+    if (!rosterMap) return { name: studentName.trim(), classLevel: studentClass, rollNo: rNorm, subjects: [] };
+    const rec = rosterMap[rNorm];
+    if (!rec) {
+      setVerifyError(`Roll Number "${rNorm}" was not found in Dikki Institute records. Check your Roll Number (e.g., C1203).`);
+      return null;
+    }
+    if (rec.c && rec.c !== studentClass) {
+      setVerifyError(`Roll Number "${rNorm}" belongs to ${rec.c}, not ${studentClass}. Please select the correct Class.`);
+      return null;
+    }
+    const sha24 = async (txt) => {
+      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(txt));
+      return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 24);
+    };
+    const hFull = await sha24(`${rNorm}:${nNorm}`);
+    const hFirst = await sha24(`${rNorm}:${fNorm}`);
+    if (!rec.h.includes(hFull) && !rec.h.includes(hFirst)) {
+      setVerifyError(`Name "${studentName.trim()}" does not match Roll Number "${rNorm}". Please enter your registered name.`);
+      return null;
+    }
+    const verified = {
+      name: studentName.trim(),
+      classLevel: rec.c || studentClass,
+      rollNo: rNorm,
+      subjects: Array.isArray(rec.s) ? rec.s.map(normSubj) : [],
+    };
+    setVerifiedStudent(verified);
+    setCatalogSubject('all');
+    return verified;
+  };
 
   useEffect(() => {
     fetch('/tests/index.json')
@@ -329,6 +385,25 @@ export default function App() {
 
   // ==================== CATALOG HOME ====================
   if (!testData) {
+    const canVerifyHome =
+      studentName.trim().length > 0 &&
+      studentClass.trim().length > 0 &&
+      rollNo.trim().length > 0;
+
+    const studentTests = verifiedStudent
+      ? catalog.filter((t) => {
+          if (t.classLevel !== verifiedStudent.classLevel) return false;
+          if (verifiedStudent.subjects.length > 0) {
+            return verifiedStudent.subjects.includes(normSubj(t.subject));
+          }
+          return true;
+        })
+      : [];
+
+    const visibleTests = verifiedStudent
+      ? studentTests.filter((t) => catalogSubject === 'all' || normSubj(t.subject) === catalogSubject)
+      : [];
+
     return (
       <div className="min-h-screen bg-slate-50 py-8 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto">
@@ -346,53 +421,156 @@ export default function App() {
               </div>
               <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Online MCQ Test Portal</h1>
               <p className="text-slate-300 text-sm sm:text-base mt-1.5">
-                Timed computer-based tests for CBSE Board, JEE Mains &amp; NEET with instant analytics and step-by-step solutions.
+                {verifiedStudent
+                  ? `Showing ${verifiedStudent.classLevel} tests for ${verifiedStudent.name} (${verifiedStudent.rollNo})`
+                  : 'Enter your registered Name, Class & Roll Number to view your assigned Class and Subject tests.'}
               </p>
             </div>
 
-            <div className="p-6 sm:p-8">
-              <h2 className="text-sm font-bold uppercase tracking-wider text-slate-500 mb-4 flex items-center gap-2">
-                <ListChecks className="w-4 h-4 text-indigo-600" />
-                Live Tests ({catalog.length})
-              </h2>
-
-              {loadingCatalog || loadingTest ? (
-                <div className="py-12 text-center text-slate-500 text-sm">Loading available tests...</div>
-              ) : catalog.length === 0 ? (
-                <div className="py-12 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
-                  No tests published yet. Add JSON files inside <code>public/tests/</code>.
+            <div className="p-6 sm:p-8 space-y-6">
+              {!verifiedStudent ? (
+                <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 sm:p-6 space-y-4">
+                  <div className="text-sm font-bold text-slate-900 flex items-center gap-2">
+                    <ShieldCheck className="w-4 h-4 text-indigo-600" />
+                    Student Verification (Required to View Tests)
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <label className="block space-y-1.5">
+                      <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
+                        <User className="w-3.5 h-3.5 text-slate-400" /> Student Full Name <span className="text-rose-500">*</span>
+                      </span>
+                      <input
+                        type="text"
+                        value={studentName}
+                        onChange={(e) => { setStudentName(e.target.value); setVerifyError(''); }}
+                        placeholder="e.g., Jasmeet"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                      />
+                    </label>
+                    <label className="block space-y-1.5">
+                      <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
+                        <GraduationCap className="w-3.5 h-3.5 text-slate-400" /> Class <span className="text-rose-500">*</span>
+                      </span>
+                      <select
+                        value={studentClass}
+                        onChange={(e) => { setStudentClass(e.target.value); setVerifyError(''); }}
+                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                      >
+                        <option value="">Select Class</option>
+                        <option value="Class 9">Class 9</option>
+                        <option value="Class 10">Class 10</option>
+                        <option value="Class 11">Class 11</option>
+                        <option value="Class 12">Class 12</option>
+                      </select>
+                    </label>
+                    <label className="block space-y-1.5">
+                      <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
+                        <Hash className="w-3.5 h-3.5 text-slate-400" /> Roll Number <span className="text-rose-500">*</span>
+                      </span>
+                      <input
+                        type="text"
+                        value={rollNo}
+                        onChange={(e) => { setRollNo(e.target.value); setVerifyError(''); }}
+                        placeholder="e.g., C1203"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 uppercase focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                      />
+                    </label>
+                  </div>
+                  {verifyError && (
+                    <div className="flex items-start gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-800">
+                      <AlertTriangle className="w-4 h-4 shrink-0 text-rose-600 mt-0.5" />
+                      <span>{verifyError}</span>
+                    </div>
+                  )}
+                  <button
+                    disabled={!canVerifyHome}
+                    onClick={verifyStudentIdentity}
+                    className="w-full inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold text-base py-3.5 rounded-2xl shadow-lg transition cursor-pointer"
+                  >
+                    <ShieldCheck className="w-5 h-5" />
+                    {canVerifyHome ? 'Verify & View My Tests' : 'Enter Name, Class & Roll Number'}
+                  </button>
                 </div>
               ) : (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {catalog.map((t) => (
+                <>
+                  <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5 mr-1">
+                        <ListChecks className="w-4 h-4 text-indigo-600" />
+                        {verifiedStudent.classLevel} Tests ({visibleTests.length})
+                      </span>
+                      <button
+                        onClick={() => setCatalogSubject('all')}
+                        className={`px-3 py-1 rounded-full text-xs font-semibold border transition cursor-pointer ${
+                          catalogSubject === 'all'
+                            ? 'bg-indigo-600 text-white border-indigo-600'
+                            : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                        }`}
+                      >
+                        All My Subjects
+                      </button>
+                      {verifiedStudent.subjects.map((sub) => (
+                        <button
+                          key={sub}
+                          onClick={() => setCatalogSubject(sub)}
+                          className={`px-3 py-1 rounded-full text-xs font-semibold border transition cursor-pointer ${
+                            catalogSubject === sub
+                              ? 'bg-indigo-600 text-white border-indigo-600'
+                              : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                          }`}
+                        >
+                          {sub}
+                        </button>
+                      ))}
+                    </div>
                     <button
-                      key={t.id}
-                      onClick={() => loadTest(t.id)}
-                      className="group text-left p-5 rounded-2xl border border-slate-200 bg-white hover:border-indigo-500 hover:shadow-md transition cursor-pointer"
+                      onClick={() => { setVerifiedStudent(null); setVerifyError(''); }}
+                      className="text-xs font-semibold text-slate-500 hover:text-indigo-700 underline cursor-pointer"
                     >
-                      <div className="flex items-start justify-between gap-2 mb-2">
-                        <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-100">
-                          {t.level}
-                        </span>
-                        <span className="text-xs text-slate-400 font-medium">{t.createdAt}</span>
-                      </div>
-                      <div className="font-bold text-slate-900 group-hover:text-indigo-700 transition leading-snug">
-                        {t.title}
-                      </div>
-                      <div className="flex flex-wrap items-center gap-3 mt-3 text-xs text-slate-500 font-medium">
-                        <span className="inline-flex items-center gap-1">
-                          <BookOpen className="w-3.5 h-3.5" /> {t.classLevel} · {t.subject}
-                        </span>
-                        <span className="inline-flex items-center gap-1">
-                          <Target className="w-3.5 h-3.5" /> {t.questionCount} Qs
-                        </span>
-                        <span className="inline-flex items-center gap-1">
-                          <Clock className="w-3.5 h-3.5" /> {t.timeMinutes > 0 ? `${t.timeMinutes} min` : 'Untimed'}
-                        </span>
-                      </div>
+                      Switch Student
                     </button>
-                  ))}
-                </div>
+                  </div>
+
+                  {loadingCatalog || loadingTest ? (
+                    <div className="py-12 text-center text-slate-500 text-sm">Loading your tests...</div>
+                  ) : visibleTests.length === 0 ? (
+                    <div className="py-12 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
+                      No tests assigned yet for <strong>{verifiedStudent.classLevel}</strong>
+                      {catalogSubject !== 'all' ? ` · ${catalogSubject}` : ' in your enrolled subjects'}.
+                    </div>
+                  ) : (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      {visibleTests.map((t) => (
+                        <button
+                          key={t.id}
+                          onClick={() => loadTest(t.id)}
+                          className="group text-left p-5 rounded-2xl border border-slate-200 bg-white hover:border-indigo-500 hover:shadow-md transition cursor-pointer"
+                        >
+                          <div className="flex items-start justify-between gap-2 mb-2">
+                            <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-100">
+                              {t.level}
+                            </span>
+                            <span className="text-xs text-slate-400 font-medium">{t.createdAt}</span>
+                          </div>
+                          <div className="font-bold text-slate-900 group-hover:text-indigo-700 transition leading-snug">
+                            {t.title}
+                          </div>
+                          <div className="flex flex-wrap items-center gap-3 mt-3 text-xs text-slate-500 font-medium">
+                            <span className="inline-flex items-center gap-1">
+                              <BookOpen className="w-3.5 h-3.5" /> {t.classLevel} · {t.subject}
+                            </span>
+                            <span className="inline-flex items-center gap-1">
+                              <Target className="w-3.5 h-3.5" /> {t.questionCount} Qs
+                            </span>
+                            <span className="inline-flex items-center gap-1">
+                              <Clock className="w-3.5 h-3.5" /> {t.timeMinutes > 0 ? `${t.timeMinutes} min` : 'Untimed'}
+                            </span>
+                          </div>
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </>
               )}
             </div>
           </div>
@@ -411,33 +589,16 @@ export default function App() {
       rollNo.trim().length > 0;
 
     const verifyAndStart = async () => {
-      setVerifyError('');
-      const rollNorm = rollNo.trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
-      const nameNorm = studentName.trim().toLowerCase().replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
-      const firstNorm = nameNorm.split(' ')[0] || nameNorm;
-
-      if (rosterMap) {
-        const rec = rosterMap[rollNorm];
-        if (!rec) {
-          setVerifyError(`Roll Number "${rollNorm}" was not found in Dikki Institute records. Check your Roll Number (e.g., C1203).`);
-          return;
-        }
-        if (rec.c && rec.c !== studentClass) {
-          setVerifyError(`Roll Number "${rollNorm}" belongs to ${rec.c}, not ${studentClass}. Please select the correct Class.`);
-          return;
-        }
-        const sha24 = async (txt) => {
-          const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(txt));
-          return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 24);
-        };
-        const hFull = await sha24(`${rollNorm}:${nameNorm}`);
-        const hFirst = await sha24(`${rollNorm}:${firstNorm}`);
-        if (!rec.h.includes(hFull) && !rec.h.includes(hFirst)) {
-          setVerifyError(`Name "${studentName.trim()}" does not match Roll Number "${rollNorm}". Please enter your registered name.`);
-          return;
-        }
+      const verified = await verifyStudentIdentity();
+      if (!verified) return;
+      if (verified.classLevel !== testData.classLevel) {
+        setVerifyError(`This test is for ${testData.classLevel} only. Your Roll Number "${verified.rollNo}" is registered in ${verified.classLevel}.`);
+        return;
       }
-
+      if (verified.subjects.length > 0 && !verified.subjects.includes(normSubj(testData.subject))) {
+        setVerifyError(`You are not enrolled in ${testData.subject} (your subjects: ${verified.subjects.join(', ')}).`);
+        return;
+      }
       setVisited({ [testData.questions[0].id]: true });
       setStarted(true);
     };
