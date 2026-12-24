@@ -210,6 +210,9 @@ export default function App() {
     let wrong = 0;
     let unattempted = 0;
     const byTopic = new Map();
+    const wrongQuestions = [];
+    const unattemptedQuestions = [];
+    const OPT_LABELS = ['A', 'B', 'C', 'D'];
 
     testData.questions.forEach((q) => {
       const entry = byTopic.get(q.topic) || { topic: q.topic, total: 0, correct: 0, wrong: 0, skipped: 0 };
@@ -218,12 +221,25 @@ export default function App() {
       if (picked === undefined) {
         unattempted += 1;
         entry.skipped += 1;
+        unattemptedQuestions.push({
+          id: q.id,
+          topic: q.topic,
+          pyqTag: q.pyqTag || '',
+          correct: OPT_LABELS[q.correct] || String(q.correct),
+        });
       } else if (picked === q.correct) {
         correct += 1;
         entry.correct += 1;
       } else {
         wrong += 1;
         entry.wrong += 1;
+        wrongQuestions.push({
+          id: q.id,
+          topic: q.topic,
+          pyqTag: q.pyqTag || '',
+          chosen: OPT_LABELS[picked] || String(picked),
+          correct: OPT_LABELS[q.correct] || String(q.correct),
+        });
       }
       byTopic.set(q.topic, entry);
     });
@@ -233,6 +249,10 @@ export default function App() {
     const score = correct * testData.positiveMarks + wrong * testData.negativeMarks;
     const percentage = maxMarks > 0 ? Math.max(0, Math.round((score / maxMarks) * 1000) / 10) : 0;
     const accuracy = attempted > 0 ? Math.round((correct / attempted) * 1000) / 10 : 0;
+    const topicStats = Array.from(byTopic.values()).map((t) => ({
+      ...t,
+      accuracy: t.correct + t.wrong > 0 ? Math.round((t.correct / (t.correct + t.wrong)) * 100) : 0,
+    }));
 
     return {
       correct,
@@ -243,7 +263,9 @@ export default function App() {
       maxMarks,
       percentage,
       accuracy,
-      topicStats: Array.from(byTopic.values()),
+      topicStats,
+      wrongQuestions,
+      unattemptedQuestions,
     };
   }, [testData, answers]);
 
@@ -252,23 +274,35 @@ export default function App() {
     setSubmitted(true);
     window.scrollTo({ top: 0, behavior: 'smooth' });
 
-    if (SHEET_WEBHOOK_URL && testData && results) {
+    const reportPayload = testData && results ? {
+      testId: testData.id,
+      testTitle: testData.title,
+      subject: testData.subject,
+      examType: testData.examType || testData.level || '',
+      studentName: studentName.trim(),
+      studentClass: studentClass.trim(),
+      rollNo: rollNo.trim() || 'Not assigned',
+      score: results.score,
+      max: results.maxMarks,
+      percentage: results.percentage,
+      accuracy: results.accuracy,
+      correct: results.correct,
+      wrong: results.wrong,
+      unanswered: results.unattempted,
+      totalQuestions: testData.questions.length,
+      timeTakenSeconds: elapsedSeconds,
+      topicStats: results.topicStats,
+      wrongQuestions: results.wrongQuestions,
+      unattemptedQuestions: results.unattemptedQuestions,
+      submittedAt: new Date().toISOString(),
+    } : null;
+
+    if (SHEET_WEBHOOK_URL && reportPayload) {
       fetch(SHEET_WEBHOOK_URL, {
         method: 'POST',
         mode: 'no-cors',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          testId: testData.id,
-          studentName: studentName.trim(),
-          studentClass: studentClass.trim(),
-          rollNo: rollNo.trim() || 'Not assigned',
-          score: results.score,
-          max: results.maxMarks,
-          correct: results.correct,
-          wrong: results.wrong,
-          unanswered: results.unattempted,
-          submittedAt: new Date().toISOString(),
-        }),
+        body: JSON.stringify(reportPayload),
       })
         .then(() => setSyncStatus('saved'))
         .catch(() => setSyncStatus('local'));
