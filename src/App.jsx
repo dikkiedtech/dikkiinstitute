@@ -840,7 +840,7 @@ export default function App() {
                           </div>
                           {hubReport.analysis.executiveSummary && (
                             <p className="text-xs leading-relaxed text-slate-200 bg-white/10 rounded-xl p-3 border border-white/10">
-                              {hubReport.analysis.executiveSummary}
+                              <MathText text={hubReport.analysis.executiveSummary} />
                             </p>
                           )}
                         </div>
@@ -882,7 +882,7 @@ export default function App() {
                           )}
                           {hubReport.weeklyFunnels[0].planSummary && (
                             <p className="text-xs text-slate-700 leading-relaxed">
-                              {hubReport.weeklyFunnels[0].planSummary}
+                              <MathText text={hubReport.weeklyFunnels[0].planSummary} />
                             </p>
                           )}
                           {Array.isArray(hubReport.weeklyFunnels[0].tasks) && hubReport.weeklyFunnels[0].tasks.length > 0 && (
@@ -915,7 +915,7 @@ export default function App() {
                                         )}
                                       </div>
                                       {detail && (
-                                        <p className="text-[11.5px] text-slate-600 leading-relaxed">{detail}</p>
+                                        <p className="text-[11.5px] text-slate-600 leading-relaxed"><MathText text={detail} /></p>
                                       )}
                                     </div>
                                   </li>
@@ -1002,18 +1002,18 @@ export default function App() {
                                     </div>
                                   )}
                                   {t.remarks && (
-                                    <p className="text-[11px] text-slate-600 bg-slate-50 rounded-lg px-3 py-1.5 border border-slate-100">
-                                      {t.remarks}
+                                    <p className="text-[11px] text-slate-600 bg-slate-50 rounded-lg px-3 py-1.5 border border-slate-100 leading-relaxed">
+                                      <MathText text={t.remarks} />
                                     </p>
                                   )}
                                   {Array.isArray(t.strengths) && t.strengths.length > 0 && (
-                                    <div className="text-[11px] text-emerald-800 bg-emerald-50/70 border border-emerald-100 rounded-lg px-3 py-1.5">
-                                      <strong>Strengths:</strong> {t.strengths.join(' · ')}
+                                    <div className="text-[11px] text-emerald-800 bg-emerald-50/70 border border-emerald-100 rounded-lg px-3 py-1.5 leading-relaxed">
+                                      <strong>Strengths:</strong> <MathText text={t.strengths.join(' · ')} />
                                     </div>
                                   )}
                                   {Array.isArray(t.improvements) && t.improvements.length > 0 && (
-                                    <div className="text-[11px] text-rose-800 bg-rose-50/70 border border-rose-100 rounded-lg px-3 py-1.5">
-                                      <strong>Revise / Fix:</strong> {t.improvements.join(' · ')}
+                                    <div className="text-[11px] text-rose-800 bg-rose-50/70 border border-rose-100 rounded-lg px-3 py-1.5 leading-relaxed">
+                                      <strong>Revise / Fix:</strong> <MathText text={t.improvements.join(' · ')} />
                                     </div>
                                   )}
                                   {t.reportDetailKey && (
