@@ -1,0 +1,848 @@
+{
+  "id": "cbse-class10-math-ch-1-real-numbers",
+  "institute": "DIKKI INSTITUTE",
+  "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+  "subtitle": "Strictly Aligned with CBSE 2026–27 Rationalised Syllabus • Board Level",
+  "examType": "CBSE / School Practice",
+  "classLevel": "Class 10",
+  "subject": "Mathematics",
+  "config": {
+    "timeMinutes": 120,
+    "positiveMarks": 4,
+    "negativeMarks": 0,
+    "allowInstantCheck": false,
+    "requireStudentInfo": true
+  },
+  "topics": [
+    {
+      "id": 1,
+      "short": "Ch 1",
+      "name": "Real Numbers"
+    },
+    {
+      "id": 2,
+      "short": "Ch 2",
+      "name": "Polynomials"
+    },
+    {
+      "id": 3,
+      "short": "Ch 3",
+      "name": "Pair of Linear Equations"
+    },
+    {
+      "id": 4,
+      "short": "Ch 4",
+      "name": "Quadratic Equations"
+    },
+    {
+      "id": 5,
+      "short": "Ch 5",
+      "name": "Arithmetic Progressions"
+    },
+    {
+      "id": 6,
+      "short": "Ch 6",
+      "name": "Triangles"
+    },
+    {
+      "id": 7,
+      "short": "Ch 7",
+      "name": "Coordinate Geometry"
+    },
+    {
+      "id": 8,
+      "short": "Ch 8",
+      "name": "Introduction to Trigonometry"
+    },
+    {
+      "id": 9,
+      "short": "Ch 9",
+      "name": "Some Applications of Trigonometry"
+    },
+    {
+      "id": 10,
+      "short": "Ch 10",
+      "name": "Circles"
+    },
+    {
+      "id": 11,
+      "short": "Ch 11",
+      "name": "Areas Related to Circles"
+    },
+    {
+      "id": 12,
+      "short": "Ch 12",
+      "name": "Surface Areas and Volumes"
+    },
+    {
+      "id": 13,
+      "short": "Ch 13",
+      "name": "Statistics"
+    },
+    {
+      "id": 14,
+      "short": "Ch 14",
+      "name": "Probability"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "topic": "Real Numbers",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "Using prime factorisation, the $\\text{HCF}$ and $\\text{LCM}$ of $36$ and $84$ are respectively:",
+      "options": [
+        "$12$ and $252$",
+        "$6$ and $252$",
+        "$12$ and $168$",
+        "$18$ and $252$"
+      ],
+      "correct": 0,
+      "explanation": "Given: $36 = 2^2 \\times 3^2$ and $84 = 2^2 \\times 3 \\times 7$. $\\text{HCF} = 2^2 \\times 3 = 12$. $\\text{LCM} = 2^2 \\times 3^2 \\times 7 = 252$. Check: $12 \\times 252 = 3024 = 36 \\times 84$."
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "topic": "Real Numbers",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "Three alarm bells ring at intervals of $12$, $15$, and $20$ minutes respectively. If they all ring together at $8{:}00\\text{ AM}$, at what time will they next ring together?",
+      "options": [
+        "$8{:}45\\text{ AM}$",
+        "$9{:}00\\text{ AM}$",
+        "$9{:}15\\text{ AM}$",
+        "$9{:}30\\text{ AM}$"
+      ],
+      "correct": 1,
+      "explanation": "They next ring together after $\\text{LCM}(12, 15, 20)$. Since $12 = 2^2 \\times 3$, $15 = 3 \\times 5$, $20 = 2^2 \\times 5$, $\\text{LCM} = 2^2 \\times 3 \\times 5 = 60\\text{ min} = 1\\text{ hour}$. Thus they ring together at **$9{:}00\\text{ AM}$**."
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "topic": "Real Numbers",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "**Assertion (A):** The number $6^n$ never ends with the digit $0$ for any natural number $n$.<br>**Reason (R):** For a number to end with the digit $0$, its prime factorisation must contain both $2$ and $5$ as factors.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true but Reason (R) is false.",
+        "Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct": 0,
+      "explanation": "$6^n = (2 \\times 3)^n = 2^n \\times 3^n$. Since $5$ is absent from its prime factorisation (Fundamental Theorem of Arithmetic), $6^n$ can never end with $0$. Both (A) and (R) are true and (R) correctly explains (A)."
+    },
+    {
+      "id": 4,
+      "topicId": 2,
+      "topic": "Polynomials",
+      "pyqTag": "Dikki Notes • Preboard 2026-27",
+      "text": "If $\\alpha$ and $\\beta$ are the zeroes of the quadratic polynomial $p(x) = x^2 - 5x + 6$, then the value of $\\dfrac{1}{\\alpha} + \\dfrac{1}{\\beta}$ is:",
+      "options": [
+        "$\\dfrac{6}{5}$",
+        "$\\dfrac{5}{6}$",
+        "$-\\dfrac{5}{6}$",
+        "$5$"
+      ],
+      "correct": 1,
+      "explanation": "Here $a = 1,\\; b = -5,\\; c = 6$. So $\\alpha + \\beta = -\\dfrac{b}{a} = 5$ and $\\alpha\\beta = \\dfrac{c}{a} = 6$. Therefore, $\\dfrac{1}{\\alpha} + \\dfrac{1}{\\beta} = \\dfrac{\\alpha + \\beta}{\\alpha\\beta} = \\dfrac{5}{6}$."
+    },
+    {
+      "id": 5,
+      "topicId": 2,
+      "topic": "Polynomials",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "The graph of a quadratic polynomial $y = p(x)$ is shown below, intersecting the $x$-axis at $(-2, 0)$ and $(3, 0)$. Which polynomial can represent this curve?",
+      "options": [
+        "$x^2 + x - 6$",
+        "$x^2 - x - 6$",
+        "$x^2 - x + 6$",
+        "$x^2 + 5x + 6$"
+      ],
+      "correct": 1,
+      "explanation": "The zeroes are $-2$ and $3$. Sum of zeroes $= -2 + 3 = 1$, product $= (-2)(3) = -6$. So $p(x) = k(x^2 - Sx + P) = x^2 - x - 6$ (opens upward since $a = 1 > 0$).",
+      "svg": "<svg viewBox=\"0 0 300 190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:300px;width:100%;height:auto;display:block;margin:8px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;\"><line x1=\"25\" y1=\"125\" x2=\"275\" y2=\"125\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"15\" x2=\"150\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"278\" y=\"129\" font-size=\"11\" fill=\"#1e293b\">x</text><text x=\"155\" y=\"18\" font-size=\"11\" fill=\"#1e293b\">y</text><path d=\"M 65 25 Q 150 205 235 25\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"98\" cy=\"125\" r=\"4\" fill=\"#dc2626\"/><circle cx=\"202\" cy=\"125\" r=\"4\" fill=\"#dc2626\"/><text x=\"72\" y=\"142\" font-size=\"11\" fill=\"#1e293b\">(-2, 0)</text><text x=\"192\" y=\"142\" font-size=\"11\" fill=\"#1e293b\">(3, 0)</text><circle cx=\"150\" cy=\"152\" r=\"3\" fill=\"#0f766e\"/><text x=\"156\" y=\"160\" font-size=\"10\" fill=\"#0f766e\">vertex</text></svg>"
+    },
+    {
+      "id": 6,
+      "topicId": 2,
+      "topic": "Polynomials",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "A student kicks a football along a parabolic path given by $h(t) = -t^2 + 6t - 5$ (height in m, time in s). If $\\alpha$ and $\\beta$ are the zeroes of $h(t)$, what is the value of $\\alpha^2 + \\beta^2$?",
+      "options": [
+        "$26$",
+        "$36$",
+        "$16$",
+        "$46$"
+      ],
+      "correct": 0,
+      "explanation": "From $h(t) = -t^2 + 6t - 5$, $\\alpha + \\beta = -\\dfrac{6}{-1} = 6$ and $\\alpha\\beta = \\dfrac{-5}{-1} = 5$. Thus $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = 6^2 - 2(5) = 36 - 10 = \\mathbf{26}$."
+    },
+    {
+      "id": 7,
+      "topicId": 3,
+      "topic": "Pair of Linear Equations",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "For what value of $k$ does the pair of linear equations $3x + 2y = 5$ and $6x + ky = 12$ have **no solution**?",
+      "options": [
+        "$k = 4$",
+        "$k = 2$",
+        "$k = -4$",
+        "$k = 6$"
+      ],
+      "correct": 0,
+      "explanation": "For no solution, $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} \\neq \\dfrac{c_1}{c_2}$. Here $\\dfrac{3}{6} = \\dfrac{2}{k} \\implies k = 4$. Checking constants: $\\dfrac{5}{12} \\neq \\dfrac{1}{2}$, so the lines are parallel."
+    },
+    {
+      "id": 8,
+      "topicId": 3,
+      "topic": "Pair of Linear Equations",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "Observe the pair of lines plotted below: $2x - y = 4$ and $4x - 2y = 11$. Such a system of linear equations is called:",
+      "options": [
+        "Consistent with unique solution",
+        "Consistent with infinitely many solutions",
+        "Inconsistent (no solution)",
+        "Dependent and consistent"
+      ],
+      "correct": 2,
+      "explanation": "Comparing coefficients: $\\dfrac{2}{4} = \\dfrac{-1}{-2} = \\dfrac{1}{2} \\neq \\dfrac{4}{11}$. Parallel lines never intersect, so the system is **inconsistent** (no solution).",
+      "svg": "<svg viewBox=\"0 0 290 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:290px;width:100%;height:auto;display:block;margin:8px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;\"><line x1=\"20\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"15\" x2=\"60\" y2=\"175\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"130\" x2=\"240\" y2=\"30\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"40\" y1=\"165\" x2=\"240\" y2=\"65\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"6,4\"/><text x=\"175\" y=\"45\" font-size=\"11\" fill=\"#2563eb\">2x - y = 4</text><text x=\"170\" y=\"95\" font-size=\"11\" fill=\"#dc2626\">4x - 2y = 11</text><text x=\"272\" y=\"154\" font-size=\"11\" fill=\"#1e293b\">x</text><text x=\"64\" y=\"18\" font-size=\"11\" fill=\"#1e293b\">y</text><text x=\"80\" y=\"170\" font-size=\"10\" fill=\"#475569\">Parallel lines (no intersection)</text></svg>"
+    },
+    {
+      "id": 9,
+      "topicId": 3,
+      "topic": "Pair of Linear Equations",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "If $2x + 3y = 12$ and $x - y = 1$, then the value of $x + y$ is:",
+      "options": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$6$"
+      ],
+      "correct": 2,
+      "explanation": "From $x - y = 1$, $x = y + 1$. Substituting in $2x + 3y = 12$: $2(y + 1) + 3y = 12 \\implies 5y = 10 \\implies y = 2$, hence $x = 3$. Therefore, $x + y = 3 + 2 = \\mathbf{5}$."
+    },
+    {
+      "id": 10,
+      "topicId": 3,
+      "topic": "Pair of Linear Equations",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "A taxi charges a fixed fee plus a charge per km. For a $10\\text{ km}$ trip the fare is ₹$105$, and for a $15\\text{ km}$ trip the fare is ₹$155$. What is the charge per km?",
+      "options": [
+        "₹$8/\\text{km}$",
+        "₹$10/\\text{km}$",
+        "₹$12/\\text{km}$",
+        "₹$15/\\text{km}$"
+      ],
+      "correct": 1,
+      "explanation": "Let fixed charge be $a$ and rate per km be $b$. Then $a + 10b = 105$ and $a + 15b = 155$. Subtracting gives $5b = 50 \\implies b = \\mathbf{10}$ (₹$10/\\text{km}$)."
+    },
+    {
+      "id": 11,
+      "topicId": 4,
+      "topic": "Quadratic Equations",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "The roots of the quadratic equation $x^2 - 7x + 12 = 0$ are:",
+      "options": [
+        "$3$ and $4$",
+        "$-3$ and $-4$",
+        "$2$ and $6$",
+        "$1$ and $12$"
+      ],
+      "correct": 0,
+      "explanation": "Splitting the middle term: $x^2 - 3x - 4x + 12 = 0 \\implies x(x - 3) - 4(x - 3) = 0 \\implies (x - 3)(x - 4) = 0 \\implies x = 3,\\; 4$."
+    },
+    {
+      "id": 12,
+      "topicId": 4,
+      "topic": "Quadratic Equations",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "For what values of $k$ does the quadratic equation $2x^2 + kx + 8 = 0$ have **two equal real roots**?",
+      "options": [
+        "$k = \\pm 4$",
+        "$k = \\pm 6$",
+        "$k = \\pm 8$",
+        "$k = 8$ only"
+      ],
+      "correct": 2,
+      "explanation": "For equal real roots, $D = b^2 - 4ac = 0$. Here $k^2 - 4(2)(8) = 0 \\implies k^2 = 64 \\implies k = \\mathbf{\\pm 8}$."
+    },
+    {
+      "id": 13,
+      "topicId": 4,
+      "topic": "Quadratic Equations",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "A rectangular garden has length $3\\text{ m}$ more than its breadth. If its area is $40\\text{ m}^2$, what is its breadth?",
+      "options": [
+        "$4\\text{ m}$",
+        "$5\\text{ m}$",
+        "$6\\text{ m}$",
+        "$8\\text{ m}$"
+      ],
+      "correct": 1,
+      "explanation": "Let breadth be $x\\text{ m}$, so length $= (x + 3)\\text{ m}$. Then $x(x + 3) = 40 \\implies x^2 + 3x - 40 = 0 \\implies (x + 8)(x - 5) = 0$. Since breadth $> 0$, $x = \\mathbf{5\\text{ m}}$."
+    },
+    {
+      "id": 14,
+      "topicId": 4,
+      "topic": "Quadratic Equations",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "**Assertion (A):** The quadratic equation $3x^2 - 2x + 5 = 0$ has no real roots.<br>**Reason (R):** A quadratic equation $ax^2 + bx + c = 0$ has no real roots whenever its discriminant $D = b^2 - 4ac < 0$.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true but Reason (R) is false.",
+        "Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct": 0,
+      "explanation": "Here $D = (-2)^2 - 4(3)(5) = 4 - 60 = -56 < 0$. Hence no real roots exist. Both (A) and (R) are true and (R) correctly explains (A)."
+    },
+    {
+      "id": 15,
+      "topicId": 5,
+      "topic": "Arithmetic Progressions",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "What is the $15^{\\text{th}}$ term of the AP $5, 9, 13, 17, \\dots$?",
+      "options": [
+        "$57$",
+        "$61$",
+        "$65$",
+        "$69$"
+      ],
+      "correct": 1,
+      "explanation": "Here $a = 5$ and $d = 9 - 5 = 4$. Using $a_n = a + (n - 1)d$: $a_{15} = 5 + 14(4) = 5 + 56 = \\mathbf{61}$."
+    },
+    {
+      "id": 16,
+      "topicId": 5,
+      "topic": "Arithmetic Progressions",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "Which term of the AP $3, 8, 13, 18, \\dots$ is $88$?",
+      "options": [
+        "$16^{\\text{th}}$",
+        "$17^{\\text{th}}$",
+        "$18^{\\text{th}}$",
+        "$19^{\\text{th}}$"
+      ],
+      "correct": 2,
+      "explanation": "Here $a = 3,\\; d = 5,\\; a_n = 88$. Then $3 + (n - 1)(5) = 88 \\implies 5(n - 1) = 85 \\implies n - 1 = 17 \\implies n = \\mathbf{18}$."
+    },
+    {
+      "id": 17,
+      "topicId": 5,
+      "topic": "Arithmetic Progressions",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "A student saves ₹$50$ in week 1, ₹$70$ in week 2, ₹$90$ in week 3, and so on. How much total money does the student save in $10$ weeks?",
+      "options": [
+        "₹$1200$",
+        "₹$1400$",
+        "₹$1500$",
+        "₹$1600$"
+      ],
+      "correct": 1,
+      "explanation": "This is an AP with $a = 50,\\; d = 20,\\; n = 10$. $S_{10} = \\dfrac{10}{2}[2(50) + 9(20)] = 5(100 + 180) = 5 \\times 280 = \\mathbf{₹1400}$."
+    },
+    {
+      "id": 18,
+      "topicId": 5,
+      "topic": "Arithmetic Progressions",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "**Assertion (A):** The sum of the first $20$ odd positive integers is $400$.<br>**Reason (R):** The sum of the first $n$ odd positive integers is given by $S_n = n^2$.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true but Reason (R) is false.",
+        "Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct": 0,
+      "explanation": "The odd positive integers $1, 3, 5, \\dots$ form an AP with $a = 1,\\; d = 2$. $S_n = \\dfrac{n}{2}[2 + 2(n - 1)] = n^2$. For $n = 20$, $S_{20} = 20^2 = 400$. Both (A) and (R) are true and (R) correctly explains (A)."
+    },
+    {
+      "id": 19,
+      "topicId": 6,
+      "topic": "Triangles",
+      "pyqTag": "Dikki Notes • Preboard 2026-27",
+      "text": "In the figure below, $DE \\parallel BC$ with $AD = 3\\text{ cm}$, $DB = 4.5\\text{ cm}$, and $AE = 2\\text{ cm}$. What is the length of $EC$?",
+      "options": [
+        "$2.5\\text{ cm}$",
+        "$3\\text{ cm}$",
+        "$3.5\\text{ cm}$",
+        "$4\\text{ cm}$"
+      ],
+      "correct": 1,
+      "explanation": "By the Basic Proportionality Theorem (Thales' Theorem), since $DE \\parallel BC$: $\\dfrac{AD}{DB} = \\dfrac{AE}{EC} \\implies \\dfrac{3}{4.5} = \\dfrac{2}{EC} \\implies \\dfrac{2}{3} = \\dfrac{2}{EC} \\implies EC = \\mathbf{3\\text{ cm}}$.",
+      "svg": "<svg viewBox=\"0 0 280 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:280px;width:100%;height:auto;display:block;margin:8px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;\"><polygon points=\"140,20 45,160 235,160\" fill=\"#eef2ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"92.5\" y1=\"90\" x2=\"187.5\" y2=\"90\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><text x=\"135\" y=\"15\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"32\" y=\"168\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><text x=\"239\" y=\"168\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">C</text><text x=\"76\" y=\"88\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">D</text><text x=\"193\" y=\"88\" font-size=\"12\" font-weight=\"bold\" fill=\"#2563eb\">E</text><text x=\"82\" y=\"54\" font-size=\"11\" fill=\"#0f172a\">3 cm</text><text x=\"36\" y=\"130\" font-size=\"11\" fill=\"#0f172a\">4.5 cm</text><text x=\"172\" y=\"54\" font-size=\"11\" fill=\"#0f172a\">2 cm</text><text x=\"208\" y=\"130\" font-size=\"11\" fill=\"#dc2626\">x = ?</text><text x=\"122\" y=\"175\" font-size=\"10\" fill=\"#475569\">DE || BC</text></svg>"
+    },
+    {
+      "id": 20,
+      "topicId": 6,
+      "topic": "Triangles",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "If $\\triangle ABC \\sim \\triangle DEF$ such that $AB = 3\\text{ cm}$, $DE = 5\\text{ cm}$, and the perimeter of $\\triangle ABC$ is $24\\text{ cm}$, what is the perimeter of $\\triangle DEF$?",
+      "options": [
+        "$32\\text{ cm}$",
+        "$36\\text{ cm}$",
+        "$40\\text{ cm}$",
+        "$45\\text{ cm}$"
+      ],
+      "correct": 2,
+      "explanation": "For similar triangles, the ratio of perimeters equals the ratio of corresponding sides: $\\dfrac{P(\\triangle ABC)}{P(\\triangle DEF)} = \\dfrac{AB}{DE} \\implies \\dfrac{24}{P} = \\dfrac{3}{5} \\implies P = \\dfrac{24 \\times 5}{3} = \\mathbf{40\\text{ cm}}$."
+    },
+    {
+      "id": 21,
+      "topicId": 6,
+      "topic": "Triangles",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "A vertical pole of height $6\\text{ m}$ casts a shadow $4\\text{ m}$ long on the ground. At the same time, a nearby tower casts a shadow $28\\text{ m}$ long. What is the height of the tower?",
+      "options": [
+        "$36\\text{ m}$",
+        "$42\\text{ m}$",
+        "$48\\text{ m}$",
+        "$54\\text{ m}$"
+      ],
+      "correct": 1,
+      "explanation": "The sun's elevation is the same, forming similar right triangles (AA similarity): $\\dfrac{h}{28} = \\dfrac{6}{4} \\implies h = \\dfrac{6 \\times 28}{4} = \\mathbf{42\\text{ m}}$."
+    },
+    {
+      "id": 22,
+      "topicId": 6,
+      "topic": "Triangles",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "**Assertion (A):** All congruent triangles are similar, and all similar triangles are congruent.<br>**Reason (R):** Similar triangles have equal corresponding angles and proportional corresponding sides.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true but Reason (R) is false.",
+        "Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct": 3,
+      "explanation": "All congruent triangles are similar, but the converse is **false** (similar triangles may differ in size). So Assertion (A) is false, while Reason (R) is true."
+    },
+    {
+      "id": 23,
+      "topicId": 7,
+      "topic": "Coordinate Geometry",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "The distance between the points $A(-3, 4)$ and $B(5, -2)$ is:",
+      "options": [
+        "$8\\text{ units}$",
+        "$10\\text{ units}$",
+        "$12\\text{ units}$",
+        "$14\\text{ units}$"
+      ],
+      "correct": 1,
+      "explanation": "Using the distance formula: $AB = \\sqrt{(5 - (-3))^2 + (-2 - 4)^2} = \\sqrt{8^2 + (-6)^2} = \\sqrt{64 + 36} = \\sqrt{100} = \\mathbf{10\\text{ units}}$."
+    },
+    {
+      "id": 24,
+      "topicId": 7,
+      "topic": "Coordinate Geometry",
+      "pyqTag": "Dikki Notes • Preboard 2026-27",
+      "text": "The coordinates of the midpoint of the line segment joining $(4, -6)$ and $(8, 10)$ are:",
+      "options": [
+        "$(6, 2)$",
+        "$(6, 8)$",
+        "$(12, 4)$",
+        "$(2, 8)$"
+      ],
+      "correct": 0,
+      "explanation": "Midpoint $= \\left(\\dfrac{x_1 + x_2}{2},\\; \\dfrac{y_1 + y_2}{2}\\right) = \\left(\\dfrac{4 + 8}{2},\\; \\dfrac{-6 + 10}{2}\\right) = \\mathbf{(6, 2)}$."
+    },
+    {
+      "id": 25,
+      "topicId": 7,
+      "topic": "Coordinate Geometry",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "On a city map, a school is at $(1, 2)$ and a hospital is at $(7, 8)$. A bus stop divides the straight road joining them internally in the ratio $2 : 1$ (closer to the hospital). What are its coordinates?",
+      "options": [
+        "$(3, 4)$",
+        "$(4, 5)$",
+        "$(5, 6)$",
+        "$(6, 7)$"
+      ],
+      "correct": 2,
+      "explanation": "By the section formula with $m : n = 2 : 1$: $x = \\dfrac{2(7) + 1(1)}{2 + 1} = \\dfrac{15}{3} = 5$, $y = \\dfrac{2(8) + 1(2)}{2 + 1} = \\dfrac{18}{3} = 6$. Bus stop is at **$(5, 6)$**."
+    },
+    {
+      "id": 26,
+      "topicId": 7,
+      "topic": "Coordinate Geometry",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "**Assertion (A):** The point $P(0, -7)$ lies on the $y$-axis.<br>**Reason (R):** Every point on the $y$-axis has its $x$-coordinate equal to $0$.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true but Reason (R) is false.",
+        "Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct": 0,
+      "explanation": "Since the $x$-coordinate (abscissa) of $P(0, -7)$ is $0$, it lies on the negative $y$-axis. Both (A) and (R) are true and (R) correctly explains (A)."
+    },
+    {
+      "id": 27,
+      "topicId": 8,
+      "topic": "Introduction to Trigonometry",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "In the right-angled triangle $\\triangle ABC$ shown below (right-angled at $B$), $AB = 12\\text{ cm}$, $BC = 5\\text{ cm}$, and $AC = 13\\text{ cm}$. What is the value of $\\tan\\theta + \\cos\\theta$?",
+      "options": [
+        "$\\dfrac{17}{13}$",
+        "$\\dfrac{209}{156}$",
+        "$\\dfrac{169}{156}$",
+        "$\\dfrac{5}{12}$"
+      ],
+      "correct": 1,
+      "explanation": "$\\tan\\theta = \\dfrac{\\text{Perp}}{\\text{Base}} = \\dfrac{5}{12}$ and $\\cos\\theta = \\dfrac{\\text{Base}}{\\text{Hyp}} = \\dfrac{12}{13}$. Thus $\\tan\\theta + \\cos\\theta = \\dfrac{5}{12} + \\dfrac{12}{13} = \\dfrac{65 + 144}{156} = \\mathbf{\\dfrac{209}{156}}$.",
+      "svg": "<svg viewBox=\"0 0 260 175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:260px;width:100%;height:auto;display:block;margin:8px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;\"><polygon points=\"45,145 205,145 205,35\" fill=\"#ecfdf5\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"192\" y=\"132\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"30\" y=\"152\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"210\" y=\"152\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><text x=\"210\" y=\"34\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">C</text><text x=\"112\" y=\"162\" font-size=\"11\" fill=\"#0f172a\">12 cm</text><text x=\"213\" y=\"96\" font-size=\"11\" fill=\"#0f172a\">5 cm</text><text x=\"98\" y=\"80\" font-size=\"11\" fill=\"#2563eb\">13 cm</text><text x=\"68\" y=\"139\" font-size=\"11\" fill=\"#dc2626\">θ</text></svg>"
+    },
+    {
+      "id": 28,
+      "topicId": 8,
+      "topic": "Introduction to Trigonometry",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "The exact value of $2\\tan^2 45^\\circ + \\cos^2 30^\\circ - \\sin^2 60^\\circ$ is:",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$\\dfrac{5}{2}$"
+      ],
+      "correct": 1,
+      "explanation": "Using standard values: $\\tan 45^\\circ = 1$, $\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}$, $\\sin 60^\\circ = \\dfrac{\\sqrt{3}}{2}$. Substituting: $2(1)^2 + \\dfrac{3}{4} - \\dfrac{3}{4} = \\mathbf{2}$."
+    },
+    {
+      "id": 29,
+      "topicId": 8,
+      "topic": "Introduction to Trigonometry",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "If $\\sin\\theta + \\cos\\theta = \\sqrt{2}\\cos\\theta$ ($\\theta$ acute), then the value of $\\tan\\theta$ is:",
+      "options": [
+        "$\\sqrt{2} - 1$",
+        "$\\sqrt{2} + 1$",
+        "$1$",
+        "$\\dfrac{1}{\\sqrt{2}}$"
+      ],
+      "correct": 0,
+      "explanation": "Dividing both sides by $\\cos\\theta$: $\\tan\\theta + 1 = \\sqrt{2} \\implies \\tan\\theta = \\mathbf{\\sqrt{2} - 1}$."
+    },
+    {
+      "id": 30,
+      "topicId": 8,
+      "topic": "Introduction to Trigonometry",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "**Assertion (A):** For any angle $\\theta$, the value of $9\\sec^2\\theta - 9\\tan^2\\theta$ is equal to $9$.<br>**Reason (R):** The Pythagorean trigonometric identity states $1 + \\tan^2\\theta = \\sec^2\\theta$.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true but Reason (R) is false.",
+        "Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct": 0,
+      "explanation": "Factoring: $9(\\sec^2\\theta - \\tan^2\\theta) = 9(1) = 9$ (from $1 + \\tan^2\\theta = \\sec^2\\theta$). Both (A) and (R) are true and (R) correctly explains (A)."
+    },
+    {
+      "id": 31,
+      "topicId": 9,
+      "topic": "Some Applications of Trigonometry",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "As shown in the figure below, the angle of elevation of the top of a tower from a point $P$ on the ground $30\\text{ m}$ away from its foot is $30^\\circ$. What is the height $h$ of the tower?",
+      "options": [
+        "$10\\sqrt{3}\\text{ m}$",
+        "$15\\sqrt{3}\\text{ m}$",
+        "$30\\sqrt{3}\\text{ m}$",
+        "$10\\text{ m}$"
+      ],
+      "correct": 0,
+      "explanation": "$\\tan 30^\\circ = \\dfrac{h}{30} \\implies \\dfrac{1}{\\sqrt{3}} = \\dfrac{h}{30} \\implies h = \\dfrac{30}{\\sqrt{3}} = \\mathbf{10\\sqrt{3}\\text{ m}}$.",
+      "svg": "<svg viewBox=\"0 0 290 175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:290px;width:100%;height:auto;display:block;margin:8px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;\"><line x1=\"25\" y1=\"145\" x2=\"265\" y2=\"145\" stroke=\"#475569\" stroke-width=\"2\"/><line x1=\"210\" y1=\"145\" x2=\"210\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"3.5\"/><line x1=\"55\" y1=\"145\" x2=\"210\" y2=\"35\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-dasharray=\"5,3\"/><path d=\"M 85 145 A 30 30 0 0 0 80 127\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"89\" y=\"137\" font-size=\"11\" fill=\"#dc2626\">30°</text><text x=\"217\" y=\"95\" font-size=\"11\" fill=\"#1e293b\">Tower (h)</text><text x=\"110\" y=\"162\" font-size=\"11\" fill=\"#0f172a\">30 m</text><circle cx=\"55\" cy=\"145\" r=\"3.5\" fill=\"#1e293b\"/><text x=\"36\" y=\"162\" font-size=\"11\" fill=\"#1e293b\">P</text></svg>"
+    },
+    {
+      "id": 32,
+      "topicId": 9,
+      "topic": "Some Applications of Trigonometry",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "A $10\\text{ m}$ long ladder leans against a vertical wall making an angle of $60^\\circ$ with the horizontal ground. How high up the wall does the top of the ladder reach?",
+      "options": [
+        "$5\\text{ m}$",
+        "$5\\sqrt{3}\\text{ m}$",
+        "$10\\sqrt{3}\\text{ m}$",
+        "$\\dfrac{10}{\\sqrt{3}}\\text{ m}$"
+      ],
+      "correct": 1,
+      "explanation": "$\\sin 60^\\circ = \\dfrac{h}{10} \\implies \\dfrac{\\sqrt{3}}{2} = \\dfrac{h}{10} \\implies h = \\mathbf{5\\sqrt{3}\\text{ m}}$."
+    },
+    {
+      "id": 33,
+      "topicId": 9,
+      "topic": "Some Applications of Trigonometry",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "The ratio of the length of a vertical rod to the length of its shadow is $1 : \\sqrt{3}$. What is the angle of elevation of the Sun?",
+      "options": [
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$60^\\circ$",
+        "$90^\\circ$"
+      ],
+      "correct": 0,
+      "explanation": "$\\tan\\theta = \\dfrac{\\text{height}}{\\text{shadow}} = \\dfrac{1}{\\sqrt{3}} \\implies \\theta = \\mathbf{30^\\circ}$."
+    },
+    {
+      "id": 34,
+      "topicId": 10,
+      "topic": "Circles",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "In the figure below, $PA$ and $PB$ are tangents from an external point $P$ to a circle with centre $O$ such that $\\angle APB = 70^\\circ$. What is the measure of $\\angle AOB$?",
+      "options": [
+        "$70^\\circ$",
+        "$90^\\circ$",
+        "$110^\\circ$",
+        "$140^\\circ$"
+      ],
+      "correct": 2,
+      "explanation": "Since the radius is perpendicular to the tangent at the point of contact, $\\angle OAP = \\angle OBP = 90^\\circ$. In quadrilateral $OAPB$, $\\angle AOB + \\angle APB = 180^\\circ \\implies \\angle AOB = 180^\\circ - 70^\\circ = \\mathbf{110^\\circ}$.",
+      "svg": "<svg viewBox=\"0 0 290 185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:290px;width:100%;height:auto;display:block;margin:8px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;\"><circle cx=\"115\" cy=\"92\" r=\"55\" fill=\"#eef2ff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"115\" y1=\"92\" x2=\"140\" y2=\"43\" stroke=\"#0f766e\" stroke-width=\"1.8\"/><line x1=\"115\" y1=\"92\" x2=\"140\" y2=\"141\" stroke=\"#0f766e\" stroke-width=\"1.8\"/><line x1=\"250\" y1=\"92\" x2=\"140\" y2=\"43\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><line x1=\"250\" y1=\"92\" x2=\"140\" y2=\"141\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><circle cx=\"115\" cy=\"92\" r=\"3\" fill=\"#1e293b\"/><text x=\"98\" y=\"96\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">O</text><text x=\"138\" y=\"34\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">A</text><text x=\"138\" y=\"156\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">B</text><text x=\"256\" y=\"96\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">P</text><text x=\"206\" y=\"96\" font-size=\"11\" fill=\"#dc2626\">70°</text><text x=\"122\" y=\"96\" font-size=\"10\" fill=\"#0f766e\">∠AOB=?</text></svg>"
+    },
+    {
+      "id": 35,
+      "topicId": 10,
+      "topic": "Circles",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "From an external point $Q$ at a distance of $25\\text{ cm}$ from the centre of a circle of radius $7\\text{ cm}$, what is the length of the tangent drawn from $Q$ to the circle?",
+      "options": [
+        "$18\\text{ cm}$",
+        "$20\\text{ cm}$",
+        "$24\\text{ cm}$",
+        "$26\\text{ cm}$"
+      ],
+      "correct": 2,
+      "explanation": "By Pythagoras' theorem on the right triangle formed by radius, tangent, and $OQ$: $QT = \\sqrt{25^2 - 7^2} = \\sqrt{625 - 49} = \\sqrt{576} = \\mathbf{24\\text{ cm}}$."
+    },
+    {
+      "id": 36,
+      "topicId": 10,
+      "topic": "Circles",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "A circle is inscribed inside a quadrilateral $ABCD$ touching sides $AB, BC, CD, DA$. If $AB = 6\\text{ cm}$, $BC = 7\\text{ cm}$, and $CD = 4\\text{ cm}$, what is the length of side $DA$?",
+      "options": [
+        "$3\\text{ cm}$",
+        "$4\\text{ cm}$",
+        "$5\\text{ cm}$",
+        "$6\\text{ cm}$"
+      ],
+      "correct": 0,
+      "explanation": "For a quadrilateral circumscribing a circle, opposite sides have equal sums: $AB + CD = BC + DA \\implies 6 + 4 = 7 + DA \\implies DA = \\mathbf{3\\text{ cm}}$."
+    },
+    {
+      "id": 37,
+      "topicId": 10,
+      "topic": "Circles",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "**Assertion (A):** A tangent to a circle intersects it in exactly one point.<br>**Reason (R):** Two parallel tangents can be drawn to a circle at the endpoints of any diameter.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true but Reason (R) is false.",
+        "Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct": 1,
+      "explanation": "Assertion (A) is true by definition of a tangent. Reason (R) is also a true theorem, but it is **not** the reason why a tangent meets a circle at one point."
+    },
+    {
+      "id": 38,
+      "topicId": 11,
+      "topic": "Areas Related to Circles",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "Calculate the area of the shaded sector shown below with radius $r = 14\\text{ cm}$ and central angle $\\theta = 60^\\circ$. (Use $\\pi = \\dfrac{22}{7}$)",
+      "options": [
+        "$\\dfrac{308}{3}\\text{ cm}^2$",
+        "$\\dfrac{154}{3}\\text{ cm}^2$",
+        "$154\\text{ cm}^2$",
+        "$308\\text{ cm}^2$"
+      ],
+      "correct": 0,
+      "explanation": "Area of sector $= \\dfrac{\\theta}{360^\\circ} \\pi r^2 = \\dfrac{60}{360} \\times \\dfrac{22}{7} \\times 14 \\times 14 = \\dfrac{1}{6} \\times 616 = \\mathbf{\\dfrac{308}{3}\\text{ cm}^2}$.",
+      "svg": "<svg viewBox=\"0 0 250 175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:250px;width:100%;height:auto;display:block;margin:8px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;\"><path d=\"M 110 135 L 110 35 A 100 100 0 0 1 196.6 85 Z\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"135\" r=\"3\" fill=\"#1e293b\"/><text x=\"95\" y=\"148\" font-size=\"12\" font-weight=\"bold\" fill=\"#1e293b\">O</text><text x=\"64\" y=\"88\" font-size=\"11\" fill=\"#0f172a\">r = 14 cm</text><path d=\"M 110 105 A 30 30 0 0 1 136 120\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"116\" y=\"102\" font-size=\"11\" fill=\"#dc2626\">60°</text><text x=\"148\" y=\"72\" font-size=\"11\" fill=\"#92400e\">Sector</text></svg>"
+    },
+    {
+      "id": 39,
+      "topicId": 11,
+      "topic": "Areas Related to Circles",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "In a circle of radius $21\\text{ cm}$, an arc subtends an angle of $60^\\circ$ at the centre. What is the length of the arc? (Use $\\pi = \\dfrac{22}{7}$)",
+      "options": [
+        "$11\\text{ cm}$",
+        "$21\\text{ cm}$",
+        "$22\\text{ cm}$",
+        "$44\\text{ cm}$"
+      ],
+      "correct": 2,
+      "explanation": "Arc length $= \\dfrac{\\theta}{360^\\circ} \\times 2\\pi r = \\dfrac{60}{360} \\times 2 \\times \\dfrac{22}{7} \\times 21 = \\dfrac{1}{6} \\times 132 = \\mathbf{22\\text{ cm}}$."
+    },
+    {
+      "id": 40,
+      "topicId": 11,
+      "topic": "Areas Related to Circles",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "The minute hand of a wall clock is $14\\text{ cm}$ long. What area does it sweep in $10$ minutes? (Use $\\pi = \\dfrac{22}{7}$)",
+      "options": [
+        "$\\dfrac{154}{3}\\text{ cm}^2$",
+        "$\\dfrac{308}{3}\\text{ cm}^2$",
+        "$102\\text{ cm}^2$",
+        "$154\\text{ cm}^2$"
+      ],
+      "correct": 1,
+      "explanation": "In $60$ min the minute hand sweeps $360^\\circ$, so in $10$ min it sweeps $\\theta = 60^\\circ$. Area $= \\dfrac{60}{360} \\times \\dfrac{22}{7} \\times 14^2 = \\mathbf{\\dfrac{308}{3}\\text{ cm}^2}$."
+    },
+    {
+      "id": 41,
+      "topicId": 12,
+      "topic": "Surface Areas and Volumes",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "A decorative toy consists of a cone of height $h = 4\\text{ cm}$ surmounted on a solid cylinder of radius $r = 3\\text{ cm}$ and height $H = 10\\text{ cm}$ as shown below. What is its total surface area (including the flat circular base)?",
+      "options": [
+        "$75\\pi\\text{ cm}^2$",
+        "$84\\pi\\text{ cm}^2$",
+        "$90\\pi\\text{ cm}^2$",
+        "$96\\pi\\text{ cm}^2$"
+      ],
+      "correct": 1,
+      "explanation": "Slant height of cone: $l = \\sqrt{r^2 + h^2} = \\sqrt{3^2 + 4^2} = 5\\text{ cm}$. $\\text{TSA} = \\pi r^2 + 2\\pi r H + \\pi r l = \\pi(9 + 60 + 15) = \\mathbf{84\\pi\\text{ cm}^2}$.",
+      "svg": "<svg viewBox=\"0 0 250 195\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:250px;width:100%;height:auto;display:block;margin:8px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;\"><ellipse cx=\"125\" cy=\"160\" rx=\"52\" ry=\"12\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M 73 95 L 73 160 A 52 12 0 0 0 177 160 L 177 95\" fill=\"#e0f2fe\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><ellipse cx=\"125\" cy=\"95\" rx=\"52\" ry=\"12\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><polygon points=\"73,95 125,22 177,95\" fill=\"#fce7f3\" stroke=\"#1e293b\" stroke-width=\"1.8\" opacity=\"0.85\"/><line x1=\"125\" y1=\"22\" x2=\"125\" y2=\"95\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/><text x=\"130\" y=\"65\" font-size=\"10\" fill=\"#dc2626\">h = 4 cm</text><text x=\"182\" y=\"132\" font-size=\"10\" fill=\"#0369a1\">H = 10 cm</text><text x=\"108\" y=\"185\" font-size=\"10\" fill=\"#1e293b\">r = 3 cm</text></svg>"
+    },
+    {
+      "id": 42,
+      "topicId": 12,
+      "topic": "Surface Areas and Volumes",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "Two identical cubes each of edge $4\\text{ cm}$ are joined end to end to form a cuboid. What is the total surface area of the resulting cuboid?",
+      "options": [
+        "$128\\text{ cm}^2$",
+        "$144\\text{ cm}^2$",
+        "$160\\text{ cm}^2$",
+        "$192\\text{ cm}^2$"
+      ],
+      "correct": 2,
+      "explanation": "Resulting cuboid dimensions: $l = 8\\text{ cm},\\; b = 4\\text{ cm},\\; h = 4\\text{ cm}$. $\\text{TSA} = 2(lb + bh + hl) = 2(32 + 16 + 32) = 2(80) = \\mathbf{160\\text{ cm}^2}$."
+    },
+    {
+      "id": 43,
+      "topicId": 12,
+      "topic": "Surface Areas and Volumes",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "**Assertion (A):** If a solid metallic sphere of radius $3\\text{ cm}$ is melted and recast into a solid cylinder of the same radius $3\\text{ cm}$, the height of the cylinder is $4\\text{ cm}$.<br>**Reason (R):** On melting and recasting a solid without loss, the total volume remains conserved.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true but Reason (R) is false.",
+        "Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct": 0,
+      "explanation": "Equating volumes: $\\dfrac{4}{3}\\pi r^3 = \\pi r^2 h \\implies h = \\dfrac{4}{3}r = \\dfrac{4}{3}(3) = 4\\text{ cm}$. Both (A) and (R) are true and (R) correctly explains (A)."
+    },
+    {
+      "id": 44,
+      "topicId": 13,
+      "topic": "Statistics",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "Using the empirical relationship between central tendencies, if the median of a distribution is $26$ and its mean is $24$, what is the mode?",
+      "options": [
+        "$28$",
+        "$30$",
+        "$32$",
+        "$34$"
+      ],
+      "correct": 1,
+      "explanation": "Empirical relation: $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean} = 3(26) - 2(24) = 78 - 48 = \\mathbf{30}$."
+    },
+    {
+      "id": 45,
+      "topicId": 13,
+      "topic": "Statistics",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "For a grouped frequency distribution, the modal class is $20$–$30$ with $f_1 = 15$, preceding frequency $f_0 = 10$, succeeding frequency $f_2 = 5$, and class size $h = 10$. What is the mode?",
+      "options": [
+        "$22.5$",
+        "$23.33$",
+        "$25$",
+        "$26.67$"
+      ],
+      "correct": 1,
+      "explanation": "$\\text{Mode} = l + \\dfrac{f_1 - f_0}{2f_1 - f_0 - f_2} \\times h = 20 + \\dfrac{15 - 10}{30 - 10 - 5} \\times 10 = 20 + \\dfrac{50}{15} = 20 + 3.33 = \\mathbf{23.33}$."
+    },
+    {
+      "id": 46,
+      "topicId": 13,
+      "topic": "Statistics",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "The marks scored by $5$ students in a quiz are $10, 15, x, 25, 30$. If the mean score is $20$, what is the value of $x$?",
+      "options": [
+        "$18$",
+        "$20$",
+        "$22$",
+        "$24$"
+      ],
+      "correct": 1,
+      "explanation": "Mean $= \\dfrac{10 + 15 + x + 25 + 30}{5} = 20 \\implies 80 + x = 100 \\implies x = \\mathbf{20}$."
+    },
+    {
+      "id": 47,
+      "topicId": 13,
+      "topic": "Statistics",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "**Assertion (A):** In the formula $\\bar{x} = a + \\dfrac{\\sum f_i d_i}{\\sum f_i}$, the symbol $d_i$ equals $x_i - a$.<br>**Reason (R):** The assumed mean method changes the actual mean value of the dataset to simplify arithmetic.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true but Reason (R) is false.",
+        "Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct": 2,
+      "explanation": "By definition, $d_i = x_i - a$ so (A) is true. However, subtracting $a$ and adding it back **never** changes the actual mean — so (R) is false."
+    },
+    {
+      "id": 48,
+      "topicId": 14,
+      "topic": "Probability",
+      "pyqTag": "Dikki Notes • Class 10 Maths",
+      "text": "Two unbiased coins are tossed simultaneously. What is the probability of getting **at least one head**?",
+      "options": [
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{3}{4}$",
+        "$1$"
+      ],
+      "correct": 2,
+      "explanation": "Sample space $= \\{HH, HT, TH, TT\\}$ ($4$ outcomes). Favourable outcomes with at least one head $= \\{HH, HT, TH\\}$ ($3$). So $P = \\mathbf{\\dfrac{3}{4}}$."
+    },
+    {
+      "id": 49,
+      "topicId": 14,
+      "topic": "Probability",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "One card is drawn at random from a well-shuffled deck of $52$ playing cards. What is the probability of getting a **red king**?",
+      "options": [
+        "$\\dfrac{1}{13}$",
+        "$\\dfrac{1}{26}$",
+        "$\\dfrac{1}{52}$",
+        "$\\dfrac{3}{26}$"
+      ],
+      "correct": 1,
+      "explanation": "There are $2$ red kings (King of Hearts and King of Diamonds) in a deck of $52$ cards. So $P(\\text{red king}) = \\dfrac{2}{52} = \\mathbf{\\dfrac{1}{26}}$."
+    },
+    {
+      "id": 50,
+      "topicId": 14,
+      "topic": "Probability",
+      "pyqTag": "CBSE Board PYQ Pattern",
+      "text": "**Assertion (A):** The probability of getting a prime number when a fair die is rolled once is $\\dfrac{1}{2}$.<br>**Reason (R):** The prime numbers on a standard die are $1, 2, 3,$ and $5$.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true but Reason (R) is false.",
+        "Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct": 2,
+      "explanation": "The prime numbers on a die are $\\{2, 3, 5\\}$ ($3$ outcomes out of $6$), so $P = \\dfrac{3}{6} = \\dfrac{1}{2}$ — Assertion (A) is true. **$1$ is NOT a prime number**, so Reason (R) is false."
+    }
+  ]
+}
