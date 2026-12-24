@@ -1,8 +1,9 @@
 # Dikki Institute — MCQ Test Portal Rules
 
-- **Syllabus Compliance:** All questions must strictly follow the latest **CBSE / JEE Mains 2026–27 Rationalised Syllabus**. Never include deleted NCERT topics.
-  - *Class 9 Mandatory New NCERT Books:* Maths = ***Ganita Manjari*** (`iemh101–206`), Science = ***Exploration*** (`iesc101–113`). Zero legacy books.
-- **Engine Protection:** Never modify `src/App.jsx` or frontend styling when creating a new test. Only create/update JSON files inside `public/tests/`.
+- **Syllabus Compliance:** Every question must strictly follow the latest **2026–27 Rationalised Syllabus** for **JEE Mains (NTA)**, **NEET UG (NMC/NTA)**, **NDA (UPSC)**, or **CBSE Board (Classes 9–12)**. Never include deleted NCERT topics.
+  - *Class 9 Mandatory New NCERT Books:* Mathematics = ***Ganita Manjari*** (`iemh101–206`, 14 chapters), Science = ***Exploration*** (`iesc101–113`, 13 chapters). Zero legacy books.
+- **Engine Protection:** Never modify `src/App.jsx` when generating a new test. Only create/update JSON files inside `public/tests/`.
 - **Data Privacy:** Never commit or push files from `reference-bank/` to GitHub.
-- **Scientific & Mathematical Accuracy:** Every numerical answer, unit, chemical formula, IUPAC name, and `correct` index (`0` to `3`) must be independently verified with Python before saving.
-- **Formatting:** Use clean Unicode subscripts/superscripts (`H₂O`, `CO₂`, `10⁻³`, `Δx`, `π`, `θ`, `→`, `²`, `³`, `⁻`, `μ`) in JSON strings so they render cleanly on mobile screens without broken LaTeX delimiters. No raw `$$` blocks.
+- **Verification First:** Never trust scraped/online answer keys blindly. Every numerical calculation, unit conversion, chemical equation, and `correct` index (`0` to `3`) must be independently verified using Python before saving.
+- **Typora-Grade LaTeX Math & Chemistry Rendering:** The portal renders **KaTeX** identically to Typora (`$...$` inline, `$$...$$` display, `\frac`, `\sqrt`, `\int`, `\vec`, `\text{...}`, `\xrightarrow{}`). Always balance every `$` and `$$` delimiter properly (JSON-escape backslashes as `\\`), and never put `$` inside `<svg>` strings.
+- **Diagrams & Images in MCQs:** Whenever an online MCQ requires a diagram (circuits, ray optics, graphs, FBDs, chemical structures, geometry, biology sketches), include either a crisp inline `"svg"` string (explicit `viewBox`, dark strokes, legible labels, **zero `$` signs**) or an `"image"` path saved inside `public/images/` (never broken external links).

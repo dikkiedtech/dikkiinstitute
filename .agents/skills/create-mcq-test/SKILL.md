@@ -1,47 +1,48 @@
 ---
 name: create-mcq-test
-description: Generates a verified CBSE or JEE Mains MCQ test JSON for Dikki Institute, validates all questions and calculations via Python, registers it in the portal index, deploys via Git, and outputs the live mobile-ready student link. Use whenever asked to create an MCQ test, practice quiz, DPP, or mock exam.
+description: Generates a verified JEE Mains, NEET UG, NDA, or CBSE Board MCQ test JSON for Dikki Institute (2026–27 rationalised syllabus), reusing questions from connected Notes Creator files and online PYQs, verifies calculations with Python, validates via validate_test.py, publishes via Git, and returns the mobile student link. Trigger via /create-mcq-test or whenever asked to create an MCQ test, quiz, DPP, or mock exam.
 ---
 
-# Create Dikki Institute MCQ Test
+# Create Dikki Institute MCQ Test (`/create-mcq-test`)
 
-Follow these steps strictly in order whenever the user requests a new MCQ test.
+## Connected Notes Creator Stores (Verified Repository Paths)
+Always check these **exact** connected workspace stores first when sourcing questions:
+1. **Local Chapter Notes & Exported Google Docs:** `../Academics/Class <NN>/<Subject>/01_Notes/` *(including `From_Google_Docs/` — 62/62 Docs mapped in `../_Automation/EXTERNAL_DOCS_MAP.md`)*
+2. **Worksheets, Topic Practice & Tests:** `../Academics/Class <NN>/<Subject>/02_Topic_Practice/`, `03_Worksheets/`, `04_Tests/`, `06_NCERT_Solutions/` *(indexed in `../_Automation/INDEX.md`)*
+3. **Dedicated Numericals Store:** `../Numericals/Class <NN>/<Subject>/<TopicSlug>/`
+4. **NotebookLM Source Map (39 Academic Notebooks + PYQs):** `../_Automation/NOTEBOOKLM_MAP.md` *(includes `NEET PYQs`, `PYQs CBSE Class 12`, `Objective Physics`, `HC Verma`, `RD Sharma / RS Aggarwal`, `Modern ABCs 11`)*
+5. **Private Portal Reference Bank (git-ignored):** `reference-bank/`
 
-## Step 1: Parse Requirements
-Extract the following parameters from the user's prompt. If any are omitted, apply the defaults in brackets:
-- **Class & Subject:** e.g., Class 12 Physics, Class 11 Chemistry
-- **Chapter(s) / Topics:** Exact chapter names (note any explicit exclusions like "except Purification")
-- **Question Count:** Exact integer (e.g., `30`, `45`, `50`)
-- **Difficulty / Exam Level:** `JEE Mains`, `CBSE Board`, or `School Practice`
-- **Timer (`timeMinutes`):** Integer in minutes (default: `120` for 45–50 Qs JEE/Board; `60` for 30 Qs; `0` for untimed practice)
-- **Marking Scheme:** `positiveMarks` / `negativeMarks` (default: `+4` / `-1` for JEE/Board; `+1` / `0` for School Practice)
-- **Instant Answer Check (`allowInstantCheck`):** `true` for untimed practice, `false` for timed exams
-- **Question Source:**
-  - If the user specifies a file in `reference-bank/`, read that file and extract/adapt questions from it.
-  - Otherwise, generate fresh, high-probability CBSE/JEE Mains 2026–27 questions.
+*(For **Class 9**, strictly use **New NCERT *Ganita Manjari*** for Maths and **New NCERT *Exploration*** for Science — zero legacy books.)*
 
-## Step 2: Inspect the JSON Schema
-Read `.agents/skills/create-mcq-test/references/test-schema.json` to ensure 100% adherence to all required keys and data types.
+---
 
-## Step 3: Draft & Verify Questions
-1. Distribute questions evenly across the chapter's core subtopics (`topics` array).
-2. For every numerical or formula-based question, write and execute a quick inline Python calculation to verify the exact numerical answer and confirm it matches `options[correct]`.
-3. Ensure every question has:
-   - Exactly 4 distinct options (`options` array of length 4).
-   - A valid zero-based `correct` index (`0`, `1`, `2`, or `3`).
-   - A concise, step-by-step `explanation` citing the exact formula, law, or NCERT concept.
-   - Clean Unicode formatting (`²`, `³`, `⁻`, `→`, `Δ`, `μ`, `θ`, `H₂O`, `CO₂`) — no raw `$$` LaTeX blocks.
+## Step-by-Step Workflow
 
-## Step 4: Save the Test JSON
-Generate a clean, lowercase, hyphen-separated slug:
-`<class>-<subject>-<topic-slug>-<level>`
-*(Example: `class12-phy-wave-optics-jee`)*
+### 1. Parse Requirements
+Extract:
+- **Exam:** `JEE Mains`, `NEET`, `NDA Maths`, `NDA GAT`, or `CBSE`
+- **Class & Subject**
+- **Chapter(s) / Exclusions**
+- **Question Count**
+- **Timer (`timeMinutes`) & Marking Scheme** *(load defaults from `references/exam-profiles.md`)*
+- **Source Mode:** `notes`, `online`, or `hybrid` *(default: `hybrid`)*
 
-Write the complete JSON file to:
-`public/tests/<slug>.json`
+### 2. Source Questions (Notes Creator + Online PYQs)
+- **Check Notes Creator First:** Scan the connected stores above for matching chapter notes, worked examples, worksheets, or question banks.
+  - Reuse existing MCQs directly, and convert high-value subjective questions/worked examples into crisp 4-option MCQs with realistic distractors.
+  - Tag these in `pyqTag` as `"Dikki Notes • <Doc Name>"` (or `"JEE Main 2024 • Dikki Notes"` if it is a verified PYQ inside the notes).
+- **Fill Remaining / Online PYQ Search:** If more questions are needed (or if `source: online` / `hybrid`), use web search (or `/browser`) to fetch authentic chapter-wise PYQs for the target exam. Record the real exam year/shift in `pyqTag` (**never invent fake years** — if unsure, tag as `"<Exam> PYQ Pattern"`).
+- **Deduplicate:** Never repeat the same question across Notes Creator and online sources.
 
-## Step 5: Register in Master Index
-Open `public/tests/index.json` (create it as `[]` if it doesn't exist) and append or update the entry for this test:
+### 3. Mandatory Syllabus Audit
+Discard any question or pre-2024 PYQ that falls under the deleted topics listed in `references/exam-profiles.md` and replace it with a strictly in-syllabus question.
+
+### 4. Python Verification & Diagrams
+Run an inline Python script to verify **every** numerical calculation, unit conversion, chemical equation, and confirm `options[correct]` is 100% accurate. Use **Typora-style KaTeX LaTeX** (`$...$` inline, `$$...$$` display — remember to escape backslashes in JSON as `\\`, e.g., `$\\text{H}_2\\text{SO}_4$`, `$\\dfrac{a}{b}$`) so equations render identically to Typora on both desktop and mobile. For any diagram-based MCQ, embed a crisp responsive inline `"svg"` string (**zero `$` signs**, explicit `viewBox`, dark strokes) or save a local image under `public/images/` and reference it via `"image": "/images/<name>.png"`.
+
+### 5. Save & Register
+Write `public/tests/<exam>-<class>-<subject>-<slug>.json` following `references/test-schema.json`, and register its metadata in `public/tests/index.json`:
 ```json
 {
   "id": "<slug>",
@@ -55,12 +56,20 @@ Open `public/tests/index.json` (create it as `[]` if it doesn't exist) and appen
 }
 ```
 
-## Step 6: Run Automated QA Validator
-Run:
+### 6. Run Automated Validator
 ```bash
-python3 .agents/skills/create-mcq-test/scripts/validate_test.py "public/tests/<slug>.json"
+python3 .agents/skills/create-mcq-test/scripts/validate_test.py public/tests/<slug>.json <expected_count>
 ```
-Fix any reported issue before proceeding. Never modify `src/App.jsx` when creating tests.
+Fix any reported issue until it exits `0` and prints `PASS`.
 
-## Step 7: Deploy & Return Student Link
-If a Git remote is configured (and the user asks to deploy), stage **only** `public/tests/<slug>.json` and `public/tests/index.json` (never `reference-bank/`), commit, and push. Output the live test link (`?test=<slug>`).
+### 7. Publish & Output
+Never modify `src/App.jsx` when creating tests. Stage **only** `public/tests/`:
+```bash
+git add public/tests/
+git commit -m "Add test: <title>"
+git push
+```
+Output:
+1. Live mobile student link (`https://<your-domain>/?test=<slug>`)
+2. Breakdown of how many questions came from **Notes Creator** vs. **Online PYQs**
+3. A **3-line WhatsApp-ready message** for the student batch.

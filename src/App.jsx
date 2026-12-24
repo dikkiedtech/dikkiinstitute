@@ -27,6 +27,7 @@ import {
   AlertTriangle,
   ArrowLeft,
 } from 'lucide-react';
+import MathText from './components/MathText.jsx';
 
 // Optional Google Apps Script Web App URL to sync student results to Google Sheets
 const SHEET_WEBHOOK_URL = '';
@@ -40,6 +41,31 @@ function formatTime(sec) {
   const s = safe % 60;
   if (h > 0) return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
   return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+
+function normalizeTest(raw) {
+  const cfg = raw.config || {};
+  const negRaw = cfg.negativeMarks ?? raw.negativeMarks ?? 0;
+  const negSigned = negRaw > 0 ? -negRaw : negRaw;
+  const timeMinutes = cfg.timeMinutes ?? raw.timeMinutes ?? 0;
+  const positiveMarks = cfg.positiveMarks ?? raw.positiveMarks ?? 1;
+  const allowInstantCheck = cfg.allowInstantCheck ?? raw.allowInstantCheck ?? false;
+  const level = raw.examType || raw.level || 'CBSE Board';
+  const questions = (raw.questions || []).map((q, i) => ({
+    ...q,
+    id: q.id ?? i + 1,
+    question: q.text || q.question || '',
+    pyqTag: q.pyqTag || '',
+  }));
+  return {
+    ...raw,
+    level,
+    timeMinutes,
+    positiveMarks,
+    negativeMarks: negSigned,
+    allowInstantCheck,
+    questions,
+  };
 }
 
 export default function App() {
@@ -107,7 +133,8 @@ export default function App() {
         if (!r.ok) throw new Error('Test not found');
         return r.json();
       })
-      .then((data) => {
+      .then((raw) => {
+        const data = normalizeTest(raw);
         setTestData(data);
         resetExamState(data);
         const url = new URL(window.location.href);
@@ -649,6 +676,9 @@ export default function App() {
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="px-2.5 py-0.5 rounded-full bg-indigo-900 text-white text-xs font-bold">Q{q.id}</span>
                         <span className="px-2.5 py-0.5 rounded-full bg-white border border-slate-200 text-slate-600 text-xs font-medium">{q.topic}</span>
+                        {q.pyqTag && (
+                          <span className="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">{q.pyqTag}</span>
+                        )}
                       </div>
                       <span className={`px-2.5 py-0.5 rounded-full border text-xs font-bold ${statusBadge.cls}`}>
                         {statusBadge.text}
@@ -656,7 +686,20 @@ export default function App() {
                     </div>
 
                     <div className="p-5 space-y-4">
-                      <p className="text-base font-medium text-slate-900 leading-relaxed">{q.question}</p>
+                      <div className="text-base sm:text-lg font-medium text-slate-900 leading-relaxed"><MathText text={q.question} /></div>
+                      {(q.svg || q.image) && (
+                        <div className="flex flex-col items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
+                          {q.svg && (
+                            <div
+                              className="w-full max-w-md flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"
+                              dangerouslySetInnerHTML={{ __html: q.svg }}
+                            />
+                          )}
+                          {q.image && (
+                            <img src={q.image} alt={`Diagram for Q${q.id}`} className="max-w-full max-h-64 rounded-lg object-contain" />
+                          )}
+                        </div>
+                      )}
                       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
                         <div className="space-y-2">
                           {q.options.map((opt, idx) => {
@@ -679,7 +722,7 @@ export default function App() {
                                   }`}>
                                     {LETTERS[idx]}
                                   </span>
-                                  <span>{opt}</span>
+                                  <MathText text={opt} />
                                 </span>
                                 {rightOpt && <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />}
                                 {wrongPicked && <XCircle className="w-4 h-4 text-rose-600 shrink-0" />}
@@ -693,7 +736,7 @@ export default function App() {
                             <Sparkles className="w-3.5 h-3.5 text-indigo-600" /> Step-by-Step Explanation
                           </div>
                           <div className="bg-white border border-indigo-100 rounded-lg p-3.5 text-sm text-slate-700 leading-relaxed flex-1">
-                            {q.explanation}
+                            <MathText text={q.explanation} />
                           </div>
                         </div>
                       </div>
@@ -843,6 +886,11 @@ export default function App() {
               <span className="px-2.5 py-1 rounded-full bg-white border border-slate-200 text-slate-700 text-xs font-semibold">
                 {q.topic}
               </span>
+              {q.pyqTag && (
+                <span className="px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">
+                  {q.pyqTag}
+                </span>
+              )}
             </div>
             <span className="px-2.5 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-bold">
               +{testData.positiveMarks} / {testData.negativeMarks}
@@ -851,9 +899,22 @@ export default function App() {
 
           {/* Question & Options */}
           <div className="p-5 sm:p-7 space-y-6 flex-1">
-            <p className="text-base sm:text-lg font-medium text-slate-900 leading-relaxed">
-              {q.question}
-            </p>
+            <div className="text-base sm:text-lg font-medium text-slate-900 leading-relaxed">
+              <MathText text={q.question} />
+            </div>
+            {(q.svg || q.image) && (
+              <div className="flex flex-col items-center gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                {q.svg && (
+                  <div
+                    className="w-full max-w-lg flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"
+                    dangerouslySetInnerHTML={{ __html: q.svg }}
+                  />
+                )}
+                {q.image && (
+                  <img src={q.image} alt={`Diagram for Q${q.id}`} className="max-w-full max-h-72 rounded-lg object-contain" />
+                )}
+              </div>
+            )}
 
             <div className="space-y-3">
               {q.options.map((opt, idx) => {
@@ -878,7 +939,7 @@ export default function App() {
                       {LETTERS[idx]}
                     </span>
                     <span className={`text-sm sm:text-base ${selected ? 'font-semibold text-indigo-950' : 'text-slate-800'}`}>
-                      {opt}
+                      <MathText text={opt} />
                     </span>
                   </button>
                 );
@@ -897,7 +958,7 @@ export default function App() {
                   {picked === q.correct ? <CheckCircle2 className="w-4 h-4" /> : <XCircle className="w-4 h-4" />}
                   {picked === q.correct ? 'Correct Answer!' : `Incorrect — Correct Option: ${LETTERS[q.correct]}`}
                 </div>
-                <p className="text-slate-700 leading-relaxed">{q.explanation}</p>
+                <div className="text-slate-700 leading-relaxed"><MathText text={q.explanation} /></div>
               </div>
             )}
           </div>
