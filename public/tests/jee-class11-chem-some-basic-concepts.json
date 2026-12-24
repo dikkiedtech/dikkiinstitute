@@ -1,0 +1,807 @@
+{
+  "id": "jee-class11-chem-some-basic-concepts",
+  "institute": "DIKKI INSTITUTE",
+  "title": "Class 11 Chemistry — Basic Concepts, Atomic Structure & Periodicity (JEE Mains)",
+  "subtitle": "Strictly Aligned with JEE Mains 2026–27 Rationalised Syllabus",
+  "examType": "JEE Mains",
+  "classLevel": "Class 11",
+  "subject": "Chemistry",
+  "config": {
+    "timeMinutes": 120,
+    "positiveMarks": 4,
+    "negativeMarks": 1,
+    "allowInstantCheck": false,
+    "requireStudentInfo": true
+  },
+  "topics": [
+    {
+      "id": 1,
+      "short": "T1",
+      "name": "Stoichiometry & Concentration"
+    },
+    {
+      "id": 2,
+      "short": "T2",
+      "name": "Mole Concept & Empirical Formula"
+    },
+    {
+      "id": 3,
+      "short": "T3",
+      "name": "Bohr Model & Spectra"
+    },
+    {
+      "id": 4,
+      "short": "T4",
+      "name": "Quantum Numbers & Wave Mechanics"
+    },
+    {
+      "id": 5,
+      "short": "T5",
+      "name": "Periodic Trends: Radii & IE"
+    },
+    {
+      "id": 6,
+      "short": "T6",
+      "name": "EGE, EN, Oxides & Anomalies"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "topic": "Stoichiometry & Concentration",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The molarity of a $20\\%\\text{ (w/w)}$ aqueous $\\text{NaOH}$ solution ($M = 40\\text{ g mol}^{-1}$) having density $1.2\\text{ g mL}^{-1}$ is:",
+      "options": [
+        "$4.0\\text{ M}$",
+        "$5.0\\text{ M}$",
+        "$6.0\\text{ M}$",
+        "$8.0\\text{ M}$"
+      ],
+      "correct": 2,
+      "explanation": "$$M = \\dfrac{10 \\times d \\times (\\%\\text{w/w})}{M_{\\text{solute}}} = \\dfrac{10 \\times 1.2 \\times 20}{40} = 6.0\\text{ M}$$"
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "topic": "Stoichiometry & Concentration",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The density of a $1.0\\text{ M}$ aqueous solution of $\\text{NaCl}$ ($M = 58.5\\text{ g mol}^{-1}$) is $1.0\\text{ g mL}^{-1}$. Its **molality** is approximately:",
+      "options": [
+        "$0.94\\text{ m}$",
+        "$1.00\\text{ m}$",
+        "$1.06\\text{ m}$",
+        "$1.12\\text{ m}$"
+      ],
+      "correct": 2,
+      "explanation": "In $1\\text{ L}$ ($1000\\text{ g}$ solution): solute $= 58.5\\text{ g}$, solvent $= 1000 - 58.5 = 941.5\\text{ g} = 0.9415\\text{ kg}$. $$m = \\dfrac{1.0}{0.9415} \\approx 1.06\\text{ m}$$"
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "topic": "Stoichiometry & Concentration",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "From the bar chart for $2A + 3B \\to 4C$ ($0.5\\text{ mol }A$ and $0.6\\text{ mol }B$), the **limiting reagent** and maximum moles of $C$ formed are:",
+      "options": [
+        "$A$, $1.0\\text{ mol }C$",
+        "$B$, $0.8\\text{ mol }C$",
+        "$B$, $1.0\\text{ mol }C$",
+        "$A$, $0.8\\text{ mol }C$"
+      ],
+      "correct": 1,
+      "explanation": "Compare $n/\\text{coeff}$: for $A$: $0.5/2 = 0.25$; for $B$: $0.6/3 = 0.20$ (smaller). Thus **$B$ is limiting** and produces $0.6 \\times \\dfrac{4}{3} = 0.8\\text{ mol }C$.",
+      "svg": "<svg viewBox='0 0 320 135' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='35' y1='108' x2='295' y2='108' stroke='#0f172a' stroke-width='1.8'/><rect x='65' y='48' width='55' height='60' rx='4' fill='#2563eb'/><text x='64' y='41' font-size='10' font-weight='bold' fill='#1e40af' font-family='sans-serif'>0.5 mol A</text><rect x='175' y='28' width='55' height='80' rx='4' fill='#f59e0b'/><text x='174' y='21' font-size='10' font-weight='bold' fill='#92400e' font-family='sans-serif'>0.6 mol B</text><text x='100' y='126' font-size='10' font-weight='bold' fill='#334155' font-family='sans-serif'>2A + 3B → 4C</text></svg>"
+    },
+    {
+      "id": 4,
+      "topicId": 1,
+      "topic": "Stoichiometry & Concentration",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "How many mL of $0.5\\text{ M }\\text{H}_2\\text{SO}_4$ are required to completely neutralise $50\\text{ mL}$ of $0.4\\text{ M }\\text{NaOH}$?",
+      "options": [
+        "$10\\text{ mL}$",
+        "$20\\text{ mL}$",
+        "$40\\text{ mL}$",
+        "$80\\text{ mL}$"
+      ],
+      "correct": 1,
+      "explanation": "Equivalents equal: $2 \\times M_1 V_1 = M_2 V_2 \\implies 2(0.5)V_1 = 0.4(50) = 20 \\implies V_1 = 20\\text{ mL}$."
+    },
+    {
+      "id": 5,
+      "topicId": 1,
+      "topic": "Stoichiometry & Concentration",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "What is the **mole fraction** of ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$, $M = 46$) in a $46\\%\\text{ (w/w)}$ aqueous ethanol solution?",
+      "options": [
+        "$0.25$",
+        "$0.33$",
+        "$0.50$",
+        "$0.75$"
+      ],
+      "correct": 0,
+      "explanation": "Take $100\\text{ g}$ solution: $n_{\\text{EtOH}} = \\frac{46}{46} = 1\\text{ mol}$; $n_{\\text{H}_2\\text{O}} = \\frac{54}{18} = 3\\text{ mol}$. $$X_{\\text{EtOH}} = \\dfrac{1}{1+3} = 0.25$$"
+    },
+    {
+      "id": 6,
+      "topicId": 1,
+      "topic": "Stoichiometry & Concentration",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "If $0.5\\text{ mol}$ of $\\text{BaCl}_2$ reacts with $0.2\\text{ mol}$ of $\\text{Na}_3\\text{PO}_4$, the maximum moles of $\\text{Ba}_3(\\text{PO}_4)_2$ formed is:",
+      "options": [
+        "$0.1\\text{ mol}$",
+        "$0.2\\text{ mol}$",
+        "$0.3\\text{ mol}$",
+        "$0.5\\text{ mol}$"
+      ],
+      "correct": 0,
+      "explanation": "$3\\text{BaCl}_2 + 2\\text{Na}_3\\text{PO}_4 \\to \\text{Ba}_3(\\text{PO}_4)_2 + 6\\text{NaCl}$. $n/\\text{coeff}$: $\\text{BaCl}_2 = 0.5/3 = 0.167$; $\\text{Na}_3\\text{PO}_4 = 0.2/2 = 0.10$ (limiting) $\\implies \\mathbf{0.1\\text{ mol}}$ $\\text{Ba}_3(\\text{PO}_4)_2$."
+    },
+    {
+      "id": 7,
+      "topicId": 1,
+      "topic": "Stoichiometry & Concentration",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The volume of $\\text{CO}_2$ released at STP ($V_m = 22.4\\text{ L}$) when $25\\text{ g}$ of $\\text{CaCO}_3$ ($M = 100$) is strongly heated is:",
+      "options": [
+        "$2.8\\text{ L}$",
+        "$5.6\\text{ L}$",
+        "$11.2\\text{ L}$",
+        "$22.4\\text{ L}$"
+      ],
+      "correct": 1,
+      "explanation": "$\\text{CaCO}_3 \\xrightarrow{\\Delta} \\text{CaO} + \\text{CO}_2$. Moles $= \\frac{25}{100} = 0.25\\text{ mol} \\implies V = 0.25 \\times 22.4 = 5.6\\text{ L}$."
+    },
+    {
+      "id": 8,
+      "topicId": 1,
+      "topic": "Stoichiometry & Concentration",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The number of $\\text{Cl}^-$ ions in $200\\text{ mL}$ of $0.2\\text{ M }\\text{CaCl}_2$ solution is:",
+      "options": [
+        "$0.04\\,N_A$",
+        "$0.08\\,N_A$",
+        "$0.12\\,N_A$",
+        "$0.40\\,N_A$"
+      ],
+      "correct": 1,
+      "explanation": "Moles of $\\text{CaCl}_2 = 0.2 \\times 0.2 = 0.04\\text{ mol}$. Each formula unit gives $2\\text{ Cl}^-$, so $\\text{Cl}^- = 2 \\times 0.04\\,N_A = 0.08\\,N_A$."
+    },
+    {
+      "id": 9,
+      "topicId": 2,
+      "topic": "Mole Concept & Empirical Formula",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The total number of **electrons** present in $1.6\\text{ g}$ of $\\text{CH}_4$ ($M = 16$) is:",
+      "options": [
+        "$0.1\\,N_A$",
+        "$0.6\\,N_A$",
+        "$1.0\\,N_A$",
+        "$1.6\\,N_A$"
+      ],
+      "correct": 2,
+      "explanation": "Moles of $\\text{CH}_4 = \\frac{1.6}{16} = 0.1\\text{ mol}$. Electrons per molecule $= 6 + 4(1) = 10$. Total $= 0.1 \\times 10\\,N_A = 1.0\\,N_A$."
+    },
+    {
+      "id": 10,
+      "topicId": 2,
+      "topic": "Mole Concept & Empirical Formula",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "A gaseous hydrocarbon contains $85.7\\%\\text{ C}$ and $14.3\\%\\text{ H}$. Its empirical formula is:",
+      "options": [
+        "$\\text{CH}$",
+        "$\\text{CH}_2$",
+        "$\\text{CH}_3$",
+        "$\\text{C}_2\\text{H}_5$"
+      ],
+      "correct": 1,
+      "explanation": "Ratio $\\text{C}:\\text{H} = \\frac{85.7}{12} : \\frac{14.3}{1} = 7.14 : 14.3 = 1 : 2 \\implies \\mathbf{CH_2}$."
+    },
+    {
+      "id": 11,
+      "topicId": 2,
+      "topic": "Mole Concept & Empirical Formula",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **percentage of nitrogen** in urea ($\\text{NH}_2\\text{CONH}_2$, $M = 60$) is:",
+      "options": [
+        "$23.3\\%$",
+        "$46.7\\%$",
+        "$52.4\\%$",
+        "$60.0\\%$"
+      ],
+      "correct": 1,
+      "explanation": "$$\\%\\text{N} = \\dfrac{2 \\times 14}{60} \\times 100 = 46.67\\% \\approx 46.7\\%$$"
+    },
+    {
+      "id": 12,
+      "topicId": 2,
+      "topic": "Mole Concept & Empirical Formula",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The number of significant figures in $6.022 \\times 10^{23}$ and $0.0040$ are respectively:",
+      "options": [
+        "$4$ and $2$",
+        "$4$ and $4$",
+        "$3$ and $2$",
+        "$23$ and $2$"
+      ],
+      "correct": 0,
+      "explanation": "In scientific notation, only the coefficient digits count ($6.022 \\to 4$). In $0.0040$, leading zeros don't count; trailing zero after decimal counts ($4, 0 \\to 2$)."
+    },
+    {
+      "id": 13,
+      "topicId": 2,
+      "topic": "Mole Concept & Empirical Formula",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The minimum molar mass of an enzyme containing $0.04\\%\\text{ Fe}$ ($M_{\\text{Fe}} = 56\\text{ g mol}^{-1}$) by mass is:",
+      "options": [
+        "$1.4 \\times 10^4\\text{ g mol}^{-1}$",
+        "$1.4 \\times 10^5\\text{ g mol}^{-1}$",
+        "$5.6 \\times 10^4\\text{ g mol}^{-1}$",
+        "$2.8 \\times 10^5\\text{ g mol}^{-1}$"
+      ],
+      "correct": 1,
+      "explanation": "At least $1$ $\\text{Fe}$ atom ($56\\text{ g}$) per mole: $$M_{\\min} = \\dfrac{56 \\times 100}{0.04} = 1.4 \\times 10^5\\text{ g mol}^{-1}$$"
+    },
+    {
+      "id": 14,
+      "topicId": 2,
+      "topic": "Mole Concept & Empirical Formula",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The ratio of number of molecules in $16\\text{ g }\\text{O}_2$ and $16\\text{ g }\\text{SO}_2$ is:",
+      "options": [
+        "$1:1$",
+        "$1:2$",
+        "$2:1$",
+        "$4:1$"
+      ],
+      "correct": 2,
+      "explanation": "$n_{\\text{O}_2} = \\frac{16}{32} = 0.5$; $n_{\\text{SO}_2} = \\frac{16}{64} = 0.25$. Ratio $= 0.5 : 0.25 = \\mathbf{2:1}$."
+    },
+    {
+      "id": 15,
+      "topicId": 2,
+      "topic": "Mole Concept & Empirical Formula",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "An organic compound of $\\text{C}, \\text{H}, \\text{O}$ has vapour density $45$. Its molar mass is:",
+      "options": [
+        "$45\\text{ g mol}^{-1}$",
+        "$60\\text{ g mol}^{-1}$",
+        "$90\\text{ g mol}^{-1}$",
+        "$180\\text{ g mol}^{-1}$"
+      ],
+      "correct": 2,
+      "explanation": "$$\\text{Molar mass} = 2 \\times \\text{Vapour Density} = 2 \\times 45 = 90\\text{ g mol}^{-1}$$"
+    },
+    {
+      "id": 16,
+      "topicId": 2,
+      "topic": "Mole Concept & Empirical Formula",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "If $1.204 \\times 10^{22}$ molecules of urea are removed from $0.05\\text{ mol}$, the remaining moles of urea are:",
+      "options": [
+        "$0.01\\text{ mol}$",
+        "$0.02\\text{ mol}$",
+        "$0.03\\text{ mol}$",
+        "$0.04\\text{ mol}$"
+      ],
+      "correct": 2,
+      "explanation": "Removed moles $= \\dfrac{1.204 \\times 10^{22}}{6.022 \\times 10^{23}} = 0.02\\text{ mol}$. Remaining $= 0.05 - 0.02 = 0.03\\text{ mol}$."
+    },
+    {
+      "id": 17,
+      "topicId": 3,
+      "topic": "Bohr Model & Spectra",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The energy of an electron in the **$2$nd orbit of $\\text{Li}^{2+}$** ($Z = 3$) is:",
+      "options": [
+        "$-13.6\\text{ eV}$",
+        "$-30.6\\text{ eV}$",
+        "$-54.4\\text{ eV}$",
+        "$-122.4\\text{ eV}$"
+      ],
+      "correct": 1,
+      "explanation": "$$E_2 = -13.6 \\times \\dfrac{Z^2}{n^2} = -13.6 \\times \\dfrac{9}{4} = -30.6\\text{ eV}$$"
+    },
+    {
+      "id": 18,
+      "topicId": 3,
+      "topic": "Bohr Model & Spectra",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **radius of the 3rd Bohr orbit** of $\\text{Li}^{2+}$ ($Z = 3$, $a_0 = 0.529\\text{ \\AA}$) is:",
+      "options": [
+        "$0.529\\text{ \\AA}$",
+        "$1.587\\text{ \\AA}$",
+        "$2.116\\text{ \\AA}$",
+        "$4.761\\text{ \\AA}$"
+      ],
+      "correct": 1,
+      "explanation": "$$r_n = 0.529 \\times \\dfrac{n^2}{Z} = 0.529 \\times \\dfrac{9}{3} = 1.587\\text{ \\AA}$$"
+    },
+    {
+      "id": 19,
+      "topicId": 3,
+      "topic": "Bohr Model & Spectra",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The transition **$n = 5 \\to n = 1$** shown below in hydrogen belongs to which series, and what is the **maximum number of spectral lines** possible from $n = 5$ to $n = 1$ in a sample?",
+      "options": [
+        "Lyman, $10$ lines",
+        "Balmer, $10$ lines",
+        "Lyman, $6$ lines",
+        "Paschen, $15$ lines"
+      ],
+      "correct": 0,
+      "explanation": "Any transition ending at $n = 1$ belongs to the **Lyman series** (UV). Maximum lines from $n = 5$ to $n = 1$: $$\\dfrac{n(n-1)}{2} = \\dfrac{5 \\times 4}{2} = 10$$",
+      "svg": "<svg viewBox='0 0 320 140' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='35' y1='120' x2='290' y2='120' stroke='#334155' stroke-width='2'/><text x='10' y='124' font-size='10' fill='#0f172a' font-family='sans-serif'>n=1</text><line x1='35' y1='80' x2='290' y2='80' stroke='#334155' stroke-width='2'/><text x='10' y='84' font-size='10' fill='#0f172a' font-family='sans-serif'>n=2</text><line x1='35' y1='52' x2='290' y2='52' stroke='#334155' stroke-width='2'/><text x='10' y='56' font-size='10' fill='#0f172a' font-family='sans-serif'>n=3</text><line x1='35' y1='32' x2='290' y2='32' stroke='#334155' stroke-width='2'/><text x='10' y='36' font-size='10' fill='#0f172a' font-family='sans-serif'>n=4</text><line x1='35' y1='18' x2='290' y2='18' stroke='#334155' stroke-width='2'/><text x='10' y='22' font-size='10' fill='#0f172a' font-family='sans-serif'>n=5</text><line x1='150' y1='18' x2='150' y2='117' stroke='#dc2626' stroke-width='2.2'/><polygon points='145,112 155,112 150,120' fill='#dc2626'/><text x='162' y='72' font-size='10' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>n=5 → n=1</text></svg>"
+    },
+    {
+      "id": 20,
+      "topicId": 3,
+      "topic": "Bohr Model & Spectra",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **wave number** ($\\bar{\\nu}$) of the first line of the Lyman series ($n = 2 \\to n = 1$) of hydrogen is ($R_H = 1.097 \\times 10^7\\text{ m}^{-1}$):",
+      "options": [
+        "$2.74 \\times 10^6\\text{ m}^{-1}$",
+        "$8.23 \\times 10^6\\text{ m}^{-1}$",
+        "$1.097 \\times 10^7\\text{ m}^{-1}$",
+        "$5.48 \\times 10^6\\text{ m}^{-1}$"
+      ],
+      "correct": 1,
+      "explanation": "$$\\bar{\\nu} = R_H \\left(\\dfrac{1}{1^2} - \\dfrac{1}{2^2}\\right) = 1.097 \\times 10^7 \\times \\dfrac{3}{4} \\approx 8.23 \\times 10^6\\text{ m}^{-1}$$"
+    },
+    {
+      "id": 21,
+      "topicId": 3,
+      "topic": "Bohr Model & Spectra",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The ratio of the **velocity of an electron** in the $1$st orbit of $\\text{H}$ to the $2$nd orbit of $\\text{He}^+$ ($Z = 2$) is:",
+      "options": [
+        "$1:1$",
+        "$1:2$",
+        "$2:1$",
+        "$1:4$"
+      ],
+      "correct": 0,
+      "explanation": "Since $v_n \\propto \\dfrac{Z}{n}$, for $\\text{H}$ ($n=1, Z=1$) $\\frac{Z}{n} = 1$; for $\\text{He}^+$ ($n=2, Z=2$) $\\frac{Z}{n} = 1$. Ratio $= \\mathbf{1:1}$."
+    },
+    {
+      "id": 22,
+      "topicId": 3,
+      "topic": "Bohr Model & Spectra",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which one of the following **cannot** be explained by Bohr's model of the atom?",
+      "options": [
+        "Line spectrum of $\\text{H}$",
+        "Zeeman effect and Stark effect",
+        "Quantised energy of $\\text{He}^+$",
+        "Radius of $n$-th orbit of $\\text{Li}^{2+}$"
+      ],
+      "correct": 1,
+      "explanation": "Bohr's model fails to explain splitting of spectral lines in magnetic (**Zeeman effect**) and electric (**Stark effect**) fields."
+    },
+    {
+      "id": 23,
+      "topicId": 3,
+      "topic": "Bohr Model & Spectra",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **kinetic energy** of a photoelectron ejected when $5\\text{ eV}$ light strikes a metal of work function $2.5\\text{ eV}$ is:",
+      "options": [
+        "$1.25\\text{ eV}$",
+        "$2.5\\text{ eV}$",
+        "$5.0\\text{ eV}$",
+        "$7.5\\text{ eV}$"
+      ],
+      "correct": 1,
+      "explanation": "$$KE_{\\max} = h\\nu - W_0 = 5.0 - 2.5 = 2.5\\text{ eV}$$"
+    },
+    {
+      "id": 24,
+      "topicId": 3,
+      "topic": "Bohr Model & Spectra",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "If the wavelength of the first line of the Balmer series of $\\text{H}$ is $\\lambda$, the wavelength of the **first line of the Balmer series of $\\text{He}^+$** ($Z = 2$) is:",
+      "options": [
+        "$4\\lambda$",
+        "$2\\lambda$",
+        "$\\lambda/2$",
+        "$\\lambda/4$"
+      ],
+      "correct": 3,
+      "explanation": "Since $\\dfrac{1}{\\lambda} \\propto Z^2 \\implies \\lambda \\propto \\dfrac{1}{Z^2}$. For $\\text{He}^+$, $Z = 2 \\implies \\lambda_{\\text{He}^+} = \\mathbf{\\lambda/4}$."
+    },
+    {
+      "id": 25,
+      "topicId": 4,
+      "topic": "Quantum Numbers & Wave Mechanics",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **de Broglie wavelength** (in $\\text{\\AA}$) of an electron accelerated through a potential difference of $100\\text{ V}$ is approximately:",
+      "options": [
+        "$0.123\\text{ \\AA}$",
+        "$1.227\\text{ \\AA}$",
+        "$2.45\\text{ \\AA}$",
+        "$12.27\\text{ \\AA}$"
+      ],
+      "correct": 1,
+      "explanation": "$$\\lambda \\approx \\sqrt{\\dfrac{150}{V}}\\text{ \\AA} = \\sqrt{\\dfrac{150}{100}} = \\sqrt{1.5} \\approx 1.227\\text{ \\AA}$$"
+    },
+    {
+      "id": 26,
+      "topicId": 4,
+      "topic": "Quantum Numbers & Wave Mechanics",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The radial probability distribution curve shown below for a **$3p$ orbital** confirms that the number of **radial nodes** and **angular nodes** are respectively:",
+      "options": [
+        "$1$ and $1$",
+        "$2$ and $1$",
+        "$1$ and $2$",
+        "$0$ and $2$"
+      ],
+      "correct": 0,
+      "explanation": "For $3p$ ($n=3, l=1$): radial nodes $= n - l - 1 = 3 - 1 - 1 = 1$; angular nodes $= l = 1$.",
+      "svg": "<svg viewBox='0 0 320 145' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='35' y1='115' x2='295' y2='115' stroke='#0f172a' stroke-width='1.8'/><line x1='35' y1='115' x2='35' y2='15' stroke='#0f172a' stroke-width='1.8'/><path d='M 35 115 Q 72 52 108 115 Q 168 18 278 112' fill='none' stroke='#4f46e5' stroke-width='2.5'/><circle cx='108' cy='115' r='4' fill='#dc2626'/><text x='86' y='132' font-size='10' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>1 radial node</text><text x='205' y='135' font-size='10' fill='#334155' font-family='sans-serif'>Radius (r)</text><text x='5' y='28' font-size='10' fill='#334155' font-family='sans-serif'>4πr²ψ²</text><text x='180' y='36' font-size='11' font-weight='bold' fill='#3730a3' font-family='sans-serif'>3p orbital</text></svg>"
+    },
+    {
+      "id": 27,
+      "topicId": 4,
+      "topic": "Quantum Numbers & Wave Mechanics",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **nodal plane** of the **$p_z$ orbital** shown below is the:",
+      "options": [
+        "$xy$ plane",
+        "$yz$ plane",
+        "$xz$ plane",
+        "It has $2$ nodal planes"
+      ],
+      "correct": 0,
+      "explanation": "The $p_z$ orbital has electron density along the $z$-axis and zero probability in the perpendicular **$xy$ plane**.",
+      "svg": "<svg viewBox='0 0 320 125' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='55' y1='62' x2='265' y2='62' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,3'/><ellipse cx='160' cy='38' rx='18' ry='24' fill='#dbeafe' stroke='#2563eb' stroke-width='2'/><ellipse cx='160' cy='86' rx='18' ry='24' fill='#fee2e2' stroke='#dc2626' stroke-width='2'/><text x='156' y='42' font-size='11' font-weight='bold' fill='#1e3a8a' font-family='sans-serif'>+</text><text x='157' y='90' font-size='11' font-weight='bold' fill='#991b1b' font-family='sans-serif'>-</text><text x='200' y='56' font-size='10' font-weight='bold' fill='#475569' font-family='sans-serif'>xy nodal plane</text></svg>"
+    },
+    {
+      "id": 28,
+      "topicId": 4,
+      "topic": "Quantum Numbers & Wave Mechanics",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **orbital angular momentum** of a $d$-electron ($l = 2$) is:",
+      "options": [
+        "$\\sqrt{2}\\,\\hbar$",
+        "$\\sqrt{6}\\,\\hbar$",
+        "$\\sqrt{12}\\,\\hbar$",
+        "$2\\,\\hbar$"
+      ],
+      "correct": 1,
+      "explanation": "$$L = \\sqrt{l(l+1)}\\,\\hbar = \\sqrt{2(2+1)}\\,\\hbar = \\sqrt{6}\\,\\hbar$$"
+    },
+    {
+      "id": 29,
+      "topicId": 4,
+      "topic": "Quantum Numbers & Wave Mechanics",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "If the uncertainty in position of an electron is $1.0\\text{ \\AA}$ ($10^{-10}\\text{ m}$), the minimum uncertainty in its **velocity** is approximately ($m_e = 9.11 \\times 10^{-31}\\text{ kg}$):",
+      "options": [
+        "$5.8 \\times 10^4\\text{ m s}^{-1}$",
+        "$5.8 \\times 10^5\\text{ m s}^{-1}$",
+        "$5.8 \\times 10^6\\text{ m s}^{-1}$",
+        "$5.8 \\times 10^7\\text{ m s}^{-1}$"
+      ],
+      "correct": 1,
+      "explanation": "$$\\Delta v = \\dfrac{h}{4\\pi m \\Delta x} = \\dfrac{6.626 \\times 10^{-34}}{4\\pi (9.11 \\times 10^{-31})(10^{-10})} \\approx 5.8 \\times 10^5\\text{ m s}^{-1}$$"
+    },
+    {
+      "id": 30,
+      "topicId": 4,
+      "topic": "Quantum Numbers & Wave Mechanics",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "How many **electrons** in an atom can have quantum numbers **$n = 4$** and **$m_s = -\\dfrac{1}{2}$**?",
+      "options": [
+        "$8$",
+        "$16$",
+        "$32$",
+        "$10$"
+      ],
+      "correct": 1,
+      "explanation": "Total electrons in $n = 4$ is $2n^2 = 32$. Exactly half ($16$) have $m_s = -\\frac{1}{2}$."
+    },
+    {
+      "id": 31,
+      "topicId": 4,
+      "topic": "Quantum Numbers & Wave Mechanics",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **spin-only magnetic moment** of $\\text{Cr}^{3+}$ ($Z = 24$) is:",
+      "options": [
+        "$1.73\\text{ BM}$",
+        "$2.83\\text{ BM}$",
+        "$3.87\\text{ BM}$",
+        "$4.90\\text{ BM}$"
+      ],
+      "correct": 2,
+      "explanation": "$\\text{Cr}^{3+}$ is $[\\text{Ar}]\\,3d^3$ ($n = 3$ unpaired electrons). $$\\mu = \\sqrt{3(3+2)} = \\sqrt{15} \\approx 3.87\\text{ BM}$$"
+    },
+    {
+      "id": 32,
+      "topicId": 4,
+      "topic": "Quantum Numbers & Wave Mechanics",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which of the following orbitals has **zero** radial nodes and **two** angular nodes?",
+      "options": [
+        "$3s$",
+        "$3p$",
+        "$3d$",
+        "$4d$"
+      ],
+      "correct": 2,
+      "explanation": "For $3d$ ($n=3, l=2$): radial nodes $= 3 - 2 - 1 = 0$; angular nodes $= l = 2$."
+    },
+    {
+      "id": 33,
+      "topicId": 4,
+      "topic": "Quantum Numbers & Wave Mechanics",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The correct **increasing order of energy** for the following subshells in a multi-electron atom is:",
+      "options": [
+        "$3d < 4s < 4p < 5s$",
+        "$4s < 3d < 4p < 5s$",
+        "$4s < 4p < 3d < 5s$",
+        "$3d < 4p < 4s < 5s$"
+      ],
+      "correct": 1,
+      "explanation": "Using $(n + l)$ rule: $4s\\,(4) < 3d\\,(5, n=3) < 4p\\,(5, n=4) < 5s\\,(5, n=5)$."
+    },
+    {
+      "id": 34,
+      "topicId": 5,
+      "topic": "Periodic Trends: Radii & IE",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "In the first ionisation enthalpy ($IE_1$) graph for **Period 2** shown below, the two dips at **$\\text{B}$** and **$\\text{O}$** are caused respectively by:",
+      "options": [
+        "Filled $2p$ vs half-filled $2s$",
+        "$2p^1$ easier to remove than $2s^2$; electron-electron repulsion in paired $2p^4$ vs half-filled $2p^3$",
+        "Smaller nuclear charge of $\\text{B}$ and $\\text{O}$",
+        "Higher electronegativity of $\\text{Be}$ and $\\text{N}$"
+      ],
+      "correct": 1,
+      "explanation": "$IE_1(\\text{Be}) > IE_1(\\text{B})$ because removing a $2p$ electron is easier than removing a penetrating $2s^2$ electron. $IE_1(\\text{N}) > IE_1(\\text{O})$ because half-filled $2p^3$ is extra stable while $\\text{O}$ has $p$–$p$ pairing repulsion.",
+      "svg": "<svg viewBox='0 0 320 155' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='40' y1='125' x2='300' y2='125' stroke='#0f172a' stroke-width='1.8'/><line x1='40' y1='125' x2='40' y2='15' stroke='#0f172a' stroke-width='1.8'/><polyline points='55,112 88,82 121,95 154,66 187,42 220,56 253,34 286,18' fill='none' stroke='#2563eb' stroke-width='2.4'/><circle cx='88' cy='82' r='3.5' fill='#dc2626'/><text x='80' y='74' font-size='9.5' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>Be</text><circle cx='121' cy='95' r='3.5' fill='#2563eb'/><text x='117' y='110' font-size='9.5' fill='#1e3a8a' font-family='sans-serif'>B</text><circle cx='187' cy='42' r='3.5' fill='#dc2626'/><text x='182' y='34' font-size='9.5' font-weight='bold' fill='#b91c1c' font-family='sans-serif'>N</text><circle cx='220' cy='56' r='3.5' fill='#2563eb'/><text x='215' y='71' font-size='9.5' fill='#1e3a8a' font-family='sans-serif'>O</text><text x='50' y='140' font-size='9' fill='#475569' font-family='sans-serif'>Li</text><text x='149' y='140' font-size='9' fill='#475569' font-family='sans-serif'>C</text><text x='249' y='140' font-size='9' fill='#475569' font-family='sans-serif'>F</text><text x='278' y='140' font-size='9' fill='#475569' font-family='sans-serif'>Ne</text><text x='6' y='28' font-size='10' fill='#334155' font-family='sans-serif'>IE1</text></svg>"
+    },
+    {
+      "id": 35,
+      "topicId": 5,
+      "topic": "Periodic Trends: Radii & IE",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The correct **increasing order of ionic radii** for the isoelectronic species $\\text{N}^{3-}, \\text{O}^{2-}, \\text{F}^-, \\text{Na}^+, \\text{Mg}^{2+}$ is:",
+      "options": [
+        "$\\text{N}^{3-} < \\text{O}^{2-} < \\text{F}^- < \\text{Na}^+ < \\text{Mg}^{2+}$",
+        "$\\text{Mg}^{2+} < \\text{Na}^+ < \\text{F}^- < \\text{O}^{2-} < \\text{N}^{3-}$",
+        "$\\text{F}^- < \\text{O}^{2-} < \\text{N}^{3-} < \\text{Mg}^{2+} < \\text{Na}^+$",
+        "$\\text{Na}^+ < \\text{Mg}^{2+} < \\text{F}^- < \\text{O}^{2-} < \\text{N}^{3-}$"
+      ],
+      "correct": 1,
+      "explanation": "All have $10$ electrons. Higher nuclear charge ($Z$) pulls electrons closer, shrinking the radius: $\\text{Mg}^{2+}\\,(Z=12) < \\text{Na}^+\\,(11) < \\text{F}^-\\,(9) < \\text{O}^{2-}\\,(8) < \\text{N}^{3-}\\,(7)$."
+    },
+    {
+      "id": 36,
+      "topicId": 5,
+      "topic": "Periodic Trends: Radii & IE",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **successive ionisation enthalpies** ($\\text{kJ mol}^{-1}$) of an element $X$ are $IE_1 = 577$, $IE_2 = 1817$, $IE_3 = 2745$, $IE_4 = 11{,}578$. Element $X$ belongs to:",
+      "options": [
+        "Group $1$ ($\\text{Na}$)",
+        "Group $2$ ($\\text{Mg}$)",
+        "Group $13$ ($\\text{Al}$)",
+        "Group $14$ ($\\text{Si}$)"
+      ],
+      "correct": 2,
+      "explanation": "A huge jump occurs between **$IE_3$ and $IE_4$** ($2745 \\to 11{,}578$), showing $X$ has **$3$ valence electrons** $\\implies$ **Group 13 ($\\text{Al}$)**."
+    },
+    {
+      "id": 37,
+      "topicId": 5,
+      "topic": "Periodic Trends: Radii & IE",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which pair of elements shows **diagonal relationship** as illustrated in the periodic block below?",
+      "options": [
+        "$\\text{Li}$–$\\text{Be}$ and $\\text{Mg}$–$\\text{Al}$",
+        "$\\text{Li}$–$\\text{Mg}$, $\\text{Be}$–$\\text{Al}$, and $\\text{B}$–$\\text{Si}$",
+        "$\\text{Be}$–$\\text{Si}$ and $\\text{Li}$–$\\text{Al}$",
+        "$\\text{B}$–$\\text{Mg}$ and $\\text{Li}$–$\\text{Si}$"
+      ],
+      "correct": 1,
+      "explanation": "Similar charge-to-radius ratios give diagonal similarities between **$\\text{Li}$–$\\text{Mg}$**, **$\\text{Be}$–$\\text{Al}$**, and **$\\text{B}$–$\\text{Si}$**.",
+      "svg": "<svg viewBox='0 0 320 115' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><rect x='40' y='20' width='45' height='32' rx='6' fill='#dbeafe' stroke='#2563eb' stroke-width='1.8'/><text x='55' y='40' font-size='13' font-weight='bold' fill='#1e3a8a' font-family='sans-serif'>Li</text><rect x='100' y='20' width='45' height='32' rx='6' fill='#dbeafe' stroke='#2563eb' stroke-width='1.8'/><text x='113' y='40' font-size='13' font-weight='bold' fill='#1e3a8a' font-family='sans-serif'>Be</text><rect x='160' y='20' width='45' height='32' rx='6' fill='#dbeafe' stroke='#2563eb' stroke-width='1.8'/><text x='176' y='40' font-size='13' font-weight='bold' fill='#1e3a8a' font-family='sans-serif'>B</text><rect x='100' y='66' width='45' height='32' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='1.8'/><text x='111' y='86' font-size='13' font-weight='bold' fill='#92400e' font-family='sans-serif'>Mg</text><rect x='160' y='66' width='45' height='32' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='1.8'/><text x='174' y='86' font-size='13' font-weight='bold' fill='#92400e' font-family='sans-serif'>Al</text><rect x='220' y='66' width='45' height='32' rx='6' fill='#fef3c7' stroke='#d97706' stroke-width='1.8'/><text x='235' y='86' font-size='13' font-weight='bold' fill='#92400e' font-family='sans-serif'>Si</text><line x1='80' y1='48' x2='106' y2='69' stroke='#dc2626' stroke-width='2'/><line x1='140' y1='48' x2='166' y2='69' stroke='#dc2626' stroke-width='2'/><line x1='200' y1='48' x2='226' y2='69' stroke='#dc2626' stroke-width='2'/></svg>"
+    },
+    {
+      "id": 38,
+      "topicId": 5,
+      "topic": "Periodic Trends: Radii & IE",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The IUPAC official name and symbol of the element with **atomic number $Z = 118$** is:",
+      "options": [
+        "Ununoctium (Uuo) — Oganesson (Og)",
+        "Tennessine (Ts)",
+        "Moscovium (Mc)",
+        "Livermorium (Lv)"
+      ],
+      "correct": 0,
+      "explanation": "Element $Z = 118$ is **Oganesson (Og)** (systematic name: Ununoctium, Uuo), Group 18 noble gas."
+    },
+    {
+      "id": 39,
+      "topicId": 5,
+      "topic": "Periodic Trends: Radii & IE",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The correct order of **$IE_1$** among **Period 3** elements $\\text{Na}, \\text{Mg}, \\text{Al}, \\text{Si}$ is:",
+      "options": [
+        "$\\text{Na} < \\text{Mg} < \\text{Al} < \\text{Si}$",
+        "$\\text{Na} < \\text{Al} < \\text{Mg} < \\text{Si}$",
+        "$\\text{Al} < \\text{Na} < \\text{Mg} < \\text{Si}$",
+        "$\\text{Na} < \\text{Al} < \\text{Si} < \\text{Mg}$"
+      ],
+      "correct": 1,
+      "explanation": "Filled $3s^2$ of $\\text{Mg}$ makes $IE_1(\\text{Mg}) > IE_1(\\text{Al})$, so $\\text{Na} < \\text{Al} < \\text{Mg} < \\text{Si}$."
+    },
+    {
+      "id": 40,
+      "topicId": 5,
+      "topic": "Periodic Trends: Radii & IE",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Why is the **second ionisation enthalpy ($IE_2$)** of **oxygen** greater than that of **nitrogen**?",
+      "options": [
+        "$\\text{O}^+$ acquires a half-filled $2p^3$ configuration, whereas $\\text{N}^+$ is $2p^2$",
+        "Oxygen has lower atomic number than nitrogen",
+        "Nitrogen has smaller nuclear charge in $\\text{N}^+$",
+        "Oxygen loses a $2s$ electron first"
+      ],
+      "correct": 0,
+      "explanation": "After losing one electron, $\\text{O}^+$ is **$2p^3$ (half-filled, extra stable)**, whereas $\\text{N}^+$ is $2p^2$. Thus $IE_2(\\text{O}) > IE_2(\\text{N})$."
+    },
+    {
+      "id": 41,
+      "topicId": 5,
+      "topic": "Periodic Trends: Radii & IE",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which element of the **$3d$ series** shows **maximum** covalent radius contraction due to poor shielding of $d$-electrons?",
+      "options": [
+        "$\\text{Ga}$ (after $3d$ filling) has smaller radius than $\\text{Al}$",
+        "$\\text{K}$ has smaller radius than $\\text{Na}$",
+        "$\\text{Cs}$ has smaller radius than $\\text{Rb}$",
+        "$\\text{Li}$ has larger radius than $\\text{Na}$"
+      ],
+      "correct": 0,
+      "explanation": "Because ten $3d$ electrons shield nuclear charge poorly, effective nuclear charge rises sharply, making $r(\\text{Ga}) \\approx 135\\text{ pm} < r(\\text{Al}) \\approx 143\\text{ pm}$."
+    },
+    {
+      "id": 42,
+      "topicId": 5,
+      "topic": "Periodic Trends: Radii & IE",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "An element with outer electronic configuration **$(n-1)d^5 ns^1$** ($n = 4$) belongs to which group and period?",
+      "options": [
+        "Group 5, Period 4",
+        "Group 6, Period 4",
+        "Group 6, Period 3",
+        "Group 1, Period 4"
+      ],
+      "correct": 1,
+      "explanation": "$n = 4 \\implies$ Period $4$. For $d$-block, Group $= (n-1)d + ns = 5 + 1 = \\mathbf{6}$ (Chromium, $\\text{Cr}$)."
+    },
+    {
+      "id": 43,
+      "topicId": 6,
+      "topic": "EGE, EN, Oxides & Anomalies",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "From the bar chart of magnitude of negative electron gain enthalpy $|\\Delta_{eg} H|$ (in $\\text{kJ mol}^{-1}$) shown below, why is **$\\text{Cl}$** higher than **$\\text{F}$**?",
+      "options": [
+        "$\\text{F}$ has larger atomic radius than $\\text{Cl}$",
+        "Strong inter-electronic repulsion in the compact $2p$ subshell of $\\text{F}$",
+        "$\\text{Cl}$ has lower nuclear charge than $\\text{F}$",
+        "$\\text{F}$ forms only ionic bonds"
+      ],
+      "correct": 1,
+      "explanation": "The added electron enters the small, crowded **$2p$ subshell** of $\\text{F}$, experiencing greater repulsion than in the larger **$3p$ subshell** of $\\text{Cl}$. Thus $|\\Delta_{eg}H(\\text{Cl})| = 349 > |\\Delta_{eg}H(\\text{F})| = 328$.",
+      "svg": "<svg viewBox='0 0 320 140' xmlns='http://www.w3.org/2000/svg' style='max-width:100%;height:auto;display:block;margin:8px auto;'><line x1='35' y1='115' x2='295' y2='115' stroke='#0f172a' stroke-width='1.8'/><line x1='35' y1='115' x2='35' y2='15' stroke='#0f172a' stroke-width='1.8'/><rect x='75' y='45' width='45' height='70' fill='#93c5fd' rx='4'/><text x='91' y='130' font-size='10' fill='#1e3a8a' font-family='sans-serif'>F</text><rect x='155' y='25' width='45' height='90' fill='#2563eb' rx='4'/><text x='170' y='130' font-size='10' font-weight='bold' fill='#1e3a8a' font-family='sans-serif'>Cl</text><rect x='235' y='48' width='45' height='67' fill='#93c5fd' rx='4'/><text x='250' y='130' font-size='10' fill='#1e3a8a' font-family='sans-serif'>Br</text><text x='5' y='28' font-size='9.5' fill='#334155' font-family='sans-serif'>|ΔegH|</text><text x='154' y='19' font-size='9.5' font-weight='bold' fill='#1e40af' font-family='sans-serif'>349</text><text x='77' y='39' font-size='9.5' fill='#334155' font-family='sans-serif'>328</text><text x='237' y='42' font-size='9.5' fill='#334155' font-family='sans-serif'>325</text></svg>"
+    },
+    {
+      "id": 44,
+      "topicId": 6,
+      "topic": "EGE, EN, Oxides & Anomalies",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which of the following is a set of **neutral oxides**?",
+      "options": [
+        "$\\text{CO}, \\text{NO}, \\text{N}_2\\text{O}$",
+        "$\\text{CO}_2, \\text{NO}_2, \\text{SO}_2$",
+        "$\\text{Al}_2\\text{O}_3, \\text{ZnO}, \\text{PbO}$",
+        "$\\text{Na}_2\\text{O}, \\text{CaO}, \\text{MgO}$"
+      ],
+      "correct": 0,
+      "explanation": "$\\text{CO}$, $\\text{NO}$, and $\\text{N}_2\\text{O}$ are classic **neutral oxides**; $\\text{Al}_2\\text{O}_3, \\text{ZnO}$ are amphoteric."
+    },
+    {
+      "id": 45,
+      "topicId": 6,
+      "topic": "EGE, EN, Oxides & Anomalies",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which of the following oxides is **amphoteric**?",
+      "options": [
+        "$\\text{Na}_2\\text{O}$",
+        "$\\text{Cl}_2\\text{O}_7$",
+        "$\\text{Al}_2\\text{O}_3$",
+        "$\\text{SO}_3$"
+      ],
+      "correct": 2,
+      "explanation": "$\\text{Al}_2\\text{O}_3$ reacts with both acids ($\\text{HCl}$) and bases ($\\text{NaOH}$), making it **amphoteric**."
+    },
+    {
+      "id": 46,
+      "topicId": 6,
+      "topic": "EGE, EN, Oxides & Anomalies",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The correct order of **negative electron gain enthalpy** (most negative first) among chalcogens is:",
+      "options": [
+        "$\\text{O} > \\text{S} > \\text{Se} > \\text{Te}$",
+        "$\\text{S} > \\text{Se} > \\text{Te} > \\text{O}$",
+        "$\\text{Se} > \\text{S} > \\text{O} > \\text{Te}$",
+        "$\\text{O} > \\text{Te} > \\text{Se} > \\text{S}$"
+      ],
+      "correct": 1,
+      "explanation": "Because of compact $2p$ repulsion, oxygen actually has the **least negative** $\\Delta_{eg}H$ among chalcogens: $\\text{S} > \\text{Se} > \\text{Te} > \\text{O}$."
+    },
+    {
+      "id": 47,
+      "topicId": 6,
+      "topic": "EGE, EN, Oxides & Anomalies",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "On the **Pauling scale**, the correct decreasing order of **electronegativity** is:",
+      "options": [
+        "$\\text{F} > \\text{O} > \\text{N} \\approx \\text{Cl}$",
+        "$\\text{F} > \\text{Cl} > \\text{O} > \\text{N}$",
+        "$\\text{Cl} > \\text{F} > \\text{O} > \\text{N}$",
+        "$\\text{O} > \\text{F} > \\text{N} > \\text{Cl}$"
+      ],
+      "correct": 0,
+      "explanation": "Pauling values: $\\text{F}\\,(4.0) > \\text{O}\\,(3.44) > \\text{Cl}\\,(3.16) \\approx \\text{N}\\,(3.04)$."
+    },
+    {
+      "id": 48,
+      "topicId": 6,
+      "topic": "EGE, EN, Oxides & Anomalies",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Arrange the following oxides in **increasing order of acidic character**: $\\text{Na}_2\\text{O}, \\text{Al}_2\\text{O}_3, \\text{SiO}_2, \\text{Cl}_2\\text{O}_7$",
+      "options": [
+        "$\\text{Cl}_2\\text{O}_7 < \\text{SiO}_2 < \\text{Al}_2\\text{O}_3 < \\text{Na}_2\\text{O}$",
+        "$\\text{Na}_2\\text{O} < \\text{Al}_2\\text{O}_3 < \\text{SiO}_2 < \\text{Cl}_2\\text{O}_7$",
+        "$\\text{Al}_2\\text{O}_3 < \\text{Na}_2\\text{O} < \\text{SiO}_2 < \\text{Cl}_2\\text{O}_7$",
+        "$\\text{Na}_2\\text{O} < \\text{SiO}_2 < \\text{Al}_2\\text{O}_3 < \\text{Cl}_2\\text{O}_7$"
+      ],
+      "correct": 1,
+      "explanation": "Across Period 3, oxide character shifts from basic ($\\text{Na}_2\\text{O}$) $\\to$ amphoteric ($\\text{Al}_2\\text{O}_3$) $\\to$ weakly acidic ($\\text{SiO}_2$) $\\to$ strongly acidic ($\\text{Cl}_2\\text{O}_7$)."
+    },
+    {
+      "id": 49,
+      "topicId": 6,
+      "topic": "EGE, EN, Oxides & Anomalies",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "The **maximum covalency** shown by **$\\text{Al}$** compared to **$\\text{B}$** is:",
+      "options": [
+        "$4$ for both",
+        "$6$ for $\\text{Al}$ and $4$ for $\\text{B}$",
+        "$3$ for $\\text{Al}$ and $4$ for $\\text{B}$",
+        "$6$ for both"
+      ],
+      "correct": 1,
+      "explanation": "Boron lacks $d$-orbitals, limiting covalency to **$4$** (e.g., $[\\text{BF}_4]^-$). Aluminium has vacant $3d$-orbitals, reaching covalency **$6$** (e.g., $[\\text{AlF}_6]^{3-}$)."
+    },
+    {
+      "id": 50,
+      "topicId": 6,
+      "topic": "EGE, EN, Oxides & Anomalies",
+      "pyqTag": "JEE Mains PYQ Pattern",
+      "text": "Which element has the **lowest** first ionisation enthalpy in the entire periodic table (among non-radioactive elements)?",
+      "options": [
+        "$\\text{Li}$",
+        "$\\text{Na}$",
+        "$\\text{K}$",
+        "$\\text{Cs}$"
+      ],
+      "correct": 3,
+      "explanation": "Ionisation enthalpy decreases down Group 1 due to increasing size and shielding; **Caesium ($\\text{Cs}$)** has the lowest $IE_1$ among non-radioactive elements."
+    }
+  ]
+}

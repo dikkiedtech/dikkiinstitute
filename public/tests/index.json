@@ -28,5 +28,15 @@
     "questionCount": 50,
     "timeMinutes": 120,
     "createdAt": "2026-12-24"
+  },
+  {
+    "id": "jee-class11-chem-some-basic-concepts",
+    "title": "Class 11 Chemistry — Basic Concepts, Atomic Structure & Periodicity (JEE Mains)",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "level": "JEE Mains",
+    "questionCount": 50,
+    "timeMinutes": 120,
+    "createdAt": "2026-12-24"
   }
 ]
