@@ -1363,6 +1363,9 @@ export default function App() {
 
     return (
       <div className="min-h-screen bg-slate-50 py-6 sm:py-8 px-4 sm:px-6">
+        <div className="dikki-print-header">DIKKI Institute IITJEE NEET NDA CBSE Class 9 to 12</div>
+        <div className="dikki-print-watermark">DIKKI INSTITUTE</div>
+        <div className="dikki-print-footer">Shahabad Markanda +91-9466436046</div>
         <div className="max-w-5xl mx-auto space-y-6">
           {/* Top Report Card */}
           <div className="bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden">

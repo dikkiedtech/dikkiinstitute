@@ -6,3 +6,102 @@
     -webkit-font-smoothing: antialiased;
   }
 }
+
+/* ==================== PERMANENT DIKKI INSTITUTE PRINT / PDF BRANDING ==================== */
+.dikki-print-header,
+.dikki-print-footer,
+.dikki-print-watermark {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 18mm 12mm 16mm 12mm;
+  }
+
+  body {
+    background: #fff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .dikki-print-header {
+    display: flex !important;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 12px;
+    border-bottom: 1.5px solid #1e1b4b;
+    background: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: #1e1b4b;
+    z-index: 9999;
+  }
+
+  .dikki-print-footer {
+    display: flex !important;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 12px;
+    border-top: 1px solid #cbd5e1;
+    background: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    color: #334155;
+    z-index: 9999;
+  }
+
+  .dikki-print-watermark {
+    display: flex !important;
+    position: fixed;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 0;
+    font-size: 56px;
+    font-weight: 900;
+    letter-spacing: 0.14em;
+    color: rgba(30, 27, 75, 0.055);
+    transform: rotate(-32deg);
+    white-space: nowrap;
+  }
+
+  /* Ensure modal content expands cleanly across multiple PDF pages */
+  .dikki-modal-overlay {
+    position: static !important;
+    background: #fff !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  .dikki-modal-shell {
+    max-width: 100% !important;
+    max-height: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  .dikki-modal-body {
+    overflow: visible !important;
+    position: relative;
+    z-index: 1;
+  }
+}
