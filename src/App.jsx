@@ -199,8 +199,23 @@ export default function App() {
     }
   }, [verifiedStudent, rosterMap]);
 
+  const refreshLiveData = () => {
+    const bust = Date.now();
+    fetch(`/tests/roster-verify.json?t=${bust}`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => { if (data) setRosterMap(data); })
+      .catch(() => {});
+    fetch(`/tests/index.json?t=${bust}`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((list) => {
+        if (Array.isArray(list)) setCatalog(list);
+      })
+      .catch(() => {});
+  };
+
   useEffect(() => {
-    fetch('/tests/roster-verify.json')
+    const bust = Date.now();
+    fetch(`/tests/roster-verify.json?t=${bust}`, { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => { if (data) setRosterMap(data); })
       .catch(() => {});
@@ -263,7 +278,8 @@ export default function App() {
   };
 
   useEffect(() => {
-    fetch('/tests/index.json')
+    const bust = Date.now();
+    fetch(`/tests/index.json?t=${bust}`, { cache: 'no-store' })
       .then((r) => r.json())
       .then((list) => {
         setCatalog(Array.isArray(list) ? list : []);
@@ -272,6 +288,20 @@ export default function App() {
       })
       .catch(() => setCatalog([]))
       .finally(() => setLoadingCatalog(false));
+
+    // Auto-refresh test catalog & roster whenever the student returns to the app (zero manual refresh!)
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') refreshLiveData();
+    };
+    const onFocus = () => refreshLiveData();
+    document.addEventListener('visibilitychange', onVisible);
+    window.addEventListener('focus', onFocus);
+    const poll = setInterval(refreshLiveData, 120000);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisible);
+      window.removeEventListener('focus', onFocus);
+      clearInterval(poll);
+    };
   }, []);
 
   useEffect(() => {
