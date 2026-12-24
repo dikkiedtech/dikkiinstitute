@@ -20,11 +20,14 @@ const DB_PATH = '/Users/gagandeepwadhawan/.gemini/antigravity/scratch/coaching-h
 const PORTAL_ROOT = '/Users/gagandeepwadhawan/Library/Mobile Documents/com~apple~CloudDocs/Typora Document/dikki-test-portal';
 const REPORTS_DIR = path.join(PORTAL_ROOT, 'public', 'reports');
 const DETAIL_DIR = path.join(REPORTS_DIR, 'detail');
+const KEYS_DIR = path.join(REPORTS_DIR, 'keys');
 const ROSTER_PATH = path.join(PORTAL_ROOT, 'public', 'tests', 'roster-verify.json');
 const OFFLINE_REPORTS_ROOTS = [
   '/Users/gagandeepwadhawan/Desktop/Test_Grading/Dikki Institue Student Reports',
   '/Users/gagandeepwadhawan/Library/CloudStorage/GoogleDrive-venus.wadhawan@gmail.com/My Drive/Dikki Institute Hub/Test_Grading/Dikki Institue Student Reports',
 ];
+const ACADEMICS_ROOT = '/Users/gagandeepwadhawan/Library/Mobile Documents/com~apple~CloudDocs/Typora Document/Academics';
+const SOLUTION_PDFS_DIR = '/Users/gagandeepwadhawan/Desktop/Test_Grading/Solution pdfs';
 
 const db = new DatabaseSync(DB_PATH, { readOnly: true });
 
@@ -49,13 +52,121 @@ const normSubj = (s) => {
 
 fs.mkdirSync(REPORTS_DIR, { recursive: true });
 fs.mkdirSync(DETAIL_DIR, { recursive: true });
+fs.mkdirSync(KEYS_DIR, { recursive: true });
 
-// Clean old exported report JSONs & detail MDs so stale hashes don't linger
+// Clean old exported report JSONs, detail MDs & keys so stale hashes don't linger
 for (const f of fs.readdirSync(REPORTS_DIR)) {
   if (f.endsWith('.json')) fs.unlinkSync(path.join(REPORTS_DIR, f));
 }
 for (const f of fs.readdirSync(DETAIL_DIR)) {
   if (f.endsWith('.md')) fs.unlinkSync(path.join(DETAIL_DIR, f));
+}
+for (const f of fs.readdirSync(KEYS_DIR)) {
+  if (f.endsWith('.md') || f.endsWith('.pdf')) fs.unlinkSync(path.join(KEYS_DIR, f));
+}
+
+// Build index of available Question Paper + Marking Scheme files (.md preferred, then .pdf)
+const tokenize = (s) =>
+  String(s || '')
+    .toLowerCase()
+    .replace(/\.(md|pdf|txt)$/i, '')
+    .replace(/[^a-z0-9\s]+/g, ' ')
+    .split(/\s+/)
+    .filter((t) => t.length >= 2 && !new Set(['test', 'class', 'the', 'and', 'for', 'of', 'in', 'full', 'syllabus', 'pdf', 'md', 'set', 'cbse']).has(t));
+
+const keyCandidates = [];
+const keyCopiedCache = new Map(); // srcAbsPath -> { answerKeyPath, answerKeyType }
+
+function addCandidate(absPath, cls, subj, label) {
+  if (!absPath || !fs.existsSync(absPath)) return;
+  const ext = path.extname(absPath).toLowerCase().replace('.', '');
+  if (ext !== 'md' && ext !== 'pdf') return;
+  keyCandidates.push({
+    absPath,
+    ext,
+    cls: cls || '',
+    subj: normSubj(subj || ''),
+    tokens: tokenize(label || path.basename(absPath)),
+    baseNorm: path.basename(absPath, path.extname(absPath)).toLowerCase().replace(/[^a-z0-9]+/g, ''),
+  });
+}
+
+// 1. From grading_jobs (exact teacher-selected answer key!)
+try {
+  const jobs = db.prepare("SELECT class_tab, subject, test_unit, answer_key_path FROM grading_jobs WHERE answer_key_path != ''").all();
+  for (const j of jobs) {
+    addCandidate(j.answer_key_path, j.class_tab, j.subject, j.test_unit);
+  }
+} catch {}
+
+// 2. From Solution pdfs/
+if (fs.existsSync(SOLUTION_PDFS_DIR)) {
+  for (const f of fs.readdirSync(SOLUTION_PDFS_DIR)) {
+    if (!f.toLowerCase().endsWith('.pdf')) continue;
+    const cm = f.match(/C(9|10|11|12)/i);
+    addCandidate(path.join(SOLUTION_PDFS_DIR, f), cm ? `Class ${cm[1]}` : '', f, f);
+  }
+}
+
+// 3. From Academics/Class <NN>/<Subject>/04_Tests/*.md
+if (fs.existsSync(ACADEMICS_ROOT)) {
+  for (const clsDir of fs.readdirSync(ACADEMICS_ROOT)) {
+    const cm = clsDir.match(/^Class\s*0?(9|10|11|12)$/i);
+    if (!cm) continue;
+    const clsName = `Class ${cm[1]}`;
+    const clsPath = path.join(ACADEMICS_ROOT, clsDir);
+    if (!fs.statSync(clsPath).isDirectory()) continue;
+    for (const subjDir of fs.readdirSync(clsPath)) {
+      const testsDir = path.join(clsPath, subjDir, '04_Tests');
+      if (!fs.existsSync(testsDir)) continue;
+      for (const f of fs.readdirSync(testsDir)) {
+        if (!f.toLowerCase().endsWith('.md')) continue;
+        addCandidate(path.join(testsDir, f), clsName, subjDir, f);
+      }
+    }
+  }
+}
+
+function findAnswerKeyForTest(cls, subj, title) {
+  const tTokens = tokenize(title);
+  if (!tTokens.length) return { answerKeyPath: '', answerKeyType: '' };
+  const tSet = new Set(tTokens);
+  const normSub = normSubj(subj);
+  let best = null;
+  let bestScore = 0;
+
+  for (const cand of keyCandidates) {
+    if (cand.cls && cand.cls !== cls) continue;
+    if (cand.subj && normSub && cand.subj !== normSub) continue;
+    if (!cand.tokens.length) continue;
+    let inter = 0;
+    for (const tok of cand.tokens) {
+      if (tSet.has(tok)) inter++;
+    }
+    const union = new Set([...cand.tokens, ...tTokens]).size;
+    let score = union > 0 ? inter / union : 0;
+    if (cand.ext === 'md') score += 0.05; // slightly prefer Typora Markdown when tied
+    if (score > bestScore) {
+      bestScore = score;
+      best = cand;
+    }
+  }
+
+  if (!best || bestScore < 0.45) return { answerKeyPath: '', answerKeyType: '' };
+  if (keyCopiedCache.has(best.absPath)) return keyCopiedCache.get(best.absPath);
+
+  try {
+    const stat = fs.statSync(best.absPath);
+    if (stat.size > 4 * 1024 * 1024) return { answerKeyPath: '', answerKeyType: '' }; // keep repo snappy (<4 MB per key)
+    const keyHash = sha24(`dikki_key:${best.absPath}`);
+    const outName = `${keyHash}.${best.ext}`;
+    fs.copyFileSync(best.absPath, path.join(KEYS_DIR, outName));
+    const res = { answerKeyPath: `/reports/keys/${outName}`, answerKeyType: best.ext };
+    keyCopiedCache.set(best.absPath, res);
+    return res;
+  } catch {
+    return { answerKeyPath: '', answerKeyType: '' };
+  }
 }
 
 function readOfflineReportFile(relPath) {
@@ -181,6 +292,9 @@ for (const s of students) {
         detailFilesExported++;
       }
     }
+    const { answerKeyPath, answerKeyType } = tr.source === 'online_mcq'
+      ? { answerKeyPath: '', answerKeyType: '' }
+      : findAnswerKeyForTest(s.cls, tr.subject, tr.title);
     return {
       title: tr.title,
       subject: normSubj(tr.subject),
@@ -197,6 +311,8 @@ for (const s of students) {
       improvements: safeJson(tr.improvements_json, []),
       remarks: tr.overall_remarks || '',
       reportDetailKey: detailKey,
+      answerKeyPath,
+      answerKeyType,
     };
   });
 
@@ -226,5 +342,5 @@ for (const s of students) {
 }
 
 fs.writeFileSync(ROSTER_PATH, JSON.stringify(rosterOut, null, 2));
-console.log(`EXPORTED: ${exportedCount} private student report(s) + ${detailFilesExported} offline Typora Markdown report(s) -> public/reports/`);
+console.log(`EXPORTED: ${exportedCount} private student report(s) + ${detailFilesExported} offline Typora Markdown report(s) + ${keyCopiedCache.size} unique Question Paper/Marking Scheme file(s) -> public/reports/`);
 console.log(`UPDATED: ${ROSTER_PATH}`);

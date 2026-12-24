@@ -115,7 +115,7 @@ export default function App() {
   const [offlineModal, setOfflineModal] = useState(null); // { title, subject, date, marks, maxMarks, pct, content, loading }
 
   const openOfflineReport = (t) => {
-    if (!t?.reportDetailKey) return;
+    if (!t?.reportDetailKey && !t?.answerKeyPath) return;
     setOfflineModal({
       title: t.title,
       subject: t.subject,
@@ -124,12 +124,16 @@ export default function App() {
       maxMarks: t.maxMarks,
       pct: t.pct,
       content: '',
-      loading: true,
+      loading: Boolean(t.reportDetailKey),
+      answerKeyPath: t.answerKeyPath || '',
+      answerKeyType: t.answerKeyType || '',
     });
-    fetch(`/reports/detail/${t.reportDetailKey}.md`)
-      .then((r) => (r.ok ? r.text() : ''))
-      .then((txt) => setOfflineModal((prev) => (prev ? { ...prev, content: txt, loading: false } : null)))
-      .catch(() => setOfflineModal((prev) => (prev ? { ...prev, content: '', loading: false } : null)));
+    if (t.reportDetailKey) {
+      fetch(`/reports/detail/${t.reportDetailKey}.md`)
+        .then((r) => (r.ok ? r.text() : ''))
+        .then((txt) => setOfflineModal((prev) => (prev ? { ...prev, content: txt, loading: false } : null)))
+        .catch(() => setOfflineModal((prev) => (prev ? { ...prev, content: '', loading: false } : null)));
+    }
   };
 
   useEffect(() => {
@@ -1016,13 +1020,14 @@ export default function App() {
                                       <strong>Revise / Fix:</strong> <MathText text={t.improvements.join(' · ')} />
                                     </div>
                                   )}
-                                  {t.reportDetailKey && (
-                                    <div className="pt-1">
+                                  {(t.reportDetailKey || t.answerKeyPath) && (
+                                    <div className="pt-1 flex flex-wrap gap-2">
                                       <button
                                         onClick={() => openOfflineReport(t)}
                                         className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer"
                                       >
-                                        <BookOpen className="w-3.5 h-3.5" /> View Detailed Report
+                                        <BookOpen className="w-3.5 h-3.5" />
+                                        {t.answerKeyPath ? 'Report & Marking Scheme' : 'View Detailed Report'}
                                       </button>
                                     </div>
                                   )}
