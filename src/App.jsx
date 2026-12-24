@@ -651,7 +651,11 @@ export default function App() {
                   NTA-Style CBT Portal
                 </span>
               </div>
-              <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Student Dashboard</h1>
+              <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
+                {verifiedStudent?.name
+                  ? `${verifiedStudent.name} Performance Dashboard`
+                  : 'Student Performance Dashboard'}
+              </h1>
               <p className="text-slate-300 text-sm sm:text-base mt-1.5">
                 {verifiedStudent
                   ? `Showing ${verifiedStudent.classLevel} tests for ${verifiedStudent.name} (${verifiedStudent.rollNo})`
