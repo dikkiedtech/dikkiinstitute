@@ -279,7 +279,35 @@ if (fs.existsSync(NUMERICALS_ROOT)) {
   }
 }
 
-function findAnswerKeyForTest(cls, subj, title) {
+function exportKeyFile(absPath) {
+  if (!absPath || !fs.existsSync(absPath)) return { answerKeyPath: '', answerKeyType: '' };
+  if (keyCopiedCache.has(absPath)) return keyCopiedCache.get(absPath);
+  const rawExt = path.extname(absPath).toLowerCase().replace('.', '');
+  if (rawExt !== 'md' && rawExt !== 'markdown' && rawExt !== 'pdf' && rawExt !== '') {
+    return { answerKeyPath: '', answerKeyType: '' };
+  }
+  const ext = rawExt === 'pdf' ? 'pdf' : 'md';
+  try {
+    const stat = fs.statSync(absPath);
+    if (stat.size === 0 || stat.size > 4 * 1024 * 1024) return { answerKeyPath: '', answerKeyType: '' };
+    const keyHash = sha24(`dikki_key:${absPath}`);
+    const outName = `${keyHash}.${ext}`;
+    fs.copyFileSync(absPath, path.join(KEYS_DIR, outName));
+    const res = { answerKeyPath: `/reports/keys/${outName}`, answerKeyType: ext };
+    keyCopiedCache.set(absPath, res);
+    return res;
+  } catch {
+    return { answerKeyPath: '', answerKeyType: '' };
+  }
+}
+
+function findAnswerKeyForTest(cls, subj, title, directKeyPath = '') {
+  // 0. Highest priority: exact teacher-linked Question Paper / Marking Scheme stored on `tests.answer_key_path`
+  if (directKeyPath) {
+    const directRes = exportKeyFile(directKeyPath);
+    if (directRes.answerKeyPath) return directRes;
+  }
+
   const tTokens = tokenize(title);
   const tTags = extractTags(title);
   if (!tTokens.length && !tTags.isFullSyllabus && !tTags.isMidTerm) {
@@ -334,20 +362,7 @@ function findAnswerKeyForTest(cls, subj, title) {
 
   const threshold = best && best.priority >= 2.5 ? 0.50 : 0.62;
   if (!best || bestScore < threshold) return { answerKeyPath: '', answerKeyType: '' };
-  if (keyCopiedCache.has(best.absPath)) return keyCopiedCache.get(best.absPath);
-
-  try {
-    const stat = fs.statSync(best.absPath);
-    if (stat.size === 0 || stat.size > 4 * 1024 * 1024) return { answerKeyPath: '', answerKeyType: '' };
-    const keyHash = sha24(`dikki_key:${best.absPath}`);
-    const outName = `${keyHash}.${best.ext}`;
-    fs.copyFileSync(best.absPath, path.join(KEYS_DIR, outName));
-    const res = { answerKeyPath: `/reports/keys/${outName}`, answerKeyType: best.ext };
-    keyCopiedCache.set(best.absPath, res);
-    return res;
-  } catch {
-    return { answerKeyPath: '', answerKeyType: '' };
-  }
+  return exportKeyFile(best.absPath);
 }
 
 function readOfflineReportFile(relPath) {
@@ -392,8 +407,10 @@ const skillsStmt = db.prepare(`
   LIMIT 40
 `);
 
+const hasTestsKeyCol = db.prepare('PRAGMA table_info(tests)').all().some((c) => c.name === 'answer_key_path');
 const testsStmt = db.prepare(`
   SELECT t.title, t.subject, t.date, t.max_marks, t.source,
+         ${hasTestsKeyCol ? "t.answer_key_path" : "'' AS answer_key_path"},
          tr.id AS tr_id, tr.marks, tr.is_absent, tr.max_marks_override, tr.report_pct,
          tr.wrong_count, tr.unattempted_count, tr.total_questions,
          tr.strengths_json, tr.improvements_json, tr.overall_remarks, tr.report_file
@@ -475,7 +492,7 @@ for (const s of students) {
     }
     const { answerKeyPath, answerKeyType } = tr.source === 'online_mcq'
       ? { answerKeyPath: '', answerKeyType: '' }
-      : findAnswerKeyForTest(s.cls, tr.subject, tr.title);
+      : findAnswerKeyForTest(s.cls, tr.subject, tr.title, tr.answer_key_path || '');
     return {
       title: tr.title,
       subject: normSubj(tr.subject),
