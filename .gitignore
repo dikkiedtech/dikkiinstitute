@@ -1,0 +1,8 @@
+reference-bank/
+node_modules/
+dist/
+.DS_Store
+.env
+.env.local
+__pycache__/
+*.pyc

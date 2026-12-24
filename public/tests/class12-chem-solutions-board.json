@@ -1,0 +1,608 @@
+{
+  "id": "class12-chem-solutions-board",
+  "title": "Class 12 Chemistry — Solutions (CBSE Board MCQ Test)",
+  "classLevel": "Class 12",
+  "subject": "Chemistry",
+  "level": "CBSE Board",
+  "topics": [
+    "Concentration Terms",
+    "Solubility & Henry's Law",
+    "Raoult's Law & Vapour Pressure",
+    "Ideal & Non-Ideal Solutions",
+    "Colligative Properties",
+    "Osmosis & Osmotic Pressure",
+    "van 't Hoff Factor"
+  ],
+  "timeMinutes": 60,
+  "positiveMarks": 4,
+  "negativeMarks": -1,
+  "allowInstantCheck": false,
+  "createdAt": "2026-12-24",
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Concentration Terms",
+      "question": "Which of the following concentration terms is independent of temperature?",
+      "options": [
+        "Molarity (M)",
+        "Molality (m)",
+        "Normality (N)",
+        "Formality (F)"
+      ],
+      "correct": 1,
+      "explanation": "Molality (m) = moles of solute / mass of solvent in kg. Since mass does not change with temperature (unlike volume), molality is temperature-independent."
+    },
+    {
+      "id": 2,
+      "topic": "Concentration Terms",
+      "question": "What is the molarity of a solution prepared by dissolving 4 g of NaOH (molar mass = 40 g mol⁻¹) in water to make 250 mL of solution?",
+      "options": [
+        "0.1 M",
+        "0.2 M",
+        "0.4 M",
+        "0.8 M"
+      ],
+      "correct": 2,
+      "explanation": "Moles of NaOH = 4 / 40 = 0.1 mol. Volume = 250 mL = 0.25 L. Molarity M = n / V = 0.1 / 0.25 = 0.4 M."
+    },
+    {
+      "id": 3,
+      "topic": "Concentration Terms",
+      "question": "Calculate the molality of a solution containing 18 g of glucose (C₆H₁₂O₆, molar mass = 180 g mol⁻¹) dissolved in 500 g of water.",
+      "options": [
+        "0.1 m",
+        "0.2 m",
+        "0.4 m",
+        "0.5 m"
+      ],
+      "correct": 1,
+      "explanation": "Moles of glucose = 18 / 180 = 0.1 mol. Mass of solvent = 500 g = 0.5 kg. Molality m = 0.1 / 0.5 = 0.2 m."
+    },
+    {
+      "id": 4,
+      "topic": "Concentration Terms",
+      "question": "What is the mole fraction of ethanol (C₂H₅OH, M = 46 g mol⁻¹) in a solution containing 46 g of ethanol and 54 g of water (H₂O, M = 18 g mol⁻¹)?",
+      "options": [
+        "0.20",
+        "0.25",
+        "0.50",
+        "0.75"
+      ],
+      "correct": 1,
+      "explanation": "n(ethanol) = 46/46 = 1 mol; n(H₂O) = 54/18 = 3 mol. Mole fraction x(ethanol) = 1 / (1 + 3) = 1/4 = 0.25."
+    },
+    {
+      "id": 5,
+      "topic": "Concentration Terms",
+      "question": "If 10 g of a solute is dissolved in 90 g of water, the mass percentage (w/w) of the solute in the solution is:",
+      "options": [
+        "9%",
+        "10%",
+        "11.1%",
+        "90%"
+      ],
+      "correct": 1,
+      "explanation": "Total mass of solution = 10 + 90 = 100 g. Mass % (w/w) = (10 / 100) × 100 = 10%."
+    },
+    {
+      "id": 6,
+      "topic": "Concentration Terms",
+      "question": "A sample of 1000 g of seawater contains 6 × 10⁻³ g of dissolved oxygen (O₂). The concentration of O₂ in ppm is:",
+      "options": [
+        "0.6 ppm",
+        "6 ppm",
+        "60 ppm",
+        "600 ppm"
+      ],
+      "correct": 1,
+      "explanation": "ppm = (mass of solute / mass of solution) × 10⁶ = (0.006 / 1000) × 10⁶ = 6 ppm."
+    },
+    {
+      "id": 7,
+      "topic": "Concentration Terms",
+      "question": "What volume of 2 M HCl is required to prepare 500 mL of 0.5 M HCl solution by dilution?",
+      "options": [
+        "100 mL",
+        "125 mL",
+        "200 mL",
+        "250 mL"
+      ],
+      "correct": 1,
+      "explanation": "Using dilution law M₁V₁ = M₂V₂: 2 × V₁ = 0.5 × 500 → V₁ = 250 / 2 = 125 mL."
+    },
+    {
+      "id": 8,
+      "topic": "Solubility & Henry's Law",
+      "question": "According to Henry's law, at a constant temperature, the solubility of a gas in a liquid is directly proportional to the:",
+      "options": [
+        "Volume of liquid",
+        "Partial pressure of the gas above the solution",
+        "Molar mass of the gas",
+        "Viscosity of the liquid"
+      ],
+      "correct": 1,
+      "explanation": "Henry's law states p = Kₕ · x, so the mole fraction (solubility) x of the gas in liquid is directly proportional to its partial pressure p."
+    },
+    {
+      "id": 9,
+      "topic": "Solubility & Henry's Law",
+      "question": "Higher the value of Henry's law constant (Kₕ) for a gas at a given temperature, the:",
+      "options": [
+        "Higher is its solubility",
+        "Lower is its solubility",
+        "Solubility is unaffected",
+        "Gas liquefies immediately"
+      ],
+      "correct": 1,
+      "explanation": "From p = Kₕ · x, x = p / Kₕ. At the same pressure p, a larger Kₕ gives a smaller solubility x."
+    },
+    {
+      "id": 10,
+      "topic": "Solubility & Henry's Law",
+      "question": "A gas has a Henry's law constant Kₕ = 200 bar in water at 298 K. If its partial pressure above water is 2 bar, its mole fraction in water is:",
+      "options": [
+        "0.001",
+        "0.01",
+        "0.1",
+        "0.2"
+      ],
+      "correct": 1,
+      "explanation": "By Henry's law, p = Kₕ · x → x = p / Kₕ = 2 / 200 = 0.01."
+    },
+    {
+      "id": 11,
+      "topic": "Solubility & Henry's Law",
+      "question": "If the solubility of a gas in water at 1 bar is 0.004 mol L⁻¹, what will be its solubility at 2 bar (constant temperature)?",
+      "options": [
+        "0.002 mol L⁻¹",
+        "0.004 mol L⁻¹",
+        "0.008 mol L⁻¹",
+        "0.016 mol L⁻¹"
+      ],
+      "correct": 2,
+      "explanation": "Since solubility ∝ pressure at constant T, doubling the pressure from 1 bar to 2 bar doubles the solubility: 2 × 0.004 = 0.008 mol L⁻¹."
+    },
+    {
+      "id": 12,
+      "topic": "Solubility & Henry's Law",
+      "question": "Aquatic species feel more comfortable in cold water than in warm water because:",
+      "options": [
+        "Cold water has higher pH",
+        "Solubility of O₂ increases with decrease in temperature",
+        "Warm water is denser",
+        "Henry's constant Kₕ increases in cold water"
+      ],
+      "correct": 1,
+      "explanation": "Dissolution of gases in liquids is exothermic; by Le Chatelier's principle, solubility of O₂ increases at lower temperatures (lower Kₕ)."
+    },
+    {
+      "id": 13,
+      "topic": "Solubility & Henry's Law",
+      "question": "To avoid the painful condition called 'bends' in scuba divers, breathing tanks are diluted with which inert gas?",
+      "options": [
+        "Argon",
+        "Helium",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "correct": 1,
+      "explanation": "Scuba divers use air diluted with helium (~11.7% He) because helium has very low solubility in blood even under high underwater pressure."
+    },
+    {
+      "id": 14,
+      "topic": "Raoult's Law & Vapour Pressure",
+      "question": "For a solution of two volatile liquids A and B, Raoult's law states that the partial vapour pressure of component A is:",
+      "options": [
+        "pₐ = pₐ⁰ / xₐ",
+        "pₐ = pₐ⁰ · xₐ",
+        "pₐ = pₐ⁰ + xₐ",
+        "pₐ = pₐ⁰ · (1 + xₐ)"
+      ],
+      "correct": 1,
+      "explanation": "Raoult's law states that for each volatile component, its partial vapour pressure equals the product of its vapour pressure in pure state (pₐ⁰) and its mole fraction (xₐ)."
+    },
+    {
+      "id": 15,
+      "topic": "Raoult's Law & Vapour Pressure",
+      "question": "At 300 K, pure liquids A and B have vapour pressures pₐ⁰ = 100 mmHg and pᵦ⁰ = 60 mmHg. For an ideal solution with mole fraction xₐ = 0.4, the total vapour pressure is:",
+      "options": [
+        "64 mmHg",
+        "76 mmHg",
+        "80 mmHg",
+        "96 mmHg"
+      ],
+      "correct": 1,
+      "explanation": "xᵦ = 1 − 0.4 = 0.6. P(total) = pₐ⁰xₐ + pᵦ⁰xᵦ = (100)(0.4) + (60)(0.6) = 40 + 36 = 76 mmHg."
+    },
+    {
+      "id": 16,
+      "topic": "Raoult's Law & Vapour Pressure",
+      "question": "An equimolar ideal solution of two liquids A and B has pₐ⁰ = 80 mmHg and pᵦ⁰ = 80 mmHg. The mole fraction of A in the vapour phase (yₐ) is:",
+      "options": [
+        "0.25",
+        "0.40",
+        "0.50",
+        "0.80"
+      ],
+      "correct": 2,
+      "explanation": "Equimolar means xₐ = xᵦ = 0.5. pₐ = 80 × 0.5 = 40 mmHg, pᵦ = 40 mmHg, P = 80 mmHg. By Dalton's law, yₐ = pₐ / P = 40 / 80 = 0.50."
+    },
+    {
+      "id": 17,
+      "topic": "Raoult's Law & Vapour Pressure",
+      "question": "Pure water has vapour pressure 80 mmHg at a given temperature. If a non-volatile solute is added so that its mole fraction is 0.2, the vapour pressure of the solution is:",
+      "options": [
+        "16 mmHg",
+        "40 mmHg",
+        "64 mmHg",
+        "78 mmHg"
+      ],
+      "correct": 2,
+      "explanation": "x(solvent) = 1 − x(solute) = 1 − 0.2 = 0.8. p(solution) = p⁰ · x(solvent) = 80 × 0.8 = 64 mmHg."
+    },
+    {
+      "id": 18,
+      "topic": "Raoult's Law & Vapour Pressure",
+      "question": "The vapour pressure of pure benzene at a certain temperature is 200 mmHg, and that of a solution containing a non-volatile solute is 190 mmHg. The relative lowering of vapour pressure is:",
+      "options": [
+        "0.005",
+        "0.05",
+        "0.10",
+        "0.95"
+      ],
+      "correct": 1,
+      "explanation": "RLVP = (p⁰ − p) / p⁰ = (200 − 190) / 200 = 10 / 200 = 0.05."
+    },
+    {
+      "id": 19,
+      "topic": "Raoult's Law & Vapour Pressure",
+      "question": "What is the approximate molarity of pure water at room temperature (density = 1 g mL⁻¹)?",
+      "options": [
+        "18 M",
+        "36 M",
+        "55.55 M",
+        "100 M"
+      ],
+      "correct": 2,
+      "explanation": "1 L of pure water has mass = 1000 g. Moles of H₂O = 1000 / 18 ≈ 55.55 mol. Thus molarity = 55.55 M."
+    },
+    {
+      "id": 20,
+      "topic": "Raoult's Law & Vapour Pressure",
+      "question": "Henry's law becomes a special case of Raoult's law when:",
+      "options": [
+        "Kₕ = 0",
+        "Kₕ = p₁⁰",
+        "x₁ = 1",
+        "T = 0 K"
+      ],
+      "correct": 1,
+      "explanation": "Comparing p = Kₕ · x (Henry's law) with p = p₁⁰ · x (Raoult's law), they become identical when Kₕ = p₁⁰."
+    },
+    {
+      "id": 21,
+      "topic": "Ideal & Non-Ideal Solutions",
+      "question": "Which condition is NOT true for an ideal solution?",
+      "options": [
+        "ΔH(mix) = 0",
+        "ΔV(mix) = 0",
+        "Obeys Raoult's law at all concentrations",
+        "ΔS(mix) = 0"
+      ],
+      "correct": 3,
+      "explanation": "For an ideal solution, ΔH(mix) = 0 and ΔV(mix) = 0, but mixing is spontaneous so ΔS(mix) > 0 (never zero)."
+    },
+    {
+      "id": 22,
+      "topic": "Ideal & Non-Ideal Solutions",
+      "question": "Which pair of liquids forms a nearly ideal solution?",
+      "options": [
+        "Ethanol and acetone",
+        "Chloroform and acetone",
+        "n-Hexane and n-heptane",
+        "Water and nitric acid"
+      ],
+      "correct": 2,
+      "explanation": "n-Hexane and n-heptane have very similar structures and intermolecular (dispersion) forces, so they form an ideal solution."
+    },
+    {
+      "id": 23,
+      "topic": "Ideal & Non-Ideal Solutions",
+      "question": "A mixture of ethanol and acetone shows positive deviation from Raoult's law because:",
+      "options": [
+        "New H-bonds form between ethanol and acetone",
+        "Acetone breaks hydrogen bonds between ethanol molecules",
+        "ΔH(mix) < 0",
+        "ΔV(mix) < 0"
+      ],
+      "correct": 1,
+      "explanation": "Acetone molecules enter between ethanol molecules and break some H-bonds, weakening A–B interactions and increasing vapour pressure (positive deviation)."
+    },
+    {
+      "id": 24,
+      "topic": "Ideal & Non-Ideal Solutions",
+      "question": "Which pair exhibits NEGATIVE deviation from Raoult's law?",
+      "options": [
+        "Ethanol + water",
+        "Chloroform + acetone",
+        "Carbon disulphide + acetone",
+        "Benzene + toluene"
+      ],
+      "correct": 1,
+      "explanation": "Chloroform (CHCl₃) forms a strong hydrogen bond with acetone ((CH₃)₂CO), making A–B attractions stronger than A–A and B–B → lower vapour pressure (negative deviation)."
+    },
+    {
+      "id": 25,
+      "topic": "Ideal & Non-Ideal Solutions",
+      "question": "Solutions that show large NEGATIVE deviation from Raoult's law form which type of azeotrope at a specific composition?",
+      "options": [
+        "Minimum boiling azeotrope",
+        "Maximum boiling azeotrope",
+        "Ideal azeotrope",
+        "No azeotrope"
+      ],
+      "correct": 1,
+      "explanation": "Large negative deviation lowers vapour pressure sharply, so a higher temperature is needed to boil the mixture — forming a maximum boiling azeotrope (e.g., 68% HNO₃ + 32% H₂O)."
+    },
+    {
+      "id": 26,
+      "topic": "Ideal & Non-Ideal Solutions",
+      "question": "An azeotropic mixture of two liquids boils at a constant temperature because:",
+      "options": [
+        "Both liquids have the same density",
+        "Liquid and vapour phases have the same composition",
+        "It does not obey conservation of mass",
+        "ΔH(mix) is always zero"
+      ],
+      "correct": 1,
+      "explanation": "Azeotropes have identical composition in both liquid and vapour phases, so they distill over unchanged at a constant boiling point."
+    },
+    {
+      "id": 27,
+      "topic": "Colligative Properties",
+      "question": "The boiling point of a 1 molal aqueous glucose solution (Kb for water = 0.52 K kg mol⁻¹; Tb⁰ = 373 K) is:",
+      "options": [
+        "372.48 K",
+        "373.00 K",
+        "373.52 K",
+        "374.04 K"
+      ],
+      "correct": 2,
+      "explanation": "ΔTb = Kb × m = 0.52 × 1 = 0.52 K. Therefore Tb = 373 + 0.52 = 373.52 K."
+    },
+    {
+      "id": 28,
+      "topic": "Colligative Properties",
+      "question": "What is the freezing point of a 0.5 molal aqueous urea solution? (Kf for water = 1.86 K kg mol⁻¹)",
+      "options": [
+        "−0.465 °C",
+        "−0.93 °C",
+        "−1.86 °C",
+        "−3.72 °C"
+      ],
+      "correct": 1,
+      "explanation": "ΔTf = Kf × m = 1.86 × 0.5 = 0.93 K. Freezing point Tf = 0 − 0.93 = −0.93 °C."
+    },
+    {
+      "id": 29,
+      "topic": "Colligative Properties",
+      "question": "18 g of a non-volatile solute dissolved in 100 g of water raises its boiling point by 0.52 K. If Kb = 0.52 K kg mol⁻¹, the molar mass of the solute is:",
+      "options": [
+        "60 g mol⁻¹",
+        "90 g mol⁻¹",
+        "180 g mol⁻¹",
+        "342 g mol⁻¹"
+      ],
+      "correct": 2,
+      "explanation": "M₂ = (Kb × w₂ × 1000) / (ΔTb × w₁) = (0.52 × 18 × 1000) / (0.52 × 100) = 180 g mol⁻¹."
+    },
+    {
+      "id": 30,
+      "topic": "Colligative Properties",
+      "question": "Calculate the depression in freezing point (ΔTf) when 31 g of ethylene glycol (M = 62 g mol⁻¹) is mixed with 500 g of water. (Kf = 1.86 K kg mol⁻¹)",
+      "options": [
+        "0.93 K",
+        "1.86 K",
+        "2.79 K",
+        "3.72 K"
+      ],
+      "correct": 1,
+      "explanation": "Moles of ethylene glycol = 31/62 = 0.5 mol. Molality m = 0.5 / 0.5 = 1 m. ΔTf = Kf × m = 1.86 × 1 = 1.86 K."
+    },
+    {
+      "id": 31,
+      "topic": "Colligative Properties",
+      "question": "How many grams of glucose (M = 180 g mol⁻¹) must be dissolved in 1 kg of water to raise its boiling point by 0.52 K? (Kb = 0.52 K kg mol⁻¹)",
+      "options": [
+        "90 g",
+        "120 g",
+        "180 g",
+        "360 g"
+      ],
+      "correct": 2,
+      "explanation": "ΔTb = Kb × m → m = 0.52 / 0.52 = 1 mol kg⁻¹. In 1 kg water, 1 mol glucose = 180 g."
+    },
+    {
+      "id": 32,
+      "topic": "Colligative Properties",
+      "question": "Colligative properties of a dilute solution depend strictly upon the:",
+      "options": [
+        "Nature of solute particles",
+        "Number of solute particles",
+        "Size of solute particles",
+        "Colour of the solution"
+      ],
+      "correct": 1,
+      "explanation": "Colligative properties (RLVP, ΔTb, ΔTf, π) depend only on the number (concentration) of solute particles, not on their chemical identity."
+    },
+    {
+      "id": 33,
+      "topic": "Colligative Properties",
+      "question": "Ethylene glycol is added to car radiator water in cold countries because it:",
+      "options": [
+        "Increases freezing point of water",
+        "Lowers freezing point of water (antifreeze)",
+        "Increases vapour pressure",
+        "Prevents evaporation only"
+      ],
+      "correct": 1,
+      "explanation": "Ethylene glycol acts as an antifreeze by lowering the freezing point of water so radiator water does not freeze in winter."
+    },
+    {
+      "id": 34,
+      "topic": "Osmosis & Osmotic Pressure",
+      "question": "Calculate the osmotic pressure (π) of a 0.1 M aqueous glucose solution at 300 K. (R = 0.082 L atm K⁻¹ mol⁻¹)",
+      "options": [
+        "0.246 atm",
+        "1.23 atm",
+        "2.46 atm",
+        "24.6 atm"
+      ],
+      "correct": 2,
+      "explanation": "π = C · R · T = 0.1 × 0.082 × 300 = 2.46 atm."
+    },
+    {
+      "id": 35,
+      "topic": "Osmosis & Osmotic Pressure",
+      "question": "A 5% (w/v) aqueous solution of urea (M = 60 g mol⁻¹) is isotonic with which glucose (M = 180 g mol⁻¹) solution at the same temperature?",
+      "options": [
+        "5% (w/v)",
+        "10% (w/v)",
+        "15% (w/v)",
+        "20% (w/v)"
+      ],
+      "correct": 2,
+      "explanation": "Isotonic means equal molarity: (w/M)urea = (w/M)glucose → 5/60 = w/180 → w = (5 × 180)/60 = 15% (w/v)."
+    },
+    {
+      "id": 36,
+      "topic": "Osmosis & Osmotic Pressure",
+      "question": "10 g of a polymer dissolved in 1 L of solution develops an osmotic pressure of 0.82 atm at 300 K. (R = 0.082 L atm K⁻¹ mol⁻¹). Its molar mass is:",
+      "options": [
+        "150 g mol⁻¹",
+        "250 g mol⁻¹",
+        "300 g mol⁻¹",
+        "600 g mol⁻¹"
+      ],
+      "correct": 2,
+      "explanation": "M = (w · R · T) / (π · V) = (10 × 0.082 × 300) / (0.82 × 1) = 246 / 0.82 = 300 g mol⁻¹."
+    },
+    {
+      "id": 37,
+      "topic": "Osmosis & Osmotic Pressure",
+      "question": "Why is the osmotic pressure method preferred over other colligative properties for determining molar masses of polymers and proteins?",
+      "options": [
+        "It requires very high temperatures",
+        "It gives large measurable pressure even for dilute solutions at room temperature",
+        "Polymers do not obey Raoult's law",
+        "It uses no solvent"
+      ],
+      "correct": 1,
+      "explanation": "Macromolecules are unstable at high temperatures and have very small ΔTb/ΔTf; osmotic pressure is measurable at room temperature using molarity."
+    },
+    {
+      "id": 38,
+      "topic": "Osmosis & Osmotic Pressure",
+      "question": "Reverse osmosis occurs when the pressure applied on the solution side is:",
+      "options": [
+        "Zero",
+        "Less than osmotic pressure (π)",
+        "Equal to osmotic pressure (π)",
+        "Greater than osmotic pressure (π)"
+      ],
+      "correct": 3,
+      "explanation": "When external pressure > π is applied on the solution side, pure solvent flows out through the semipermeable membrane — used in desalination of seawater."
+    },
+    {
+      "id": 39,
+      "topic": "van 't Hoff Factor",
+      "question": "Assuming complete dissociation in aqueous solution, the van 't Hoff factor (i) for K₂SO₄ is:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 2,
+      "explanation": "K₂SO₄ → 2K⁺ + SO₄²⁻ produces 3 ions per formula unit. Therefore i = 3."
+    },
+    {
+      "id": 40,
+      "topic": "van 't Hoff Factor",
+      "question": "Assuming 100% ionisation in dilute aqueous solution, what is the van 't Hoff factor (i) of K₄[Fe(CN)₆]?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": 2,
+      "explanation": "K₄[Fe(CN)₆] → 4K⁺ + [Fe(CN)₆]⁴⁻ gives 4 + 1 = 5 ions. Complex ion [Fe(CN)₆]⁴⁻ does not dissociate further, so i = 5."
+    },
+    {
+      "id": 41,
+      "topic": "van 't Hoff Factor",
+      "question": "Acetic acid dimerises in benzene (2CH₃COOH ⇌ (CH₃COOH)₂). If the degree of association is α = 0.8, the van 't Hoff factor (i) is:",
+      "options": [
+        "0.2",
+        "0.4",
+        "0.6",
+        "1.4"
+      ],
+      "correct": 2,
+      "explanation": "For dimerisation (n = 2), i = 1 − α/2 = 1 − 0.8/2 = 1 − 0.4 = 0.6."
+    },
+    {
+      "id": 42,
+      "topic": "van 't Hoff Factor",
+      "question": "If NaCl is 80% dissociated in an aqueous solution, its van 't Hoff factor (i) is:",
+      "options": [
+        "1.2",
+        "1.6",
+        "1.8",
+        "2.0"
+      ],
+      "correct": 2,
+      "explanation": "For NaCl, n = 2 (Na⁺ + Cl⁻). i = 1 + (n − 1)α = 1 + (2 − 1)(0.8) = 1.8."
+    },
+    {
+      "id": 43,
+      "topic": "van 't Hoff Factor",
+      "question": "Calculate the depression in freezing point (ΔTf) for a 0.1 m NaCl solution if i = 1.9 and Kf = 1.86 K kg mol⁻¹.",
+      "options": [
+        "0.186 K",
+        "0.3534 K",
+        "0.372 K",
+        "1.86 K"
+      ],
+      "correct": 1,
+      "explanation": "ΔTf = i · Kf · m = 1.9 × 1.86 × 0.1 = 0.3534 K."
+    },
+    {
+      "id": 44,
+      "topic": "van 't Hoff Factor",
+      "question": "If acetic acid (normal molar mass = 60 g mol⁻¹) completely dimerises in benzene (i = 0.5), its observed molar mass will be:",
+      "options": [
+        "30 g mol⁻¹",
+        "60 g mol⁻¹",
+        "90 g mol⁻¹",
+        "120 g mol⁻¹"
+      ],
+      "correct": 3,
+      "explanation": "i = M(normal) / M(observed) → M(observed) = 60 / 0.5 = 120 g mol⁻¹."
+    },
+    {
+      "id": 45,
+      "topic": "van 't Hoff Factor",
+      "question": "Which of the following 0.1 M aqueous solutions will have the LOWEST freezing point (assuming complete dissociation)?",
+      "options": [
+        "Glucose",
+        "Urea",
+        "NaCl",
+        "BaCl₂"
+      ],
+      "correct": 3,
+      "explanation": "Lowest freezing point means largest ΔTf = i·Kf·m. For glucose/urea i = 1; NaCl i = 2; BaCl₂ → Ba²⁺ + 2Cl⁻ has i = 3 (largest)."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dikki Institute MCQ Test",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "classLevel",
+    "subject",
+    "level",
+    "topics",
+    "timeMinutes",
+    "positiveMarks",
+    "negativeMarks",
+    "allowInstantCheck",
+    "createdAt",
+    "questions"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "title": { "type": "string", "minLength": 3 },
+    "classLevel": { "type": "string" },
+    "subject": { "type": "string" },
+    "level": { "type": "string", "enum": ["JEE Mains", "CBSE Board", "School Practice"] },
+    "topics": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "timeMinutes": { "type": "integer", "minimum": 0 },
+    "positiveMarks": { "type": "number", "minimum": 0 },
+    "negativeMarks": { "type": "number", "maximum": 0 },
+    "allowInstantCheck": { "type": "boolean" },
+    "createdAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "topic", "question", "options", "correct", "explanation"],
+        "properties": {
+          "id": { "type": "integer", "minimum": 1 },
+          "topic": { "type": "string", "minLength": 1 },
+          "question": { "type": "string", "minLength": 5 },
+          "options": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "correct": { "type": "integer", "minimum": 0, "maximum": 3 },
+          "explanation": { "type": "string", "minLength": 5 }
+        }
+      }
+    }
+  }
+}
