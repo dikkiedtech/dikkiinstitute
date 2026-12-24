@@ -46,7 +46,7 @@ Load the matching profile below whenever generating a test via `/create-mcq-test
 
 ---
 
-## 4. CBSE Board / School Practice (Classes 9–12)
+## 4. CBSE / School Practice (Classes 9–12)
 - **Marking Scheme:** `positiveMarks: 1`, `negativeMarks: 0` (no negative marking, unless the teacher explicitly asks for `+4 / -1`).
 - **Default Timer:** `0` (untimed) for practice, or `60`–`120` min for mock exams.
 - **Instant Check:** `allowInstantCheck: true` for untimed practice; `false` for timed exams.
@@ -55,6 +55,11 @@ Load the matching profile below whenever generating a test via `/create-mcq-test
   - `≥ 20%` **Assertion–Reason** MCQs (authentic CBSE 4-option phrasing)
   - `≥ 25%` competency / real-life scenario / mini case-based MCQs
   - `≥ 15%` diagram / graph / formula-application MCQs (inline `<svg>` with zero `$`)
+- **CBSE Only Numerical MCQs Sub-Mode** *(inherits `dikki-numerical-creator` rules)*:
+  - When **`Only Numerical MCQs`** is enabled for **CBSE / School Practice**, **100% of questions must be numerical/calculation-based MCQs** strictly inside the rationalised CBSE 2026–27 syllabus.
+  - Calibrate strictly to the chosen **Difficulty Level**: **`NCERT`** (standard clean values), **`Board Level`** (exam-weightage SI-unit problems), **`HOTS / Competency`** (multi-step/tricky applications), or **`Mix`**.
+  - Check **every** calculation, unit conversion, and `options[correct]` value independently in **Python**.
+  - Write **every** `explanation` in clear, step-by-step **`Given → Formula → Substitution → Boxed Final Answer with SI Units`** format so students can learn directly from the Report Card.
 - **Syllabus:** Strictly **CBSE 2026–27 rationalised NCERT syllabus**.
   - *Class 9 Mandatory Books:* Maths = ***Ganita Manjari*** (`iemh101–206`), Science = ***Exploration*** (`iesc101–113`). Zero legacy books.
 
