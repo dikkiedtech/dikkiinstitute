@@ -108,6 +108,7 @@ export default function App() {
   }); // { name, classLevel, rollNo, subjects }
   const [catalogSubject, setCatalogSubject] = useState('all');
   const [homeTab, setHomeTab] = useState('tests'); // tests | reports
+  const [reportSort, setReportSort] = useState('newest'); // newest | highest | lowest | subject
   const [studentReports, setStudentReports] = useState([]);
   const [loadingReports, setLoadingReports] = useState(false);
   const [hubReport, setHubReport] = useState(null);
@@ -1073,18 +1074,101 @@ export default function App() {
                         );
                       })()}
 
-                      {/* 4. Subjective Test Reports (from Coaching Hub) */}
-                      {hubReport?.subjectiveTests?.length > 0 && (() => {
-                        const filteredSubj = hubReport.subjectiveTests.filter(
-                          (t) => catalogSubject === 'all' || normSubj(t.subject) === catalogSubject
+                      {/* 4. Assigned Subjective Tests (pending + auto-updated marks once graded!) */}
+                      {hubReport?.assignedSubjectiveTests?.length > 0 && (() => {
+                        const filteredAssigned = hubReport.assignedSubjectiveTests.filter(
+                          (a) => catalogSubject === 'all' || normSubj(a.subject) === catalogSubject
                         );
-                        if (filteredSubj.length === 0) return null;
+                        if (filteredAssigned.length === 0) return null;
                         return (
                           <div className="space-y-3">
                             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-                              <BookOpen className="w-4 h-4 text-indigo-600" />
-                              Subjective &amp; Graded Test Reports ({filteredSubj.length})
+                              <ListChecks className="w-4 h-4 text-amber-600" />
+                              Assigned Subjective Tests ({filteredAssigned.length})
                             </h3>
+                            <div className="space-y-2.5">
+                              {filteredAssigned.map((a, idx) => (
+                                <div key={a.id || idx} className="rounded-2xl border border-amber-200 bg-amber-50/40 p-4 flex flex-wrap items-center justify-between gap-3">
+                                  <div className="min-w-0 space-y-1">
+                                    <div className="flex flex-wrap items-center gap-1.5">
+                                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white text-indigo-700 border border-indigo-200">
+                                        {a.subject}
+                                      </span>
+                                      {a.status === 'graded' ? (
+                                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
+                                          Graded · {a.marks}/{a.maxMarks} ({a.pct}%)
+                                        </span>
+                                      ) : (
+                                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-200">
+                                          Assigned · Pending
+                                        </span>
+                                      )}
+                                      {a.assignedAt && <span className="text-[10.5px] text-slate-400">{a.assignedAt}</span>}
+                                    </div>
+                                    <div className="text-sm font-bold text-slate-900">{a.title}</div>
+                                    {a.note && <div className="text-[11px] text-slate-600">{a.note}</div>}
+                                  </div>
+                                  <div className="flex items-center gap-2 shrink-0">
+                                    {(a.reportDetailKey || a.answerKeyPath) && (
+                                      <button
+                                        type="button"
+                                        onClick={() => openOfflineReport({
+                                          title: a.title,
+                                          subject: a.subject,
+                                          date: a.assignedAt,
+                                          marks: a.marks,
+                                          maxMarks: a.maxMarks,
+                                          pct: a.pct,
+                                          reportDetailKey: a.reportDetailKey || '',
+                                          answerKeyPath: a.answerKeyPath || '',
+                                          answerKeyType: a.answerKeyType || '',
+                                        }, a.completed ? 'report' : 'key')}
+                                        className="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition cursor-pointer"
+                                      >
+                                        {a.completed ? 'Report & Marking Scheme' : 'Open Question Paper'}
+                                      </button>
+                                    )}
+                                  </div>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        );
+                      })()}
+
+                      {/* 5. Subjective Test Reports (from Coaching Hub) with Subject Filter & Sorting */}
+                      {hubReport?.subjectiveTests?.length > 0 && (() => {
+                        const filteredSubj = hubReport.subjectiveTests
+                          .filter((t) => catalogSubject === 'all' || normSubj(t.subject) === catalogSubject)
+                          .slice()
+                          .sort((a, b) => {
+                            if (reportSort === 'highest') return (b.pct ?? -1) - (a.pct ?? -1);
+                            if (reportSort === 'lowest') return (a.pct ?? 999) - (b.pct ?? 999);
+                            if (reportSort === 'subject') {
+                              const cmp = String(a.subject || '').localeCompare(String(b.subject || ''));
+                              return cmp !== 0 ? cmp : String(b.date || '').localeCompare(String(a.date || ''));
+                            }
+                            return String(b.date || '').localeCompare(String(a.date || ''));
+                          });
+                        if (filteredSubj.length === 0) return null;
+                        return (
+                          <div className="space-y-3">
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
+                                <BookOpen className="w-4 h-4 text-indigo-600" />
+                                Subjective &amp; Graded Test Reports ({filteredSubj.length})
+                              </h3>
+                              <select
+                                value={reportSort}
+                                onChange={(e) => setReportSort(e.target.value)}
+                                className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                              >
+                                <option value="newest">Sort: Newest First</option>
+                                <option value="highest">Sort: Highest Score (%)</option>
+                                <option value="lowest">Sort: Lowest Score (%)</option>
+                                <option value="subject">Sort: Subject (A–Z)</option>
+                              </select>
+                            </div>
                             <div className="space-y-2.5">
                               {filteredSubj.map((t, idx) => (
                                 <div key={idx} className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2">

@@ -503,6 +503,17 @@ for (const [skey, smap] of classSubjectTotals.entries()) {
   subjectRankByKey.set(skey, buildRankingMap(smap));
 }
 
+// Pre-load assigned subjective tests/worksheets from student_content_assignments
+let allAssignments = [];
+try {
+  allAssignments = db.prepare(`
+    SELECT id, item_key, item_kind, title, class_tab, subject, ref_url_or_path, student_id, status, note, assigned_at
+    FROM student_content_assignments
+    WHERE item_kind != 'mcq' AND (status IS NULL OR lower(status) != 'archived')
+    ORDER BY assigned_at DESC, id DESC
+  `).all();
+} catch {}
+
 const rosterOut = {};
 let exportedCount = 0;
 let detailFilesExported = 0;
@@ -623,11 +634,65 @@ for (const s of students) {
     subjectRanks,
   } : null;
 
+  // Map assigned subjective tests/worksheets -> auto-mark completed with marks when graded in Coaching Hub
+  const myAssignments = allAssignments.filter(
+    (a) => Number(a.student_id) === Number(s.id) || (a.student_id === null && a.class_tab === s.cls)
+  );
+  const assignedSubjectiveTests = myAssignments.map((a) => {
+    const aSubj = normSubj(a.subject);
+    const aTokens = tokenize(a.title);
+    const aSet = new Set(aTokens);
+    // Match against graded subjectiveTests (auto-updates marks & report once student attempts & gets graded!)
+    let matched = null;
+    let bestScore = 0;
+    for (const gt of subjectiveTests) {
+      if (gt.source === 'online_mcq') continue;
+      if (aSubj && gt.subject && normSubj(gt.subject) !== aSubj) continue;
+      const gTokens = tokenize(gt.title);
+      if (!aTokens.length || !gTokens.length) continue;
+      let inter = 0;
+      for (const tok of gTokens) if (aSet.has(tok)) inter++;
+      const score = inter / Math.max(1, new Set([...aTokens, ...gTokens]).size);
+      if (score > bestScore) { bestScore = score; matched = gt; }
+    }
+    const isMatched = Boolean(matched && bestScore >= 0.45);
+    const isGraded = Boolean(isMatched && !matched.isAbsent && matched.marks !== null && matched.marks !== undefined);
+
+    let paperPath = '';
+    let paperType = '';
+    if (a.ref_url_or_path && fs.existsSync(a.ref_url_or_path)) {
+      const res = exportKeyFile(a.ref_url_or_path);
+      paperPath = res.answerKeyPath;
+      paperType = res.answerKeyType;
+    } else if (isMatched && matched.answerKeyPath) {
+      paperPath = matched.answerKeyPath;
+      paperType = matched.answerKeyType;
+    }
+
+    return {
+      id: a.id,
+      title: a.title,
+      subject: aSubj || 'General',
+      itemKind: a.item_kind || 'test',
+      assignedAt: String(a.assigned_at || '').slice(0, 10),
+      note: a.note || '',
+      status: isGraded ? 'graded' : (isMatched && matched.isAbsent ? 'absent' : 'pending'),
+      completed: isGraded,
+      marks: isGraded ? matched.marks : null,
+      maxMarks: isGraded ? matched.maxMarks : null,
+      pct: isGraded ? matched.pct : null,
+      reportDetailKey: isMatched ? matched.reportDetailKey : '',
+      answerKeyPath: paperPath,
+      answerKeyType: paperType,
+    };
+  });
+
   const payload = {
     classLevel: s.cls,
     subjects: subjList,
     updatedAt: new Date().toISOString().slice(0, 10),
     classRank,
+    assignedSubjectiveTests,
     analysis: plan ? {
       testsAnalyzed: plan.tests_analyzed,
       overallAvg: plan.overall_avg !== null ? Math.round(plan.overall_avg * 10) / 10 : null,
