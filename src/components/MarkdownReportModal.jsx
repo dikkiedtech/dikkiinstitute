@@ -75,9 +75,9 @@ export default function MarkdownReportModal({
 
   const parseQuestionSections = (raw, preferSolutions = false) => {
     let text = String(raw || '').replace(/\r\n/g, '\n');
-    // For combined Question Paper + Marking Scheme markdown files, prefer the Marking Scheme / Solutions section
+    // For combined Question Paper + Marking Scheme markdown files, jump straight to the Answer Key / Marking Scheme section
     if (preferSolutions) {
-      const splitMatch = text.search(/^#{1,3}\s*(?:marking\s*scheme|answer\s*key|detailed\s*solutions|solutions\s*&|step[- ]wise\s*marking)/im);
+      const splitMatch = text.search(/^#{1,4}\s*[\*_\s]*(?:answer\s*key|marking\s*scheme|detailed\s*solutions|solutions\s*&|step[- ]wise\s*marking)/im);
       if (splitMatch !== -1) text = text.slice(splitMatch);
     }
     const lines = text.split('\n');
@@ -87,30 +87,83 @@ export default function MarkdownReportModal({
     let currentNum = null;
     let buf = [];
 
+    const setEntry = (qNum, body) => {
+      const cleanBody = String(body || '').replace(/&amp;/g, '&').trim();
+      if (!cleanBody) return;
+      if (!map.has(qNum)) order.push(qNum);
+      map.set(qNum, map.has(qNum) ? `${map.get(qNum)}\n\n${cleanBody}` : cleanBody);
+    };
+
     const flush = () => {
       if (currentNum !== null) {
-        const body = buf.join('\n').trim();
-        if (body) {
-          if (!map.has(currentNum)) order.push(currentNum);
-          map.set(currentNum, map.has(currentNum) ? `${map.get(currentNum)}\n\n${body}` : body);
-        }
+        setEntry(currentNum, buf.join('\n'));
       }
       buf = [];
     };
 
-    for (const rawLine of lines) {
+    for (let i = 0; i < lines.length; i++) {
+      const rawLine = lines[i];
       const trimmed = rawLine.trim();
-      const plain = trimmed.replace(/^\*{1,2}/, '').replace(/\*{1,2}$/, '').replace(/^#{1,4}\s*/, '').trim();
-      // Matches: "Question 1:", "**Question 1:**", "### Q1.", "**Q1.**", "Q.1)", etc.
-      const m = plain.match(/^(?:Question|Q\.?)\s*(\d+)\s*(?:[:.)—–-]|$)(.*)$/i);
+
+      // Skip markdown section headers once inside solutions (e.g. "## SECTION B: VERY SHORT ANSWER")
+      if (preferSolutions && /^#{1,4}\s*[\*_\s]*section\b/i.test(trimmed)) {
+        flush();
+        currentNum = null;
+        continue;
+      }
+
+      // Parse horizontal MCQ answer key tables:
+      // | Q1 | Q2 | ... | Q20 |
+      // | :---: | :---: | ... |
+      // | **(b)** | **(b)** | ... |
+      if (preferSolutions && isPipeRow(trimmed) && i + 2 < lines.length && isAlignRow(lines[i + 1].trim()) && isPipeRow(lines[i + 2].trim())) {
+        const heads = splitCells(trimmed);
+        const vals = splitCells(lines[i + 2].trim());
+        const qHeads = heads.map((h) => h.replace(/\*/g, '').trim().match(/^Q\.?\s*(\d+)$/i));
+        if (qHeads.filter(Boolean).length >= 2) {
+          flush();
+          currentNum = null;
+          qHeads.forEach((qh, idx) => {
+            if (qh && vals[idx]) {
+              setEntry(String(Number(qh[1])), `**Correct Answer:** ${vals[idx].trim()}`);
+            }
+          });
+          i += 2;
+          continue;
+        }
+      }
+
+      // Parse vertical MCQ answer key tables (| **Q1** / **1** | **(b)** | reason |)
+      if (preferSolutions && isPipeRow(trimmed) && !isAlignRow(trimmed)) {
+        const cells = splitCells(trimmed);
+        const qCell = (cells[0] || '').replace(/\*/g, '').trim().match(/^(?:Q\.?\s*)?(\d+)$/i);
+        if (qCell && cells.length >= 2) {
+          const rest = cells.slice(1).filter(Boolean).join(' — ');
+          if (rest && !/^(?:ans|answer|key|correct)/i.test(cells[1])) {
+            setEntry(String(Number(qCell[1])), `**Correct Answer:** ${rest}`);
+            continue;
+          }
+        }
+      }
+
+      // Matches:
+      // - "Question 1:" / "**Question 1:**" / "### Q1." / "Q.1)"
+      // - In solutions mode also matches bare numbered items: "**21.** ..." / "21. ..." / "**21)** ..."
+      const plain = trimmed.replace(/^#{1,4}\s*/, '').replace(/^\*{1,2}/, '').trim();
+      const qMatch = plain.match(/^(?:Question|Q\.?)\s*(\d+)\s*(?:\*{0,2})\s*(?:[:.)—–-]|\*{1,2}|$)\s*(.*)$/i);
+      const bareNumMatch = preferSolutions
+        ? plain.match(/^(\d{1,3})\s*(?:\.|\)|:)\s*\*{0,2}\s*(.+)$/)
+        : null;
+      const m = qMatch || bareNumMatch;
       if (m) {
         const qNum = String(Number(m[1]));
-        const rest = (m[2] || '').replace(/^\*{1,2}/, '').trim();
+        const rest = (m[2] || '').replace(/^\*{1,2}\s*/, '').trim();
         flush();
         currentNum = qNum;
         if (rest) buf.push(rest);
         continue;
       }
+
       if (currentNum === null) {
         intro.push(rawLine);
       } else {
