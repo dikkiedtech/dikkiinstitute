@@ -1,0 +1,107 @@
+Question 1: Ans1-(C) Law
+Question 2: Ans2-(C) Magnetic separation
+Question 3: Ans3-(C) Milk (colloid)
+Question 4: Ans4-(b) Na
+Question 5: Ans5-(C) Electron
+Question 6: Ans6-(b) 8
+Question 7: Ans7-(b) 2
+Question 8: Ans8-(C) Mitochondria
+Question 9: Ans9-(b) xylem
+Question 10: Ans10-(b) budding
+Question 11: Ans11-(C) Class and order
+Question 12: Ans12-(C) Newton (N)
+Question 13: Ans13-(b) Lever
+Question 14: Ans14-(d) Vacuum
+Question 15: Ans15-(C) Atmosphere
+Question 16: Ans16-(b) Carbon dioxide ($CO_2$)
+Question 17: Ans17-(a) Both A and R are true, and R is the correct explanation of A
+Question 18: Ans18-(a) Both A and R are true, and R is the correct explanation of A
+Question 19: Ans19-(a) Both A and R are true and R is the correct explanation of A
+Question 20: Ans20-(a) Both A and R are true and R is the correct explanation of A
+Question 21: Ans21- 1. Centrifugation - Used for separating heavy contents from blood
+2. Magnetic separation - separating iron contents from a material
+Question 22: Ans22- Plant cell - 1. It has a cell wall
+2. The size of Plant cell is smaller compared to animal
+Animal cell - 1. The cell wall is absent
+2. The size of Animal cell is bigger compared to a Plant cell.
+Question 23: Ans23- $F = m \times v$
+velocity = $4 \text{ ms}^{-2}$
+Mass = $5 \text{ kg}$
+$F = 4 \times 5$
+$F = 20\text{N}$ Ans
+Question 24: Ans24- (1) $a = \frac{v}{t}$
+$a = \frac{20}{5}$
+$a = 4\text{ms}^{-2}$
+(II) distance travelled = $20 \times 5$
+$= 100\text{ m}$
+Question 25: Ans25- Two ways human activities disturb the natural carbon cycle are following:
+1. Cutting of trees disturb the carbon cycle through less transformation of carbon to oxygen
+2. Pollution increasing can cause disturbance in carbon cycle
+Question 26: Ans26- Renewable - 1. They can be used again in same or other form. 2. These are unlimited present on earth for example - water, etc.
+Non-renewable - 1. They can't be used again. 2. These are limited on earth for example - minerals etc.
+Question 27: Ans27- Homogeneous - 1. The particles inside the solution can't be seen with naked eyes. 2. In this type of mixture the solute and solvent mix with each well. 3. Their boundaries are not separated they mix well for example salt and water
+Question 28: Ans28- (1) $CaCO_3$ - $40 + 12 + 16 \times 3$
+$= 52 + 48$
+$= 100\text{ u}$ Ans
+(II) $H_2SO_4$ - $1 \times 2 + 32 + 16 \times 4$
+$= 2 + 32 + 64$
+$= 34 + 64$
+$= 98\text{ u}$ Ans
+(III) $NH_3$ - $14 + 1 \times 3$
+$= 14 + 3$
+$= 17\text{ u}$ Ans
+Question 29: Ans29- 1. Protista - Eukaryotic cells organisms
+2. Fungi - Amoeba
+3. Monera - Both type of cell organisms
+4. Plantae - cactus etc
+5. Animalia - humans, Animals
+Question 30: Ans30- Differentiate between asexual and sexual reproduction
+1. Asexual - only 1 parent required, 2. do not have much variety the new organisms borned usually identical to the parent. 3. Common in plants
+2. Sexual reproduction - Requires two parents for the process. 2. have variety in new organism borned. 3. common in animals.
+Question 31: Ans31- Distance of the cliff from the person - $4 \times 340$
+$= 1360\text{ m}$
+$1360\text{ m}$ Ans
+Question 32: Ans32- (1) $W = F \times D$
+$W = 50 \times 8$
+$W = 400\text{ Joule}$
+(III) $P = \frac{W}{t}$
+$P = \frac{400}{10}$
+$P = 40\text{ units}$
+Question 33: Ans33- 1. First law - If a object is moving it will be moving constantly and if it is on rest it will be on rest forever until an external force is applied.
+2. Second law - law of inertia - Force is the product of mass and velocity.
+3. Third law - Every action has a equal and opposite reaction.
+Question 34: Ans34- Electronic configuration - $K=2, L=8, M=1$
+Protons = $11$, neutrons = $23 - 11 = 12$, electrons = $11$
+Question 35: Ans35- (a) (1) Parenchyma - supply minerals and waters to the plant of plants
+collenchyma - Help in transportation of food
+Sclerenchyma - give shape and mountain structure to plant
+(b) xylem - 1. It transport water and minerals to other parts of plant. 2. mode of xylem parenchyma and its components.
+phloem - 1. It transport food to other parts of the plant. 2. Made up of phloem parenchyma and its components.
+Question 36: Ans36- (a) Kinetic Energy is the force of motion - Its formula $= m \times v$
+(b) Potiential Energy how much potential a object have formula $= mgh$
+b(1) $KE = m \times v$
+$KE = 4 \times 10$
+$= 40$ units Ans
+(II) $PE = mgh$
+$= 5 \times 10 \times 6\text{m}$
+$= 50 \times 6$
+$= 300$ units Ans
+Question 37: Ans37- (1) 1. Beaker A = Heterogenous
+2. Beaker B = homogenous
+(II) Beaker A
+(III) true solution - 1. The boundaries are not visible
+2. It is a homogenous mixture
+Suspension - 1. The boundaries are visible
+2. It is a heterogenous mixture
+Question 38: Ans38- (1) male - Stamen
+female - anther
+(II) asexual
+(III) 1. Vegetative propagation can add varieties like two fruits in one plant.
+2. It requires just reha stem of plants
+Question 39: Ans39- (1) $0$
+(II) gravitational force and $g = \text{Pascal (Pa)}$
+(III) $v^2 = 0^2 + 2 \times 10 \times 20$
+$v^2 = 0 + 400$
+$v^2 = 400$
+$v = \sqrt{400}$
+$v = 20$ units

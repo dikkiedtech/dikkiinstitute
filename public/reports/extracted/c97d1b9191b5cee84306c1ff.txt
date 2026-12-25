@@ -1,0 +1,130 @@
+Question 1: d) observation
+Question 2: b.) Evaporation
+Question 3: c.) Milk Colloid
+Question 4: b.) Na
+Question 5: c.) Electron
+Question 6: b) 8
+Question 7: b) 2
+Question 8: C.) Mitrochrondia
+Question 9: b.) xylem
+Question 10: c.) Milk (Colloid) c.) Spore fusion
+Question 11: a.) Kingdom and phylum b.) Genus & Species
+Question 12: C.) Newton
+Question 13: b.) lever
+Question 14: d.) Vaccum
+Question 15: c.) Atomosphere
+Question 16: b.) Carbon dioxide
+Question 17: a.) Both True R explains A
+Question 18: a.) Both true R explains A
+Question 19: C.) A is true R is false
+Question 20: d.) A is false R is true
+Question 21: i.) Crystallisation
+ii.) magnetic sepration to seprate iron in a labotary
+one mixture -> seprate iron filling and Sulphur and Salt Crystals by Crystallisation
+Question 22: Plant Cell | Animal Cell
+i.) It has Cell Wall | i.) It lacks Cell Wall
+ii.) It not move from one place to another | ii.) It can move from one place to an'
+iii.) It has a large vacoule | iii.) It has small vacoule and sometime lacks vacoule
+Question 23: force = ma
+mass = 5
+a = 4
+4x5 = 20 Newton
+Question 24: i.) a -> V-U / T
+-> 20-0 / 5
+-> 20 / 5 ms^-2
+ii.) d-> SxT
+-> 20x5
+-> 100 distance
+Question 25: Biosphere is which include all the living organism like animals human beings
+Three spheres -> Biosphere
+Cryosphere
+atmosphere
+Question 26: renewable resources are which can be use after 1 time use mean we can use this after many time whereas nonrenewable resources are which we did not use after 1 time
+ex of renewable -> water
+non- petrol, Coal
+Question 27: homogenous | heterogenous
+i.) IT IS uniform composition | i.) IT IS non-uniform composition
+ii.) IT not have visible boundries | ii.) IT has visible boundries
+iii.) IT can dissolved in mixture | iii.) IT is not dissolved in mixture
+Ex- Sugar in water | Ex- Sand in water
+Question 28: molecular mass
+i.) $CaCO_3$
+(1 x 42) + (1 x 27) + (16 x 3)
+40 + 12 + 48
+52 + 48
+100
+ii.) $H_2SO_4$
+(1 x 2) + (1 x 32) + (16 x 4)
+2 + 32 + 64
+34 + 64
+98
+iii.) $NH_3$
+(1 x 14) + (1 x 3)
+14 + 3
+17
+Question 29: i.) plantae -> plants
+ii.) Animalia -> Animals
+iii.) protista -> bacteria - eukaryotic
+iv.) Monera -> bacteria - prokarytic
+v.) fungi -> fungi on the bread top layer
+Question 30: Strarted | Smooth | Cardiac
+i.) voluntary | involuntary | involuntary
+ii.) Multi nucleous | Single nucleate | Single nucleate
+iii.) not work Continuosly | work Continuously but slowly | work Continuously throughout life
+ex -> liver | ex -> in the walls of intestine | ex - in the heart
+Question 31: echo -> 4 s
+Sound air -> 340
+d = 340 x 4 / 2 -> 1360 / 2 = 68 distance
+Question 32: force - 750N
+distance - 8m
+Work done -> F x S
+-> 50 x 8
+-> 400 Joule
+power -> 400 / 10 = 40 Watt
+Question 33: First law -> An object remain at rest and an object remains in motion untell an external force applied on it
+2nd law -> F=ma & momentum is directly proportional to the unbalanced force in formula -> F=ma
+3rd law -> Every action has an equal and opposite reaction
+Question 34: a.) law of conservation of mass said that mass can neither be created nor be destroyed in a chemical reaction
+Ex- 8g of hydrogen and 3 g of oxygen is equal to 11g of water
+law of constant proportions said that any compound made up of two or more element always has a fixed ratio mass
+for ex- if we taken water from any place has always a fixed ratio mass 3:8 Ans
+b.) i.) Ca 2 O 2 -> CaO
+ii.) AL 3 Cl 1 -> $AlCl_3$
+iii.) NO ANSWER PROVIDED
+Question 35: three types are parenchymal, Colenchym, Sclerenchyma
+a.) parenchymal | Collenchyma | Sclerenchyma
+helps in storage of food, water. | provides flexibility to plants | provides support & rigidnity to plants
+b.) xylemL i.) Transport water, minerals | ii.) Direction is unidirectional
+phloem: i.) Transport food | ii.) Directional is biodirectional
+Question 36: a.) Kinetic energy is which possessed by its motion
+formula - $\frac{1}{2}mv^2$
+potential energy is energy stored by its deformation
+formula - mgh
+b.) $KE = \frac{1}{2}mv^2$
+$\frac{1}{2} \times 4 \times 10 \times 10$
+= 200 J
+PE - mgh
+5 x 6 x 10
+300 J
+Question 37: To seprate
+i.) Beaker A - True Solution
+Beaker B - Colloid
+ii.) Beaker C - Suspension
+iii.) a)- a seprating funnel
+b.) paper chromatography
+Question 38: i.) male - Stamen
+female - pistel
+ii.) ghafting
+iii.) self-pollination is process of another to the Stigma of the same flower
+Cross-pollination is process of anther to stigma of another flower
+Question 39: i.) $a = 0$ $u = 0\ m/s$
+ii.) gravity which keeps him downward
+SI Unit - Joule
+iii.) using $v^2 = u^2 + 2gh$
+$v^2 = 0^2 + 2(10)(20)$
+$v^2 = 0^2 + 20 + 20$
+$v^2 = 0^2 + 402$
+$v^2 = 490$
+$v = \sqrt{400}$
+$v = 20$
+$v = 20$ final velocity
