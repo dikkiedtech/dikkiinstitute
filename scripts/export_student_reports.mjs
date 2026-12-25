@@ -437,7 +437,7 @@ const skillsStmt = db.prepare(`
 
 const hasTestsKeyCol = db.prepare('PRAGMA table_info(tests)').all().some((c) => c.name === 'answer_key_path');
 const testsStmt = db.prepare(`
-  SELECT t.title, t.subject, t.date, t.max_marks, t.source,
+  SELECT t.id AS test_id, t.title, t.subject, t.date, t.max_marks, t.source,
          ${hasTestsKeyCol ? "t.answer_key_path" : "'' AS answer_key_path"},
          tr.id AS tr_id, tr.marks, tr.is_absent, tr.max_marks_override, tr.report_pct,
          tr.wrong_count, tr.unattempted_count, tr.total_questions,
@@ -576,14 +576,16 @@ function findMappedSkills(cls, subj, title) {
   return best && bestScore >= 0.40 ? { questionCount: best.questionCount, topSkills: best.topSkills } : null;
 }
 
-// Pre-load assigned subjective tests/worksheets from student_content_assignments
+// Pre-load assigned subjective & full syllabus tests from student_content_assignments
 let allAssignments = [];
 try {
   allAssignments = db.prepare(`
-    SELECT id, item_key, item_kind, title, class_tab, subject, ref_url_or_path, student_id, status, note, assigned_at
-    FROM student_content_assignments
-    WHERE item_kind != 'mcq' AND (status IS NULL OR lower(status) != 'archived')
-    ORDER BY assigned_at DESC, id DESC
+    SELECT a.id, a.item_key, a.item_kind, a.title, a.class_tab, a.subject,
+           a.ref_url_or_path, a.student_id, a.status, a.note, a.assigned_at
+    FROM student_content_assignments a
+    WHERE a.item_kind IN ('subjective_test', 'full_syllabus')
+      AND (a.status IS NULL OR lower(a.status) != 'archived')
+    ORDER BY a.assigned_at DESC, a.id DESC
   `).all();
 } catch {}
 
@@ -671,6 +673,7 @@ for (const s of students) {
       ? { answerKeyPath: '', answerKeyType: '' }
       : findAnswerKeyForTest(s.cls, tr.subject, tr.title, tr.answer_key_path || '');
     return {
+      testId: tr.test_id,
       title: tr.title,
       subject: normSubj(tr.subject),
       date: tr.date,
@@ -719,29 +722,43 @@ for (const s of students) {
     subjectRanks,
   } : null;
 
-  // Map assigned subjective tests/worksheets -> auto-mark completed with marks when graded in Coaching Hub
+  // Map assigned subjective & full syllabus tests joined directly by test_id (or title fallback for slug items)
   const myAssignments = allAssignments.filter(
     (a) => Number(a.student_id) === Number(s.id) || (a.student_id === null && a.class_tab === s.cls)
   );
   const assignedSubjectiveTests = myAssignments.map((a) => {
     const aSubj = normSubj(a.subject);
-    const aTokens = tokenize(a.title);
-    const aSet = new Set(aTokens);
-    // Match against graded subjectiveTests (auto-updates marks & report once student attempts & gets graded!)
-    let matched = null;
-    let bestScore = 0;
-    for (const gt of subjectiveTests) {
-      if (gt.source === 'online_mcq') continue;
-      if (aSubj && gt.subject && normSubj(gt.subject) !== aSubj) continue;
-      const gTokens = tokenize(gt.title);
-      if (!aTokens.length || !gTokens.length) continue;
-      let inter = 0;
-      for (const tok of gTokens) if (aSet.has(tok)) inter++;
-      const score = inter / Math.max(1, new Set([...aTokens, ...gTokens]).size);
-      if (score > bestScore) { bestScore = score; matched = gt; }
+    const keyStr = String(a.item_key || '');
+    const linkedTestId = keyStr.startsWith('test:') ? Number(keyStr.slice(5)) : NaN;
+
+    // 1. Direct exact join on test_id when item_key = 'test:<id>'
+    let matched = Number.isFinite(linkedTestId) && linkedTestId > 0
+      ? subjectiveTests.find((gt) => Number(gt.testId) === linkedTestId) || null
+      : null;
+    let isMatched = Boolean(matched);
+
+    // 2. Fallback title+subject match for full_syllabus:<slug> rows without a linked test_id
+    if (!matched && !Number.isFinite(linkedTestId)) {
+      const aTokens = tokenize(a.title);
+      const aSet = new Set(aTokens);
+      let bestScore = 0;
+      for (const gt of subjectiveTests) {
+        if (gt.source === 'online_mcq') continue;
+        if (aSubj && gt.subject && normSubj(gt.subject) !== aSubj) continue;
+        const gTokens = tokenize(gt.title);
+        if (!aTokens.length || !gTokens.length) continue;
+        let inter = 0;
+        for (const tok of gTokens) if (aSet.has(tok)) inter++;
+        const score = inter / Math.max(1, new Set([...aTokens, ...gTokens]).size);
+        if (score > bestScore) { bestScore = score; matched = gt; }
+      }
+      isMatched = Boolean(matched && bestScore >= 0.45);
+      if (!isMatched) matched = null;
     }
-    const isMatched = Boolean(matched && bestScore >= 0.45);
-    const isGraded = Boolean(isMatched && !matched.isAbsent && matched.marks !== null && matched.marks !== undefined);
+
+    const isSkipped = Boolean(isMatched && matched.isAbsent);
+    const isAttempted = Boolean(isMatched && !matched.isAbsent && matched.marks !== null && matched.marks !== undefined);
+    const displayStatus = isAttempted ? 'Attempted' : (isSkipped ? 'Skipped' : 'Pending');
 
     let paperPath = '';
     let paperType = '';
@@ -756,17 +773,21 @@ for (const s of students) {
 
     return {
       id: a.id,
+      testId: Number.isFinite(linkedTestId) ? linkedTestId : (matched?.testId || null),
+      itemKey: keyStr,
       title: a.title,
       subject: aSubj || 'General',
-      itemKind: a.item_kind || 'test',
+      itemKind: a.item_kind || 'subjective_test',
       assignedAt: String(a.assigned_at || '').slice(0, 10),
       note: a.note || '',
-      status: isGraded ? 'graded' : (isMatched && matched.isAbsent ? 'absent' : 'pending'),
-      completed: isGraded,
-      marks: isGraded ? matched.marks : null,
-      maxMarks: isGraded ? matched.maxMarks : null,
-      pct: isGraded ? matched.pct : null,
+      status: displayStatus,
+      completed: isAttempted,
+      isAbsent: isSkipped,
+      marks: isAttempted ? matched.marks : null,
+      maxMarks: isAttempted ? matched.maxMarks : null,
+      pct: isAttempted ? matched.pct : null,
       reportDetailKey: isMatched ? matched.reportDetailKey : '',
+      extractedTextPath: isMatched ? (matched.extractedTextPath || '') : '',
       answerKeyPath: paperPath,
       answerKeyType: paperType,
     };
