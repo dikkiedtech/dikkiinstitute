@@ -1,0 +1,156 @@
+Question 1: (b)
+Question 2: (c) $\frac{2\pi}{3}$
+Question 3: (d) $64$
+Question 4: (c) $125$
+Question 5: (d) $-\frac{1}{\pi}$
+Question 6: (b) $\cot x$
+Question 7: (b) $(2,\infty)$
+Question 8: (c) $9$
+Question 9: (a) $2,3$
+Question 10: (a) $x$
+Question 11: (a) $\cos^{-1}\left(\frac{1}{3}\right)$
+Question 12: (b) $\frac{-5}{2}$
+Question 13: (b) $\left(\frac{1}{\sqrt{3}},\frac{1}{\sqrt{3}},\frac{1}{\sqrt{3}}\right)$
+Question 14: (c) $5$
+Question 15: (b) $0.48$
+Question 16: (d) $0.42$
+Question 17: (a) $\frac{\pi}{6}$
+Question 18: (b) $e^x \sin x + C$
+Question 19: (a)
+Question 20: (a)
+Question 21: $\tan^{-1}(\sqrt{3}) - \sec^{-1}(-2)$
+$\tan^{-1}\tan\frac{\pi}{3} - \sec^{-1}\sec\pi - \frac{\pi}{3}$
+$\frac{\pi}{3} - \pi - \frac{\pi}{3}$
+$\frac{\pi}{3} - \frac{3\pi - \pi}{3}$
+$\frac{\pi}{3} - \frac{2\pi}{3} = \frac{-\pi}{3}$
+Question 22: $y = \sin^{-1}\left(\frac{2x}{1+x^2}\right)$
+Let $x = \tan\theta \implies \theta = \tan^{-1}x$
+$\sin^{-1}\left(\frac{2\tan\theta}{1+\tan^2\theta}\right)$
+$\sin^{-1}\sin 2\theta$
+$\theta = 2\tan^{-1}x$
+Question 23: $\frac{dr}{dt} = 0.7\text{ cm s}^{-1}$, $r = 5\text{ cm}$
+To find $-\frac{dA}{dt}$
+$A = \pi r^2$
+differentiate both side w.r.t $t$
+$\frac{dA}{dt} = \pi \times 2r \times \frac{dr}{dt}$
+$= \pi \times 2 \times 5 \times 0.7$
+$= 10\pi \times 0.7$
+$= 7\pi\text{ cm}^2/\text{s}$
+Question 24: Area of parallelogram = $\frac{1}{2}[\vec{a} \times \vec{b}]$
+$\begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 2 & 3 & 2 \\ 1 & 2 & 1 \end{vmatrix}$
+$\hat{i}[3(1) - 2(2)] - \hat{j}[2(1) - 1(2)] + \hat{k}[2(2) - 3(1)]$
+$\hat{i}[3-4] - \hat{j}[2-2] + \hat{k}[4-3]$
+$-\hat{i} + \hat{k}$
+$\text{magnitude} = \sqrt{(1)^2 + (1)^2} = \sqrt{2}$
+$\implies \frac{\sqrt{2}}{2}$ - Area of parallelogram
+Question 25: Sample space:
+(1,1) (1,2) (1,3) (1,4) (1,5) (1,6)
+(2,1) (2,2) (2,3) (2,4) (2,5) (2,6)
+(3,1) (3,2) (3,3) (3,4) (3,5) (3,6)
+(4,1) (4,2) (4,3) (4,4) (4,5) (4,6)
+(5,1) (5,2) (5,3) (5,4) (5,5) (5,6)
+(6,1) (6,2) (6,3) (6,4) (6,5) (6,6)
+$P(A) \to \text{sum of no. appearing } 6 \implies (4,2), (3,3), (2,4), (1,5)$
+$P(B) \to 4\text{ appears atleast once} \implies (4,2)$
+$\text{Probablity} = \frac{P(B)}{P(A)} = \frac{1}{6} = \frac{2}{3}$
+Question 26: $A = \begin{bmatrix} 3 & 5 \\ 1 & -1 \end{bmatrix}$
+$A' = \begin{bmatrix} 3 & 1 \\ 5 & -1 \end{bmatrix}$
+$P = A + A'$
+$\begin{bmatrix} 3 & 1 \\ 5 & -1 \end{bmatrix} + \begin{bmatrix} 3 & 1 \\ 5 & -1 \end{bmatrix}$
+$= \begin{bmatrix} 6 & 2 \\ 10 & -2 \end{bmatrix}$
+Question 27: $\int \frac{x}{(x-1)(x-2)}$
+$\frac{dx}{(x-1)(x-2)} = \frac{A}{x-1} + \frac{B}{x-2}$
+$\frac{dx}{(x-1)(x-2)} = \frac{A(x-2) + B(x-1)}{(x-1)(x-2)}$
+$A(x-2) + B(x-1) = 1$
+$\text{let value of } x = 2$ | $\text{let value of } x = 1$
+$A(2-2) + B(2-1) = 1$ | $A(1-2) + B(1-1)$
+$B(1) = 1 \implies B = 1$ | $A(-1) = 1 \implies A = -1$
+Question 28: $x^2 \log x$
+using ILATE
+$\log x =$
+Question 29: NO ANSWER PROVIDED
+Question 30: $f(x) = 2x^3 - 3x^2 - 36x + 7$
+$6x^2 - 6x - 36$
+$2(3x^2 - 3x - 18)$
+$3x^2 - 3x - 18$
+$3x^2 - 9x + 6x - 18$
+$3x(x-3) + 6(x-3)$
+$(x-3)(3x+6)$
+$x = 3, x = -2$
+(i) strictly increasing
+(ii) strictly decreasing
+$(-\infty, -2) \cup (3, \infty)$
+Question 31: $\frac{x-8}{3} = \lambda, \frac{y+19}{-16} = \lambda, \frac{z-10}{7} = \lambda$
+$x = 3\lambda + 8, y = -16\lambda + 19, z = 7\lambda + 10$
+(b) $A(1,2,7), B(2,6,3), C(3,10,-1)$
+$A = 1\hat{i} + 2\hat{j} + 7\hat{k}$
+$B = 2\hat{i} + 6\hat{j} + 3\hat{k}$
+$C = 3\hat{i} + 10\hat{j} - 1\hat{k}$
+$AB = (2\hat{i} + 6\hat{j} + 3\hat{k})(\hat{i} + 2\hat{j} + 7\hat{k})$
+$2\hat{i} + 12\hat{j} + 21\hat{k}$
+$BC = (2\hat{i} + 6\hat{j} + 3\hat{k})(3\hat{i} + 10\hat{j} - \hat{k})$
+$6\hat{i} + 60\hat{j}$
+Question 32: $2x + 3y + 3z = 5$
+$x - 2y + z = -4$
+$3x - y - 2z = 3$
+$A = \begin{bmatrix} 2 & 3 & 3 \\ 1 & -2 & 1 \\ 3 & -1 & -2 \end{bmatrix}, B = \begin{bmatrix} 5 \\ -4 \\ 3 \end{bmatrix}, X = \begin{bmatrix} x \\ y \\ z \end{bmatrix}$
+$|A| = 2[(-2)(-2) - (-1)(1)] - 3[(1)(-2) - (3)(1)] + 3[(1)(-1) - (-2)(3)]$
+$2[4+1] - 3[-2-3] + 3[-1+6]$
+$2[5] - 3[-5] + 3[5]$
+$10 + 15 + 15 = 40$
+$|A| = 40$
+$A_{11} = 2[4+1] = 10$
+$A_{12} = 3[(1)(-2) - 3(1)] = 3[-2-3] = 3[-5] = 15$
+$M_{13} = 15$
+$M_{21} = 1[(-2)(-2) - (-1)(-1)] = 1[+4-1] = 3$
+$M_{22} = -2[2(-2) - 3(3)] = -2[-4-3] = -2[-7] = 14$
+$M_{23} = 1[2(-1) - 3(3)] = [-2-9] = 1[-11] = -11$
+$M_{31} = 3[3(1) - (-2)(3)] = 3[3+6] = 3[9] = 27$
+$M_{32} = -1[2(1) - 1(3)] = -1[2-3] = -1[-1] = 1$
+$M_{33} = -2[2(-2) - 1(3)] = -2[-4-3] = -2(-7) = 14$
+$A = \begin{bmatrix} 10 & 15 & 15 \\ -3 & 14 & 11 \\ 27 & -1 & 14 \end{bmatrix}$
+$A^{-1} = \begin{bmatrix} 10 & -3 & 27 \\ 15 & 14 & -1 \\ 15 & 11 & 14 \end{bmatrix}$
+$\text{Adjoint} = \frac{1}{|A|} A^{-1}$
+$\frac{1}{40} \begin{bmatrix} 10 & -3 & 27 \\ 15 & 14 & -1 \\ 15 & 11 & 14 \end{bmatrix}$
+$AX = B \implies X = A^{-1}B$
+$\begin{bmatrix} x \\ y \\ z \end{bmatrix} = \frac{1}{40} \begin{bmatrix} 10 & -3 & 27 \\ 15 & 14 & -1 \\ 15 & 11 & 14 \end{bmatrix} \begin{bmatrix} 5 \\ -4 \\ 3 \end{bmatrix}$
+$\begin{bmatrix} x \\ y \\ z \end{bmatrix} = \frac{1}{40} \begin{bmatrix} 10(5) - 3(-4) + 27(3) \\ 15(5) + 14(-4) - 1(3) \\ 15(5) - 11(4) + 14(3) \end{bmatrix}$
+Question 33: $\frac{x^2}{16} + \frac{y^2}{9} = 1$
+$\text{Area of circle} = \pi r^2$
+$\text{differentiate } 2\pi r$
+$\frac{x^2}{16} = 1 \implies x^2 = 16 \implies x = 4$
+$\frac{y^2}{9} = 1 \implies y^2 = 9 \implies y = 3$
+Question 34: $x + 2y \le 10$
+$3x + y \le 15$
+$x+2y=10$ | $3x+y=15$
+$x | 0 | 10$ | $x | 5 | 4$
+$y | 5 | 0$ | $y | 0 | 3$
+Maximize $Z = 3x + 2y$
+Corner points evaluation:
+$(0,5) \to 10$
+$(4,3) \to 18$ (Maximise)
+$(5,0) \to 15$
+$(0,0) \to 0$
+Maximize at $(4,3), 18$
+yes the feasible region is bounded
+Question 35: NO ANSWER PROVIDED
+Question 36: (i) Yes it is reflective as we know the no. of students enrolled.
+$R = \{(a,b) \text{ no. of students}\}$
+(ii) symmetry
+As all student's belong to same city
+$R = \{(a,b) \text{ no. of student belong to same city}\}$
+(iii) NO ANSWER PROVIDED
+Question 37: side $- x\text{ m}$
+height $- h\text{ m}$
+$V = 32\text{ m}^3$
+Volume of cube $\to \pi r h$
+$32 = \pi \times x \times x \times h$
+$\frac{32}{\pi}$
+Question 38: 
+A | 50% | 2%
+B | 30% | 3%
+C | 20% | 5%
+(i) $P(A) = \frac{50}{100} \times \frac{2}{100} = \frac{100}{10000} = \frac{1}{100} = 0.01$
+$P(B) = \frac{30}{100} \times \frac{3}{100} = \frac{90}{10000} = \frac{9}{1000} = 0.009$
+$P(C) = \frac{20}{100} \times \frac{5}{100} = \frac{100}{100 \times 100} = 0.01$
+(iii) $0.01 + 0.009 + 0.01 = 0.029$

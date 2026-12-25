@@ -1,0 +1,169 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: NO ANSWER PROVIDED
+Question 3: NO ANSWER PROVIDED
+Question 4: NO ANSWER PROVIDED
+Question 5: NO ANSWER PROVIDED
+Question 6: NO ANSWER PROVIDED
+Question 7: NO ANSWER PROVIDED
+Question 8: NO ANSWER PROVIDED
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: 
+$\tan^{-1}(\sqrt{3}) - \sec^{-1}(-2)$
+$\tan^{-1}(\sqrt{3}) - \sec^{-1}\left(\frac{r + \sqrt{3}}{3}\right)$
+$\frac{\sqrt{3}}{3} + \frac{2\sqrt{3}}{3}$
+$= \frac{+1\sqrt{3}}{3} \Rightarrow \frac{3\sqrt{3}}{3} \Rightarrow \sqrt{6}$ answer
+Question 22: NO ANSWER PROVIDED
+Question 23: 
+given rate: $\rightarrow 0.7\text{ cm s}^{-1}$
+given radius: $\rightarrow 5\text{ cm}$
+area of circle $\rightarrow \pi r^2$
+$\frac{dA}{dt} \rightarrow$ derivative of $\pi r^2$
+$\Rightarrow 2\pi r$
+$\Rightarrow 2 \cdot 10\pi r$
+also $1.4\text{ cm s}^{-1}$
+answer
+Question 24: NO ANSWER PROVIDED
+Question 25: 
+given: die is thrown twice :-
+Sample space: $\begin{bmatrix} (1,1), (1,2), (1,3), (1,4), (1,5), (1,6) \\ (2,1), (2,2), (2,3), (2,4), (2,5), (2,6) \\ (3,1), (3,2), (3,3), (3,4), (3,5), (3,6) \\ (4,1), (4,2), (4,3), (4,4), (4,5), (4,6) \\ (5,1), (5,2), (5,3), (5,4), (5,5), (5,6) \\ (6,1), (6,2), (6,3), (6,4), (6,5), (6,6) \end{bmatrix}$
+i) sum of the no. appearing is observed to be $6 \rightarrow$
+$[(1,5), (2,4), (3,3), (4,2), (5,1)]$
+$P \Rightarrow \frac{5}{36}$
+
+ii) no. $4$ appeared at least once :-
+$[(2,4), (4,2)]$
+$P = \frac{2}{36} \frac{1}{18}$
+
+$(A \cup B) \rightarrow [(2,4), (4,2)]$
+$P = \frac{\not{2}}{\not{36}} \frac{1}{18}$
+
+$P(A/B) = \frac{P(A \cap B)}{P(B)}$
+$\Rightarrow \frac{\frac{1}{18}}{\frac{18}{18}} \Rightarrow 1$
+$\frac{1}{18}$ Answer
+Question 26: 
+(Section C) $\rightarrow$
+matrix $A = \begin{bmatrix} 3 & 5 \\ 1 & -1 \end{bmatrix}$
+
+Symmetric $\Rightarrow A^{-1} = (A)^T$  *(student note)*
+Asymmetric $\Rightarrow A^{-1} = (-A)^T$ *(student note)*
+
+$\Rightarrow \text{Symmetric} \Rightarrow \text{Transpose of } A \Rightarrow$
+$\begin{bmatrix} 3 & 1 \\ 5 & -1 \end{bmatrix}$
+
+$\Rightarrow \text{Asymmetric} \Rightarrow \text{Transpose of } -A \Rightarrow$
+$\begin{bmatrix} -3 & -1 \\ -5 & 1 \end{bmatrix}$
+
+$\text{Symmetric} + \text{asymmetric} \Rightarrow$
+$\begin{bmatrix} 3 & 1 \\ 5 & -1 \end{bmatrix} + \begin{bmatrix} -3 & -1 \\ -5 & 1 \end{bmatrix}$
+$\begin{bmatrix} 0 & 0 \\ 0 & 0 \end{bmatrix}$ (null matrix)
+Ans
+Question 27: 
+$\int \frac{x}{(x-1)(x-2)} dx$
+$\Rightarrow \text{ [scribbled out draft] }$
+Question 28: 
+$\int x^2 \log x dx \rightarrow$
+$\rightarrow \frac{x^3}{3} \cdot \frac{1}{x}$
+Ans
+Question 29: NO ANSWER PROVIDED
+Question 30: 
+$f(x) = 2x^3 - 3x^2 - 36x + 7$
+$f(x)' = 6x^2 - 6x - 36$
+$f(x)' = 6(x^2 - x - 6)$
+let $x = 1$
+$f(1) = 6(1)^2 - 1 - 6)$
+$6(1 - 1 - 6)$
+$6(0 - 6)$
+$\Rightarrow -36$
+Ans
+Question 31: NO ANSWER PROVIDED
+Question 32: 
+$2x + 3y + 3z = 5$
+$x - 2y + z = -4$
+$3x - y - 2z = 3$
+
+$A \Rightarrow \begin{bmatrix} 2 & 3 & 3 \\ 1 & -2 & 1 \\ 3 & -1 & -2 \end{bmatrix}$, $B = \begin{bmatrix} 5 \\ -4 \\ 3 \end{bmatrix}$, $X = \begin{bmatrix} x \\ y \\ z \end{bmatrix}$
+
+$AX = B$
+$X = A^{-1}B$
+
+$\text{Calculating } A^{-1} \rightarrow$
+$A^{-1} \Rightarrow \frac{1}{|A|} \times \text{adjoint of } A$
+
+$|A| \Rightarrow 2 \begin{vmatrix} -2 & 1 \\ -1 & -2 \end{vmatrix} - 3 \begin{vmatrix} 1 & 1 \\ 3 & -2 \end{vmatrix} + 3 \begin{vmatrix} 1 & -2 \\ 3 & -1 \end{vmatrix}$
+$\Rightarrow 2(5) - 3(-5) + 3(5)$
+$\Rightarrow 10 + 15 + 15$
+$\Rightarrow 40$
+$|A| = 40$
+
+*(continued on next page)*
+$A^{-1} \Rightarrow \frac{1}{|A|} \times \text{adjoint of } A$
+
+$A^{-1} \Rightarrow \frac{1}{40} \begin{bmatrix} 3 & 3 & 9 \\ -5 & -13 & 1 \\ 5 & 10 & -7 \end{bmatrix}$
+
+$\Rightarrow \begin{bmatrix} \frac{3}{40} & \frac{3}{40} & \frac{9}{40} \\ -\frac{1}{8} & -\frac{13}{40} & \frac{1}{40} \\ \frac{1}{8} & \frac{1}{4} & -\frac{40}{7} \end{bmatrix}$
+
+$\Rightarrow X \Rightarrow A^{-1} B$
+
+$\begin{bmatrix} x \\ y \\ z \end{bmatrix} \Rightarrow \begin{bmatrix} \frac{3}{40} & \frac{3}{40} & \frac{9}{40} \\ -\frac{1}{8} & -\frac{13}{40} & \frac{1}{40} \\ \frac{1}{8} & \frac{1}{4} & -\frac{7}{40} \end{bmatrix} \begin{bmatrix} 5 \\ -4 \\ 3 \end{bmatrix}$
+
+Answer
+Question 33: NO ANSWER PROVIDED
+Question 34: 
+Maximize $\rightarrow Z = 3x + 2y$
+$x + 2y = 10 \qquad 3x + y = 15$
+\begin{tabular}{|c|c|c|}
+\hline
+$x$ & $10$ & $0$ \\
+\hline
+$y$ & $0$ & $5$ \\
+\hline
+\end{tabular}
+\begin{tabular}{|c|c|c|}
+\hline
+$x$ & $4$ & $0$ \\
+\hline
+$y$ & $3$ & $15$ \\
+\hline
+\end{tabular}
+
+$\Rightarrow \text{Maximize}$
+*(includes hand-drawn graph sketch showing axes, lines $x+2y=10$, $3x+y=15$, feasible region, points $(0,5), (5,0), (4,3), (10,0)$)*
+
+$\Rightarrow \text{Points} \rightarrow (0,5), (5,0), (4,3), (10,0)$
+
+$\Rightarrow Z = 3x + 2y \text{ at } (0,5)$
+$Z = 3(0) + 10 = 10$
+
+$\Rightarrow Z = 3x + 2y \text{ at } (5,0)$
+$Z = 3(5) + 0 = 15$
+
+$Z = 3x + 2y \text{ at } (4,3)$
+$Z = 3(4) + 2(3) \Rightarrow 12 + 6 = 18$
+
+$Z \Rightarrow 3x + 2y \text{ at } (10,0)$
+$\Rightarrow 3(10) + 2(0)$
+$\Rightarrow 30$
+
+It is maximum at $(10,0)$ at $30$  *(Note: student wrote $(10,0)$ but the table/evaluation clearly shows $30$ at $(10,0)$ and $18$ at $(4,3)$)*
+Ans
+Question 35: NO ANSWER PROVIDED
+Question 36: 
+(36) i) reflexive: as $[a,a]$ belongs to A
+iii) transisitive :-) They are transversal. They are equivalence of each other
+Question 37: NO ANSWER PROVIDED
+Question 38: 
+(38) i) $P(A) \Rightarrow \frac{2\%}{50\%} \Rightarrow \frac{\frac{2}{100}}{\frac{50}{100}} \Rightarrow \frac{2\varnothing\varnothing}{5\varnothing\varnothing\varnothing} \Rightarrow \frac{1}{25}$
+$P(B) = \frac{3\%}{30\%} \Rightarrow \frac{1}{10}$
+$P(C) = \frac{5\%}{20\%} \Rightarrow \frac{1}{4}$
+Ans

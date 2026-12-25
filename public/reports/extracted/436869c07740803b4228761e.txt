@@ -1,0 +1,225 @@
+Question 1: (b) 2.
+Question 2: (c) $\frac{2\pi}{3}$.
+Question 3: (c) 108.
+Question 4: (b) 25.
+Question 5: (a) $\frac{-2}{\pi}$.
+Question 6: (a) $\tan x$
+Question 7: (b) $(2, \infty)$.
+Question 8: (c) 9
+Question 9: (c) 2, not defined.
+Question 10: (a) $x$.
+Question 11: (b) $\cos^{-1}\left(\frac{-1}{3}\right)$.
+Question 12: (a) $\frac{5}{2}$
+Question 13: (b) $\left(\frac{1}{\sqrt{3}}, \frac{1}{\sqrt{3}}, \frac{1}{\sqrt{3}}\right)$.
+Question 14: (a) 2.
+Question 15: (c) 0.75.
+Question 16: (c) 0.18.
+Question 17: (b) $\frac{\pi}{4}$.
+Question 18: (b) $e^x \sin x + C$.
+Question 19: (a)
+Question 20: (a) Both A & R are true & R explain A.
+Question 21: 
+$$\tan^{-1}(\sqrt{3}) - \sec^{-1}(-2)$$
+$$\frac{\pi}{3} - \left(\pi - \frac{\pi}{3}\right) = \frac{\pi}{3} - \pi + \frac{\pi}{3}$$
+$$\frac{2\pi}{3} - \pi = \frac{2\pi - 3\pi}{3} = \frac{-\pi}{3}$$
+Question 22: 
+$$y = \sin^{-1}\left(\frac{2x}{1+x^2}\right)$$
+$$x = \tan\theta, \quad \theta = \tan^{-1}x.$$
+$$y = \sin^{-1}\left(\frac{2\tan\theta}{1+\tan^2\theta}\right) = \sin^{-1}(\sin 2\theta)$$
+$$y = 2\theta$$
+$$y = 2\tan^{-1}x$$
+$$\frac{dy}{dx} = \frac{2}{1+x^2}$$
+Question 23: 
+$$\frac{dr}{dt} = 0.7\text{ cm s}^{-1}, \quad r = 5\text{ cm}$$
+$$A = \pi r^2, \quad \frac{dA}{dt} = 2\pi r \frac{dr}{dt}$$
+$$\frac{dA}{dt} = 2\pi \times 5 \times (0.7)$$
+$$\frac{dA}{dt} = 7\pi\text{ cm}^2/\text{sec}$$
+Question 24: 
+$$\vec{a} = 3\hat{i} + \hat{j} + 4\hat{k}, \quad \vec{b} = \hat{i} - \hat{j} + \hat{k}$$
+$$|\vec{a} \times \vec{b}| = \text{Area of }\parallel\text{gram}$$
+$$\vec{a} \times \vec{b} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 3 & 1 & 4 \\ 1 & -1 & 1 \end{vmatrix}$$
+$$\hat{i}(1 + 4) - \hat{j}(3 - 4) + \hat{k}(-3 - 1)$$
+$$5\hat{i} + \hat{j} - 4\hat{k}$$
+$$|\vec{a} \times \vec{b}| = \sqrt{25 + 1 + 16} = \sqrt{42}\text{ sq unit}$$
+Question 25: 
+$$S = \{1, 2, 3, 4, 5, 6\}, \quad \text{Total Event} = 36$$
+$$A \to \text{sum is } 6.$$
+$$\{(3, 3), (5, 1), (1, 5), (2, 4), (4, 2)\}$$
+$$P(A) = \frac{5}{36}$$
+$$B \to \text{No } 4 \text{ appeared at least once.}$$
+$$\{(1, 4), (4, 1), (2, 4), (4, 2), (3, 4), (4, 3), (5, 4), (4, 5), (4, 4), (6, 4), (4, 6)\}$$
+$$P(B) = \frac{11}{36}, \quad P(A \cap B) = \frac{2}{36}$$
+$$P(B|A) = \frac{P(A \cap B)}{P(A)} = \frac{2}{36} \times \frac{36}{5} = \frac{2}{5}$$
+Question 26: 
+$$A = \begin{bmatrix} 3 & 5 \\ 1 & -1 \end{bmatrix}, \quad A^T = \begin{bmatrix} 3 & 1 \\ 5 & -1 \end{bmatrix}$$
+$$A = P + Q = \left(\frac{A + A^T}{2}\right) + \left(\frac{A - A^T}{2}\right)$$
+$$P = \begin{bmatrix} 3 & 3 \\ 3 & -1 \end{bmatrix}\text{ (sum of symmetry)}, \quad Q = \begin{bmatrix} 0 & 2 \\ -2 & 0 \end{bmatrix}\text{ (sum of skew symmetry)}$$
+$$A = \begin{bmatrix} 3 & 3 \\ 3 & -1 \end{bmatrix} + \begin{bmatrix} 0 & 2 \\ -2 & 0 \end{bmatrix}$$
+Question 27: 
+$$I = \int_{0}^{\pi/2} \frac{\sqrt{\sin x}}{\sqrt{\sin x} + \sqrt{\cos x}}\,dx \quad \text{--- (1)}$$
+$$I = \int_{0}^{\pi/2} \frac{\sqrt{\sin\left(\frac{\pi}{2}-x\right)}}{\sqrt{\sin\left(\frac{\pi}{2}-x\right)} + \sqrt{\cos\left(\frac{\pi}{2}-x\right)}}\,dx = \int_{0}^{\pi/2} \frac{\sqrt{\cos x}}{\sqrt{\cos x} + \sqrt{\sin x}}\,dx \quad \text{--- (2)}$$
+$$\text{(1)} + \text{(2)}$$
+$$2I = \int_{0}^{\pi/2} \frac{\sqrt{\sin x}}{\sqrt{\sin x} + \sqrt{\cos x}} + \frac{\sqrt{\cos x}}{\cos x + \sqrt{\sin x}} = \int_{0}^{\pi/2} \frac{\sqrt{\sin x} + \sqrt{\cos x}}{\sqrt{\sin x} + \sqrt{\cos x}}\,dx$$
+$$2I = \int_{0}^{\pi/2} 1\,dx = |x|_{0}^{\pi/2}$$
+$$2I = \frac{\pi}{2} - 0$$
+$$I = \frac{\pi}{4}$$
+Question 28: 
+$$\int x^2 \log x$$
+$$\text{ILATE}$$
+$$f(x) = \log x, \quad g(x) = x^2$$
+$$f'(x) = 1/x, \quad \int g(x)\,dx = \frac{x^3}{3}$$
+$$\log x \frac{x^3}{3} - \int \frac{x^3}{3} \times \frac{1}{x}\,dx$$
+$$\frac{x^3 \log x}{3} - \frac{1}{3} \int x^2\,dx$$
+$$\frac{x^3 \log x}{3} - \frac{1}{3} \frac{x^3}{3} = \frac{x^3 \log x}{3} - \frac{x^3}{9} + C$$
+Question 29: 
+$$(x^2 + xy) \,dy = (x^2 + y^2)\,dx$$
+$$\frac{dy}{dx} = \frac{x^2 + y^2}{x^2 + xy} = \frac{x^2(1 + y^2/x^2)}{x^2(1 + \frac{y}{x})}$$
+$$\frac{dy}{dx} = \frac{(1 + y^2/x^2)}{(1 + y/x)} \quad \text{--- (1)}$$
+$$y = vx$$
+$$\frac{dy}{dx} = v + x\frac{dv}{dx} \quad \text{--- (2)}$$
+$$\text{Add (1)} + \text{(2)}$$
+$$v + x\frac{dv}{dx} = \frac{1 + v^2}{1 + v}$$
+$$x\frac{dv}{dx} = \frac{1 + v^2}{1 + v} - v = \frac{1 + v^2 - v(1 + v)}{1 + v}$$
+$$x\frac{dv}{dx} = \frac{1 + v^2 - v - v^2}{1 + v} = \frac{1 - v}{1 + v}$$
+$$\int \frac{1 + v}{1 - v}\,dv = \int \frac{dx}{x}$$
+$$\int -1\,dv + \int \frac{2}{1 - v}\,dv = \log x + C$$
+$$-v - 2\log|1 - v| = \log x + C$$
+$$\frac{-y}{x} - 2\log\left|\frac{x - y}{x}\right| = \log x + C$$
+Question 30: 
+$$f(x) = 2x^3 - 3x^2 - 36x + 7$$
+$$f'(x) = 6x^2 - 6x - 36 = 0$$
+$$6(x^2 - x - 6) = 0$$
+$$x^2 - x - 6$$
+$$x^2 - 3x + 2x - 6 = 0$$
+$$x(x - 3) + 2(x - 3) = 0$$
+$$x = -2, \quad x = 3$$
+$$\begin{tikzpicture} \draw[<->] (-3,0) -- (3,0); \node at (-1,0.2) {-2}; \node at (1,0.2) {3}; \node at (-2,0.5) {$+$}; \node at (0,0.5) {$-$}; \node at (2,0.5) {$+$}; \node at (-2,-0.5) {$-\infty$}; \node at (2,-0.5) {$+\infty$}; \end{tikzpicture}$$
+(i) Inc.
+$$(-\infty, -2) \cup (3, \infty)$$
+(ii) Dec.
+$$(-2, 3)$$
+Question 31: 
+$$A(1, 2, 7) \quad B(2, 6, 3) \quad C(3, 10, -1)$$
+$$\vec{AB} = (2 - 1)\hat{i} + (6 - 2)\hat{j} + (3 - 7)\hat{k}$$
+$$1\hat{i} + 4\hat{j} - 4\hat{k}$$
+$$\vec{BC} = (3 - 2)\hat{i} + (10 - 6)\hat{j} + (-1 - 3)\hat{k}$$
+$$1\hat{i} + 4\hat{j} - 4\hat{k}$$
+$$\vec{AC} = (3 - 1)\hat{i} + (10 - 2)\hat{j} + (-1 - 7)\hat{k}$$
+$$2\hat{i} + 8\hat{j} - 8\hat{k}$$
+$$\vec{AB} = \frac{1}{2} \vec{AC}$$
+$$\text{Hence } A, B, C \text{ are collinear vectors.}$$
+Question 32: 
+$$2x + 3y + 3z = 5, \quad x - 2y + z = -4, \quad 3x - y - 2z = 3$$
+$$\begin{bmatrix} 2 & 3 & 3 \\ 1 & -2 & 1 \\ 3 & -1 & -2 \end{bmatrix} \begin{bmatrix} x \\ y \\ z \end{bmatrix} = \begin{bmatrix} 5 \\ -4 \\ 3 \end{bmatrix}$$
+$$A \quad B \quad C$$
+$$B = A^{-1}C$$
+$$A = \begin{bmatrix} 2 & 3 & 3 \\ 1 & -2 & 1 \\ 3 & -1 & -2 \end{bmatrix} \quad \begin{matrix} A_{11} = 5 & A_{12} = 5 & A_{13} = 5 \\ A_{21} = +3 & A_{22} = -13 & A_{23} = +11 \\ A_{31} = 9 & A_{32} = +1 & A_{33} = -7 \end{matrix}$$
+$$\text{adj } A = \begin{bmatrix} 5 & 3 & 9 \\ 5 & -13 & 1 \\ 5 & 11 & -7 \end{bmatrix}$$
+$$|A| = 2(5) - 3(-5) + 3(5)$$
+$$10 + 15 + 15 = 40$$
+$$A^{-1} = \frac{1}{40} \begin{bmatrix} 5 & 3 & 9 \\ 5 & -13 & 1 \\ 5 & 11 & -7 \end{bmatrix}$$
+$$\begin{bmatrix} x \\ y \\ z \end{bmatrix} = \frac{1}{40} \begin{bmatrix} 5 & 3 & 9 \\ 5 & -13 & 1 \\ 5 & 11 & -7 \end{bmatrix} \begin{bmatrix} 5 \\ -4 \\ 3 \end{bmatrix}$$
+$$\begin{bmatrix} x \\ y \\ z \end{bmatrix} = \frac{1}{40} \begin{bmatrix} 25 - 12 + 27 \\ 25 + 52 + 3 \\ 25 - 44 - 21 \end{bmatrix} = \frac{1}{40} \begin{bmatrix} 40 \\ 80 \\ -40 \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ -1 \end{bmatrix}$$
+$$x = 1, \quad y = 2, \quad z = -1$$
+Question 33: 
+$$\frac{x^2}{16} + \frac{y^2}{9} = 1$$
+$$\begin{tikzpicture} \draw[<->] (-5,0) -- (5,0); \draw[<->] (0,-4) -- (0,4); \draw (0,0) ellipse (4 and 3); \draw[pattern=north east lines] (1,0) rectangle (1.3, 2.9); \node at (0,0) [below left] {0}; \node at (4,0) [below right] {(4, 0)}; \node at (-4,0) [below left] {(-4, 0)}; \node at (0,3) [above right] {(0, 3)}; \node at (0,-3) [below right] {(0, -3)}; \end{tikzpicture}$$
+$$\frac{y^2}{9} = \frac{16 - x^2}{16}$$
+$$y = \frac{3}{4}\sqrt{16 - x^2}$$
+$$\text{Area of 1st quadrant} = \int y\,dx$$
+$$\frac{3}{4} \int_{0}^{4} \sqrt{16 - x^2}\,dx$$
+$$\frac{3}{2} \left| \frac{x}{2}\sqrt{16 - x^2} + \frac{16}{2}\sin^{-1}\frac{x}{4} \right|_{0}^{4}$$
+$$\text{Area of 1st quadrant} = \frac{3}{2} \left(\frac{16}{2}\sin^{-1}1\right) = \frac{3}{2} \times \frac{8^4}{\not{2}} \times \frac{\pi}{2} = 6\pi$$
+$$\text{Area of ellipse} = 24\pi\text{ sq unit.}$$
+Question 34: 
+$$x + 2y \le 10 \quad \text{and} \quad 3x + y \le 15, \quad x \ge 0, \quad y \ge 0$$
+$$\begin{array}{|c|c|c|} \hline x & 0 & 10 \\ \hline y & 5 & 0 \\ \hline \end{array} \quad \begin{array}{|c|c|c|} \hline x & 0 & 5 \\ \hline y & 15 & 0 \\ \hline \end{array}$$
+$$\text{At } (0, 0)$$
+$$0 \le 10\text{ True}$$
+$$\text{At } (0, 0)$$
+$$0 \le 15\text{ True}$$
+$$\begin{tikzpicture} \draw[<->] (-1,0) -- (16,0); \draw[<->] (0,-1) -- (16,0); \draw (0,5) -- (10,0); \draw (0,15) -- (5,0); \node at (0,5) [left] {(0, 5)}; \node at (5,0) [below] {(5, 0)}; \node at (10,0) [below] {10}; \node at (15,0) [below] {15}; \node at (0,15) [left] {15}; \node at (4,3) {$\bullet$}; \node at (4,3) [above right] {(4, 3)}; \draw[fill, gray!30] (0,0) -- (5,0) -- (4,3) -- (0,5) -- cycle; \end{tikzpicture}$$
+$$(x + 2y = 10)$$
+$$(3x + y = 15)\ 2$$
+$$x + 2y = 10$$
+$$6x + 2y = 30$$
+$$-5x = -20$$
+$$x = 4$$
+$$y = 3$$
+$$\begin{array}{|c|c|} \hline (x, y) & Z = (3x + 2y) \\ \hline (0, 0) & 0 \\ (0, 5) & 10 \\ (5, 0) & 15 \\ (4, 3) & 18\text{ --- Maximum.} \\ \hline \end{array}$$
+Question 35: 
+$$\frac{x}{1} = \frac{y - 1}{2} = \frac{z - 2}{3} = \lambda$$
+$$Q(\lambda, 2\lambda + 1, 3\lambda + 2)$$
+$$P(1, 6, 3)$$
+$$\vec{PQ} = (1 - \lambda)\hat{i} + (6 - 2\lambda - 1)\hat{j} + (3 - 3\lambda - 2)\hat{k}$$
+$$\vec{PQ} = (1 - \lambda)\hat{i} + (5 - 2\lambda)\hat{j} + (1 - 3\lambda)\hat{k}$$
+$$\vec{m} = 1\hat{i} + 2\hat{j} + 3\hat{k}$$
+$$\vec{PQ} \cdot \vec{m} = 0$$
+$$a_1 a_2 + b_1 b_2 + c_1 c_2 = 0$$
+$$1 - \lambda + 10 - 4\lambda + 3 - 9\lambda = 0$$
+$$14 - 14\lambda = 0$$
+$$14 = 14\lambda$$
+$$\lambda = 1$$
+$$Q(1, 3, 5)$$
+$$\text{Foot of } \perp \quad (1, 3, 5)$$
+$$\text{Let } P'\text{ is image of } P.$$
+$$(u, v, w)$$
+$$Q\left(\frac{u + 1}{2}, \frac{v + 6}{2}, \frac{w + 3}{2}\right)$$
+$$Q(1, 3, 5)$$
+$$\frac{u + 1}{2} = 1, \quad \frac{v + 6}{2} = 3, \quad \frac{w + 3}{2} = 5$$
+$$u = 1, \quad v = 0, \quad w = 7$$
+Question 36: 
+(i) $R = \{(a, b)\text{: student } a \text{ and student } b \text{ belong to same city}\}$.
+Reflexive
+$$(a, a)$$
+$$\text{Both belong to same city.}$$
+$$\text{Hence } (a, a) \in R \implies \text{It is reflexive.}$$
+(ii) $R$ is symmetric.
+$$R = \{(a, b): \text{students } a \text{ and student } b \text{ belong to the same city}\}$$
+$$(a, b) \in R$$
+$$\text{Then } (b, a) \in R$$
+$$\text{Hence } R \text{ is symmetric.}$$
+(iii) $R$ is transitive.
+$$\text{If } (a, b) \in R$$
+$$a \ \& \ b \text{ belong to same city.}$$
+$$(b, c) \in R$$
+$$b \ \& \ c \text{ belong to same city.}$$
+$$\text{than } (c, a) \in R$$
+$$\text{Hence } R \text{ is transitive function.}$$
+$$\text{Relation } R \text{ is Reflexive, symmetric \& transitive}$$
+$$\text{Hence, it is equivalence relation.}$$
+Question 37: 
+$$\text{side} \to xm, \quad \text{height} \to hm$$
+$$V = 32\text{ m}^3$$
+(i) $$V = l \times b \times h$$
+$$V = x^2 \times h$$
+$$32 = x^2 h$$
+$$h = \frac{32}{x^2}\text{ m}$$
+(ii) T.S.A
+$$\text{T.S.A} = 4hx + x^2$$
+$$h = \frac{32}{x^2}$$
+$$\text{Hence } \text{T.S.A} = \frac{4 \times 32 \times x}{x^2} + x^2$$
+$$f(x) = \frac{128}{x} + x^2$$
+$$f'(x) = -\frac{128}{x^2} + 2x$$
+$$-\frac{128}{x^2} + 2x = 0$$
+$$-\frac{128^{64}}{x^2} = -2x$$
+$$+64 = x^3$$
+$$x = 4$$
+$$f''(x) = \frac{-2 \times (-128)}{x^3} + 2$$
+$$+ \frac{256}{x^3} + 2$$
+$$\frac{256}{(4)^3} + 2 = \frac{256^4}{64} + 2 = 6$$
+$$6 > 0\text{ minimum}$$
+$$\text{Hence } S_{\min} = \frac{128}{4} + (4)^2$$
+$$32 + 16 = 48\text{ m}^2$$
+Question 38: 
+$$\begin{array}{lccc} & A & B & C \\ \text{total bolts} & 50\% & 30\% & 20\% \\ \text{Defective} & 2\% & 3\% & 5\% \end{array}$$
+(i) $$P(A) = \frac{50}{100} = \frac{5}{10}$$
+$$P(B) = \frac{30}{100} = \frac{3}{10}$$
+$$P(C) = \frac{20}{100} = \frac{2}{10}$$
+(ii) $$D \to \text{Defective bolts}$$
+$$P(D/A) = \frac{2}{100}, \quad P(D/C) = \frac{5}{100}$$
+$$P(D/B) = \frac{3}{100}$$
+(iii) Total defective.
+$$P(B/D) = \frac{\frac{3}{10} \times \frac{3}{100}}{\frac{5}{10} \times \frac{2}{100} + \frac{3}{10} \times \frac{3}{100} + \frac{2}{10} \times \frac{5}{100}}$$
+$$\frac{\frac{9}{1000}}{\frac{10}{1000} + \frac{9}{1000} + \frac{10}{1000}} = \frac{\frac{9}{1000}}{\frac{29}{1000}}$$
+$$P(B/D) = \frac{9}{29}$$
