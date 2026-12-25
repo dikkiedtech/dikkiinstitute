@@ -448,9 +448,9 @@ const testsStmt = db.prepare(`
   ORDER BY t.date DESC, tr.id DESC
 `);
 
-// Pre-compute privacy-safe cumulative Class Rank & Subject-wise Class Ranks across ALL tests (offline + online_mcq)
+// Pre-compute privacy-safe cumulative Class Rank, Subject-wise Class Ranks, AND per-test Ranks across ALL tests (offline + online_mcq)
 const rankRows = db.prepare(`
-  SELECT tr.student_id, b.name AS cls, t.subject,
+  SELECT tr.test_id, tr.student_id, b.name AS cls, t.subject,
          tr.marks, tr.is_absent, tr.max_marks_override, t.max_marks
   FROM test_results tr
   JOIN tests t ON t.id = tr.test_id
@@ -461,11 +461,20 @@ const rankRows = db.prepare(`
 
 const classOverallTotals = new Map(); // cls -> Map(student_id -> { scored, max, count })
 const classSubjectTotals = new Map(); // `${cls}||${subj}` -> Map(student_id -> { scored, max, count })
+const perTestScores = new Map(); // test_id -> Array({ sid, pct, scored })
 
 for (const r of rankRows) {
   const maxM = Number(r.max_marks_override || r.max_marks || 0);
   const scored = Number(r.marks || 0);
   if (maxM <= 0) continue;
+
+  // Per-test score entry (for "Rank in Class X/Y" on every test card)
+  if (!perTestScores.has(r.test_id)) perTestScores.set(r.test_id, []);
+  perTestScores.get(r.test_id).push({
+    sid: r.student_id,
+    scored,
+    pct: Math.round((scored / maxM) * 1000) / 10,
+  });
 
   if (!classOverallTotals.has(r.cls)) classOverallTotals.set(r.cls, new Map());
   const cmap = classOverallTotals.get(r.cls);
@@ -520,6 +529,21 @@ function buildRankingMap(totalsMap) {
     });
   });
   return out;
+}
+
+const perTestRanks = new Map(); // test_id -> Map(student_id -> { rank, totalStudents })
+for (const [tid, list] of perTestScores.entries()) {
+  list.sort((a, b) => (b.pct - a.pct) || (b.scored - a.scored));
+  const totalStudents = list.length;
+  const rmap = new Map();
+  let lastRank = 0;
+  list.forEach((e, idx) => {
+    const isTie = idx > 0 && e.pct === list[idx - 1].pct && e.scored === list[idx - 1].scored;
+    const rank = isTie ? lastRank : idx + 1;
+    lastRank = rank;
+    rmap.set(e.sid, { rank, totalStudents });
+  });
+  perTestRanks.set(tid, rmap);
 }
 
 const overallRankByClass = new Map();
@@ -672,6 +696,9 @@ for (const s of students) {
     const { answerKeyPath, answerKeyType } = tr.source === 'online_mcq'
       ? { answerKeyPath: '', answerKeyType: '' }
       : findAnswerKeyForTest(s.cls, tr.subject, tr.title, tr.answer_key_path || '');
+    const tRankMap = perTestRanks.get(tr.test_id);
+    const testRank = (!tr.is_absent && tr.marks !== null && tRankMap) ? (tRankMap.get(s.id) || null) : null;
+
     return {
       testId: tr.test_id,
       title: tr.title,
@@ -681,6 +708,7 @@ for (const s of students) {
       marks: tr.marks,
       maxMarks: maxM,
       pct,
+      testRank,
       isAbsent: Boolean(tr.is_absent),
       wrong: tr.wrong_count || 0,
       unattempted: tr.unattempted_count || 0,

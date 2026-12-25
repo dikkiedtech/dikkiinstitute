@@ -1490,6 +1490,16 @@ export default function App() {
                                             <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">Attempted</span>
                                           )
                                         )}
+                                        {!t.isAbsent && t.testRank && t.testRank.totalStudents > 0 && (
+                                          <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold border ${
+                                            t.testRank.rank <= 3
+                                              ? 'bg-amber-50 text-amber-800 border-amber-300'
+                                              : 'bg-indigo-50 text-indigo-700 border-indigo-200'
+                                          }`}>
+                                            <Award className="w-3 h-3" />
+                                            Rank in Class {t.testRank.rank}/{t.testRank.totalStudents}
+                                          </span>
+                                        )}
                                       </div>
                                       <div className="text-sm font-bold text-slate-900">{t.title}</div>
                                     </div>
