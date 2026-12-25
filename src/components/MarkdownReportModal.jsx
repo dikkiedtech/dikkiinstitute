@@ -75,20 +75,49 @@ export default function MarkdownReportModal({
 
   const parseQuestionSections = (raw, preferSolutions = false) => {
     let text = String(raw || '').replace(/\r\n/g, '\n');
+    let summary = '';
+
+    // For Evaluation Reports: cleanly separate trailing FINAL TALLY & SUMMARY / Overall Remarks
+    // so it renders in its own summary card instead of getting stuffed inside Question 39!
+    if (!preferSolutions) {
+      const sumIdx = text.search(/\n\s*(?:#{1,4}\s*)?\*{0,2}(?:FINAL\s*TALLY|Marks\s*Tally\s*for\s*Spreadsheet|Overall\s*Grade\s*:|---\s*FINAL\s*SCORE|Final\s*Score\s*:|Key\s*Weak\s*Concepts\s*:|Key\s*Strengths\s*:|Areas\s*for\s*Improvement\s*:|Overall\s*Remarks\s*:)/i);
+      if (sumIdx !== -1) {
+        summary = text.slice(sumIdx).trim();
+        text = text.slice(0, sumIdx);
+      }
+    }
+
     // For combined Question Paper + Marking Scheme markdown files, jump straight to the Answer Key / Marking Scheme section
     if (preferSolutions) {
       const splitMatch = text.search(/^#{1,4}\s*[\*_\s]*(?:answer\s*key|marking\s*scheme|detailed\s*solutions|solutions\s*&|step[- ]wise\s*marking)/im);
       if (splitMatch !== -1) text = text.slice(splitMatch);
     }
+
     const lines = text.split('\n');
     const intro = [];
     const map = new Map();
     const order = [];
+    const tableFallback = new Map();
     let currentNum = null;
+    let maxSeenNum = 0;
     let buf = [];
 
+    // Strip ONLY dangling unmatched ** markers at the start of a trimmed question rest
+    const cleanRest = (s) => {
+      let out = String(s || '').trim();
+      const stars = (out.match(/\*\*/g) || []).length;
+      if (stars % 2 === 1 && out.endsWith('**')) out = out.slice(0, -2).trim();
+      if (stars % 2 === 1 && out.startsWith('**')) out = out.slice(2).trim();
+      // Remove stray inline backticks around mark tags like `[+1.0]` / `2 Marks`
+      out = out.replace(/`(\[?[+\-\d.]+\s*M?(?:arks?)?\]?)`/gi, '$1');
+      return out.replace(/^[:—–-]\s*/, '').trim();
+    };
+
     const setEntry = (qNum, body) => {
-      const cleanBody = String(body || '').replace(/&amp;/g, '&').trim();
+      let cleanBody = String(body || '')
+        .replace(/&amp;/g, '&')
+        .replace(/`(\[?[+\-\d.]+\s*M?(?:arks?)?\]?)`/gi, '$1')
+        .trim();
       if (!cleanBody) return;
       if (!map.has(qNum)) order.push(qNum);
       map.set(qNum, map.has(qNum) ? `${map.get(qNum)}\n\n${cleanBody}` : cleanBody);
@@ -105,17 +134,19 @@ export default function MarkdownReportModal({
       const rawLine = lines[i];
       const trimmed = rawLine.trim();
 
-      // Skip markdown section headers once inside solutions (e.g. "## SECTION B: VERY SHORT ANSWER")
-      if (preferSolutions && /^#{1,4}\s*[\*_\s]*section\b/i.test(trimmed)) {
+      // Skip markdown section headers & horizontal rules once inside solutions
+      if (preferSolutions && (/^#{1,4}\s*[\*_\s]*section\b/i.test(trimmed) || /^-{3,}$/.test(trimmed))) {
+        flush();
+        currentNum = null;
+        continue;
+      }
+      if (preferSolutions && /^Deduction\s*\/\s*Partial\s*Credit/i.test(trimmed.replace(/\*/g, ''))) {
         flush();
         currentNum = null;
         continue;
       }
 
-      // Parse horizontal MCQ answer key tables:
-      // | Q1 | Q2 | ... | Q20 |
-      // | :---: | :---: | ... |
-      // | **(b)** | **(b)** | ... |
+      // Parse horizontal MCQ answer key tables (| Q1 | Q2 | ... | Q20 |)
       if (preferSolutions && isPipeRow(trimmed) && i + 2 < lines.length && isAlignRow(lines[i + 1].trim()) && isPipeRow(lines[i + 2].trim())) {
         const heads = splitCells(trimmed);
         const vals = splitCells(lines[i + 2].trim());
@@ -125,7 +156,7 @@ export default function MarkdownReportModal({
           currentNum = null;
           qHeads.forEach((qh, idx) => {
             if (qh && vals[idx]) {
-              setEntry(String(Number(qh[1])), `**Correct Answer:** ${vals[idx].trim()}`);
+              tableFallback.set(String(Number(qh[1])), `**Correct Answer:** ${vals[idx].trim()}`);
             }
           });
           i += 2;
@@ -133,33 +164,58 @@ export default function MarkdownReportModal({
         }
       }
 
-      // Parse vertical MCQ answer key tables (| **Q1** / **1** | **(b)** | reason |)
+      // Parse vertical MCQ answer key tables (supports BOTH 1-pair AND paired 2-column tables!)
+      // e.g. | **1** | **(c)** | H₂ gas | **11** | **(d)** | Pollen grains |
       if (preferSolutions && isPipeRow(trimmed) && !isAlignRow(trimmed)) {
         const cells = splitCells(trimmed);
-        const qCell = (cells[0] || '').replace(/\*/g, '').trim().match(/^(?:Q\.?\s*)?(\d+)$/i);
-        if (qCell && cells.length >= 2) {
-          const rest = cells.slice(1).filter(Boolean).join(' — ');
-          if (rest && !/^(?:ans|answer|key|correct)/i.test(cells[1])) {
-            setEntry(String(Number(qCell[1])), `**Correct Answer:** ${rest}`);
+        if (cells.length === 6) {
+          const leftQ = (cells[0] || '').replace(/\*/g, '').trim().match(/^(?:Q\.?\s*)?(\d+)$/i);
+          const rightQ = (cells[3] || '').replace(/\*/g, '').trim().match(/^(?:Q\.?\s*)?(\d+)$/i);
+          if (leftQ && rightQ) {
+            tableFallback.set(String(Number(leftQ[1])), `**${cells[1]}** — ${cells[2]}`.replace(/—\s*$/, '').trim());
+            tableFallback.set(String(Number(rightQ[1])), `**${cells[4]}** — ${cells[5]}`.replace(/—\s*$/, '').trim());
             continue;
+          }
+        }
+        if (cells.length >= 2 && cells.length <= 4) {
+          const qCell = (cells[0] || '').replace(/\*/g, '').trim().match(/^(?:Q\.?\s*)?(\d+)$/i);
+          if (qCell && !/^(?:ans|answer|key|correct)/i.test(cells[1])) {
+            const rest = cells.slice(1).filter(Boolean).join(' — ');
+            if (rest) {
+              tableFallback.set(String(Number(qCell[1])), `**Correct Answer:** ${rest}`);
+              continue;
+            }
           }
         }
       }
 
-      // Matches:
-      // - "Question 1:" / "**Question 1:**" / "### Q1." / "- **Q8. (b) Mitochondria:** ..." / "Q.1)"
-      // - In solutions mode also matches bare numbered items: "**21.** ..." / "21. ..." / "**21)** ..."
+      // Match explicit Q<N> / Question <N> headers
       const plain = trimmed.replace(/^[-*•]\s+/, '').replace(/^#{1,4}\s*/, '').replace(/^\*{1,2}/, '').trim();
       const qMatch = plain.match(/^(?:Question|Q\.?)\s*(\d+)\s*(?:\*{0,2})\s*(?:[:.)—–-]|\*{1,2}|$)\s*(.*)$/i);
-      const bareNumMatch = preferSolutions
-        ? plain.match(/^(\d{1,3})\s*(?:\.|\)|:)\s*\*{0,2}\s*(.+)$/)
-        : null;
+      // In solutions mode, bare numbered items ("**21.** ...") ONLY match if strictly > maxSeenNum
+      // so numbered sub-lists ("1. ...", "2. ...") inside Q21-Q39 NEVER hijack Question 1/2/3!
+      let bareNumMatch = null;
+      if (preferSolutions && !qMatch) {
+        const bm = plain.match(/^(\d{1,3})\s*(?:\.|\)|:)\s*\*{0,2}\s*(.+)$/);
+        if (bm && Number(bm[1]) > maxSeenNum && Number(bm[1]) <= 120) {
+          bareNumMatch = bm;
+        }
+      }
       const m = qMatch || bareNumMatch;
       if (m) {
-        const qNum = String(Number(m[1]));
-        const rest = (m[2] || '').replace(/^\*{1,2}\s*/, '').trim();
+        const n = Number(m[1]);
+        // Also guard explicit Q<N> inside solutions against accidental duplicate backwards jumps inside prose
+        if (preferSolutions && currentNum !== null && n < Number(currentNum) && !/^[-*•]?\s*(?:#{1,4}\s*)?\*{0,2}(?:Question|Q\.?)\s*\d+/i.test(trimmed)) {
+          buf.push(rawLine);
+          continue;
+        }
+        const qNum = String(n);
+        if (n > maxSeenNum) maxSeenNum = n;
         flush();
         currentNum = qNum;
+        // For bullet-style "- **Q8. (b) Mitochondria:** explanation...", keep the bold answer cleanly
+        let rest = qMatch ? trimmed.replace(/^[-*•]\s+/, '').replace(/^#{1,4}\s*/, '').replace(/^\*{0,2}(?:Question|Q\.?)\s*\d+\s*[.):—–-]?\s*/i, '') : m[2];
+        rest = cleanRest(rest);
         if (rest) buf.push(rest);
         continue;
       }
@@ -171,7 +227,16 @@ export default function MarkdownReportModal({
       }
     }
     flush();
-    return { intro: intro.join('\n').trim(), map, order };
+
+    // Fill any question that only had a table entry (no detailed explanation line)
+    for (const [qNum, val] of tableFallback.entries()) {
+      if (!map.has(qNum)) {
+        map.set(qNum, val);
+        order.push(qNum);
+      }
+    }
+
+    return { intro: intro.join('\n').trim(), summary, map, order };
   };
 
   const getScoreBadge = (evalBody) => {
@@ -189,7 +254,12 @@ export default function MarkdownReportModal({
   };
 
   const formatExtractedTranscript = (raw) => {
-    const lines = String(raw || '').replace(/\r\n/g, '\n').split('\n');
+    // Collapse multi-line single-$ LaTeX blocks (like $\left.\begin{aligned}\n...\n\end{aligned}\right\}$)
+    // so the line-by-line renderer parses them cleanly with KaTeX!
+    const collapsed = String(raw || '')
+      .replace(/\r\n/g, '\n')
+      .replace(/\$([^$]*\n[^$]*)\$/g, (_, inner) => `$$${inner.replace(/\n+/g, ' ').trim()}$$`);
+    const lines = collapsed.split('\n');
     const out = [];
     for (const rawLine of lines) {
       const trimmed = rawLine.trim();
@@ -655,6 +725,14 @@ export default function MarkdownReportModal({
                         </div>
                       );
                     })}
+                    {evalParsed.summary && (
+                      <div className="rounded-2xl border border-slate-300 bg-slate-50/90 p-5 space-y-1.5 shadow-xs">
+                        <div className="text-[11px] font-extrabold uppercase tracking-wider text-slate-700 mb-1">
+                          Final Tally &amp; Overall Summary
+                        </div>
+                        {renderMarkdown(evalParsed.summary)}
+                      </div>
+                    )}
                   </div>
                 );
               })()}
