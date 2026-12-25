@@ -117,7 +117,13 @@ export default function App() {
   const [offlineModal, setOfflineModal] = useState(null); // { title, subject, date, marks, maxMarks, pct, content, loading }
 
   const openOfflineReport = (t, startTab = 'report') => {
-    if (!t?.reportDetailKey && !t?.answerKeyPath) return;
+    const hasPerf = Boolean(
+      t?.remarks ||
+      (Array.isArray(t?.strengths) && t.strengths.length > 0) ||
+      (Array.isArray(t?.improvements) && t.improvements.length > 0) ||
+      (t?.mappedSkills?.topSkills?.length > 0)
+    );
+    if (!t?.reportDetailKey && !t?.answerKeyPath && !hasPerf) return;
     setOfflineModal({
       title: t.title,
       subject: t.subject,
@@ -125,6 +131,11 @@ export default function App() {
       marks: t.marks,
       maxMarks: t.maxMarks,
       pct: t.pct,
+      remarks: t.remarks || '',
+      strengths: Array.isArray(t.strengths) ? t.strengths : [],
+      improvements: Array.isArray(t.improvements) ? t.improvements : [],
+      mappedSkills: t.mappedSkills || null,
+      hasReport: Boolean(t.reportDetailKey),
       content: '',
       loading: Boolean(t.reportDetailKey),
       initialTab: startTab,
@@ -1353,56 +1364,43 @@ export default function App() {
                                       {t.unattempted > 0 && <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">Skipped: {t.unattempted}</span>}
                                     </div>
                                   )}
-                                  {t.mappedSkills?.topSkills?.length > 0 && (
-                                    <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
-                                      <span className="text-[10px] font-bold uppercase tracking-wide text-slate-400">
-                                        Skills Mapped ({t.mappedSkills.questionCount} Qs):
-                                      </span>
-                                      {t.mappedSkills.topSkills.map((sk) => (
-                                        <span
-                                          key={sk.skill}
-                                          className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-indigo-50 text-indigo-700 border border-indigo-100"
-                                        >
-                                          {sk.skill} ({sk.count})
-                                        </span>
-                                      ))}
-                                    </div>
-                                  )}
-                                  {t.remarks && (
-                                    <p className="text-[11px] text-slate-600 bg-slate-50 rounded-lg px-3 py-1.5 border border-slate-100 leading-relaxed">
-                                      <MathText text={t.remarks} />
-                                    </p>
-                                  )}
-                                  {Array.isArray(t.strengths) && t.strengths.length > 0 && (
-                                    <div className="text-[11px] text-emerald-800 bg-emerald-50/70 border border-emerald-100 rounded-lg px-3 py-1.5 leading-relaxed">
-                                      <strong>Strengths:</strong> <MathText text={t.strengths.join(' · ')} />
-                                    </div>
-                                  )}
-                                  {Array.isArray(t.improvements) && t.improvements.length > 0 && (
-                                    <div className="text-[11px] text-rose-800 bg-rose-50/70 border border-rose-100 rounded-lg px-3 py-1.5 leading-relaxed">
-                                      <strong>Revise / Fix:</strong> <MathText text={t.improvements.join(' · ')} />
-                                    </div>
-                                  )}
-                                  {(t.reportDetailKey || t.answerKeyPath) && (
-                                    <div className="pt-1 flex flex-wrap gap-2">
-                                      {t.reportDetailKey && (
-                                        <button
-                                          onClick={() => openOfflineReport(t, 'report')}
-                                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer"
-                                        >
-                                          <BookOpen className="w-3.5 h-3.5" /> View Detailed Report
-                                        </button>
-                                      )}
-                                      {t.answerKeyPath && (
-                                        <button
-                                          onClick={() => openOfflineReport(t, 'key')}
-                                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 text-xs font-bold transition cursor-pointer"
-                                        >
-                                          <BookOpen className="w-3.5 h-3.5" /> Question Paper &amp; Marking Scheme
-                                        </button>
-                                      )}
-                                    </div>
-                                  )}
+                                  {(() => {
+                                    const hasPerf = Boolean(
+                                      t.remarks ||
+                                      (Array.isArray(t.strengths) && t.strengths.length > 0) ||
+                                      (Array.isArray(t.improvements) && t.improvements.length > 0) ||
+                                      (t.mappedSkills?.topSkills?.length > 0)
+                                    );
+                                    if (!hasPerf && !t.reportDetailKey && !t.answerKeyPath) return null;
+                                    return (
+                                      <div className="pt-1 flex flex-wrap gap-2">
+                                        {hasPerf && (
+                                          <button
+                                            onClick={() => openOfflineReport(t, 'performance')}
+                                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-xs font-bold transition cursor-pointer"
+                                          >
+                                            <TrendingUp className="w-3.5 h-3.5" /> Performance
+                                          </button>
+                                        )}
+                                        {t.reportDetailKey && (
+                                          <button
+                                            onClick={() => openOfflineReport(t, 'report')}
+                                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer"
+                                          >
+                                            <BookOpen className="w-3.5 h-3.5" /> View Detailed Report
+                                          </button>
+                                        )}
+                                        {t.answerKeyPath && (
+                                          <button
+                                            onClick={() => openOfflineReport(t, 'key')}
+                                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 text-xs font-bold transition cursor-pointer"
+                                          >
+                                            <BookOpen className="w-3.5 h-3.5" /> Question Paper &amp; Marking Scheme
+                                          </button>
+                                        )}
+                                      </div>
+                                    );
+                                  })()}
                                 </div>
                               ))}
                             </div>

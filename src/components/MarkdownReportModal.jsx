@@ -1,10 +1,11 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowLeft, BookOpen, ExternalLink, FileText, Printer, X } from 'lucide-react';
+import { ArrowLeft, BookOpen, ExternalLink, FileText, Printer, TrendingUp, X } from 'lucide-react';
 import MathText from './MathText.jsx';
 
-// 2-Tab Typora-style Modal:
-// - Tab 1: Student Evaluation Report (.md)
-// - Tab 2: Question Paper + Answer Key & Marking Scheme (.md or .pdf)
+// 3-Tab Typora-style Modal:
+// - Tab 1: Performance (Remarks, Strengths, Revise / Fix, Mapped Skills)
+// - Tab 2: Student Evaluation Report (.md)
+// - Tab 3: Question Paper + Answer Key & Marking Scheme (.md or .pdf)
 export default function MarkdownReportModal({
   title,
   subject,
@@ -12,6 +13,11 @@ export default function MarkdownReportModal({
   marks,
   maxMarks,
   pct,
+  remarks = '',
+  strengths = [],
+  improvements = [],
+  mappedSkills = null,
+  hasReport = true,
   content,
   loading,
   initialTab = 'report',
@@ -19,7 +25,13 @@ export default function MarkdownReportModal({
   answerKeyType,
   onClose,
 }) {
-  const [activeTab, setActiveTab] = useState(initialTab); // report | key
+  const [activeTab, setActiveTab] = useState(initialTab); // performance | report | key
+  const hasPerf = Boolean(
+    remarks ||
+    (Array.isArray(strengths) && strengths.length > 0) ||
+    (Array.isArray(improvements) && improvements.length > 0) ||
+    (mappedSkills?.topSkills?.length > 0)
+  );
   const [keyMd, setKeyMd] = useState('');
   const [loadingKey, setLoadingKey] = useState(false);
 
@@ -284,18 +296,32 @@ export default function MarkdownReportModal({
           </div>
         </div>
 
-        {/* 2-Tab Bar (Evaluation Report | Question Paper & Marking Scheme) */}
+        {/* 3-Tab Bar (Performance | Evaluation Report | Question Paper & Marking Scheme) */}
         <div className="no-print px-5 py-2.5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center gap-2">
-          <button
-            onClick={() => setActiveTab('report')}
-            className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
-              activeTab === 'report'
-                ? 'bg-slate-900 text-white border-slate-900'
-                : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-100'
-            }`}
-          >
-            <BookOpen className="w-3.5 h-3.5" /> View Detailed Report
-          </button>
+          {hasPerf && (
+            <button
+              onClick={() => setActiveTab('performance')}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                activeTab === 'performance'
+                  ? 'bg-amber-500 text-white border-amber-500'
+                  : 'bg-amber-50 text-amber-800 border-amber-200 hover:bg-amber-100'
+              }`}
+            >
+              <TrendingUp className="w-3.5 h-3.5" /> Performance
+            </button>
+          )}
+          {hasReport && (
+            <button
+              onClick={() => setActiveTab('report')}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                activeTab === 'report'
+                  ? 'bg-slate-900 text-white border-slate-900'
+                  : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-100'
+              }`}
+            >
+              <BookOpen className="w-3.5 h-3.5" /> View Detailed Report
+            </button>
+          )}
           {answerKeyPath && (
             <button
               onClick={() => setActiveTab('key')}
@@ -322,7 +348,53 @@ export default function MarkdownReportModal({
 
         {/* Body */}
         <div className="dikki-modal-body flex-1 overflow-y-auto bg-white">
-          {activeTab === 'report' ? (
+          {activeTab === 'performance' ? (
+            <div className="p-5 sm:p-7 space-y-4">
+              {remarks && (
+                <div className="rounded-2xl bg-slate-50 border border-slate-200 p-4 space-y-1.5">
+                  <div className="text-xs font-bold uppercase tracking-wider text-slate-500">Overall Performance Summary</div>
+                  <p className="text-sm text-slate-800 leading-relaxed"><MathText text={remarks} /></p>
+                </div>
+              )}
+              {Array.isArray(strengths) && strengths.length > 0 && (
+                <div className="rounded-2xl bg-emerald-50/70 border border-emerald-200 p-4 space-y-2">
+                  <div className="text-xs font-bold uppercase tracking-wider text-emerald-800">Strengths</div>
+                  <ul className="space-y-1.5 text-sm text-emerald-900 list-disc pl-5 leading-relaxed">
+                    {strengths.map((item, i) => (
+                      <li key={i}><MathText text={item} /></li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {Array.isArray(improvements) && improvements.length > 0 && (
+                <div className="rounded-2xl bg-rose-50/70 border border-rose-200 p-4 space-y-2">
+                  <div className="text-xs font-bold uppercase tracking-wider text-rose-800">Revise / Fix</div>
+                  <ul className="space-y-1.5 text-sm text-rose-900 list-disc pl-5 leading-relaxed">
+                    {improvements.map((item, i) => (
+                      <li key={i}><MathText text={item} /></li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {mappedSkills?.topSkills?.length > 0 && (
+                <div className="rounded-2xl bg-indigo-50/60 border border-indigo-200 p-4 space-y-2">
+                  <div className="text-xs font-bold uppercase tracking-wider text-indigo-800">
+                    Skills Mapped ({mappedSkills.questionCount} Questions)
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {mappedSkills.topSkills.map((sk) => (
+                      <span
+                        key={sk.skill}
+                        className="px-3 py-1 rounded-full text-xs font-semibold bg-white text-indigo-700 border border-indigo-200"
+                      >
+                        {sk.skill} ({sk.count})
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          ) : activeTab === 'report' ? (
             <div className="p-5 sm:p-7 space-y-1">
               {loading ? (
                 <div className="py-12 text-center text-sm text-slate-500">Loading detailed evaluation report...</div>
