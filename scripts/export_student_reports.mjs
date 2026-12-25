@@ -306,8 +306,25 @@ function exportKeyFile(absPath) {
   }
 }
 
-function findAnswerKeyForTest(cls, subj, title, directKeyPath = '') {
-  // 0. Highest priority: exact teacher-linked Question Paper / Marking Scheme stored on `tests.answer_key_path`
+function findAnswerKeyForTest(cls, subj, title, directKeyPath = '', directKeyName = '') {
+  // 0a. HIGHEST PRIORITY: Exact filename stem match from `tests.answer_key_name`
+  // (preferring the live `.md` source in Academics/ so per-question Marking Scheme + SVGs render inline!)
+  if (directKeyName) {
+    const cleanStem = path.basename(String(directKeyName)).replace(/\.(pdf|md|markdown)$/i, '').toLowerCase().trim();
+    if (cleanStem) {
+      const exactMatches = keyCandidates.filter((c) => {
+        const cStem = path.basename(String(c.absPath || '')).replace(/\.(pdf|md|markdown)$/i, '').toLowerCase().trim();
+        return cStem === cleanStem;
+      });
+      if (exactMatches.length > 0) {
+        exactMatches.sort((a, b) => (a.ext === 'md' ? -1 : 1) - (b.ext === 'md' ? -1 : 1) || (b.priority - a.priority));
+        const res = exportKeyFile(exactMatches[0].absPath);
+        if (res.answerKeyPath) return res;
+      }
+    }
+  }
+
+  // 0b. Exact teacher-linked Question Paper / Marking Scheme stored on `tests.answer_key_path`
   if (directKeyPath) {
     const directRes = exportKeyFile(directKeyPath);
     if (directRes.answerKeyPath) return directRes;
@@ -471,9 +488,11 @@ const skillsStmt = db.prepare(`
 `);
 
 const hasTestsKeyCol = db.prepare('PRAGMA table_info(tests)').all().some((c) => c.name === 'answer_key_path');
+const hasTestsKeyNameCol = db.prepare('PRAGMA table_info(tests)').all().some((c) => c.name === 'answer_key_name');
 const testsStmt = db.prepare(`
   SELECT t.id AS test_id, t.title, t.subject, t.date, t.max_marks, t.source,
          ${hasTestsKeyCol ? "t.answer_key_path" : "'' AS answer_key_path"},
+         ${hasTestsKeyNameCol ? "t.answer_key_name" : "'' AS answer_key_name"},
          tr.id AS tr_id, tr.marks, tr.is_absent, tr.max_marks_override, tr.report_pct,
          tr.wrong_count, tr.unattempted_count, tr.total_questions,
          tr.strengths_json, tr.improvements_json, tr.overall_remarks, tr.report_file
@@ -731,7 +750,7 @@ for (const s of students) {
     }
     const { answerKeyPath, answerKeyType } = tr.source === 'online_mcq'
       ? { answerKeyPath: '', answerKeyType: '' }
-      : findAnswerKeyForTest(s.cls, tr.subject, tr.title, tr.answer_key_path || '');
+      : findAnswerKeyForTest(s.cls, tr.subject, tr.title, tr.answer_key_path || '', tr.answer_key_name || '');
     const tRankMap = perTestRanks.get(tr.test_id);
     const testRank = (!tr.is_absent && tr.marks !== null && tRankMap) ? (tRankMap.get(s.id) || null) : null;
 

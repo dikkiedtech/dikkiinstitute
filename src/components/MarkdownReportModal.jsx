@@ -147,9 +147,9 @@ export default function MarkdownReportModal({
       }
 
       // Matches:
-      // - "Question 1:" / "**Question 1:**" / "### Q1." / "Q.1)"
+      // - "Question 1:" / "**Question 1:**" / "### Q1." / "- **Q8. (b) Mitochondria:** ..." / "Q.1)"
       // - In solutions mode also matches bare numbered items: "**21.** ..." / "21. ..." / "**21)** ..."
-      const plain = trimmed.replace(/^#{1,4}\s*/, '').replace(/^\*{1,2}/, '').trim();
+      const plain = trimmed.replace(/^[-*•]\s+/, '').replace(/^#{1,4}\s*/, '').replace(/^\*{1,2}/, '').trim();
       const qMatch = plain.match(/^(?:Question|Q\.?)\s*(\d+)\s*(?:\*{0,2})\s*(?:[:.)—–-]|\*{1,2}|$)\s*(.*)$/i);
       const bareNumMatch = preferSolutions
         ? plain.match(/^(\d{1,3})\s*(?:\.|\)|:)\s*\*{0,2}\s*(.+)$/)
