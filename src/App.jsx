@@ -764,8 +764,14 @@ export default function App() {
                         }`}
                       >
                         <BookOpen className="w-3.5 h-3.5" /> Offline Tests
-                        {((hubReport?.assignedSubjectiveTests?.filter((a) => !a.completed).length || 0) + (hubReport?.subjectiveTests?.length || 0)) > 0
-                          ? ` (${(hubReport?.assignedSubjectiveTests?.filter((a) => !a.completed).length || 0) + (hubReport?.subjectiveTests?.length || 0)})`
+                        {((hubReport?.assignedSubjectiveTests?.filter((a) => {
+                          const st = String(a.status || '').toLowerCase();
+                          return !a.completed && !a.isAbsent && st !== 'attempted' && st !== 'graded' && st !== 'skipped' && st !== 'absent';
+                        }).length || 0) + (hubReport?.subjectiveTests?.length || 0)) > 0
+                          ? ` (${(hubReport?.assignedSubjectiveTests?.filter((a) => {
+                              const st = String(a.status || '').toLowerCase();
+                              return !a.completed && !a.isAbsent && st !== 'attempted' && st !== 'graded' && st !== 'skipped' && st !== 'absent';
+                            }).length || 0) + (hubReport?.subjectiveTests?.length || 0)})`
                           : ''}
                       </button>
                       <button
@@ -1354,8 +1360,8 @@ export default function App() {
 
                       {homeTab === 'reports' && (
                         <>
-                      {/* 4. Assigned Subjective & Full Syllabus Tests (Attempted / Skipped / Pending) */}
-                      {hubReport?.assignedSubjectiveTests?.length > 0 && (() => {
+                      {/* 4. Upcoming / Pending Assigned Subjective & Full Syllabus Tests (attempted & skipped tests move directly into Subjective & Graded Test Reports below with full Performance & 4 buttons!) */}
+                      {(statusFilter === 'all' || statusFilter === 'pending') && hubReport?.assignedSubjectiveTests?.length > 0 && (() => {
                         const getAssignedStatus = (a) => {
                           const st = String(a.status || '').toLowerCase();
                           if (a.completed || st === 'attempted' || st === 'graded') return 'Attempted';
@@ -1364,104 +1370,60 @@ export default function App() {
                         };
                         const filteredAssigned = hubReport.assignedSubjectiveTests.filter((a) => {
                           if (catalogSubject !== 'all' && normSubj(a.subject) !== catalogSubject) return false;
-                          const st = getAssignedStatus(a);
-                          if (statusFilter === 'attempted') return st === 'Attempted';
-                          if (statusFilter === 'skipped') return st === 'Skipped';
-                          if (statusFilter === 'pending') return st === 'Pending';
-                          return true;
+                          return getAssignedStatus(a) === 'Pending';
                         });
                         if (filteredAssigned.length === 0) return null;
                         return (
                           <div className="space-y-3">
                             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
                               <ListChecks className="w-4 h-4 text-amber-600" />
-                              Assigned Subjective &amp; Full Syllabus Tests ({filteredAssigned.length})
+                              Upcoming Assigned Tests ({filteredAssigned.length})
                             </h3>
                             <div className="space-y-2.5">
-                              {filteredAssigned.map((a, idx) => {
-                                const st = getAssignedStatus(a);
-                                const isAttempted = st === 'Attempted';
-                                const isSkipped = st === 'Skipped';
-                                const cardClass = isAttempted
-                                  ? 'border-emerald-200 bg-emerald-50/40'
-                                  : isSkipped
-                                    ? 'border-rose-200 bg-rose-50/40'
-                                    : 'border-amber-200 bg-amber-50/40';
-                                return (
-                                  <div key={a.id || idx} className={`rounded-2xl border p-4 flex flex-wrap items-center justify-between gap-3 ${cardClass}`}>
-                                    <div className="min-w-0 space-y-1">
-                                      <div className="flex flex-wrap items-center gap-1.5">
-                                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white text-indigo-700 border border-indigo-200">
-                                          {a.subject}
+                              {filteredAssigned.map((a, idx) => (
+                                <div key={a.id || idx} className="rounded-2xl border border-amber-200 bg-amber-50/40 p-4 flex flex-wrap items-center justify-between gap-3">
+                                  <div className="min-w-0 space-y-1">
+                                    <div className="flex flex-wrap items-center gap-1.5">
+                                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white text-indigo-700 border border-indigo-200">
+                                        {a.subject}
+                                      </span>
+                                      {a.itemKind === 'full_syllabus' && (
+                                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-800 border border-indigo-200">
+                                          Full Syllabus
                                         </span>
-                                        {a.itemKind === 'full_syllabus' && (
-                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-800 border border-indigo-200">
-                                            Full Syllabus
-                                          </span>
-                                        )}
-                                        {isAttempted ? (
-                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
-                                            Attempted · {a.marks}/{a.maxMarks} ({a.pct}%)
-                                          </span>
-                                        ) : isSkipped ? (
-                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 text-rose-800 border border-rose-200">
-                                            Skipped
-                                          </span>
-                                        ) : (
-                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-200">
-                                            Pending
-                                          </span>
-                                        )}
-                                        {a.assignedAt && <span className="text-[10.5px] text-slate-400">{a.assignedAt}</span>}
-                                      </div>
-                                      <div className="text-sm font-bold text-slate-900">{a.title}</div>
-                                      {a.note && <div className="text-[11px] text-slate-600">{a.note}</div>}
-                                    </div>
-                                    <div className="flex flex-wrap items-center gap-2 shrink-0">
-                                      {a.extractedTextPath && (
-                                        <button
-                                          type="button"
-                                          onClick={() => openOfflineReport({
-                                            title: a.title,
-                                            subject: a.subject,
-                                            date: a.assignedAt,
-                                            marks: a.marks,
-                                            maxMarks: a.maxMarks,
-                                            pct: a.pct,
-                                            reportDetailKey: a.reportDetailKey || '',
-                                            extractedTextPath: a.extractedTextPath || '',
-                                            answerKeyPath: a.answerKeyPath || '',
-                                            answerKeyType: a.answerKeyType || '',
-                                          }, 'extracted')}
-                                          className="px-3 py-1.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 text-xs font-bold transition cursor-pointer"
-                                        >
-                                          My Written Answers
-                                        </button>
                                       )}
-                                      {(a.reportDetailKey || a.answerKeyPath) && (
-                                        <button
-                                          type="button"
-                                          onClick={() => openOfflineReport({
-                                            title: a.title,
-                                            subject: a.subject,
-                                            date: a.assignedAt,
-                                            marks: a.marks,
-                                            maxMarks: a.maxMarks,
-                                            pct: a.pct,
-                                            reportDetailKey: a.reportDetailKey || '',
-                                            extractedTextPath: a.extractedTextPath || '',
-                                            answerKeyPath: a.answerKeyPath || '',
-                                            answerKeyType: a.answerKeyType || '',
-                                          }, isAttempted ? 'report' : 'key')}
-                                          className="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition cursor-pointer"
-                                        >
-                                          {isAttempted ? 'Report & Marking Scheme' : 'Open Question Paper'}
-                                        </button>
-                                      )}
+                                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-200">
+                                        Pending
+                                      </span>
+                                      {a.assignedAt && <span className="text-[10.5px] text-slate-400">{a.assignedAt}</span>}
                                     </div>
+                                    <div className="text-sm font-bold text-slate-900">{a.title}</div>
+                                    {a.note && <div className="text-[11px] text-slate-600">{a.note}</div>}
                                   </div>
-                                );
-                              })}
+                                  <div className="flex flex-wrap items-center gap-2 shrink-0">
+                                    {a.answerKeyPath && (
+                                      <button
+                                        type="button"
+                                        onClick={() => openOfflineReport({
+                                          title: a.title,
+                                          subject: a.subject,
+                                          date: a.assignedAt,
+                                          marks: null,
+                                          maxMarks: null,
+                                          pct: null,
+                                          reportDetailKey: '',
+                                          extractedTextPath: '',
+                                          answerKeyPath: a.answerKeyPath || '',
+                                          answerKeyType: a.answerKeyType || '',
+                                        }, 'key')}
+                                        className="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition cursor-pointer"
+                                      >
+                                        Open Question Paper
+                                      </button>
+                                    )}
+                                  </div>
+                                </div>
+                              ))}
                             </div>
                           </div>
                         );
@@ -1515,9 +1477,18 @@ export default function App() {
                                         <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
                                           {t.subject}
                                         </span>
+                                        {(hubReport?.assignedSubjectiveTests || []).some((a) => a.testId && t.testId && Number(a.testId) === Number(t.testId) && a.itemKind === 'full_syllabus') && (
+                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                                            Full Syllabus
+                                          </span>
+                                        )}
                                         <span className="text-[11px] text-slate-400">{t.date}</span>
-                                        {t.isAbsent && (
-                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 text-rose-800">ABSENT</span>
+                                        {t.isAbsent ? (
+                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 text-rose-800">Skipped</span>
+                                        ) : (
+                                          t.marks !== null && t.marks !== undefined && (
+                                            <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">Attempted</span>
+                                          )
                                         )}
                                       </div>
                                       <div className="text-sm font-bold text-slate-900">{t.title}</div>
