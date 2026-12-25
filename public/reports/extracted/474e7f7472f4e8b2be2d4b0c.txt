@@ -1,0 +1,124 @@
+Question 1: Hans christian Oersted's discovery states that the current carrying nuire produces a magnetic field in its Surrounding, due to which the magnetic fleva compass experience deflection.
+Question 2: Mathematical expression for the total Lorentz force:-
+= q[E + (vXB)]
+q: charge
+E: Electric field
+V: Voltage
+B: Magnetic field
+Question 3: The condition under which the magnetic force experienced is zero:-
+• The charge is stationary
+• The voltage is parallel or anti-parallel.
+Question 4: The magnetic field exert no work on a moving charge particle because force is perpendicular to displacement.
+Question 5: Shape of the path followed by a charged particle when it enters a uniform magnetic field at:-
+• an angle of 90°:- Circular path
+• an acute θ (other than 0°, 90°, or 180°):- helix helical path.
+Question 6: The direction of the magnetic force acting on a straight current-carrying conductor placed in a uniform magnetic field is perpendicular.
+Question 7: Magnetic dipole moment of a planar current loop is defined as the product of current produced in the loop into the area of the loop.
+m = IA
+SI unit = Ampere meter
+Question 8: Radial magnetic field in a moving coil galvanometer places the parallel movement of current
+Question 9: A moving coil galvanometer is converted into an ammeter by placing low resistance Shunt is in parallel to the galvanometer.
+Question 10: A voltmeter is connected in parallel. It must have an exceptio- -nally high electrical resistance so that it can draw negligible current from the main circuit and avoid alterations.
+Question 11: Biot-Savart Law:
+Biot-Savart Law law gives the magnetic fied (B) produced at a point in the element.
+B⃗ = (μ₀/4π) * (i(dl⃗ x a⃗))/r³
+Question 12: Electric field Source:
+In Scalar. It produces magnetic Electric field.
+• Magnetic field Source:
+It is produced in Vector form. It produces current field.
+Question 13: Ampere's Circuital Law:-
+Ampere circuital law states that the line integral of the total loop area is equals to μ₀ times the total net current in the loop.
+∮B.dl = μ₀I
+Question 14: Parallel wires carrying current in the Same direction attract each other, while anti-parallel currents repels:-
+• SAME DIRECTION:
+If the current moving in the same direction in each wire towards each other, it attract each other.
+• DIFFERENT DIRECTION:
+If the current moving in the opposite direction in each wire, it repels each other.
+Question 15: CURRENT SENSTIVITY:
+Current Sensti- -vity is the deflection produced by a galvanometer.
+Current Senstivity = φ/I = NAB/K
+• Current Senstivity depends upon the N, A, B.
+• If we increase N, A, B Current Senstivity increases.
+• If K is decreased, Current Senstivity increase.
+Question 16: Increasing the current Sensitivity of a galvanometer does not necessarily increase its voltage Senstivity:-
+Φ/I = NAB/K
+If we increase the number of turns (N->2), the length of the loop increases, doubles, which doubles the Resistance.
+Φ/I = NAB/KR
+Φ/I = 2NAB/2K
+2 and 2 cancels each other in the formula, that proves, the voltage remain constant.
+Question 17: Shunt is a low-resistance device.
+It is connected in parallel to convert a galvanometer into an ammeter:-
+• It allows the current to pass by itself.
+• Thus, the galvanometer is conver- -ted into an ammeter without any alteration in the device.
+Question 18: Using Biot Savart Law:-
+dB = (μ₀ i dL sinθ) / (4π r²)
+dB = (μ₀ i dL) / (4π r²) [θ=90°]
+Integrating both sides:-
+∫dB = ∫(μ₀/4π) * (Idl/r²)
+∫dB = (μ₀i/4πr²) ∫dl
+B = (μ₀I)/(2r)
+• Using ampere Circuital Law, the expression for the magnetic field due to an infinitely long straight wire carrying Current I at a distance r from it:-
+∮B.dl = μ₀I
+∮Bdlcosθ = μ₀I
+B∮dl = μ₀I
+circumference in dl=2πr
+B(2πr) = μ₀I
+B = (μ₀I)/(2πr)
+Question 19: NO ANSWER PROVIDED
+Question 20: One Ampere:
+One ampere is defined as the current of one coulomb flowing in one-second of time through the cross-section area.
+Question 21: Construction and working principle of a moving coil galvanometer:-
+Question 22: A moving coil can be converted into:-
+• an ammeter:
+A moving coil can be converted into an ammeter by placing low-resistance in the parallel.
+• a voltmeter:
+A moving coil can be converted into a voltmeter by placing high-resistance in the parallel.
+Question 23: (a)
+sinθ = R/√(R²+x²)
+r = √(R²+x²)
+dB = (μ₀/4π) * (i dl⃗ x r⃗)/r³ = (μ₀/4π) * (i dl r sinθ)/r³
+dB = (μ₀/4π) * (idl/r²)
+Bnet = ∫B.dl = (μ₀i / 4πr²) x (R/√(R²+x²)) ∫dl
+= (μ₀i / 4πr²) x (R/√(R²+x²)) x 2πR = (μ₀ * i * 2πR * R x 2ARX) / (24πr² x r² x √(R²+x²))
+Bnet: r = √(R²+x²)
+Bnet = (μ₀ i R² X N) / (2πa (R²+x²) √(R²+x²)) = (μ₀Ni πR²) / (2π (R²+x²)³/²)
+B = (μ₀NiA) / (2π(R²+x²)³/²)
+(b) Let, x=0
+B = (μ₀NiA) / (2π(R²+x²)³/²)
+= (μ₀Ni πR²) / (2πR³)
+B = (μ₀NiA) / (2R)
+Question 24: (b)
+∮B⃗.dl⃗ = μ₀I_enclosed
+AB || dl⃗ || B⃗ θ=0°
+CD || dl⃗ || B⃗ θ=0°
+BC ⊥ l⃗ ⊥ B⃗ θ=90°
+DA ⊥ l⃗ ⊥ B⃗ θ=90°
+∮B⃗.dl⃗ = μ₀I_enclosed
+B∫dl = μ₀[Total current flow from ABCD]
+B.dl = ∫B⃗.dl⃗|A^B + ∫B⃗.dl⃗|B^C + ∫B⃗.dl⃗|C^D + ∫B⃗.dl⃗|D^A
+∫B.dl = ∫B.dl cos 0°
+dB = B∫dl = B.dl = Bh
+Total no. of loops/volume = n
+Total no. of loops = nh
+Bh = μ₀(nh)i
+B = μ₀ni
+Question 25: (a)
+sinθ = R/√(R²+x²)
+r = √(R²+x²)
+dB = (μ₀/4π) * (i dl⃗ x r⃗)/r³ = (μ₀/4π) * (i dl r sinθ)/r³
+dB = (μ₀/4π) * (idl/r²)
+Bnet = ∫Bdl = (μ₀i / 4πr²) x dl x (R/√(R²+x²)) = (μ₀i / 4πr²) x R ∫dl
+= (μ₀i / 4πr²) x R x 2πR = (μ₀ * i * R x 2πRXN) / (2πr² x √(R²+x²))
+Bnet: r = √(R²+x²)
+Bnet = (μ₀Ni R²) / (2 (R²+x²) √(R²+x²)) = (μ₀Ni πR²) / (2π (R²+x²)³/²)
+B = (μ₀NiA) / (2π(R²+x²)³/²)
+Let, x=0
+B = (μ₀Ni πR²) / (2πR³)
+B = (μ₀Ni) / (2R)
+Question 26: Magnetic field on wire b due to wire a:-
+B = (μ₀Iₐ)/(2πr)
+Force on b due to a
+Fba = IᵦBl
+F = Iᵦ (μ₀Iₐl)/(2πr)
+F/l = (μ₀IᵦIₐ)/(2πr)
+Force per unit length.

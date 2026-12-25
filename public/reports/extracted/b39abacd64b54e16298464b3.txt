@@ -1,0 +1,107 @@
+Question 1: (b) 1
+Question 2: (a) 15/17
+Question 3: (a) Sin 60
+Question 4: (b) 4.5
+Question 5: (b) 9
+Question 6: (b) 7/25
+Question 7: (d) 0
+Question 8: (b) √7/4
+Question 9: (b) 1/2
+Question 10: (b) 2.
+Question 11: (a) Both A and R are true bu and R is correct explanation of A
+Question 12: (b) Both A and R are true but R is not correct explanation of A
+Question 13: 2 tan² 45 + Cos² 30 - Sin² 60
+2(1)² + (√3/2)² - (√3/2)²
+2 + 3/4 - 3/4
+2 + (3-3)/4 => 2/4 = 1/2 = Sin 30
+Question 14: tan (A+B) = √3 and Tan (A-B) = 1/√3
+Tan 60 (A+B)
+Tan 30 (A-B)
+Tan 60 (A+B) + Tan 30 (A+B)
+Tan 30 [2(A+B) + 1(A+B)] = 0
+Tan 30 (2A+2B) + A+B
+Tan 30 (3A+3B)
+Tan 30 (AB)
+Question 15: Sec Q = 13/12
+Sec = H/B = 13/12
+Using Phythagorus
+H² = P² + B²
+(13)² = (P)² + (12)²
+P² = 169-144
+P = √25
+P=5
+Sin Q = P/H = 5/13
+tan P = P/B = 5/12
+Question 16: (SecA+tanA) (1-Sin A) = CosA
+First we take LHS
+(Sec+tan) (1-Sin A)
+(1) 1/CosA
+(1) (0/CosA)
+= Cos A = Cos A
+LHS = RHS
+Question 17: PR + QR = 25
+PQ = 5cm
+B=5cm
+PR+QR+PQ = 30
+2(QR)+5 = 30
+OR = 30/2 = OR = 15-5
+OR=10
+PR+10+5=30
+PR = 25-10
+PR=15
+B= 5cm
+H = 15cm
+P= 10cm
+Sin P= P/H = 10/15
+Cos P = B/H = 5/15
+tan P = P/B = 10/5
+Question 18: (5 Cos² 60 + 4sec² 30 - tan² 45) / (Sin² 30 + Cos² 30)
+5(1/2)² + 4(2/√3)² - (1)² / (1/2)² + (√3/2)²
+5(1/4) + 4(4/3) - 1 => 15+3/4 - 1 => (15+16-1)/4
+15/4 + 16/3 - 1 => (18+16)/3 - 1 => 14/3 - 1 => (14-4)/3 = 10/3
+Question 19: √(1+SinA)/(1-SinA) = SecA + tanA
+We are taking LHS
+√((1+SinA)/(1-SinA))
+√1+SinA = √1-SinA
+√1+1-Sin² = (1+1-Sin)/1
+SecA + TanA
+Hence RHS
+LHS = RHS
+Question 20: Sin Q + Cos Q = √3
+Prove = tan Q + Cot Q = 1
+Sin + Cos = 1
+1 = √3
+√4 = 2.
+tan Q + Cot Q = 1
+Sec 60
+= tan Q + Cot Q = 1
+Question 21: (CosA / (1+SinA)) + ((1+SinA)/CosA) = 2 SecA
+We take LHS
+(CosA + 1+SinA) / ((1+SinA)CosA)
+CosA + 1 + tanA / (1+SinA)
+1+Cot + 1+tanA
+2 CotA + tanA
+2 SecA
+RHS
+Question 22: (tanQ / (1-CotQ)) + (CotQ / (1-tanQ)) = 1 + SecQ CosecQ
+we take LHS
+(sinQ/cosQ) / (1-cosQ/sinQ) *
+1-tan + CotQ / CotQ tanQ = (tan+Cot)/(Cot tan)
+1 + SecQ CosecQ = RHS
+Question 23: (SinA + CosecA)² + (CosA + SecA)² = 7+tan²A + Cot²A
+Tan²A + 1 + Cot²A = 7tan²A + Cot²A
+7tan²A + Cot²A = 7tan²A + Cot²A
+LHS = RHS
+Question 24: (SinQ - CosQ + 1) / (CosQ + SinQ - 1) = 1/(SecQ-tanQ)
+(2+1)/(SecQ-tan²) = 1/(SecQ-tanQ)
+1/(SecQ-tanQ) = 1/(SecQ+tanQ)
+LHS = RHS
+Question 25: (i) h= 10m
+(ii) (√3/2) + 10 => (√3+12)/2 = 12√3/2
+6√3 = (3x2x3)/(3√2)
+(iii) 1/2
+Question 26: (i) 90:60
+30:20
+3:2
+(ii) 20m 21 meter
+(iii) 72 meter.

@@ -1,0 +1,107 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: Magnification produced by plain mirror is -1 as it is virtual and erect a laterally inverted. It signifies that image is virtual & is of same size as object.
+Question 3: R = 20 cm
+f = R/2 = 20/2 = 10
+F = 10 cm
+Question 4: Convex mirror
+Question 5: Absolute refractive index is speed of light in any medium with respect to speed of light in vacuum.
+Question 6: speed of light in vacuum is 3x10⁸ m/s
+Question 7: 1/f = D = -2.0
+F = 1/-2.0
+F = -0.5
+F = -0.5 units
+It is a concave lens.
+Question 8: Snell's law of refraction states that Sin Angle of Incidence with respect to Sin Angle of refraction is constant.
+Sin Li / Sin Cr = constant.
+Question 9: a) The primary cause of refraction is change in density of mediums. When light comes from rarer to denser medium light moves towards the normal whereas when light moves from denser to rarer medium, light moves away from normal.
+Question 10: Concave lens
+Question 11: i) Angle of incidence is equal to Angle of reflection (∠i = ∠r)
+ii) Incident ray, reflected ray & normal all lie in same plane.
+Question 12: Real image
+-> It can be obtained on screen
+-> In this light rays actually intersect due to which image is formed
+Virtual Image
+It cannot be obtained on screen.
+light rays are virtualy intersecting as they are virtualy produced backwards.
+Question 13: Image will be formed at C.
+size will be same as object
+nature - real & inverted
+Question 14: In terms of speed of light this means that the speed of light is 2.42 times slower in diamond in respect to vacuum.
+Question 15: refractive index of glass = 1.50
+c= 3x10⁸ m/s
+1.50 = Speed of light in glass / 3x10⁸
+Speed of light in glass = 1.50 x 3 x 10⁸ = 4.50 x10⁸ m/s
+Question 16: Focal length = -15cm
+v = +10 cm
+1/f = 1/v - 1/u
+1/-15 = 1/10 - 1/u
+1/15 + 1/10 = +1/u
+(2+3)/30 = +1/u
+5/30 = 1/6
+u= +6 cm
+m= +1.6
+Question 17: a) b/w F & 2F
+Image is formed beyond 2F
+Nature - Real & Inverted
+Size - larger then object
+b) At Infinity
+Img is formed at F
+Size - diminished
+Nature - real & Inverted.
+Question 18: u = -20cm
+R= 30cm
+F= R/2 = 30/2 = 15 cm
+1/F = 1/v + 1/u
+1/15 = 1/v + 1/-20
+1/v = 1/15 + 1/20
+1/v = (4+3)/60 = 7/60
+v = 60/7 = 8.5
+v = 8.5 cm
+h'/h° = v/u
+h' = vh°/u
+height of image = -11.7
+image is virtual & erect
+size is larger than object = (11.7cm)
+image will form between C&F
+Question 19: ∠ of incidence with respect to ∠ of refraction is constant.
+Sin i / Sin r = constant.
+glass/water = 3/2 / 4/3 = 3/2 x 3/4 = 9/8 = 1.125
+Question 20: Power of lens is defined as the ability of lens to converge or diverge ray of light.
+SI unit = Dioptre (D)
++2.0 + (-1.5) D
++2.0 - 1.5
++0.5 D
+1/F = D
+1/F = 0.5 D
+F = 1/0.5 = 2 cm
+Question 21: a) i) principal axis is taken as x-axis
+ii) mirror is taken as y axis
+iii) Object is taken at left side of the cartesian plane which is negative.
+iv) It is positive when it is along the light ray.
+v) When it is against light ray it is negative.
+vi) above the x-axis it is positive
+vii) below x-axis it is negative.
+b) u= -25cm
+F= -15cm
+1/F = 1/v + 1/u
+1/-15 = 1/v + 1/-25
+1/v = -1/15 + 1/25 = (-5+3)/75
+1/v = -2/75
+v = -75/2 = -37.5
+v = -37.5
+h'/h° = -v/u
+h' = -vh°/u = -(-37.5)x4 / -25
+height of img = +3 cm
+Question 22: a) It is because in convex mirror object looks small and a wide area is covered.
+b) F = -20 cm
+v= +10
+1/F = 1/v + 1/u
+-1/20 = 1/10 + 1/u
+1/u = -1/20 - 1/10 = (-1-2)/20 = -3/20
+u = -20/3 = -6.6
+u = +6.6
+Question 23: c) the light bends towards the normal
+Question 24: a) It is the point from where the part of spherical mirror is made. It is the point from where when light is passed the ray does not bend and follows the same path.
+b) It will be virtual & erect
+c) NO ANSWER PROVIDED
+Question 25: a) i) concave

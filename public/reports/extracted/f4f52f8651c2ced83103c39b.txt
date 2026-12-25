@@ -1,0 +1,171 @@
+Question 1: @ M⁻¹ L³ T⁻²
+Question 2: @ acceleration © displacement
+Question 3: © 45°
+Question 4: @ Rocket propulsion
+Question 5: @ zero
+Question 6: v=√gr v=wr
+Question 7: zero
+Question 8: © 4
+Question 9: @ Remain constant
+Question 10: Momentum © Power
+Question 11: 11.2 km/s ⓑ 8 km/s
+Question 12: ⓑ Law of Periods
+Question 13: @ Both A & R are true and R is correct explanation of A
+Question 14: ⓑ Both A & B are true but R is not correct explanation of A
+Question 15: @ Both A & R are true and R is correct explanation of A
+Question 16: @ Both A & R are true and R is correct explanation of A
+Question 17: s=ut+1/2 at²
+∴ ut + 1/2 at² = ut
+s = ut
+L = [LT⁻¹][T]
+L=L
+Question 18: zero Work done = Force x displacement
+w=0, v=u+at, v²-u²=2as, v²=2as, w=0
+At max s, v=usino, v²=2x
+
+m= 2kg, u= 0m/s, F=10N, Find Workdone in 5 sec
+F = ma
+a = 10/2 = 5 m/s²
+v = u+at
+v = 0+5x5=25m/s
+W = 1/2m(v²-u²) => 1/2x2x(25)² = 625 J
+Question 19: Shock absorbers are used in cars and motorcyles to reduce the impact. It increases the time by which the shock reaches you. dontch
+Question 20: u=0 rad/s, w=100 rad/s in t=10s
+Find α, θ
+w=u+αt
+w=0+αt
+100=αt
+100 = α(10)
+α = 10m/s²
+
+initial Velocity (W₀ = 0 rad/s), Final Velocity (W=100rad/s)
+time = 10sec, Find α, θ
+W = W₀ + αt
+100 = α(10)
+α = 10m/s²
+θ = W₀t + 1/2 αt²
+θ = 0 + 1/2 x 10 x (10)²
+θ = 500 m
+Question 21: It is the minimum velocity at which a body is projected from earth such that it leaves the earth's orbit and doesn't come back to earth.
+Ve = √2GM/R
+Question 22: For uniformly accelerated Motion, let initial velocity be u, final velocity => v, accⁿ=a, time=t, displacement -- S
+From slope of v-t graph
+a = v-u/t
+t = v-u/a
+Displacement equals the area of vel velocity-time graph
+s = 1/2 (v+u)t
+Substitut=t
+s = (v-u)/a (v+u)
+2as = v²-u²
+Question 23: Y axis uy=usino X axis ux=ucoso
+(i) Time of flight
+1st eg v=u+at
+v=usino v=0
+usino = 0+gt
+t=usino/g
+a=g, t=t
+time of uprise = time of downfall = usino/g So Total time = t+t
+= 2usino/g
+
+(ii) Maxm Height (Yaxis) a=-g, s=H, a=-g
+uy=usino
+vy=0
+Vy²-uy² = 2as
+0-u²sin²o = 2x(-g)xH
+H = u²sin²o/2g
+Question 24: Newton's second law of motion states that change is momentum is equal to Force.
+F = my-mu/t
+F = m(v-u)/t
+F = m(at)/t
+F = ma
+F=ma.t
+Question 25: Work Energy Theorem -> It states the work done by a is equal to the product Force applied on object and the distance it has covered
+W=
+EA=1/2 mu², EB=1/2 mv²
+ΔE = 1/2 mv² - 1/2 mu²
+ΔE = 1/2 m(v²-u²) - ②
+From 3rd eq v²-u² = 2as - ①
+Put ① in ②
+ΔE = 1/2 m(2as)
+ΔE = mas
+ΔE = ma.s
+ΔE = F.S
+∴ Change in we know F.s = Workdone
+So change in K.E = Work done
+Question 26: ① Σmixi = m1x1+m2x2/m1+m2
+= 2(1)+3(4)/2+3
+= 2+12/5 = 14/5 = 2.8
+(ii) F=ma/F=ma
+1st => w=w₀+αt
+2nd => θ=w₀t+1/2αt²
+3rd => w²-w₀²=2αθ
+Question 27: F = GMm/(R+h)²
+F = GMm/R[1+h/R]²
+
+F = GMm/R²(1+h/R)²
+F = GMm/R² (1+h/R)⁻²
+*We use concept of 1+xⁿ=1+nx
+
+gh = GM/R²
+gh = GM/(R+h)²
+= GM/[R(1+h/R)]²
+gh = GM/R²(1+h/R)²
+gh = GM/R² (1+h/R)⁻²
+gh = g(1+h/R)⁻²
+we use concept of 1+xⁿ=1+nx on (1+h/R)⁻²
+we get
+gh = g(1-2h/R)
+Question 28: Conservative force -> If the work done against the work is independent of actual path in momentum is conserved and mechanical energy is conserved
+In it mom
+eg: gravitational force as it is independent of mass
+Question 29: ① apparent weight increases
+② apparent weight decreases
+③ The reading on weighing scale will be zero.
+Question 30: ① Vo = √GM/R G = Gravitational constant
+② No, the orbital Velocity of a satellite doesn't depend on the mass of satellite
+③ time period = 24 hours, approx heigh = 3600 km
+Question 31: (i) Parall Law of vector Addition -> It states that if two vectors acting simultaneously at a point are represented in magnitude and direction by the two adjacent side of ||gm are drawn from a point, their resultant vector is represented in magnitud & directed by diagonal of the ||gm drawn from the same point.
+(ii) Magnitude: R = √A²+B²+2ABcosθ
+Direction: tanθ = bsinθ/a+bcosθ
+Question 32: a Law of conservation of Linear momentum ->
+This law states that the total linear momentum of an isolated system of an interacting body remains constant conserved, if no exterior force is applied
+-> For two bodies coilding, the force exerted by the body 1 on body F₂₁ is equal & opposite to the force exerted by body 2 on body F₁₂
+F₁₂ + F₂₁ = ΔF₁/dt + ΔF₂/dt = 0
+
+a m=20g
+u=150m/s
+mass of pistol = 2kg
+Question 33: (a) Mechanical Energy is the sum of Kinetic energy & Potential Energy possesed by a body.
+E = K.E + P.E
+Principle is when only conservative forces act on a body its total mechanical Energy is constant
+eg: a freely falling body under gravity remains constant
+
+(b) Let total heigh=h
+Height at middle = B
+(h-x)
+EA => : V=0, height=h
+EA = K.E + P.E
+= 0 + mgh
+EA = mgh
+At point B h=h-x Height = h-x
+EB = 1/2 mv² + mg(h-x)
+= 1/2 mv² + mgh - mgx
+u=0, In A-B
+uB=0, s=x
+v²-u²=2as
+v²-0 = 2x a x x
+v² = 2ax
+So at pt B = v² = 2asc & a=g
+∴ EB = 1/2 mv² + mg(h-x)
+= 1/2 m(2asx) + mgh - mgsx
+= max + mgh - mgx
+= mgx + mgh - mgx
+EB = mgh
+
+At point A-C
+u=0
+v=?
+v²-u²=2as
+v²=2ah
+Ec = 1/2 mv² + mgh
+= 1/2

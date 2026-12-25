@@ -1,0 +1,204 @@
+All question numbers in the student's transcript correspond correctly to the questions in the question paper and marking scheme (with the internal choice/OR options specified where attempted). 
+
+Here is the verified mapping with all original steps, wording, and mistakes preserved:
+
+***
+
+Question 1: c) 16
+
+Question 2: b) 30
+
+Question 3: c) $\frac{4\pi}{3}$
+
+Question 4: b) $\frac{\sqrt{3}}{2}$
+
+Question 5: d) $-i$
+
+Question 6: b) 5
+
+Question 7: a) $(-\infty, 2)$
+
+Question 8: b) $x < -3$
+
+Question 9: b) 15
+
+Question 10: b) 35
+
+Question 11: c) 9
+
+Question 12: c) 48
+
+Question 13: b) 3
+
+Question 14: d) $-\frac{3}{2}$
+
+Question 15: a) $(2, -3)\text{ and } 4$
+
+Question 16: b) $(3, 0)$
+
+Question 17: c) octant VI
+
+Question 18: c) 0.65
+
+Question 19: a) Both A and R are true and R is correct explanation of A
+
+Question 20: a) Both A and R are true and R is correct explanation of A
+
+Question 21: NO ANSWER PROVIDED
+
+Question 22: 
+i $\frac{5\pi}{6} \qquad (\pi = 180^\circ)$
+$\frac{5 \times 180^{30}}{6} = 150^\circ\text{ Ans}$
+
+$\text{\sout{tan 15^\circ}} = \text{\sout{tan (45-30)}}$
+
+[Top margin note: $\tan 45 = 1$]
+
+ii $\tan 15^\circ$
+$\tan 15^\circ = \tan (A - B) \qquad \left(\begin{matrix} A = 45^\circ \\ B = 30^\circ \end{matrix}\right)$
+$= \tan (45^\circ - 30^\circ)$
+
+$\tan (A - B) = \frac{\tan A - \tan B}{1 + \tan A \tan B}$
+
+$\tan (45^\circ - 30^\circ) = \frac{\tan 45^\circ - \tan 30^\circ}{1 + (\tan 45^\circ \times \tan 30^\circ)}$
+
+$= \frac{1 - \frac{1}{\sqrt{3}}}{1 + \left(1 \times \frac{1}{\sqrt{3}}\right)}$
+
+$= \frac{-\frac{1}{\sqrt{3}}}{1 + \frac{1}{\sqrt{3}}} = \frac{-\frac{1}{\sqrt{3}}}{\frac{\sqrt{3} + 1}{\sqrt{3}}}$
+
+$= -\frac{1}{\cancel{\sqrt{3}}} \times \frac{\cancel{\sqrt{3}}}{\sqrt{3} + 1}$
+
+$= -\frac{1}{\sqrt{3} + 1} = \tan 15^\circ$
+
+Question 23: NO ANSWER PROVIDED
+
+Question 24: Distance between $P(2, -1, 3), Q(-2, 1, 3)$
+$\text{Distance} = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$
+$P\begin{pmatrix} 2, & -1, & 3 \\ x_1, & y_1, & z_1 \end{pmatrix}, \quad Q\begin{pmatrix} -2, & 1, & 3 \\ x_2, & y_2, & z_2 \end{pmatrix}$
+
+$D = \sqrt{(-2 - (2))^2 + (1 - (-1))^2 + (3 - 3)^2}$
+$= \sqrt{(-4)^2 + (2)^2 + (0)^2}$
+$= \sqrt{16 + 4}$
+$D = \sqrt{20}$
+
+$\text{Distance between point } P \text{ and } Q \text{ is } \sqrt{20}$
+$\text{Yes, it line segment } pq \text{ lies parallel to } xy\text{-plane}$
+
+Question 25: 
+i a prime number
+$\text{probability} = \frac{\text{favourable outcomes}}{\text{Total no of outcomes}} = \frac{\cancel{3}^1}{\cancel{6}^2}$
+$= \frac{1}{2}\text{ Ans}$
+
+ii a number greater than 4
+$\text{Probability} = \frac{\cancel{2}^1}{\cancel{6}^3} = \frac{1}{3}\text{ Ans}$
+
+Question 26: 
+b) $X = \{1, 3, 5, 7\}$
+$Y = \{2, 3, 5, 8\}$
+
+$X \cup Y = \{1, 2, 3, 5, 7, 8\}$
+
+$X \cap Y = \{3, 5\}$
+
+$X - Y = \{1, 3, 5, 7\} - \{2, 3, 5, 8\}$
+$= \{1, 7\}$
+
+a) [blank]
+
+Question 27 (OR): $\frac{\sin 5x + \sin 3x}{\cos 5x + \cos 3x} = \tan 4x$
+$\frac{\sin x \cos 3x}{\sin x \cos 3x} = \tan 4x$
+$\frac{\sin x \cancel{\cos} 3x}{\sin x + \cancel{\cos} 3x} = \tan 4x$
+$\tan 4x = \tan 4x$
+$\text{LHS} = \text{RHS Hence proved}$
+
+Question 28: $\frac{3(x - 2)}{5} \le \frac{5(2 - x)}{3}$
+$9(x - 2) \le 25(2 - x)$
+$9x - 18 \le 50 - 25x$
+$9x + 25x \le 50 + 18$
+$34x \le 68$
+$x \le \frac{68^2}{34}$
+$x \le 2$
+$(-\infty, 2]\text{ Ans}$
+
+Number line:
+[A number line is drawn from $-\infty$ to $\infty$ with points $-2, -1, 0, 1, 2$. A line with an arrow pointing left towards $-\infty$ starts with a solid circle at $x = 2$, labeled $\le$]
+
+Question 29: $\text{M A T H E M A T I C S}$
+$\frac{10!}{2! \times 2!} = \frac{\overset{5}{\cancel{10}} \times 9 \times 8 \times 7 \times 6 \times 5 \times 4 \times \cancel{3 \times 2 \times 1}}{\cancel{2 \times 1} \times \cancel{2 \times 1}}$
+$= 5 \times 9 \times 8 \times 7 \times 6 \times 5 \times 4 \times 3 = 907200$
+Total no of distinct permutation can be formed are $907200$
+
+Question 30: 
+\sout{99}
+$(99)^4 = (100 - 1)^4$
+$^4C_0 (100)^0 \times (-1)^4 + {}^4C_1 (100)^1 \times (-1)^3 + {}^4C_2 (100)^2 \times (-1)^2 + {}^4C_3 (100)^3 \times (-1)^1 + {}^4C_4 (100)^4 \times (-1)^0$
+
+$= 1 \times 1 \times 1 \text{ \sout{+}} - 4 \times 100 \times -1 \text{ \sout{+}} + 6 \times 10000 \times 1 + 4 \times 1000000 \times -1 + 1 \times 100000000 \times 1$
+
+$= 1 \text{ \sout{+}} - 400 + 60000 \text{ \sout{+}} - 4000000 + 100000000$
+$= 96059601\text{ Ans}$
+
+Question 31: NO ANSWER PROVIDED
+
+Question 32: 
+[Top margin note: $^4C_1(100^4 - 1)^4$]
+
+i) $3^{\text{rd}}\text{ term} = 24$
+$6^{\text{th}}\text{ term} = 192$
+$a = 6$
+$\text{Common ratio } r = 2$
+
+ii $10^{\text{th}}\text{ term} = 3072\text{ Ans}$
+
+iii $\text{Sum of first 6 terms of GP are } 378\text{ \sout{(Ans)}}$
+
+Question 33: 
+[Diagram of an ellipse drawn on a coordinate plane with major axis along x-axis and minor axis along y-axis, marked with points $(-5, 0)$, $(5, 0)$, $(0, 3)$, and $(0, -3)$]
+$x^2\text{ have bigger no in denominator, so major axis is along } x\text{ axis}$
+$y^2\text{ have smaller no in denominator, so minor axis is along } y\text{ axis}$
+
+$\frac{x^2}{25} + \frac{y^2}{9} = 1$
+$a^2 = 25 \implies a = \sqrt{25} = 5$
+$b^2 = 9 \implies b = \sqrt{9} = 3$
+
+i $\text{coordinates of foci} = (\pm 4, 0)$
+
+ii $\text{coordinates of vertices} = \text{\sout{x}} (\pm 5, 0)$
+$\text{\sout{y is =}} (\pm 3, 0)$
+
+iii $\text{lengths of major axis} = 2a = 10\text{ units}$
+$\text{lengths of minor axis} = 2b = 6\text{ units}$
+
+iv $\text{eccentricity } e = \frac{c}{a} = \frac{4}{5}$
+
+v $\text{length of latus rectum} = \frac{2b^2}{a} = \frac{2(3)^2}{5} = \frac{18}{5}$
+
+Question 34: NO ANSWER PROVIDED
+
+Question 35: NO ANSWER PROVIDED
+
+Question 36: 
+i) \begin{array}{|c|c|c|c|} \hline 6 & 6 & 6 & 6 \\ \hline \end{array} $= 6 \times 6 \times 6 \times 6 = 1296$
+
+ii \begin{array}{|c|c|c|c|} \hline 6 & 5 & 4 & 3 \\ \hline \end{array} $= 6 \times 5 \times 4 \times 3 = 360$
+
+iii $5\text{ boys and } 4\text{ girls}$
+$\underline{9!}$
+
+Question 37: 
+i $\text{Common ratio } (r) \text{ is } 2$
+$\text{deposit made in } 5^{\text{th}}\text{ month is } \text{\rupee} 8000$
+
+ii NO ANSWER PROVIDED
+
+iii (OR) $\text{In } 6^{\text{th}}\text{ month single month deposit will be } \text{\rupee} 16,000$
+
+Question 38: 
+i $\text{Probability} = \frac{60}{100} = \frac{6}{10}$
+$\text{student likes maths or physics is } \frac{6}{10}$
+
+ii $\text{Probability } \frac{40}{100} = \frac{4}{10}$
+$\text{student likes } \frac{\text{nor}}{\text{maths or physics}} \text{ is } \frac{4}{10}$
+
+iii $\text{Probability } \frac{60}{100} = \frac{6}{10}$
+$\text{student likes only } \text{\sout{ph}}\text{ physics is } \frac{6}{10}$

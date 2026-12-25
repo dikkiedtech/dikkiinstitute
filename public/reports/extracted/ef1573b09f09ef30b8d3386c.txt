@@ -1,0 +1,163 @@
+Question 1: Electromagnetic Induction: The phenomenon of generation of electric current/emf in the coils due to changing the magnetic field is known as electromagnetic induction.
+
+Question 2: Magnetic flux: Magnetic flux is defined as the number of magnetic field lines passing through the surface perpendicularly. Mathematically, Magnetic flux is defined as the dot product of magnetic field and Area vector.
+Φ = ∫B.dA
+Φ = BAcosθ
+The angle between magnetic field and Area vector of because it is a scalar quantity.
+
+Question 3: SI unit: Weber (or) Tesla-metere square.
+Dimensional formula: ML²T⁻²A⁻¹
+
+Question 4: Faraday's law:- Faraday's law states that the whenever the flux of the magnetic field through the area bounded by the closed conducting loop changes an emf∮B.ds. is produced.
+ε = -dΦ/dt.
+Note: Negative sign due to the Lenz's law, representing opposition.
+
+Question 5: The induced EMF can be increased by:
+(i) Increasing the number of turns in the coil.
+(ii) Inserting a core of high magnetic permeability (such as soft iron) inside the coil.
+
+Question 6: Lenz's law: Lenz's law states that the polarity of the induced emf due to law of conservation of energy it induced magnetic flux that produced it.
+
+Question 7: 'Back emf':- Back emf states that the generation of a coil by self induced emf is known as Back emf. In context of self induction it is defined as above.
+
+Question 8: (a) Maximum: When the plane of the coil is parallel to the magnetic field, and magnetic flux linked with a coil is zero. Then the plane surface of area A in magnetic field is maximum.
+(b) Minimum: when the plane of the coil is perpendicular to the magnetic field and magnetic flux linked with a coil is maximum.
+
+Question 9: S.I unit of self Inductance: The self inductance of a coil has unit 1. Henry and defined as
+1H -> 1V / 1Ams⁻¹
+
+Question 10: In an AC generator, the orientation of the armature coil relative to the magnetic field when the induced emf is maximum, the Armature ABCD is a rectangular armature coil. It consists of a large number of turns of insulated copper wire wound on a soft cylindrical wide.
+
+Question 11: When magnet is pushed towards the coil, then the deflection will be shown by the galvanometer and magnet is moving towards the coil again then it will show deflection again and again by galvanometer. Current is induced by the galvanometer in the coil when magnet is moving towards the coil in the experiment of the Faraday and Henry.
+
+Question 12: When key is open closed, the coil-1 moving towards the coil-2 and galvanometer shows deflection in the coil-1 but current does not induced in the coil-2 But, when key is open and the coil-1 moving towards the coil-2 and galvanometer show deflection in the coil-1 and current is induced in the coil due to the magnetic field lines passing through it.
+
+Question 13: NO ANSWER PROVIDED
+
+Question 14: When the metallic wheel rotates, emf is induced between the axle rim and whether there's one or multiple spokes, there is no effect as all of them would be connected to the same axle and are parallel to each other so, no effect of no. of spokes in the metallic wheel.
+
+Question 15: Mathematically, Self inductance is:
+L = μ₀n²A/l
+So, it depends on geometry as:
+(1.) 'l', 'A' and 'n' are the components released to the geometry
+(2.) μ₀, the component related to permeability of medium.
+
+Question 16: In the mass content, inertia is the resistance to the motion of any object due to its mass whether it is at rest or in motion.
+so, self inductance is referred to as electrical inertia of circuit as it also opposes the change in magnetic flux that produced it.
+
+Question 17: The induced EMF will remain constant during its passage out in the rectangular loop. It is because when it moves out of a magnetic field region to a field free region, its turns or boundary of geometry is not changed and remain the same.
+
+Question 18: lenz's law is defined as direct consequence of the law of conservation of energy because it always opposes the magnetic flux that produced it. for example, if the conservation of energy takes place in the lenz's law due to the induced emf.
+
+Question 19: Derivation: Motional Electromotive force:
+v = dx/dt
+Φ = ∫B.dA
+Φ B'fld inside the loop
+Area outward normal to loop
+Φ = ∫BAcosθ θ=180°
+Φ = BAcos180° Cos180° = -1
+Φ = -BA
+ε = -dΦ/dt A = l X x
+ε = -d/dt (-BA)
+ε = d/dt (Bxlxx)
+ε = dx/dt X Bl
+ε = Bl x v = Blv
+
+Question 20: When a rod moving with a speed v and charges also moving with same speed in the magnitude and Direction as q.
+charges The lorentz force on a moving charge is qVB
+The work on a moving charge is:
+W = F S
+W = qVB X l
+EMF E = W/q = qVBXl/q
+E = qVBXl/q
+E = Blv
+
+Question 21: Mutual Inductance: When a current passing through two nearly coil changes, magnetic field produced by it. Due to which induced emf, the magnetic flux linked with the other coil changes. This phenomenon of electromagnetic induction is called Mutual Inductance.
+Primary coil: The coil in which current changes is called primary coil.
+Secondary coil: The coil in which current induced, is called secondary coil.
+Derivation:
+B₂ = μ₀n₂I₂
+Φ = ∫B.A = μ₀n₂I₂ X πr²
+= μ₀n₂πr²
+
+Question 22: Working principle: Working of an A.C. generator is based on the principle of electromagnetic induction. When a closed coil rotated through a uniform magnetic field through its axial perpendicular to the magnetic field, magnetic flux linked with the coil changes and induced emf. Hence, current is set up in the coil.
+Main Components: The main components of an A.C. generator are:
+(i) Field Magnet: These N-S are the strong permanent magnet or an electromagnet.
+(ii) Armature: ABCD is a rectangular armature coil. It consists of a large number of turns of insulated copper wire wound on a soft cylindrical wire.
+(iii) Slip Rings: There are brass rings C₁ and C₂ rigidly connected to the two ends of the coil.
+(iv) Brushes: These are graphite rods B₁ and B₂ are same in position but have sliding contact with C₁ and C₂.
+
+Question 23: (a) N = Number of turns in the loop
+A = face Area of the loop
+B = Magnetic field of loop
+w = Angular velocity of loop
+θ = Angle normal vector of loop
+Φ = B.A
+Φ = NABcosθ
+θ = wt
+Φ = NABcoswt
+ε = -dΦ/dt
+ε = -d/dt(NABcoswt)
+ε = -d/dt (NAB(-sinwt).w
+ε = NABwsinwt
+ε = ε₀ X sinwt
+ε₀ = NABw
+(b) charges of separation: As the rotating rod, moving with a speed v in the magnetic field B. The lorentz force acting on a charge is qVB.
+Steady state:
+eE = eVB = Fe + Fm = 0
+Method I : (Integration): The linear speed of the small element is:
+v=wr
+dε = ∫₀ˡ dx.Bwr
+dε = Bw ∫₀ˡ r²dr/2
+ε = ½ BwR²
+ε = ½ BwR²
+Rate of change of Area:
+Area = θ/2π X πr²
+Area = ½ R²θ
+w = ½ R²θ
+ε = ½ BwR²
+(b)
+Maximum (ε=0); When the plane of the coil is perpendicular to the magnetic field, magnetic flux of coil is equal to zero Then the emf of the graph maximum.
+Minimum (ε = ± ε₀); when the plane of the coil is parallel to the the magnetic field, magnetic flux of a coil is maximum, then the emf is minimum.
+[A graph is drawn showing a sine wave for ε (EMF) vs. angle (or time). The y-axis is labeled ε, with peaks at ε₀ and -ε₀. The x-axis has points 0, π/2, π, 3π/2, and 2π. The wave starts at 0, peaks at ε₀ at π/2, is zero at π, hits a minimum of -ε₀ at 3π/2, and returns to zero at 2π.]
+
+Question 24: NO ANSWER PROVIDED
+
+Question 25: (a) Self Inductance: When a current passed through a coil changes, it produces magnetic field.
+Magnetic field has flux through the area bounded by the loop.
+If the current changes with the time, then the magnetic field of the loop also changes.
+Hence, emf is induced. This process is called self induction.
+(a) Derivation: Self Inductance of a long solenoid:
+Length of Solenoid is "l".
+Radius = R
+B = μ₀ni
+Φ = ∫B.ds
+B = μ₀ni
+Φ = μ₀ni X πr²
+Φ = μ₀nπr² X i
+ε = -dΦ/dt
+ε = -d/dt (μ₀nπr²xi) X nl
+ε = -di/dt . Xμ₀n²πr²
+ε = -μ₀n²πr²l X di/dt
+Φ = -L X di/dt
+L = μ₀n²lπr²
+(b) P = vi
+P = dw/dt = Vxi = εi
+|ε| = Ldi/dt
+P = Ldi/dt X i
+P = Lidi
+dw = Lidi
+∫₀ʷ dw = ∫₀ⁱ Lidi
+W = ½Li²
+(c) Magnetic energy density: Magnetic energy density is the magnetic potential energy stored per unit volume of the magnetic field.
+Derivation:
+B = μ₀ni
+Φ = ∫B.ds
+Φ = μ₀ni X πr²
+U = ½Li²
+L = μ₀n²lπr²
+U = ½ X μ₀n²lπr² X i²
+U = ½ X μ₀n²lπr² X (μ₀/μ₀) i²
+U = 1/2μ₀ X μ₀²n²lπr² X i²
+U = 1/2μ₀ X B²
+U = B²/2μ₀

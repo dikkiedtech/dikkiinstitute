@@ -1,0 +1,92 @@
+Question 1: An ambident nucleophile is a nucleophile which can get attached to two different sides. Example: AgCN.
+
+Question 2: Chloroform is stored in closed dark coloured bottles as in exposure to light, it can be oxidised and phosgene can be formed which is poisonous.
+
+Question 3: CH₃-CH(Br)-CH₂-CH=CH₂
+4-Bromopent-1-ene
+
+Question 4: Out of 1-Bromobutane and 2-bromobutane, 1-Bromobutane undergoes SN2 reaction. as it is a less complex structure.
+
+Question 5: Enantiomers are stereoisomers related to each other as non-superimposable images. They are almost identical to each other, just differ in rotation.
+
+Question 6: Markovnikov's rule states that the hydrogen halide while reacting with an alkene, its halide gets attached to the carbon atom of the alkene which has less no. of hydrogen atoms with it.
+CH₃-CH=CH₂ + HBr -> CH₃-CH(Br)-CH₃
+
+Question 7: CH₃CH₂(Cl)CH₂CH₃
+CH₃-CH(Cl)-CH₂-CH₃
+1-chloro butane is the chiral molecule.
+
+Question 8: Finkelstein reaction.
+
+Question 9: Haloarenes are much less reactive than haloalkanes due to the following reasons:
+1) Resonance: In Haloarenes, there's resonance between halogen and the ring. due to partial double bond character.
+2) Bond length: Haloarenes's bond length is less than haloalkanes.
+Haloarenes bond length: 169 pm
+Haloalkanes " " : 177 pm
+
+Question 10: Wurtz-Fittig reaction:
+[Benzene ring with Cl attached] + 2Na + CH₃-Cl --dry ether--> [Benzene ring with CH₃ attached] + 2NaCl
+Toluene
+Here, a halorene and a haloalkane react with each other in sodium presence and form toluene, in the presence of dry ether.
+
+Question 11: Racemisation is the conversion of enantiomers to racemic mixture. In a racemic mixture, enantiomers are present in equal proportions and there's no optical rotation taking place.
+SN1 mechanism proceeds with racemisation as racemisation converts enantiomers to racemic mixture and there are equal proportions of it there, so it is very much needed in the SN1 reaction.
+
+Question 12: Chloromethane < Bromoethane < Dibromomethane < Bromoform
+
+Question 13: Out of chlorobenzene and benzyl chloride, benzyl chloride is more reactive towards NaOH because of partial double character present in this compound.
+
+Question 14: CH₃-CH₂-CH₂-CH₂-Cl + NaI --acetone--> CH₃-CH₂-CH₂-CH₂-I + NaCl
+
+Question 15: R-X + AgF -> R-F + AgX
+For example:
+CH₃Br + AgF -> CH₃F + AgBr
+Here, it is a halogen exchange reaction. Aromatic fluorides cannot be prepared by this reaction.
+
+Question 16: Nu: -> C(R₁)(R₂)(H) -> [Nu···C(R₁)(R₂)(H)]
+
+Question 17: (i) CH₃-CH=CH₂ + HBr -> CH₃-CH(Br)-CH₃ --aq. KOH--> CH₃-CH(OH)-CH₃ + KBr
+(ii) CH₃-CH₂-OH --HCl/ZnCl₂--> CH₃-CH₂-Cl --Hg₂F₂--> CH₃CH₂F
+(iii) [Benzene ring with CH₃ attached] --aq. KOH--> [Benzene ring with CH₂OH attached]
+Benzyl alcohol
+
+Question 18: (i) Sandmeyer's rxn:
+[Benzene ring with N₂⁺Cl⁻ attached] --Cu₂Cl₂--> [Benzene ring with Cl attached] + N₂
+(ii) [Benzene ring with Cl attached] + CH₃Cl --anhy. AlCl₃--> [Benzene ring with Cl at position 1 and CH₃ at position 2] + [Benzene ring with Cl at position 1 and CH₃ at position 4]
+
+Question 19: (i) Chlorobenzene is less reactive with NaOH whereas benzyl chloride is more reactive with NaOH.
+[Structure of Chlorobenzene] [Structure of Benzyl chloride (C₆H₅CH₂Cl)]
+(ii) Chloroform (CHCl₃) reacts i.e. gets oxidised in the exposure to light whereas, (CCl₄ carbon tetrachloride) doesn't react in the exposure to light.
+
+Question 20: The Zaitsev's rule states that in the β-hydrohalogenation reaction, the product with the hydrogen atom will be out of that carbon atom having already less no. of hydrogen atoms attached to it.
+
+Question 21: (i) CH₃CH₂Br + AgCN -> CH₃CH₂-CN + AgBr
+(ii) CH₃CH=CH₂ + HBr -> CH₃CH(Br)-CH₃
+(iii) C₆H₅Cl + HNO₃ --Conc. H₂SO₄--> [Benzene ring with Cl at position 1 and NO₂ at position 2] + [Benzene ring with Cl at position 1 and NO₂ at position 4]
+
+Question 22: Retention of configuration means that after the reaction, the spatial arrangement remains the same and there is not no change in it.
+Whereas, Inversion of configuration means the spatial arrangement reverses after the reaction.
+
+Question 23: a) because they form H-bonding molecules.
+b) Grignard reagents should be prepared under anhydrous conditions as they are reactive and form metalorganil compounds by reacting with water.
+c) Thionyl chloride is preferred reagent for converting alcohols to alkyl chlorides as we can separate the main product from by products as they can be as gases, vanish
+c) Because NO₂ is e⁻ withdrawing group which withdraw e⁻ from haloarene and make them reactive towards nucleophilic substitution.
+d) Because p-dichlorobenzene is more stable then meta or ortho place.
+
+Question 24: a)
+| SN1 | SN2 |
+|---|---|
+| 1) 2 step reaction. | 1) 1-step reaction. |
+| 2) also known as unimolecular reaction. | 2) also known as bimolecular reaction. |
+| 3) order of reactivity 1°<2°<3° | 3) order of reactivity 1°>2°>3° |
+
+b) CH₃CH₂CH₂Br --alc.KOH,Δ--> A --HBr--> B --alc.KOH,Δ--> C
+A - CH₃CH=CH₂
+B - CH₃-CH(Br)-CH₃
+C - CH₃-CH(OH)-CH₃
+
+Question 25: a) (i) [Benzene ring with Cl attached] + CH₃COCl --anhy AlCl₃--> [Benzene ring with Cl at position 1 and COCH₃ at position 2] (minor) + [Benzene ring with Cl at position 1 and COCH₃ at position 4] (major)
+(ii) CH₃-CH₂-Cl --aq. KOH--> CH₃CH₂OH + KCl
+(iii) CH₃-CH(Br)-CH₂-CH₂-CH₃ --alc.KOH--> CH₃-CH=CH-CH₂-CH₃
+b) SN2 mechanism:
+H-C(H)(Cl)-H + NaOH + OH⁻ -> [Cl···C(H)(H)(H)···OH]⁻ (unstable) -> CH₃OH

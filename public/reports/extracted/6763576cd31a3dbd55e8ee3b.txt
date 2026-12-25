@@ -1,0 +1,16 @@
+Question 1: It is the process of physical phenomenon of the current at the closed circuit that also be the used in Electro-magnetic force (EMF) & electric current to the circuit that should be known as Electromagnetic Induction (EMI).
+Question 2: Magnetic flux is the process that should be the a plane surface area is known as the Mg field lines is passing through a surface Ill. ØB = B.A = BAcosθ ...Scalar quantity...
+Question 3: (i) The SI Unit of Magnetic flux = weber (Wb) & Tesla metre-Square (Tm²). (ii) Dimensional formula of Magnetic flux. ⇒ [ML²T⁻²A⁻¹]
+Question 4: Faraday's Law of Magnetic flux of Electromagnetic induction states that the force is equal to rate of change in Mg flux. E = dØB / dt
+Question 5: i) The induced EMF in a closed coil be increased by the force of the No. of Jurns - (ii) By Moving a Magnet rapidally towards and backward.
+Question 6: Lenz's law for determining the polarity of induced EMF that should be state that it Produced change which opposes the Mg flux.
+Question 7: The meaning of 'back emf' is that when the context of self-induction. Because it has the circuit at the current that passes through the opp. direction of original Voltage.
+Question 8: The Magnetic flux linked with a plane surface of area A in a uniform magnetic field B (A) Maximum ⇒ when the Magnetic flux makes high type of the value of θ=0° then it will be Maximum. (B) Minimum ⇒ when the Magnetic flux Makes the value of θ=90° then it will be Minimum.
+Question 9: The SI unit of Self-Inductance (1 Henry). (Henry = N/IAS² IN/IAS)
+Question 10: In an AC generator, the orientation of the armature coil relative to the Magnetic field when the induced EMF is Maximum when Q=0, Q=90° Minimum or Maximum.
+Question 11: Experiment 6.1 of Faraday and Henry [DIAGRAM with labels 'coil', 'Galvanometer', 'N S Magnet Bar'] In this Experiment when the Galvanometer is on the the Magnet shows deflection and when the Galva meter is off then the coil will not move and did shows any deflection at the Meter when the North Pole of the Magnet is open then it is retracted and also show slow Deflection. Key conclusion ⇒
+Question 12: 12.
+Question 13: A Time-varying Magnetic field is said to generate an electric field because when it is non-consercutive it makes the Magnetic field & makes in vround shape. In non consercutive it does not make that Mg field & wound shape. so that this field is different.
+Question 14: The number of spokes in a metallic wheel not affect the Value of the induced EMF between the axle and the vim when rotated in a Magnetic field because it should be attached at that and and Make it simply type of the induced EMF between the axle and the rim when it rotates in a Magnetic field.
+Question 15: The self-inductance of a long Solenoid depends only on its geometry and permeability of the medium.
+Question 16: 24 (b) Graph showing the Variation of the alterna-ting EMF over one complete cycle [GRAPH showing a sine wave] AC Condocictor Graph of Alternating EMF over one complete cycle.

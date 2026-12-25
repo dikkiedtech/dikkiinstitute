@@ -1,0 +1,29 @@
+Question 1: Dimensionless
+Question 2: 2MB
+Question 3: Copper
+Question 4: zero
+Question 5: μ₀ >> 1
+Question 6: Stronger to weaker part of the field
+Question 7: μ = μ₀x
+Question 8: Diamagnetic substances
+Question 9: Meissner effect
+Question 10: High permeability and low coercivity
+Question 11: M
+Question 12: 3/2
+Question 13: Both A and R are true and R is the correct explanation of A
+Question 14: Both A and R are true but R is not the correct explanation of A
+Question 15: A is true but R is false
+Question 16: A is false but R is true.
+Question 17: Fundamental properties of magnetic field lines:- Magnetic fields do not overlap each other. Magnetic fields are repulsive in nature. The potential energy of the dipole depends on its orientation in the field. Two properties => They form continuous closed loops running from north to south outside magnet and south to north inside. Two magnetic field lines never intersect each other. Different from electric field lines are discontinuous. They start on positive charge and end on negative charge instead forming closed loops. whereas magnetic field lines always form closed loops due to absence of isolated magnetic monopoles.
+Question 18: Given angle θ = 30°
+Question 19: The magnetisation of a sample is defined as the net magnetic moment per unit volume. M = m_am / V. It is helpful to define a new vector field, the magnetic intensity (H), which represent the part of the total magnetic field due to the external factors. H = B₀ / μ₀
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: a) The situation is fundamentally different for magnetic fields because they are of continuous and form closed loops. If we consider any closed surface around a magnet, the number of magnetic field lines entering the surface is always perfectly balanced by the number of lines leaving it. The net magnetic flux through any closed surface is zero. Definition :- Magnetic flux through a small area element ΔS of a closed surface S is ΔΦ_B = B.ΔS. Gauss law for magnetism The net magnetic flux through any closed surface is zero. ∮ Φ_B = B.ds = 0. The reason the magnetic flux is always zero is that isolated magnetic poles (monopoles) are not known to exist. There are no magnetic sources or sinks.
+Question 23: NO ANSWER PROVIDED
+Question 24: Magnetic Susceptibility is the dimensionless quantity. It measure how easily a magnetic material responds to magnetic field. Relative magnetic permeability This is a dimensionless qty. analogous to the dielectric constant in electrostatics. μᵣ = 1 + x. B = μ₀μᵣH
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: Diamagnetic => • weakly repelled by a magnet. • In diamagnetic atoms the resultant magnetic moment is zero in absence of external field. • Ex- Bismuth, copper, lead. Ferromagnetic ó • Strongly attracted to magnets • Like paramagnetic materials individual atoms have dipole moments. However, in ferromagnetic materials these dipoles spontaneously align themselves in a common direction over a large macroscopic volume called domain. • Ex => Iron, cobalt, nickel
+Question 28: The magnetic field lines of a bar magnet closely resemble those of a current carrying solenoid. Thus similarly suggest that a bar magnet can be thought of as being equivalent to a large number of circulating current similar to a solenoid. This support ampere's hypothesis that all magnetic phenomenon can be explained by circulating currents. B = (μ₀/4π) * (2M/r³)
+Question 29: a) B = μ₀(H + M) B = μ₀(1 + x)H b) Um = -m . B -> minimum mBcosθ -> maximum,

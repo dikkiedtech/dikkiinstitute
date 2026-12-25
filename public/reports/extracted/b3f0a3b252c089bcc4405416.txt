@@ -1,0 +1,160 @@
+Question 1: Work function: It is define as minimum amount of energy required to eject the e⁻ from metal surface.
+S.I Unit - J or eV.
+Question 2: [A graph is drawn with "Photoelectric current" on the y-axis and "Intensity" on the x-axis. A straight line with a positive slope passes through the origin.]
+Question 3: K.E = 1.5 J eV.
+Question 4: 
+(a) The maximum K.E of the emitted photo electrons remain same.
+(b) Saturation of photoelectric current will also be double.
+Question 5: Wave properties are inversely proportional to mass.
+λ = h/mv
+∴ Everyday objects are heavier than sub-atomic particles, so their value of λ will be very small.
+Question 6: In stationary orbits, angular momentum of e⁻ revolving around nucleus is intergral multiple of Planck's constant divided by 2π.
+mvr = nh/2π
+Question 7: negative sign indicates that e⁻ is bounded to nucleus so, energy is required to remove the e⁻ from its orbit.
+Question 8: Ionisation energy - energy required to remove the e⁻ from its orbit.
+For e⁻ in ground state
+E = 13.6eV.
+Question 9: b = (1/4πε₀) * (Ze cot θ / K.E²)
+Question 10: K.E = (m z² e⁴) / (8ε₀² n² h²)
+T.E = (-z² e⁴ m) / (8ε₀² n² h²)
+K.E / T.E = ((m z² e⁴) / (8ε₀² n² h²)) / ((-m z² e⁴) / (8ε₀² n² h²)) = 1.
+Question 11: ΦB > ΦA
+[A graph is drawn showing Stopping Potential (V₀) on the y-axis and frequency (ν) on the x-axis for two metals, Metal A and Metal B. Both are straight lines with the same positive slope. The x-intercept for Metal B is further to the right than for Metal A. The y-intercept for Metal A (-ΦA/e) is higher (less negative) than for Metal B (-ΦB/e).]
+slope represent h work function.
+x intercept represent frequency of incident light.
+Question 12: λ=? V=100
+λ = 1.227/√V nm
+λ = 1.227/√100 nm = 0.1227 nm.
+Question 13: Electromagnetic wave theory fail to explain the instantaneous nature of photo electric effect. because:-
+(i) Acc to wave theory, if intensity of Light is bright enough than it will eject the e⁻ but exp. ejection of e⁻ doesnot depend upon intensity of light.
+(ii) Acc to wave theory, ejection of e⁻ take time but exp it is instantaneous process there is no time lag.
+Question 14: λ = h/mv
+For one complete rotation. 2πr.
+nλ = 2πr
+n h/mv = 2πr => mvr = nh/2π.
+Question 15: λ = 330nm h = 6.63x10⁻³⁴ C = 3x10⁸
+Φ = 4.2 eV.
+Incident energy = hc/ελ
+E = 1242 eV nm / 330 nm = 3.7 app.
+Incident energy < Φ (Thershold energy).
+Hence, photo electric effect will not take place.
+Question 16: Distance of closest approach :- min maximum distance upto which α-particle can reach the nucleus & before retracing its path.
+Mathematical formula :-
+1/2 mv² = (1/4πε₀) * (Ze²/r₀)
+r₀ = Ze² / (2πε₀ mv²)
+It depend upon mass & velocity of α-particle.
+Question 17: To Find λ
+n₂ = 2 n₁ = 1.
+1/λ = R (1/n₁² - 1/n₂²) = 1.1x10⁷ (1 - 1/4)
+1/λ = 1.1x10⁷ x 3 / 4
+λ = 4 / (3.3x10⁷) m = (40 x 10⁻⁷) / 38 m
+λ = 1.2 x 10⁻⁷ m
+Question 18: 
+(a) Different intensties of incident radiation:
+[A graph is drawn with Photocurrent on the y-axis and Collector plate potential on the x-axis. Three curves are shown, starting from a common negative stopping potential (V₀) and rising to different saturation current levels labeled I₁, I₂, and I₃, where I₃ > I₂ > I₁.]
+(b) Different frequencies of incident radiation.
+[A graph is drawn with Photocurrent on the y-axis and Collector plate potential on the x-axis. Three curves are shown, each starting from a different negative stopping potential (V₁, V₂, V₃) where V₃ is more negative than V₂ and V₂ is more negative than V₁. All three curves rise to the same saturation current level.]
+Physical significance
+stopping potential depend upon frequency of incident light but does not depend upon intensity of incident light.
+Question 19: F = (1/4πε₀) * (Ze²/r²)
+This electrostatic force will provide centripetal force
+(1/4πε₀) * (Ze²/r²) = mv²/r
+Ze²/4πε₀mv² = r (i)
+mvr = nh/2π
+r = nh/2πmv --(ii)
+From (i) & (ii)
+Ze²/(4πε₀mv²) = nh/(2πmv)
+v = Ze²/(2ε₀nh)
+Put value of v in eq (ii).
+r = nh / (2πm * (Ze²/2ε₀nh)) = n²h²ε₀ / πmZe²
+r = (h²ε₀/πme²) * (n²/Z)
+r = 52.9 n²/Z Am
+a₀ = 52.9 Am
+Question 20: 
+K.E = 1/2 mv²
+P.E = mv
+P/m = v
+K.E = 1/2 m (P/m)²
+E = (1/2) * (mP²/m²)
+√2mE. = P = mv
+λ = h/mv.
+λ = h/√2mE
+λ = h/√2meV
+λ = 1.227/√V nm.
+Question 21: (a) Energy of hydrogen in ground state = -13.6 eV.
+n=1 z=1
+K.E = 1/2 mv² = 1/2 m * (z²e⁴ / 4ε₀²n²h²)
+= (me⁴z²) / (8ε₀²h²n²)
+K.E = 13.6 eV.
+P.E = (me⁴z²) / (4ε₀²h²n²) = 2 * (-(me⁴z²)/(8ε₀²h²n²))
+= -2(13.6) = -27.2 eV.
+(b) n=3 z=1
+E = -13.6 z²/n² = -13.6/9 = -1.5 eV.
+Energy absorbed = -13.6 + 1.5
+= +12.1 eV.
+Question 22: De Broglie's matter-wave hypothesis state that wave length is inversely proportional to momentum.
+λ = h/mv
+For one complete rotation
+= 2πr
+nλ = 2πr
+λ = h/mv Put in above eqⁿ.
+n h/mv = 2πr
+nh/2π = mvr. -> Bohr's second postulate.
+In, stationary orbit, angular momentum of e⁻ revolve around nucleus is integral multiple of plank's constant divided by 2π.
+[A diagram shows a circular orbit with a standing wave pattern wrapped around it, consisting of 6 loops.]
+Standing waves on a circular orbit.
+Question 23: 
+(a) Einstein's photoelectric eqⁿ.
+1/2 mv² = hv - hv₀
+K.E of emitted e⁻ is equal to difference btw the incident energy and threshold energy.
+(b) (i) Threshold frequency is min. frequency required to eject the e⁻. If this min. frequency is not provided to e⁻ than e⁻ will not ejected.
+(ii) K.E of photoelectrons will be directly proportional to the frequency of incident radiation.
+(iii) If incident energy is greater than threshold energy than e⁻ instantaneous eject & remaining energy is provided to e⁻ as kinetic energy.
+(c) (i) v = 6x10¹⁴ Hz.
+P = 2x10⁻³ w.
+E = hc/λ = hv = 6.6x10⁻³⁴ x 6x10¹⁴
+39.6 x 10⁻²⁰ J.
+= 40x10⁻²⁰ J (app)
+(ii) P = nE/t
+2x10⁻³ = n/t * 40x10⁻²⁰
+n/t = (2x10⁻³) / (40x10⁻²⁰) = 10²⁰/20 * 10⁻³ = 100/20 x 10¹⁸⁻³ / 2 = 5x10¹⁵
+no. of e⁻ per sec = 5x10¹⁵
+Question 24: 
+(a) (i) Force btw a nucleus & e⁻
+F = (1/4πε₀) * (Ze²/r²)
+This force will also provide centripetal force
+(1/4πε₀) * (Ze²/r²) = mv²/r
+r = (1/4πε₀) * (Ze²/mv²) --(i)
+Acc. to Bohr's postulate
+mvr = nh/2π
+r = nh/2πmv --(ii)
+From eqⁿ (i) & (ii)
+(1/4πε₀) * (Ze²/mv²) = nh/2πmv
+V = Ze² / 2ε₀nh
+(ii) K.E = 1/2 mv²
+1/2 m (Ze²/2ε₀nh)² = (1/2) * (mZ²e⁴ / 4ε₀²n²h²) = (1/8) * (mZ²e⁴ / ε₀²n²h²)
+P.E = (-1/4πε₀) * (Ze²/r)
+r = nh/2πmv = nh / (2πm * (Ze²/2ε₀nh)) = n²h²ε₀/πmZe²
+P.E = (-1/4πε₀) * (Ze²/r) = (-1/4πε₀) * (Ze² / (n²h²ε₀/πmZe²)) = (-Z²e⁴m) / (4n²h²ε₀²)
+T.E = P.E + K.E
+= (-Z²e⁴m / 4n²h²ε₀²) + (1/8 * (Z²e⁴m / ε₀²n²h²)) = (-1/8) * (Z²e⁴m / ε₀²n²h²)
+T.E = -13.6 z²/h² eV.
+(b) Rydberg Formula.
+1/λ = R (1/n₁² - 1/n₂²)
+Lyman lies in ultraviolet region for (n=1)
+1/λ = R(1 - 1/n₂²)
+Balmer lies in visible region. (n=2)
+1/λ = R(1/4 - 1/n₂²)
+Question 25: 
+(a) [A diagram of a vacuum tube with two plates labeled "Emitter Plate" and "Collector Plate". Electrons (e⁻) are shown moving from the emitter to the collector. The plates are connected externally by a circuit with a battery.]
+(b) Stopping potential:- -ve potential required to eject repel the most energetic energetic e⁻ to stop to reach collector plate.
+eV₀ = hc/λ - Φ
+V₀ = hν/e - Φ/e
+(c) (i) v = 8.2x10¹⁴ Hz.
+v₀ = 3.3x10¹⁴ Hz.
+K.E = h(v-v₀)
+6.6x10⁻³⁴ (8.2-3.3)x10¹⁴
+6.6 x 4.9 x 10⁻³⁴⁺¹⁴ = 32.34 x10⁻²⁰
+32.3 x 10⁻²⁰ J (app.).
+(ii) V₀ = h/e (v-v₀)
+(32.3x10⁻²⁰) / (1.6x10⁻¹⁹) = 2 eV (app).

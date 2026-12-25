@@ -1,0 +1,74 @@
+Question 1: Cu = 29
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰
+Cu²⁺ => 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁹
+Question 2: NO ANSWER PROVIDED
+Question 3: According to Heisenberg's Uncertainty principal we can not specify both the momentum and the principal of quantum number at the same time.
+Question 4: n=3, l=1 => 3p
+6 electrons
+Question 5: Balmer Series
+Question 6: NO ANSWER PROVIDED
+Question 7: According to this, No two electrons in an atom can have the 4 part. ID badge same
+Question 8: n => 3
+Question 9: A) Both A & R are true and R is correct explanation.
+Question 10: A)Both are true and R is correct explanation.
+Question 11: γ = hv/λ
+λ = hv
+γ = c/λ
+γ = 6.626 x 10⁻³⁴ X 2.05 x 10⁷ / 3 x 10⁸
+=> 13.58 x 10⁻⁴¹ / 3 X 10⁸
+Question 12: As we know, half-filled and fully-filled degenerate orbitals exhibit extra stability because, if orbitals are incomplete then they repal each other but half filled and fully-filled attarct each other and makes strong bonds between them this Cause extra stability between half filled and fully-filled orbitals.
+Question 13: De-broglie proposed Dual behaviour of matter but it is not significant for macroscopic objects. because macroscopic objects has more mass as compared to electron's and matter Due to heavy mass de Broglie's relationship is not significant.
+Question 14: i) P Z=15
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵
+3d is the unpaired electron in this gaseous ion.
+ii) Fe²⁺
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁴
+3d is unpaired.
+Question 15: i) l => {-3, -2, -1, 0, 1, 2, 3}
+{0, 1, 2}
+ii) mₗ => {-3, -2, -1, 0, 1, 2, 3}
+{0, 1, 2}
+Question 16: NO ANSWER PROVIDED
+Question 17: exceptional configurations of Cr
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁴
+exceptional configurations of Cu
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁹
+Question 18: He⁺ => z=1
+Eₙ = -2.18 x 10⁻¹⁸ (z²/n²) J
+rₙ = 52.9 n²/z pm
+r => 0.526 x z²/n²
+= 0.526 x 1²/n²
+n = 0.526
+Question 19: a) Photoelectric effect: The energy with light the lowest wavelength strike on a metal surface to escape electron from metal surface this effect of electron known as Photoelectric effect.
+b) Threshold frequency also known as Work fuction is the minimum energy frequency that required to posses photoelectric effect.
+Question 20: a) n=2, l=1 => 2p
+1s² 2s² 2p⁶
+b) n=4, l=0 => 4s
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s²
+c) n=5, l=3 => 5d
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s² 5d¹
+Question 21: λ = 242 nm, sodium => 11
+Ψ² means the square of crests and troughs.
+E= hc/λ
+=> 6.626 x 10⁻³⁴ x 3x10⁸ / 242 x 10⁻⁹ m
+=> 19.8 x 10⁻²⁶ / 242 x 10⁻⁹
+=> 9.9/121 x 10⁻¹⁷
+Question 22: shape of s => (drawing of a sphere) spherical
+shape of p => (drawing of a dumbbell) -> Dumbbell
+for p-orbital their is following possible direction orientation;
+{-2, -1, 0, 1, 2}
+{-1, 0, 1}
+Question 23: a) Main postulates of Bohr's model is that electron's revolve around in orbit around the nucleas has their special value of their radius, this special radii can't make an electron to fall under the nucleus as according to Maxwell theory.
+b) limitations: =>
+a) Bohr is not able to explain the spectrum of other atoms rather than hydrogen.
+b) Bohr model only valid for hydrogen species not other species.
+c) Bohr not able to explain the how electrons are divided and revolve under the nucleus. Bohr can'nt provide the exact correct information about electron.
+Question 24: A) It is imposible to determine the articals particles and the position of momentum simundahosly.
+λ => h/mv
+b) massₑ => 9.1 x 10⁻³¹ kg
+K.E = 3 x 10⁻²⁵
+λ => K.E / Mass
+λ => 3x10⁻²⁵ / 9.1x10⁻³¹
+λ = 0.01 x 10⁶
+Question 25: 1p, 2d, 3f orbitals are not possible because their is not no values.
+b) there is 10 electrons.

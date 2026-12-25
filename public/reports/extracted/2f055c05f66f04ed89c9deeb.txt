@@ -1,0 +1,25 @@
+Question 1: [Electromagnetic induction] It is the phenomenon of the production of electric current / electromagnetic force due to the change in magnetic field is called electromagnetic induction.
+Question 2: [Magnetic flux] It is the total number of magnetic field lines passing through the surface area A at a particular time period is called magnetic flux. It is a Vector Quantity.
+Question 3: S.I Unit of magnetic flux is Tm². Dimensional Formula = ML²T⁻²
+Question 4: [Faraday's Law] Φ = -dΦ/dt E = -dΦ/dt
+Question 5: The induced EMF in a closed coil can be increased by increasing the number of turns 'N'.
+Question 6: Lenz law -> It is the law which is denibed to as the opposing the production of magnetic field.
+Question 7: [Back EMF] It is the phenomenon was in which Voltage in the coil would oppose the current in the coil is called back EMF.
+Question 8: (a) Maximum -> The magnetic flux linked with a plane surface of area A is maximum at θ=0°. (b) Minimum -> Magnetic flux linked with plane surface of area A is minimum at θ=90°.
+Question 9: [I Henry] If current changes 1A in 1 second and produces 1 Volt emf known as 1 Henry.
+Question 10: NO ANSWER PROVIDED
+Question 11: (i) Take a magnet with sensitive Galvanometer. Attach with Coil. (ii) when we pushed magnet towards the coil it shows some deflection. (iii) when we away the magnet it reverse the deflection. Conclusion It shows Current is induced in coil when EMF induced.
+Question 12: (i) Take two coils C₁ and C₂. Close to each other when the key is press and released it shows some deflection. Conclusion -> It shows the presence of Current and EMF.
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: [Consequence of] The direct induced Current is such, that it opposes the change in magnitude flux. If it is aided the change energy would be produces by without any external agency. without violating the change. yes, Lenz law is direct consequence of law of conservation of energy.
+Question 19: B⃗ A⃗ BA COSO Φ = BA cosθ θ=180° Φ = -BA Φ = oBA A = l x x Φ = B x l x x E = -dΦ/dt = ∫Blx E = -dΦ/dt = Bl∫x E = Blv
+Question 20: Lorentz force acting on free charge qB Carrying of a moving conductor. Work done = Force x displacement W = FxS W = qvB x S E = Workdone / charge = qvB x S / q = (E=Bvl) hence prooved
+Question 21: (Mutual inductance) It is
+Question 22: Working of AC Generator. avor working Current force from A TO B And from C to D this means during first half rotation the current flows from ABCD and during second half rotation the current flows from DCBA.
+Question 23: NO ANSWER PROVIDED
+Question 24: (a) Φ = BA cosθ θ = ωt E = -n dΦ/dt = -nBAd(cosωt)/dt -NBA(-sinωt)W NBA W sinθ = t
+Question 25: (a) (Self inductance) It is the process in which the current flowing in a rectangular slab ABCD produces 'magnetic field'. When the opposition of magnetic field in ABCD rectangular slab it induced EMF. This process is called self inductance.

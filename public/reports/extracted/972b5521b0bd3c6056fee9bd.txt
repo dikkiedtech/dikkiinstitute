@@ -1,0 +1,65 @@
+Question 1: Oersted's discovery regarding electric current was that while performing an experient he observed that when the current in passed, the needle of the compass starts moving.
+Question 2: Lorentz Force: F = q[E x V x B]
+Question 3: The conditions in which magnetic force experienced by a moving charge in a magnetic field equal to zero are:- (i) θ=0° (ii) velocity = 0
+Question 4: Magnetic field do not exert any work on moving charged particle because magnetic field & force Lar & displacement.
+Question 5: (a) circular (b) Helix
+Question 6: The direction of magnetic force will be outside the paper, from Fleming's left hand rule.
+Question 7: NO ANSWER PROVIDED
+Question 8: NO ANSWER PROVIDED
+Question 9: It is converted into an ammeter when a low resistant is passed through it and is connected in parallel.
+Question 10: NO ANSWER PROVIDED
+Question 11: Biot-Savart Law:- It states that the magnitude of the magnetic field dB is directly proportional to the dl and inversely proportional to the square of distance r. dB = (μ₀ / 4π) (i dl⃗ x r⃗) / r³
+Question 12: Electric Field: It is a scalar quantity. Magnetic Field: It is a vector quantity.
+Question 13: ∮ B⃗ ⋅ dl⃗ = μ₀i
+Question 14: NO ANSWER PROVIDED
+Question 15: Current Sensitivity:- It is defined as when the small amount of current in passed through galvanometer it shows deflection. current sensitivity = Φ / I = NAB / K It can be increased by: Increasing the (N) no. of turns. Increasing magnetic field (B).
+Question 16: NO ANSWER PROVIDED
+Question 17: Shunt:- It is low resistant wire. wire. Because in ammeter resistance is high to decrease convert it into less it is the resistance it is connected in parallel.
+Question 18: dB = (μ₀ / 4π) (i dl⃗ x r⃗) / r³
+dB = (μ₀ / 4π) (i dl r sin 90°) / r³
+∫dB = ∫(μ₀ / 4π) (idl / r²)
+B = (μ₀i / 4πr²) x (R / √R²+x²) ∫dl
+B = (μ₀i / 4πr²) x (R / √R²+x²) x 2πR = (μ₀ / (2/4π)) (iXRX2πRXN / r² x √R²+x²)
+B = (μ₀Ni R²) / (2(R²+x²)) = (μ₀Ni πR²) / (2π(R²+x²)³/²) = (μ₀NiA) / (2π(R²+x²)³/²)
+B = (μ₀NiA) / (2π(R²+x²)³/²)
+Let, x=0
+B = (μ₀NiπR²) / (2πR³)
+B = (μ₀Ni) / (2R)
+Question 19: ∮ B⃗ ⋅ dl⃗ = μ₀i
+B∫dl = μ₀i
+B X 2πr = μ₀i
+B = (μ₀i) / (2πr)
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: (a) sinθ = R / √R²+x²
+r = √R²+x²
+dB = (μ₀ / 4π) (i dl⃗ x r⃗) / r³ = (μ₀ / 4π) (idl r sinθ / r³)
+dB = (μ₀ / 4π) (idl / r²)
+B_net = ∫B.dl = (μ₀i / 4πr²) x (R / √R²+x²) ∫dl
+= (μ₀i / 4πr²) x (R / √R²+x²) x 2πR = (μ₀ / (2/4π)) (iXRX2πRXN / r²x√R²+x²)
+B_net r=√R²+x²
+B_net = (μ₀ i R² X N) / (2r (R²+x²)√R²+x²) = (μ₀Ni / 2π) (πR² / (R²+x²)³/²)
+= (μ₀Ni πR²) / (2π (R²+x²)³/²)
+B = (μ₀NiA) / (2π(R²+x²)³/²)
+(b) Let, x=0
+B = (μ₀NiA) / (2π(R²+x²)³/²)
+= (μ₀Ni πR²) / (2πR³)
+B = (μ₀NiA) / (2R)
+Question 24: (b) ∮ B⃗ ⋅ dl⃗ = μ₀i_enclosed
+AB r⃗ || B⃗ θ=0°
+CD r⃗ || B⃗ θ=0°
+BC r⃗ ⊥ B⃗ θ=90°
+DA r⃗ ⊥ B⃗ θ=90°
+∮ B⃗ ⋅ dl⃗ = μ₀i_enclosed
+B∫dl = μ₀[Total current]
+[flow from ABCD]
+∮ B⃗ ⋅ dl⃗ = ∫_A^B B⃗ ⋅ dl⃗ + ∫_B^C B⃗ ⋅ dl⃗ + ∫_C^D B⃗ ⋅ dl⃗ + ∫_D^A B⃗ ⋅ dl⃗
+∫B.dl = ∫B.dl cos 0°
+dB = B∫dl
+= B.dl
+B = Bh
+Total no. of loops/volume = n
+Total no. of loops = nh
+Bh = μ₀(nh)i
+B = μ₀ni

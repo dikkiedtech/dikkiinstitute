@@ -1,0 +1,88 @@
+Question 1: (Work Function).
+It is the minimum amount of energy required to emit the electron from the surface of the metal plate is known as work function.
+It is represented by ø
+S.I unit is eV (electron Volt)
+Question 2: A graph with the y-axis labeled "Photoelectric Current" and the x-axis labeled "Intensity". The graph shows a straight line with a positive slope, passing through the origin.
+Question 3: NO ANSWER PROVIDED
+Question 4: (a) If the intensity of the light incident on a photosensitive surface is doubled then the kinetic energy of the emitted photo electrons is also doubled.
+(b) The saturation photo electric Current is also increasing
+Question 5: or We cannot Observe the wave like properties of macroscopic in everyday Object such as a moving Cricket ball because when it strucks to the surface they don't distrubute their energy like Cricket ball. after Collision on the surface they bounce back.
+Question 6: NO ANSWER PROVIDED
+Question 7: T.E in Bohr Orbit = -me⁴z² / 8ε₀²n²h²
+The negative sign represents that Potential energy value is higher than kinetic energy.
+Question 8: (Ionization energy) -> It is the total energy required to remove an electron electron from their outer most shell is called Ionization energy.
+Question 9: [Relation B/W Impact Parameter and scattering angle]
+b = 1/4πε₀ x Ze² Cot θ/2 / EK
+EK refers to Kinetic energy.
+Question 10: K.E = me⁴z²/8ε₀²n²h² -> T.E = -me⁴z²/8ε₀²n²h²
+Ratio of K.E/T.E = (1:-1)
+Question 11: A graph with the y-axis labeled "Stopping Potential" and the x-axis labeled "Frequency 'v'". The graph shows two parallel lines with positive slopes and different x-intercepts. The line with the smaller x-intercept is labeled "Metal A" and the one with the larger x-intercept is labeled "Metal B".
+Question 12: NO ANSWER PROVIDED
+Question 13: Electromagnetic wave theory
+* Light travels in a particle nature not in wave nature
+* Because when light particle is falls in wave nature they distributed on their surface.
+* Due to this distribution on the surface the Total kinetic energy decreases therefore they do not leave the metal surface.
+Question 14: 2πr = nλ
+De broglie equation = λ = h / p=mv
+2πr = n h/mv
+mvr = nh/2π
+It is directly proportional to n².
+Question 15: NO ANSWER PROVIDED
+Question 16: (Distance of Closest approach)
+It is the minimum distance of the B/W the α Particle and the nucleus when the α Particle is moving directly towards it.
+f = 1/4πε₀ * 2Ze x e / r²
+Question 17: λ = 1 / (1/R [1/n₁² - 1/n₂²])
+λ = 1 / (1.1x10⁷ [1/1² - 1/2²])
+λ = 1 / (1.1x10⁷ [1 - 1/4])
+λ = 1 / (1.1x10⁷ [3/4])
+λ = 3 / 4.4x10⁷ = 0.068 / 1x10⁶ = 0.06x10⁻⁶ m
+Question 18: (a) A graph with the y-axis labeled "Collector". The x-axis is unlabeled. There are three curves showing different saturation currents, labeled I₁, I₂, and I₃. Below the graph is written "I₃ > I₂ > I₁" and "Photoelectric current".
+(b) A graph with the y-axis labeled "Collector" and the x-axis labeled "+ V₃ V₂ V₁ -" and "Photo electric Current". There are three curves with the same saturation current but different stopping potentials, V₁, V₂, V₃. Below the graph is written "V₃ > V₂ > V₁".
+Question 19: mvr = nh/2π
+v = nh/2πmr
+mv²/r = 1/4πε₀ * Ze²/r²
+rn = ε₀ n²h²/πmze²
+rn ∝ n²/z
+(Z=1)
+a₀ = 0.529 Å
+Question 20: K.E = eV
+K.E = 1/2 mv²
+1/2 mv² = eV
+1/2 mv² = eV
+mv = √2mev
+P = mv
+λ = h/√2mev
+λ = h/√2mev
+Question 21: NO ANSWER PROVIDED
+Question 22: De broglie's equation = λ = h/mv
+[A diagram of a circular orbit with an inscribed wave is shown]
+2πr = nλ
+λ = h/mv
+2πr = nh/mv
+2πr = nh/mv
+(mvr = nh/2π) hence Proved.
+It is also second Postulate of bohr's model.
+Question 23: (a) (Einstein Photo electric equation).
+1/2 mv² = hν - hν₀
+(b) (i) NO ANSWER PROVIDED
+Question 24: (a) Boher's Postulates.
+f = 1/4πε₀ * Zexe/r²
+1/4πε₀ * Zexe/r² = mv²/r
+r = Ze²/4πε₀mv² ①
+mvr = nh/2π
+r = nh/2πmv ②
+Ze²/4πε₀mr² = nh/2πmr
+(V = Ze²/4πε₀nh)
+(iii) Energy in nth Orbit
+= -13.6 Z²/n² eV
+(b) Rydberg formula = 1.1 X 10⁷ m⁻¹
+Lyman Series -> Any electron in n=2,3,4,5-- fall into first orbit is called lyman Series.
+Balmer series -> Any electron in = n=1,3,4,5-- fall into second orbit is called balmer series.
+Question 25: (a) [A diagram of a vacuum tube with an Emitter and a Collector is shown. Ultraviolet rays are incident on the Emitter, causing electrons (e⁻) to travel to the Collector. The circuit includes an ammeter (A) and a variable voltage source.]
+(b) Stopping Potential ->
+* The negative potential required to stop or deflect the electrons from metal surface is known as stopping potential.
+(c) ν = 8.2x10¹⁴ Hz
+ø = 3.3x10⁻¹⁴ Hz
+(i) K.E = hν - hν₀
+K.E = 6.6x10⁻³⁴ x 8.2x10¹⁴ - 3.3x10⁻¹⁴
+= 54.12x10⁻²⁰ - 3.3x10⁻¹⁴ J

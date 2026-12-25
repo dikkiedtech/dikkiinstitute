@@ -1,0 +1,87 @@
+Question 1: The Scalar dat product of two vectors is the product of of magnitude oss of their vectors and their cosin θ
+A⃗ . B⃗ = A B Cos θ
+
+Question 2: work done by gravitational force on the Moon orbiting the earth is zero because the gravity on the earth is inwards whereas the gravity on the moon is tangential (sideways) which form an angl of 90° so cos 90° = 0 work don = 0
+
+Question 3: No, Body cannot have linear momentum without possessing any Kinetic energy because both linear momentum (P=mv) and Kinetic energy (KE=1/2mv²) depends on mass and velocity so if kinetic energy = 0 so linear momentum = 0.
+
+Question 4: Work energy them for a single particle states that that work done is equal to the for external force acting on it
+
+Question 5: work done by a kinetic frictional force on a sliding block always negative, because the work is work is applied to the opposite side of the frictional force which forms an angle of 180° cos 180° = -1 so the it is always negative
+
+Question 6: Power is the time period in which energy is transported. SI unit of power is Watt (W). It's Physical unit is joule per second.
+
+Question 7: The core condition under which the total mech mechanical energy of a system is conserved is as (ΔE = V+KXV) so it should be conservative force and it should not be non conservative force
+
+Question 8: 
+Conservative force
+(a) It is a type of force in which the direction of magnitude don't so matter only initial and Final point matter.
+Ex -> Gravitational force
+
+Non-Conservative f
+A force is a non conservative force if the work done by it in moving a body between two points depends on specific path taken
+ex -> Kinetic force
+
+Question 9: In both cases, elastic potential of the spring i.e the elastic potential energy is stored in an ideal spring is given by
+V(x) = 1/2 kx²
+It will be always positive
+
+Question 10: general law of conservation of energy -
+This is a universal law stating that the total energy of an isolated system remains constant.
+. Energy no transfers from one energy to other and it can niether be created nor be destroyed
+(.b law of conservation of Mechanical energy -
+This is a restricted law stating that the sum of kinetic and potential energy remains constant. This law holds true only if the forces conservative doing work on the system are strictly conserved and also no energy is dissipated into other form of energy
+
+Question 11: 
+a Elastic collision:- a collision in which both the total linear momentum and total kinetic energy of system are conserved. No energy is lost to heat, sound or formation
+b Inelastic collision:- A collision in which the total linear momentum is conserved, but the total kinetic energy is not conserved. A portion of the initial kinetic energy is converted into other forms of energy like heat, sound.
+
+Question 12: It's an an inelastic collision - The total kinetic energy energy after the collision is less than the initial kinetic energy. the missing kinetic energy of the system has been transformed into other forms of energy - specifically heat energy (which in raises the temperature), light energy and sound energy
+
+Question 13: The heavier body can have a greater linear momentum.
+Prof: The relationship between linear momentum and kinetic energy is given by formula. Assuming both bodies have same kinetic energy (K). the linear momentum is directly proportional to the square root of the mass of the body (P α √m). Since m1 > m2, it follows that p1 > p2
+
+Question 14: A completely inelastic collision is an extreme case of collision where the maximum possible Amount of initial kinetic energy is lost to heat + sound and deformasion
+Behavior after impact - Immediately after the collision the two interacting bodies stick together and move forward as a single combined mass with Common final velocity.
+Definition: the coefficient is a scalar parameter that measures the elasticity of a collision. It is defined as the ratio of the relative velocity of seperation After collision to the relative velocity before collision.
+(a) For a perfect completely elastic e=1
+(b) For inelastic (0 < e < 1)
+(c) completely inelastic (e=0)
+
+Question 15: Work energy theorem state that the work is equal to the external force applies to it. derivation is
+Ki = 1/2 mu² Kf = 1/2 mv²
+Kf - Ki =
+Ki = 1/2 (m u²)
+Kf = 1/2 (m v²)
+Kf - Ki = 1/2 m v² - 1/2 m u²
+= 1/2 m (v² - u²)
+1/2 m(v²-u²)
+1/2 m v² u²
+maS
+ma = F
+W = F S
+Hence proved
+
+Question 16: dW = F⃗ . dS⃗
+= F . S
+[a = dv/dt] = Ma . S = m x dv/dt . dS
+= m dv/dt . dS Cos 0°
+= m dS/dt . dv
+= m v . dv
+dW = mvdv
+Integration
+∫₀ʷ dW = ∫ᵤᵛ m v dv
+W = v²-u²/2
+
+Question 17: NO ANSWER PROVIDED
+
+Question 18: NO ANSWER PROVIDED
+
+Question 19: NO ANSWER PROVIDED
+
+Question 20: NO ANSWER PROVIDED
+
+Question 21: You have three properties are:
+(1) The force can be expressed as the negative gradient of a certain scalar potential energy function.
+(2) The work done by the force in moving an object from an initial position to a final position depends only on the end points and is completely independent on the path taken
+(3) The total work done by force on an object that moves along any closed loop is exactly equal to zero.

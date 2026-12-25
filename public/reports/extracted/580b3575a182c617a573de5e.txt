@@ -1,0 +1,33 @@
+Question 1: (a)
+Question 2: (c)
+Question 3: (b)
+Question 4: (d)
+Question 5: (a)
+Question 6: (c)
+Question 7: (d)
+Question 8: (a)
+Question 9: (a)
+Question 10: (b)
+Question 11: (a)
+Question 12: (c)
+Question 13: (b)
+Question 14: (b)
+Question 15: (a)
+Question 16: (a)
+Question 17: (c)
+Question 18: (a)
+Question 19: (ii) Primary batteries -> Primary batteries are those better batteries which is one where the reactions occur only once and after use over a period of time it becomes dead.
+Question 20: NO ANSWER PROVIDED
+Question 21: In the Case of leclanche Cell the reaction occurs in anode is Oxidation and reaction occur in Cathode is reduction.
+Question 22: Faraday first law of electrolysis] It states that mass deposited on the electrode is directly proportional to the electricity carried by an electrode. m ∝ Q. mQ = mIT/n
+Question 23: Conductivity of a solution decreases with dilution because of the Conductance in 1cm³. And no of ions per Unit Volume. Molar Conductivity increases with dilution do because of conductance in 1cm³ and no of ions per unit Volume.
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: Diameter = 1cm, R = 5.55x10³ Ω, D = 1/100 m, l = 50cm = 50/100 m. (i) ρ = R x A / l. Area = l x d = 5 x 1 / 10 100 = 5/1000. ρ = 5.55x10³ x 5x10⁻³ / 5x10⁻¹. ρ = 5.55x10⁻⁴ Ωm. (ii) Conductivity = G = 1/ρ. G = 1 / 5.55x10⁻⁴
+Question 28: (Rusting of iron). Rusting of iron is take place when the iron is in the direct contact of water and air. It takes hundred of year. In electrochemical theory the reaction Occurs at anode is Oxidation and reaction occurs at Cathode is reduction. It is prevented by Galvanisation - It is also prevented by painting.
+Question 29: NO ANSWER PROVIDED
+Question 30: (i) Primary Cell is used in remote. (ii) lead storage battery Consists of lead packed with lead dioxide as Cathode. (vii)
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: (a) Kohlrausch law of independent migration of ions states that at infinite dilution on each ion makes a definite contribution to equivalent conductance of an electrolyte depending on the nature of other ions of the electrolyte. Λm = λ⁺ + λ⁻

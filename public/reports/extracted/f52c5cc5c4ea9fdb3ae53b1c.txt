@@ -1,0 +1,68 @@
+Question 1: (b)✓
+Question 2: (a)✓
+Question 3: (a)✓
+Question 4: (C)✓
+Question 5: (b)✓
+Question 6: (C)✓
+Question 7: (b)✓
+Question 8: (C)✓
+Question 9: (C)✓
+Question 10: (C)✓
+Question 11: (b)✓
+Question 12: (d)✓ (The letter 'd' is scribbled over)
+Question 13: (d)✓ (The letter 'd' is scribbled over)
+Question 14: (a)✓
+Question 15: (a)✓
+Question 16: (a)✓
+Question 17: [Two necessary conditions for TIR]
+* Refracted angle must be more than 90°
+* Incident angle must be greater than 38°
+Critical Angle is that angle when incidence when refracted angle becomes 90°.
+Question 18: NO ANSWER PROVIDED
+Question 19: A diagram of a triangular prism (vertices A, B, C) showing the path of a light ray. Labels include: 'angle of incidence' (angle i), internal angles (r, r'), 'emergent ray' (angle e), and 'angle of deviation'.
+Question 20: f = (μg - 1)R
+Power of the Combination = P₁ + P₂ + P₃ - - -
+Question 21: Focal length remains Constant whether it is in air or Water. so focal length of convex lens is 20cm.
+Question 22: μ = 1.5
+r = 20cm ho = 5cm
+f = 10cm u = -15cm
+lens formula ->
+1/f = 1/v - 1/u
+1/10 = 1/v + 1/15
+1/v = 1/10 - 1/15
+1/v = (3-2)/30
+1/30 = 1/v (V=30cm)
+m = v/u = -(30 crossed out)/15 = -2
+Image is -> Real, inverted
+Beyond 2f₁
+enlarged.
+Question 23: A graph showing a parabola opening upwards. The vertical y-axis is labeled f_r, f_m. The horizontal x-axis is labeled P.
+Question 24: Linear Magnification = -v/u -> distance of image -> distance of object
+Linear Magnification of Convex mirror = -v/u
+Question 25: A diagram illustrating real and apparent depth. Labels include: P and Q on the surface; R for the real position and I for the apparent position; H for real depth and h for apparent depth; angle i (in air) and angle r (in medium). The word 'interference' is written near point P.
+Snell's Law
+Sini/Sinr = μ₁/μ
+PI = IR
+(1/μ = H/h)
+μ = Real depth / Apparent depth
+Question 26: A ray diagram of an object placed between f₁ and 2f₁ of a convex lens, forming an image beyond 2f₂. The diagram is labeled 2f₁, f₁, O, f₂, 2f₂.
+Image -> Virtual and erect
+Enlarged
+B/W 2f₁ / f₁
+Question 27: (μ₃/v - μ₂/u = μ₂-μ₁/R) (This formula is scribbled and partially crossed out)
+[μ₂/v - μ₁/u = (μ₂-μ₁)/R] Spherical surface
+Question 28: Lateral Shift ->
+It is basically the distance b/w incidence ray and emergent ray.
+[l = t Sin(i-r) / cosr]
+Question 29: (iii)
+μ₁ = 1.52
+μ₂ = 1.48
+Question 30: (i) Red
+(ii) Dispersion of light
+(iii) No dispersion would not be occurred.
+Refractive index of violet is greater than red due to less Wavelength having in Violet Colour.
+Question 31: (a) A diagram of a concave mirror showing sign convention. Arrows indicate: u is -ve, ho is +ve, f is -ve.
+(c) r = 20cm
+f = 10cm
+μ = 1.5
+P = 1/f = 1/10 = 0.1 tr

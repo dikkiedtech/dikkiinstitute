@@ -1,0 +1,39 @@
+Question 1: d(sin(x²+5))/dx ⇒ 2x cos(x²+5) Ans (b)
+Question 2: y = e^(sin x) dy/dx = e^(sin x) cosx Ans. (b)
+Question 3: Tan⁻¹x + cot⁻¹x d/dx = 1/(1+x²) - 1/(1+x²) = 0 Ans (b)
+Question 4: x = a cost, y = a sint dx/dt = -a sint dy/dt = a cost dy/dx = a cost / -a sint = -cot t Ans (d)
+Question 5: log(cos e^x) d/dx = -1/cos e^x × sin e^x × e^x = -e^x tan(e^x) (A) Ans
+Question 6: y = sec(Tan(√x)) dy/dx = -sec(Tan(√x)) Tan(Tan(√x)) . Sec²√x / 2√x first step of chain rule = sec(Tan√x) . Tan(Tan√x) Ans.. (b)
+Question 7: x² + y² = a² d(x²+y²)/dx = d(a²)/dx 2x + 2y dy/dx = 0 2y . dy/dx = -2x dy/dx = -2x/2y = -x/y ans
+Question 8: d/dx a^x = (c) a^x / log_e a ans
+Question 9: y = sin⁻¹(2x / (1+x²)) dy/dx = 1 / √(1-(2x/(1+x²))²) × ((1+x²)(2) - 2x(2x)) / (1+x²)² ⇒ 1 / √(1-4x²/(1+x²)²) × (1+x²)(2) - 4x / (1+x²)² ⇒ 1 / (√((1+x²)²-4x²)/(1+x²)) × (1+x²)(2) - 4x / (1+x²)² ⇒ (1+x²)/√((1+x²)²-4x) × (2+2x²-4x)/(1+x²)² ⇒ 2+2x²-4x / (1+x²-2x)(1+x²) ⇒ 2(1+x²-2x) / (1+x²-2x)(1+x²) ⇒ 2 / (1+x²) Ans
+Question 10: y = x³ + tanx dy/dx = 3x² + sec²x d²y/dx² = 6x + 2secx × secx Tanx ⇒ 6x + 2sec²x Tanx Ans
+Question 11: y = x^x log y = log x^x 1/y . dy/dx = x logx ⇒ x/x * 1 + logx dy/dx = y(1+logx) ⇒ x^x(1+Logx) Ans
+Question 12: y = √(sinx+y) log y = log(sinx+y)¹/² 1/y dy/dx = 1/2 log(sin(x)+y) ⇒ 1/2 × log sinx + log y 1/y dy/dx = cosx/(2sinx) + 1/y dy/dx = y.cosx/(2sinx) + y/y dy/dx = y cosx / 2 sinx + 1 Ans = cosx / 2y-1 Ans
+Question 13: (a) ans
+Question 14: y = e^3x dy/dx = 3e^3x d²y/dx² = 9e^3x ans
+Question 15: (B) ans
+Question 16: ax + by² = cosy a + 2by . dy/dx = -siny . dy/dx a = (-siny - 2by) dy/dx Ans = a / (2by - siny) = dy/dx
+Question 17: cos⁻¹(sinx) d/dx = -1/√(1-sin²x) × cosx ⇒ -cosx/√(cos²x) ⇒ -cosx/cosx ⇒ -1 ans
+Question 18: x = at², y = 2at dx/dt = 2at dy/dt = 2a dy/dx = 2a/2at = 1/t d²y/dx² = -1/t² ans
+Question 19: (A)
+Question 20: (A)
+Question 21: y = cos⁻¹((1-x)/(1+x))
+Question 22: 2x + 3y = Siny d(2x+3y)/dx = cosy . dy/dx 2 + 3 . dy/dx = cosy . dy/dx 2 = (cosy - 3) dy/dx 2/(cosy-3) = dy/dx Ans
+Question 23: y = log(√x + 1/√x) dy/dx ⇒ log√x + log 1/√x ⇒ log√x + log 1 - log√x ⇒ log√x - log√x ⇒ 0 Ans
+Question 24: (sinx)^cosx y = (sinx)^cosx log y = log (sinx)^cosx 1/y . dy/dx = cosx log(sinx) 1/y . dy/dx = (cosx × cosx)/sinx + log(sinx) × (-sinx) 1/y dy/dx = (cotx cosx) - (sinx log sinx) dy/dx = y[(cotx cosx) - (sinx log sinx)] ⇒ (sinx)^cosx [(cotx cosx) - (sinx log sinx)] Ans
+Question 25: y = cos⁻¹((1-x²)/(1+x²)) x ⇒ Tanθ -> θ = Tan⁻¹x y = cos⁻¹((1-Tan²θ)/sec²θ) y = cos⁻¹(1/sec²θ - Tan²θ × cos²θ) y = cos⁻¹((cos²θ - sin²θ × cos²θ)/cos²θ) y ⇒ cos⁻¹(cos²θ - sin²θ) y = cos⁻¹(cos²θ - (1-cos²θ)) y = cos⁻¹(2cos²θ - 1) y ⇒ cos⁻¹((1-sin²θ)-sin²θ) y ⇒ cos⁻¹(1-2sin²θ) y ⇒ cos⁻¹(cos2θ) y ⇒ 2θ y ⇒ 2 Tan⁻¹x dy/dx = 2/(1+x²) Ans
+y = A sinx + B cosx dy/dx = A cosx - B sinx d²y/dx² = -A sinx - B cosx Now, d²y/dx² + y = 0 -A sinx - B cosx + A sinx + B cosx ⇒ 0 Proved
+Question 26: Section-C Siny = x sin(a+y) x = siny/sin(a+y) dx/dy = (sin(a+y) d/dy(siny) - siny d/dy(sin(a+y))) / sin²(a+y) dx/dy = (sin(a+y)cosy - siny cos(a+y)) / sin²(a+y) Identity dx/dy = sin(a+y-y) / sin²(a+y) dy/dx = sin²(a+y) / sin a Ans
+Question 27: NO ANSWER PROVIDED
+Question 28: x = √(a^(sin⁻¹t)), y = √(a^(cos⁻¹t)) 1/x dx/dt = log(a^(sin⁻¹t))¹/² ⇒ 1/2 log a^(sin⁻¹t) ⇒ (sin⁻¹t)/2 log a 1/x dx/dt = (log a)/2 * 1/√(1-x²) , dx/dt = x/(2√(1-x²)) dy/dt = log(a^(cos⁻¹t))¹/² ⇒ 1/2 log a^(cos⁻¹t) ⇒ (cos⁻¹t)/2 log a dy/dt = -y / 2√(1-x²) dy/dx = (-y/2√(1-x²)) / (x/2√(1-x²)) = -y/x Ans
+Question 29: y = (Logx)^x + x^logx log y = log(logx)^x + log x^logx log y = x Log(Logx) + Logx . Logx 1/y dy/dx = [x . 1/logx . 1/x + log(logx)] + [logx . 1/x + logx . 1/x] 1/y dy/dx = [1/logx + log(logx)] + [2logx/x] dy/dx = y[[1/logx + log(logx)] + [x^(logx) 2logx/x]] Ans
+Question 30: y = (Tan⁻¹x)² log y = 2 Log(Tan⁻¹x) 1/y dy/dx = 2 / (Tan⁻¹x (1+x²)) dy/dx = 2(Tan⁻¹x)² / (Tan⁻¹x (1+x²)) dy/dx = 2 Tan⁻¹x / (1+x²) d²y/dx² = ((1+x²) (2/(1+x²)) - Tan⁻¹x (2x)) / (1+x²)² d²y/dx² = (2 - 2x Tan⁻¹x) / (1+x²)² Now, (x²+1)²((2-2xTan⁻¹x)/(1+x²)²) + 2x(x²+1) × (2Tan⁻¹x/(1+x²)) = 2 ⇒ 2 - 2xTan⁻¹x + 4xTan⁻¹x = 2 ⇒ 2 = 2 Proved
+Question 31: y = Tan⁻¹((cosx - sinx)/(cosx + sinx))
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED
+Question 34: NO ANSWER PROVIDED
+Question 35: NO ANSWER PROVIDED
+Question 36: Section-E x = 2cost & y = 3sint (i) dx/dt = -2sint. (ii) dy/dt = 3cost (iii) dy/dx = -3cost / 2sint ⇒ -3/2 cott t ⇒ π/4 ⇒ -3/2(1) ⇒ -3/2 Ans
+Question 37: y^x = x^y (a) log y^x = log x^y Using Identity x logy = y logx (ii) d/dx(x logy) = d/dx(y logx) x/y . dy/dx + logy = y/x + logx × dy/dx logy - y/x = (logx - x/y) dy/dx dy/dx = (logy - y/x) / (logx - x/y) = ((xlogy-y)/x) / ((ylogx-x)/y) Ans
+Question 38: S(t) = t³ - 6t² + 9t + 15 d(s)/dt = 3t² - 12t + 9 (i) v(t) = 3t² - 12t + 9 (ii) a(t) = 6t - 12 (iii) At t=1 v(t) = 3(1)² - 12(1) + 9 ⇒ 3 - 12 + 9 ⇒ 12 - 12 = 0 At t = 1 sec.

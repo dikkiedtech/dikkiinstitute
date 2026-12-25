@@ -1,0 +1,192 @@
+Question 1: A
+Question 2: C
+Question 3: B
+Question 4: C
+Question 5: B
+Question 6: B
+Question 7: B
+Question 8: C
+Question 9: A
+Question 10: B
+Question 11: B
+Question 12: C
+Question 13: B
+Question 14: A
+Question 15: A
+Question 16: A
+Question 17: p = 4×10⁻⁹ cm
+E = 5×10⁴ cm
+θ = 30°
+
+τ = pE sin θ
+τ = 4×10⁻⁹ × 5×10⁴ × sin 30
+τ = 4×10⁻⁹ × 5×10⁴ × 1/2
+τ = 10×10⁻⁵
+τ = 10⁻⁴ Ans
+Question 18: Two kirchoff's rules used in the analysis of electrical circuits:-
+1. Junction Rule:
+The sum of current entering the junction is equals to the sum of current leaving it.
+Σ I = 0
+
+2. Loop Rule:
+The algebraic sum of potential difference and EMF in a closed loop is equals to zero.
+Σ V = 0
+Question 19: The radius (r) of its circular path:-
+r = mv / qB
+
+• The time period (T) of revolution, and show that T is independent of v.
+T = 2πm / qB
+Question 20: Produce by bombarding a metal target with high-speed electrons:-
+= x-rays
+
+• Emitted by hot bodies and used in remote-control switches:-
+= Infrared Rays
+
+Increasing order of their wavelength:-
+xrays < Infrared rays
+Question 21: Work function = 2.0 eV
+λ₀ = hc / φ
+
+hc = 1240 eV
+
+λ₀ = 1240 / 2
+λ₀ = 620 eV
+Question 22: C = ε₀A / (d(d-1)t)
+
+Multiplying numerator & denominator by k:-
+
+C = kε₀A / (kd(kd-1)t)
+Question 23: E₁ = 2V , r₁ = 1Ω
+E₂ = 4V , r₂ = 2Ω
+
+• Equivalent e.m.f :-
+E_eq = (E₁r₂ + E₂r₁) / (r₁ + r₂)
+E_eq = (2(2) + 4(1)) / (1 + 2)
+E_eq = (4 + 4) / 3
+E_eq = 8/3
+
+• Equivalent resistance :
+r_eq = r₁r₂ / (r₁ + r₂)
+r_eq = (1 × 2) / (1 + 2)
+r_eq = 2/3
+
+(b) • Current flowing through the 4Ω resistor:-
+I = E_eq / (I × r_eq)
+I = (8/3) / (4 × 2/3)
+I = 4/7 Ω
+Question 24: Principle:
+A current-carrying coil is placed in the magnetic field.
+τ = NIAB
+
+- A galvanometer of resistance G and full-scale deflection current Ig can be converted into a voltmeter by connecting a high resistance in series with it.
+[ = V/Ig - G ]
+Question 25: Mutual Inductance:
+Mutual Inductance is the property by which change of current in one coil induced an EMF in the neighbouring coil.
+
+SI unit of Mutual Inductance: Henry
+
+Expression for the mutual inductance of two long coaxial solenoids:
+ε = -M (dI/dt)
+Question 26: Principle of AC generator:-
+It works on the principle of Electromagnetic Induction.
+
+A coil of N turns and area A rotating with uniform velocity ω in a uniform magnetic field B experiences magnetic flux.
+= NAB sin θ
+
+- Induced emf:-
+= NAB ω sin ωt
+Question 27: Refraction at a convex spherical surface:-
+(n₂/v) - (n₁/u) = (n₂ - n₁) / R
+Question 28: Energy Level Diagram for Hydrogen atom:-
+Energy of photon emitted = n=3 to n=2
+
+E_n = -13.6 / n² eV.
+
+• E₃ = -13.6 / (3)² eV
+= -13.6 / 9 eV
+= -1.51 eV
+
+• E₂ = -13.6 / (2)² eV
+= -13.6 / 4 eV
+= -3.4 eV
+
+E = (-1.51) - (-3.4) eV
+E = -1.51 + 3.4 = -1.89 eV
+
+[Energy Level Diagram showing energy levels n=1 to n=5, Lyman Series, Balmer Series]
+Question 29: Case Study: Optical Fibres and Total Internal Reflection:-
+i. Two essential conditions required for TIR to occur:-
+- Light must travel from rarer to denser medium.
+- Angle of incidence must be greater than critical angle.
+
+ii. Refractive index of the core be greater than that of cladding, for the total internal reflection to occur.
+
+iii. sin C = n₂ / n₁
+
+iv. Refractive index of glass = √2
+= 1/√2
+angle = 45°
+
+iv. Application = Sparkling of diamond.
+Question 30: Case Study: 2: Photoelectric Effect:
+i. Einstein's Photoelectric equation=
+K_max = hν - φ
+
+ii. If the intensity of incident light is doubled, Photoelectric Current will be doubled.
+
+iii. The maximum kinetic energy of photoelectrons remains unchanged if the intensity of incident light is doubled while keeping frequency constant.
+
+iv. Maximum kinetic energy of the emitted photoelectron will be 1.5 V.
+
+iv. Work function=
+The maximum energy required to remove electrons from the metal surface.
+Commonly used SI unit= Joule.
+Question 31: Gauss's Law:
+The total electric flux passing through a closed surface is equals to 1/ε₀ times the net charge enclosed.
+
+= Electric field due to an infinitely long straight uniformly charged wire:-
+[Diagram of Gaussian cylindrical surface around charged wire]
+Φ = E × 2πrl
+
+q = λL
+
+Using Gauss theorem:-
+Φ = q_en / ε₀
+E × 2πrl = λl / ε₀
+E = λl / (ε₀ × 2πrl)
+E = λ / (2πε₀r)
+
+(b) r = 2 cm = 0.02
+λ = 2 × 10⁻⁶ C m⁻¹
+k = 9 × 10⁹ N m² C⁻²
+
+E = 2kλ / r
+E = (2 × 9 × 10⁹ × 2 × 10⁻⁶) / 0.02
+E =
+Question 32: Principle and working of a step-up transformer:-
+Principle:-
+Step up transformers work on the principle of mutual inductance.
+
+- It consist of two coils, primary and secondary.
+- These coils are wound on laminated soft iron metal.
+- Alternating current is induced in primary coil.
+- The primary coil induced that current to secondary coil & invert in producing EMF.
+
+[Diagram of transformer core with primary and secondary coils]
+
+Energy loss:-
+- Copper loss
+- Eddy energy loss
+
+(b) Vs / Vp = Ns / Np
+N = (220 × 4000) / 2200
+N = 400 N
+• 400 turns in the secondary coil.
+Question 33: compound microscope:-
+magnifying power = m_o × m_e
+
+• Least Distance of distinct vision:-
+(L / f_e) × (1 - D / f_o)
+
+(b) = 1 - D / f_e
+= 1 - 25 / 6.25

@@ -1,0 +1,111 @@
+Question 1: 4s² 3d¹⁰4s¹
+Question 2: ψ² is used to find the probability of electron in orbit.
+Question 3: Heisenberg's Uncertainity Principle -> This principle states that it is impossible to determine Simultaneously, the actual position and direction of the orbital of an electron.
+Question 4: n=3, l=1
+Question 5: Balmer Series
+Question 6: angular nodes = l -> 1
+radial nodes = n-l-1
+n-l-1
+3-1-1
+2-1
+1
+3p 3-1-1 2-1 1
+ans
+Question 7: Pauli's Exclusion principal :- It states that the orbitals should be in the increasing value of energies like 1s, 2s, 2p, 3s, 3p ....
+Question 8: Maximum Value = 2n²
+Lowest Value = 0n
+Question 9: AV
+Question 10: CV
+Question 11: v = 2.05 x 10⁷ m/s⁻¹
+λ = ?
+v = hc/λ
+λ = hc/v
+λ = (6.626 x 10⁻³⁴) x (3x10⁸) / 2.05x10⁷ = 19.878 / 2.05 = 9.6 x 10⁻³³ = 9.6 x 10⁻³²
+Ans.
+Question 12: Half filled and fully filled degenerate Orbitals exhibit extra stability because of exchange of energy. as much as it exchange energy there will be more Stability, it fully absorbs the electrons from which there will be better Stability than before. ans
+Question 13: Mathematical Expression of de Broglie relationship :- λ = h/mv
+λ = h/p
+mv = p(momentum)
+Δx . Δp = h/4π
+p = mv
+De Brogile relationship not significant for macroscopic Objects because it cannot determine the exact position or direction of an electron.
+Δx . Δv = h/4m
+Question 14: i) 1 unpaired electron
+ii) 2 unpaired electrons
+Question 15: The Allowed Values of n=3 are: -2, -1, 0, 1, 2
+Question 16: mass = 40g
+Speed = 45 m/s
+2%
+(2x45)/100 = 90/100
+0.9
+Δx . Δv = h/4π
+Δx Δp = h/4πm
+Δx = h/4πmv
+Δx = 6.626 x 10⁻³⁴ / 4x3.14x40x0.9
+Δx = 6.626 x 10⁻³⁴ / 452.76
+Δx= 0.01 X 10⁻³⁴
+Δx = 1x10⁻³²
+ans
+Question 17: a) Hund's Rule -> (s,p,d,f) The orbitals cannot be filled till single electron it do not contain a single electron.
+b) Cr (z=24) -> 3d⁵4s¹
+Cu (z=29) -> 3d¹⁰4s¹
+Question 18: He⁺
+Z=2
+n=1
+radius?
+rn = 52.9n² / Z
+= 52.9 x 1² / 2
+= 52.9 / 2
+= 26.45 pm Ans
+En = -2.18 x 10⁻¹⁸ x Z²/n²
+= -2.18 x 10⁻¹⁸ X 4 / 1
+= -2.18 x 10⁻¹⁸ X 4
+= -8.72 x 10⁻¹⁸ J Ans.
+Question 19: a) photoelectric Effect: When a light of low wavelength strikes into a beam of its threshold frequency is known as photoelectric effect.
+if
+V > hv₀ -> Then photoelectric will take place because the energy is more than the it needed.
+V₀ > hv -> Then photoelectric will not take place because the energy is less than its frequency.
+b) Work function -> The amount of energy an electron needs to escape from a metal surface is known as work function.
+Threshold frequency -> It is the minimum energy require by light to eject the electrons.
+Question 20: a) p orbital
+b) s orbital
+c) f orbital
+Question 21: 242 nm -> m
+242 x 10⁻⁹ m
+Question 22: S -> Spherical Shape
+p -> Dumble shape
+p -> 6
+px, py, pz
+Question 23: a) Postulates of Bohr's Model:-
+# Electrons revolve around nucleus.
+# Some Orbitals have fixed radius and energy, these Orbitals are called stationary orbitals.
+# -13.6 x Z² / n²
+# The Angular momentum is the integeral, multiple. mvr = nh / 2π
+# When the orbitals jump from lower to higher it absorbs energy.
+# When orbitals jump from higher to lower it releases energy.
+b) # Bohr's Model did not explain about dual nature of wave particles.
+# It also did not explain about Heisenberg uncertanity principle.
+# It cannot explain about multi liner spectrum.
+c) n=2
+Question 24: a) It states the dual nature of wave particle.
+λ = h/mv
+mv = p
+λ = h/p
+λ = h/mv
+b) m = 9.1x10⁻³¹
+K.E = 3.0x10⁻²⁵J
+K.E = 1/2mv²
+λ = h/√2mK.E
+λ = 6.626x10⁻³⁴ / √2x9.1x10⁻³¹xe
+λ = 3.313x10⁻³⁴ / 3x10⁻²⁵ K.E
+λ = 1.1x10⁻⁹
+Ans
+Question 25: a) # It tells the Shape of the Orbital.
+# It tells the no of shells can be contained in each orbital.
+# It tells the orientation of the orbital.
+b) n=4, l=2
+n-l-1
+4-2-1
+2-1
+1 e⁻
+c) i) 1p is not possible, because p orbitals does not Contains n=1.

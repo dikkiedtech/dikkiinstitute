@@ -1,0 +1,84 @@
+Question 1: (b) mol L⁻¹ s⁻¹
+Question 2: (d) Remain unchanged.
+Question 3: (a) k.
+Question 4: (b) Acid catalyzed hydrolysis of ethyl acetate.
+Question 5: (d) 5x10⁻³ s⁻¹
+Question 6: (b) Decrease the activation energy of both forward and backward reaction.
+Question 7: (a) A.
+Question 8: (c) 1.4 x 10⁻³ Ns⁻¹
+Question 9: (d) Average kinetic energy of reactant molecules.
+Question 10: (d) It is always a whole number and cannot be greater than 3.
+Question 11: (c) 3.
+Question 12: (b) The initial concentration of the reactant.
+Question 13: (a) Both A and (R) are true and R is the correct explanation of A.
+Question 14: (c) A is true but R is false.
+Question 15: (a) Both A and R are true and R is the correct explanation of A.
+Question 16: (c) A is true but R is false.
+Question 17: Distinguish between the 'rate of a reaction' and the 'rate constant' of a reaction are:
+* Rate of a reaction: The rate of a reaction is defined as the
+Question 18: Rate = K[A]²
+(i) If concentration A is doubled [2A] = K[2A]² = 4K[A]² = 4 X Rate.
+(rate of reaction becomes 4 times).
+(ii) If concentration A is halved [A/2] = K[A/2]² = 1/4 K[A]² = 1/4 X Rate,
+(rate reaction becomes one-fourth).
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: Integrated rate equation for zero order reaction:
+Consider R -> P
+Rate = -d[R]/dt = K
+d[R] = -kdt
+Integrating both sides
+∫[R]t_[R]₀ d[R] = ∫t_₀ -kdt
+[R]|Rt_R₀ = k[t]|t_₀
+(Rt - R₀) = k(t-0)
+(R₀ - Rt) = kt
+Question 23: Let the initial concentration = R₀
+R₀ = 100 - 99.9 = 0.1
+Rate = K[A]¹
+Question 24: T₁ = 293 K
+T₂ = 313K
+log 4 = Ea / 2.303R [T₂ - T₁ / T₁T₂]
+log 4 = Ea / (2.303 X 8.314) [313-293 / 293X313]
+0.6021 = Ea / 19.147 [20 / 91709]
+Ea = 0.6021 X 19.147 X 91709 / 20
+Ea = 115.284 / 20
+Ea = 5.764
+Question 25: NO ANSWER PROVIDED
+Question 26: (i) Threshold energy: The minimum amount of average kinetic energy of reactant molecules for the product formation.
+(ii) Collision frequency:
+Question 27: NO ANSWER PROVIDED
+Question 28: pseudo first order reaction: The reaction in which the reaction behaves as a first order but actually it is not a first order reaction, is known as pseudo first order reaction. (with one reactant)
+for example: Acid catalyzed hydrolysis of ethyl acetate.
+CH₃COOC₂H₅ + H₂O (excess) -> CH₃COOH + C₂H₅OH
+Question 29: Case study 1:
+(a) Temperature coefficient is defined as the
+(b) Slope = Ea / 2.303
+Question 30: Case Study 2:
+(b) Yes.
+(c) t₁/₂ = 5730 years
+Question 31: Two differences between order and molecularity of a chemical reaction:-
+* Order: It is the sum of the number of concentrations of experimental rate law. Molecularity: It is defined as the number of atoms, ions or molecules that colliding with reaction reactant molecule for the product formation.
+* Order:- It can be zero or fractional. Molecularity: It is always a whole number (eg, 1, 2, 3) and can never be zero or fractional.
+(b) from the reaction:
+6.0 x 10⁻³ = k [0.1]ˣ [0.1]ʸ - Eq.I
+7.2 x 10⁻³ = k [0.3]ˣ [0.2]ʸ - Eq.II
+2.88 x 10⁻² = k [0.3]ˣ [0.4]ʸ - Eq.III
+2.4 x 10⁻² = k [0.4]ˣ [0.1]ʸ - Eq.IV
+Divide eq IV by eq I : (where B is constant):
+2.4x10⁻² / 6.0x10⁻³ = k[0.4]ˣ[0.1]ʸ / k[0.1]ˣ[0.1]ʸ
+log 4 = [0.4/0.1]ˣ = 4ˣ -> x=1
+Divide eq III by eq II (where A is constant):
+2.88x10⁻² / 7.2x10⁻³ = k[0.3]ˣ[0.4]ʸ / k[0.3]ˣ[0.2]ʸ
+4 = (0.4/0.2)ʸ = 2ʸ -> y=2
+Order of reaction: k[A]¹[B]²
+Question 32: Overall order: x+y = 1+2 = 3
+Value of Rate constant k = 6.0 x 10⁻³ / [0.1]
+k = 6.0 x 10⁻³ / 10⁻³
+k = 6.0 L mol⁻¹ s⁻¹
+Question 33: (a) Activation Energy: The minimum amount of energy required by reactant molecules for the product formation is known as activation energy. (Ea)
+* Effect of catalyst: The positive catalyst lowers the activation energy of the molecule.
+Diagram: A plot with "Potential energy" on the Y-axis and "Reaction Coordinate" on the X-axis. A reaction pathway is shown with reactants on the left, rising to an energy peak, and ending at a lower energy level for the products on the right. There are two pathways shown:
+1. A higher energy peak labeled "Ea", with an arrow indicating the "Energy of activation without catalyst". The reactant level is labeled "Reaction without catalyst".
+2. A lower energy peak, with an arrow indicating the "Energy of activation with catalyst". This pathway is labeled "Reaction with catalyst".
+Both pathways end at the same product energy level.

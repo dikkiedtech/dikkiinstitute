@@ -1,0 +1,185 @@
+Question 1: ∫ e^(2x+3) dx
+Let 2x+3 = t
+2dx = dt
+dx = dt/2
+∫ e^(2x+3) x dt/2
+1/2 ∫ e^(2x+3) dt
+= 1/2 ∫ e^t dt
+= e^t/2 = e^(2x+3)/2 + C Ans
+(L)
+
+Question 2: (C) ✓
+
+Question 3: (A) ✓
+
+Question 4: (B) ✓
+
+Question 5: (A) ✓
+
+Question 6: ∫ (x^3 + 5x^2 - 4)/x^2 dx
+∫ x^3/x^2 + 5x^2/x^2 - 4/x^2 dx
+∫ x + 5 - 4x^(-2) dx
+∫ xdx + ∫ 5dx - ∫ 4x^(-2) dx
+∫ xdx + 5∫dx - 4∫x^(-2) dx
+x^2/2 + 5x - 4x^(-1)/-1
+x^2/2 + 5x + 4/x + C Ans
+
+Question 7: ∫ (logx)^2/x dx
+let logx=t
+1/x dx=dt
+∫ t^2 dt
+= t^3/3 = (logx)^3/3 + C Ans
+
+Question 8: f(x) = ∫ 1/(x+xlogx) dx
+f(x) = ∫ 1/(x(1+logx)) dx
+let 1+logx = t
+1/x dx = dt
+f(x) = ∫ dt/t = log|t| = log|1+logx| + C Ans
+
+Question 9: ∫ sin^2(2x+5) du
+let (2x+5)=t
+2dx=dt
+dx=dt/2
+∫ sin^2(t) x dt/2
+1/2 ∫ sin^2 t dt
+= -1/2 cos^2 t = -1/2 cos^2(2x+5) + C
+
+Question 10: ∫ sec^2 x / √(tan^2 x+4) dx
+let Tanx = t
+sec^2 x dx = dt
+∫ sec^2 x / √(tan^2 x+(2)^2) dx
+= ∫ dt/√(t^2+2^2)
+= log|x+√x+a|+C
+log t + |√t^2+2|
+log |tanx + √tan^2 x+4| + C Ans
+
+Question 11: ∫ 1/√(1+4x^2) dx
+∫ 1/√(1+(2x)^2) dx
+We know -> ∫ dx/√(a^2+x^2) = 1/a tan^(-1) x/a + C
+= 1/2 tan^(-1) 2x + C Ans
+
+Question 12: ∫ (sin 2x - 4e^(3x)) dx
+∫ sin 2x dx - ∫ 4e^(3x) dx
+-cos 2x / 2 - 4 ∫ e^(3x) dx
+-cos 2x / 2 - 4e^(3x)/3 + C Ans
+
+Question 13: ∫ sin 3x cos 4x dx
+We know 2 Sin A Cos B -> Sin(A+B)+sin(A-B)
+Sin A Cos B -> (Sin(A+B)+Sin(A-B))/2
+= ∫ (sin(3x+4x) + sin(3x-4x))/2 dx
+∫ (sin(7x) + sin(-x))/2 dx
+1/2 ∫ (sin(7x) - sin(x)) dx
+1/2 ∫ sin(7x)dx - 1/2 ∫ sin(x)
+= 1/2 (-cos 7x / 7) - (-cos x) / 2
+-cos 7x / 14 + cos x / 2 + C Ans
+
+Question 14: ∫ 1/(x-√x) dx
+Take Common of √x
+∫ 1/(√x(√x-1)) dx
+Let √x-1 = t
+1/(2√x) dx=dt
+dx/√x = 2dt
+∫ 1/(√x(√x-1)) dx
+∫ 2dt/t
+= 2 ∫ dt/t = 2 log|t|
+= 2 log|√x-1| + C Ans
+
+Question 15: ∫ e^(tan^(-1)x)/(1+x^2) dx
+let tan^(-1)x = t
+1/(1+x^2) dx = dt
+= ∫ e^t x dt
+= Derivative of e^x = e^x Same.
+e^t = e^(tan^(-1)x) + C Ans!
+
+Question 16: ∫ (cos 2x - cos 2α)/(cos x - cos α) dx
+We know -> cos 2x = cos^2 x - sin^2 x
+cos 2α = cos^2 α - sin^2 α
+∫ (cos^2 x - sin^2 x - (cos^2 α - sin^2 α))/(cos x - cos α) dx
+∫ (cos^2 x - sin^2 x - cos^2 α + sin^2 α)/(cos x - cos α) dx
+∫ (cos^2 x - cos^2 α + sin^2 α - sin^2 x)/(cos x - cos α) dx
+∫ ((cos x + cos α)(cos x - cos α) + (sin α + sin x)(sin α - sin x))/(cos x - cos α)
+
+Question 17: ∫ (cosx-sinx)/(1+sin 2x) dx
+∫ (cosx-sinx)/(sin^2 x + cos^2 x + 2 sinx cosx) dx
+∫ (cosx-sinx)/((sinx+cosx)^2) dx
+∫ dt/t = log|t|
+let sinx+cosx=t
+cosx-sinx dx=dt
+log|sinx+cosx|+c Ans
+
+Question 18: ∫ 1/(x^2-6x+13) dx
+Completing the square
+x^2-6x+13
+(x^2-6x+9-9)+13
+(x-3)^2+13-9
+(x-3)^2+(2)^2
+∫ 1/((x-3)^2+(2)^2) dx
+We know the formula ->
+∫ dx/(x^2+a^2) = 1/a tan^(-1) x/a + C
+= 1/2 tan^(-1) ((x-3)/2) + C Ans
+
+Question 19: ∫ 1/√(7-6x-x^2) dx
+-x^2-6x+7
+Completing the square -> -(x^2+6x-7)
+-[(x^2+6x+9-9)-7]
+-[(x+3)^2-9-7]
+-[(x+3)^2-16]
+-[(x+3)^2-(4)^2]
+∫ 1/√((4)^2-(x+3)^2) dx
+We know the formula of
+∫ dx/√(a^2-x^2) = sin^(-1) x/a + C
+= sin^(-1) ((x+3)/4) + C Ans
+
+Question 20: ∫ (cos 2x + 2 sin^2 x)/cos^2 x dx
+cos 2x = cos^2 x - sin^2 x
+∫ (cos^2 x - sin^2 x + 2 sin^2 x)/cos^2 x dx
+∫ (cos^2 x + sin^2 x)/cos^2 x dx
+= ∫ 1/cos^2 x dx
+= ∫ sec^2 x dx
+= tanx + C Ans.
+
+Question 21: I = ∫ 1/(1+tanx) dx
+I = ∫ 1/(1+sinx/cosx) dx
+I = ∫ cosx/(cosx+sinx) dx
+I = ∫ cosx/(cosx+sinx) dx
+Multiply and divide by 2
+I = 1/2 ∫ 2 cosx/(cosx+sinx) dx
+I = 1/2 ∫ (cos^2 x - sin^2 x)/(cosx+sinx) dx
+I = 1/2 ∫ (cosx+sinx)(cosx-sinx)/(cosx+sinx) dx
+I = 1/2 ∫ (cosx-sinx) dx
+I = 1/2 [∫ cosx dx - ∫ sinx dx]
+I = 1/2 [sinx - (-cosx)]
+I = (sinx+cosx)/2 + C Ans
+
+Question 22: I = ∫ (x+2)/(2x^2+6x+5) dx
+Completing Square 2x^2+6x+5
+I = 2(x^2+3x+5/2)
+I = 2[x^2+3x+9/4-9/4+5/2]
+I = 2[(x+3/2)^2+5/2-9/4]
+I = 2[(x+3/2)^2+(1/2)^2]
+I = ∫ (x+2)/(2[(x+3/2)^2+(1/2)^2]) dx
+I = 1/2 ∫ (x+2)/((x+3/2)^2+(1/2)^2) dx
+
+Question 23: I = ∫ (5x+3)/√(x^2+4x+10) du
+x^2+4x+10 Completing Square root.
+(x^2+4x+4-4)+10
+(x+2)^2+6
+I = (x+2)^2+(√6)^2
+I = ∫ (5x+3)/√((x+2)^2+(√6)^2) dx
+
+Question 24: I = ∫ cos 2x cos 4x cos 6x dx
+2 cos A cos B = cos(A+B) - cos(A-B)
+cos A cos B = (cos(A+B) - cos(A-B))/2
+I = ∫ ((cos(2x+4x) - cos(2x-4x))/2) cos 6x dx
+I = ∫ ((cos 6x - cos(-2x))/2) cos 6x
+I = ∫ ((cos 6x - cos 2x)/2) cos 6x dx
+I = ∫ (cos^2 6x - cos 2x cos 6x)/2 dx
+I = 1/2 ∫ (cos^2 6x - (cos 2x cos 6x)) dx
+I = 1/2 ∫ (cos^2 6x - (cos(2x+6x) - cos(2x-6x))/2)
+I = 1/2 ∫ (cos^2 6x - (cos(8x) - cos(-4x))/2) dx
+I = 1/2 ∫ (cos^2 6x - (cos(8x) - cos(4x))/2) dx
+I = 1/2 ∫ (2cos^2 6x - cos(8x) + cos(4x))/2 dx
+1/4 ∫ (2cos^2 6x - cos 8x + cos 4x) dx
+1/4 ∫ 2cos^2 6x dx - 1/4 ∫ cos 8x dx + 1/4 ∫ cos 4x dx
+1/(2x6) . sin 6x - 1/(4x8) . sin 8x + 1/(4x4) sin 4x
+sin 6x/12 - sin 8x/32 + sin 4x/16 + C Ans

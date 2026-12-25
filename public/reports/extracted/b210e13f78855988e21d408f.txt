@@ -1,0 +1,145 @@
+Question 1: G = 6.67 x 10⁻¹¹ NM² Kg²/m²
+F = GMm/r² G = M/MLT⁻² = L⁻¹ T²
+
+Question 2: Acceleration due to gravity is the force applied on a body by gravity its value is g = 9.8m/s²
+
+Question 3: Minᵐ velocity of body required by the body so that it goes to the orbit and never come back again
+
+Question 4: Kepler first law state that all planets revolve around the equitorial axis and sun is at focus
+
+Question 5: It states Every body attracts other bodies with same force. It is directly proportional to the product of their masses and inversely proportional to the distance b/w them
+F ∝ Mm
+F ∝ 1/r²
+F = G Mm/r² G = Gravitational constant
+
+Question 6: Mass
+① It is actual matter of the body.
+② It is scal scalar quantity
+③ It doesn't varies from planet to planet
+Weight
+① It is the force exerted by gravity on a mass
+② It is vector quantity.
+③ It varies from planet to planet as force due to gravity is different.
+
+Question 7: Geostationary
+① It is located 58000 Km away from earth
+② It is situated in the East - West direction
+③ It moves with the darth
+④ Time taken to complete a revolution is equal to a day on earth = 24 hrs
+⑤ It helps in weather forcasting
+Polar
+1. It is located near the around around 100 Km of away
+2. It is situated in the North - West direction
+3. It helps to predict weather
+4. It helps in Rally
+
+Question 8: (a)
+g = GMm/r²
+[A graph is drawn with g on the y-axis and r on the x-axis, showing a curve representing g's inverse square relationship with r, decreasing as r increases.]
+g = -GMm/r²
+
+Question 9: ac = V²/r
+V²/r = aω
+[A diagram shows a central mass M being orbited by a smaller mass m at a radius r.]
+We known
+F = GMm/r² (v)
+and F = mv²/r centripital force
+towards center.
+mv²/r = m(ωr)²/r
+= mω²r²/r
+∴ F = mω²r
+F = GMm/r
+v² = rωr
+mv²/r = GMm/r²
+v² = GMm/r² x r/m
+v = √GM/r
+∴ orbital velocity = √GM/r
+
+Question 10: We known Time = distance/speed
+Time = 2πr/√GMm/r
+Time = (2πr * r¹/²)/√GMm
+Time = 2πr x r¹/²/√GMm
+Squaring both sides
+T² = (2πr³/²)²/(√GMm)²
+T² = 4π²r³/GMm
+T² = [4π²/GMm] r³
+T² ∝ r³
+
+Question 11: [A diagram shows a central mass M of radius R, with a smaller mass m at a height h above the surface.]
+F = GMm/(R+h)²
+= GMm/R(1+h/R)²
+F = mg
+F = GMm/R² (1+h/R)⁻²
+mg = mg₀(1+h/R)⁻²
+(1+x)ⁿ = 1+nx
+g = g₀(1-2h/R)
+
+Question 12: [A diagram shows a large sphere of radius R, with a point considered at a depth d from the surface.]
+F = GMm/(R-d)²
+F = GMm/R(1-d/R)²
+F = GMm/R²(1-d/R)⁻²
+g = g₀
+mg = mg₀(1-d/R)⁻²
+(1+x)ⁿ = 1+nx
+g = g₀(1-2d/R2)
+
+Question 13: J
+1st law states that all planets revolve around the sun at a equitorial axis and sun is at focus
+2nd law -> It states that the area covered in uniform sections is equal to the L/2m where L=> angular momentum m=mass
+3rd -> It states that time square of time covered by the body is directly property proportional to the cube of distance b/w them
+T² ∝ R³
+or
+T² = R³
+
+Question 14: a = v²/r
+(a) We known
+F = GMm/r² - ① & F=mxa - ②
+①=②
+mxa = GMm/r²
+a = GM/r²
+∴ accⁿ due to gravity is GM/r²
+
+Question 15: (b) Factors affecting g
+• If a body is thrown upward the g will be negative
+• If a body is thrown downward the g will be positive
+[A diagram shows a point 'm earth' with a vector 'dr' pointing up. A second diagram shows a point with a downward force Fg and an upward force Fext.]
+Fext
+Fext = -g
+W = Fext . dx
+cos 180° = -1
+ΔW = Fext dx cos 180°
+ΔW = -Fext dx
+ΔW = -(-g)dx
+ΔW = g dx
+ΔW = g GMm/r² dx
+∫₀ᵂ dW = GMm (∫ᵣ^∞ r⁻² dr)
+(W-0) = GMm [r⁻²⁺¹]ᵣ^∞
+W = GMm (r⁻¹)ᵣ^∞
+W = GMm (1/r)ᵣ^∞
+W = GMm (1/∞ - 1/r)
+W = GMm (0 - 1/r)
+W = -GMm/r
+or, Gravitation Potential Energy = -GMm/r
+(b) K.E = 1/2 mv² V²=√GMm/r
+= 1/2 x m x (√GMm/r)²
+= 1/2 x m x GMm/r
+= GMm²/2r
+P.E. = -GMm/r
+
+Question 16: (a)
+[A circle is drawn.]
+(b) we know from 2nd law d/dt dA = L/2m
+L = r x p p = mv
+L = r x mv
+L = mvr or L = mvr - ①
+dA/dt = 1/2 x r x dr/dt
+We known dr/dt = v
+dA/dt = 1/2 x r x dr/dt
+= 1/2 x r x v dr/dt
+We know dr/dt = v or dr = vdt
+dA/dt = 1/2 x r x v
+divide & multiply by m
+= m/m x 1/2 r x v
+dA/dt = mvr/2m
+From ①
+dA/dt = L/2m Hence Proved

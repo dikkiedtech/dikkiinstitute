@@ -1,0 +1,96 @@
+Question 1: (b) 1
+Question 2: (a) 15/17
+Question 3: a) Sin 60°
+Question 4: (b) 45
+Question 5: (b) 9
+Question 6: (b) 7/25
+Question 7: (d) 0
+Question 8: (c) 1/2
+Question 9: (c) 1
+Question 10: (b) 2
+Question 11: (a) Both a and R are true a r is correct explen of A.
+Question 12: (d) A is false but R is True.
+Question 13: 2 tan² 45° + cos² 30° - Sin² 60°
+2 (1)² + (√3/2)² - (√3/2)²
+= 2
+Question 14: tan (A+B) = √3 = 60
+tan (A-B) = 1/√3 = 30
+A + B = 60
+A - B = 30
+2B = 30
+B = 15
+A - 15 = 30
+A = 45°
+B = 15°
+Question 15: Secθ = H/B = 13/12
+169 = 144 + (P)²
+25 = (P)²
+P = 5
+Sinθ = P/H = 5/13
+Cosθ = B/H = 12/13
+Tanθ = P/B = 5/12
+Question 16: (Sec A + Tan A) (1 - Sin A) = Cos A
+(1/Cos A + Sin A/Cos A) (1 - Sin A) = Cos A
+( (1 + Sin A) / Cos A ) (1 - Sin A)
+(1 - Sin² A) / Cos A = Cos A
+Cos² A / Cos A = Cos A
+Cos A = Cos A
+H.P.
+Question 17: A diagram of a right-angled triangle PQR, right-angled at Q. The side PQ is labeled '5cm'. The side QR is labeled '10'. The hypotenuse PR has some unreadable writing on it.
+Question 18: 5 cos² 60 + 4 sec² 30 - tan² 45 / Sin² 30° + Cos² 30°
+5(1/2)² + 4(2/√3)² - (1)² / (1/2)² + (√3/2)²
+5/4 + 16/3 - 1
+(15 + 64 - 12) / 12
+67/12
+Question 19: √((1+SinA)/(1-SinA)) = Sec A + tan A
+√( (1+SinA)/(1-SinA) * (1+SinA)/(1+SinA) )
+√( (1+SinA)² / (1-Sin²A) )
+(1+SinA) / Cos A = Sec A + tan A
+Sec A + tan A = Sec A + tan A
+H.P
+Question 20: Given: Sinθ + Cosθ = √3
+To prove = tanθ + Cotθ = 1
+Sinθ/Cosθ + Cosθ/Sinθ = 1
+(Sin²θ + Cos²θ)/(Sinθ Cosθ) = 1
+1/(Sinθ Cosθ) = 1
+Question 21: CosA/(1+SinA) + (1+SinA)/CosA = 2 Sec A
+(Cos²A + (1+SinA)²)/((1+SinA)(CosA)) = 2 Sec A
+Cos²A + 1 + Sin²A + 2 SinA
+1 - Sin²A + (1+SinA)² / ((1+SinA)(CosA))
+1 - Sin²A + 1 + Sin²A + 2 SinA
+(2+2SinA)/((1+SinA)(CosA)) = 2(1+SinA)/((1+SinA)(CosA))
+2/CosA = 2 Sec A
+Question 22: tanθ/(1-Cotθ) + Cotθ/(1-tanθ) = 1 + Secθ Cosecθ
+Sinθ/Cosθ / (1 - Cosθ/Sinθ) + Cosθ/Sinθ / (1 - Sinθ/Cosθ)
+Sinθ/Cosθ / ((Sinθ-Cosθ)/Sinθ) + Cosθ/Sinθ / ((Cosθ-Sinθ)/Cosθ)
+Sinθ/Cosθ * Sinθ/(Sinθ-Cosθ) - Cosθ/Sinθ * Cosθ/(Sinθ-Cosθ)
+(Sin³θ - Cos³θ) / ((SinθCosθ)(Sinθ-Cosθ))
+Question 23: (Sin A + 1/Sin A)² + (Cos A + 1/Cos A)²
+( (Sin² A + 1) / Sin A )² + ( (Cos² A + 1) / Cos A )²
+(Sin⁴A + 1)/Sin²A + (Cos⁴A + 1)/Cos²A
+( (Sin⁴A+1)Cos²A + (Cos⁴A+1)Sin²A ) / (Sin²A Cos²A)
+( Sin⁴A Cos²A + Cos²A + Cos⁴A Sin²A + Sin²A ) / (Sin²A Cos²A)
+LHS = (Sin⁴A Cos²A + Cos⁴A Sin²A + 1) / (Sin²A Cos²A)
+RHS = 7 + Sin²A/Cos²A + Cos²A/Sin²A
+= 7 + (Sin⁴A + Cos⁴A) / (Sin²A Cos²A)
+Question 24: (Sinθ - Cosθ + 1) / (Sinθ + Cosθ - 1) = 1 / (Secθ - tanθ)
+(Sinθ - Cosθ + 1)/Cosθ / ((Sinθ + Cosθ - 1)/Cosθ)
+tanθ - 1 + 1/Cosθ / (tanθ + 1 - 1/Cosθ)
+(tanθ - 1 + Secθ) / (tanθ + 1 - Secθ) ?
+Question 25: i) Sin 30 = 1/2 = P/H
+1/2 = P/10
+P = 10/2 = 5
+(10)² = (5)² + (BC)²
+100 = 25 + (BC)²
+√75 = BC
+BC = 5√3
+i) height = 5m
+ii) length = 5√3
+iii) Sin 60 = √3/2 = P/H
+√3/2 = 5/H
+H = 10/√3
+New height = 10/√3 m
+A diagram shows a right-angled triangle ABC, right-angled at B. Side AB is 5m, hypotenuse AC is 10m, and side BC is 5√3m. Angle C is 30°.
+Question 26: let A be Sin 60° = √3/2 = P/H
+P = 10√3m
+A diagram shows a right-angled triangle ABC, right-angled at C. Angle A is 60°. Hypotenuse AB is 20m. Side BC is 10√3m.

@@ -1,0 +1,222 @@
+Question 1: (a) $0^\circ$
+
+Question 2: (c) zero.
+
+Question 3: (b) Inc.
+
+Question 4: d $q(v \times B)$
+
+Question 5: (b) $\text{Am}^2$.
+
+Question 6: (c) $\frac{1}{2} L^2 I$.
+
+Question 7: (a)
+
+Question 8: (a) $C = \varepsilon_0 B_0$.
+
+Question 9: (a) $+50\text{ cm}$.
+
+Question 10: (b) $\frac{(2n+1)\lambda}{2}$.
+
+Question 11: (b) $\frac{h}{e}$.
+
+Question 12: (d) $4:1$.
+
+Question 13: (a)
+
+Question 14: (b)
+
+Question 15: (c)
+
+Question 16: (a)
+
+Question 17: $\theta = 30^\circ$
+$\varepsilon = 5 \times 10^4\text{ N/C}$
+$P = 4 \times 10^{-9}\text{ Cm}$.
+
+$\tau = PE \sin\theta$
+$= 5 \times 4 \times 10^4 \times 10^{-9} \times \frac{1}{2}$
+$\tau = 10^{5-9} = 10^{-4}\text{ Nm}$.
+
+Question 18: Kirchoff's 1st rule.
+$\rightarrow$ Current coming toward the junction is always equal to Current coming out of junction.
+i.e current on junction is zero.
+[Diagram showing junction with currents $I_1, I_2, I_3$ entering and $I_4, I_5$ leaving]
+$I_1 + I_2 + I_3 = I_4 + I_5$.
+
+Kirchoff's 2nd rule.
+Voltage through any closed circuit is always zero involving internal resistance & current.
+$\Delta V = 0$
+
+Question 19: [Diagram showing a charged particle $q$ moving with velocity $v$ in a circular path of radius $r$ in a magnetic field directed into the page]
+(a)
+$F = qvB$ --- (i)
+$F = \frac{mv^2}{r}$ --- (ii)
+From (i) & (ii)
+$qvB = \frac{mv^2}{r}$
+$r = \frac{mv}{qB}$
+
+(b)
+$\text{Distance} = \text{Speed} \times \text{Time}$
+$2\pi r = v \times T$
+$2\pi \left(\frac{mv}{qB}\right) = v \times T$
+$T = \frac{2\pi m}{qB}$
+Hence, Time is independent of $v$.
+
+Question 20: (a) UV
+(b) Infrared
+
+Question 21: [First attempt crossed out]
+n-type | P-type
+Pentavalent impurity is added in semiconductor | Trivalent impurity is added in semiconductor
+For ex - Phosphorus | For ex - Aluminium
+
+[Second attempt]
+n-type:
+$\rightarrow$ Pentavalent impurity is added in semiconductor
+$\rightarrow$ majority $\rightarrow e^-$
+$\rightarrow$ minority $\rightarrow$ holes.
+
+p-type:
+$\rightarrow$ Trivalent impurity is added in semicondu.
+$\rightarrow$ majority $\rightarrow$ holes
+$\rightarrow$ minority $\rightarrow e^-$.
+
+Question 22: [Diagram showing parallel plate capacitor of separation $d$ with dielectric slab of thickness $t$ and spaces $x$ and $y$ on either side]
+$y = (d - t - x)$
+$\varepsilon_0 x + \frac{\varepsilon_0 t}{K} + \varepsilon_0 (d - t - x)$
+$\varepsilon_0 x + \frac{\varepsilon_0 t}{K} + \varepsilon_0 (d - t) - \varepsilon_0 x$
+$\frac{\varepsilon_0 t}{K} + \varepsilon_0 (d - t)$
+$Q = CV$
+$C = \frac{A\varepsilon_0}{\left(d - t + \frac{t}{K}\right)}$
+
+Question 23: $\varepsilon_1 = 2\text{V} \quad r_1 = 1\,\Omega$
+$\varepsilon_2 = 4\text{V} \quad r_2 = 2\,\Omega$
+[Circuit diagram showing two cells connected in parallel]
+$\frac{\varepsilon_1 r_2 + \varepsilon_2 r_1}{r_1 + r_2} = \varepsilon_{\text{eq}}$
+$\frac{2(2) + 4(1)}{1+2} = \varepsilon_{\text{eq}}$
+$\frac{8\text{V}}{3} = \varepsilon_{\text{eq}}$
+
+$r_{\text{eq}} = \frac{r_1 r_2}{r_1 + r_2} = \frac{2}{3}\,\Omega$.
+
+Question 24: Moving coil Galvanometer
+Principle:
+magnetic field when Torque through conductor change.
+
+voltmeter:
+By connecting galvanometer with shunt in series than it work as voltmeter.
+[Circuit diagram of galvanometer $G$ in series with shunt $S$]
+$S \rightarrow \text{Shunt}$
+Shunt is of high resistance.
+
+Question 25: Mutual Inductance.
+when magnetic flux due to change in current in any other wire change.
+[Diagram of a coil]
+current through coil one change than magnetic flux will be induced in 2 wire.
+
+Question 26: [Circuit diagram showing $R$, $C$, $L$ in series connected to AC voltage source $V = V_m \sin\omega t$]
+[Phasor diagram showing $V_R$, $I_R$, $V_L$, $V_C$]
+$V = V_m \sin\omega t$
+$Z = \sqrt{R^2 + (X_C - X_L)^2}$
+[Impedance triangle diagram showing $R$, $(X_C - X_L)$, and phase angle $\phi$]
+
+Question 27: [Ray diagram showing refraction at a spherical surface separating rarer medium $\mu_1$ and denser medium $\mu_2$, with object at $O$, normal through center of curvature $C$, image at $I$, pole $P$, angles $\alpha, \beta, \gamma$, angle of incidence $i$, and angle of refraction $r$]
+$\beta = r + \gamma$
+$i = \alpha + \beta$
+
+$\frac{\sin i}{\sin r} = \frac{\mu_2}{\mu_1}$
+$\frac{i}{r} = \frac{\mu_2}{\mu_1}$
+$i\mu_1 = \mu_2 r$
+$(\alpha + \beta)\mu_1 = \mu_2 (\beta - \gamma)$
+$\alpha\mu_1 + \gamma\mu_2 = \mu_2\beta - \beta\mu_1$
+$\alpha\mu_1 + \gamma\mu_2 = \beta(\mu_2 - \mu_1)$ --- (4)
+
+$\tan\alpha = \frac{AM}{OM}$ --- (i)
+$\tan\gamma = \frac{AM}{MI}$ --- (iii)
+$\tan\beta = \frac{AM}{MC}$ --- (ii)
+
+Put value of (i) & (ii) & (iii) in eq$^n$ (4)
+$\frac{AM}{OM}\mu_1 + \frac{AM}{MI}\mu_2 = \frac{AM}{MC}(\mu_2 - \mu_1)$
+$\frac{\mu_1}{OM} + \frac{\mu_2}{MI} = \frac{\mu_2 - \mu_1}{MC}$
+
+As $M \rightarrow P$
+$\therefore OM = -u \quad MI = +v \quad MC = R$
+$-\frac{\mu_1}{u} + \frac{\mu_2}{v} = \frac{\mu_2 - \mu_1}{R}$
+
+Question 28: [Energy level diagram showing transitions to $n=1$ (Lyman) and $n=2$ (Balmer)]
+$E_n = \frac{-13.6}{n^2}\text{ eV} \quad n=3 \text{ to } n=2$
+$E_3 = \frac{-13.6}{(3)^2}\text{ eV} \quad E_2 = \frac{-13.6}{(2)^2}\text{ eV}$
+$E_3 - E_2 = -13.6\left(\frac{1}{9} - \frac{1}{4}\right)$
+$\Delta E = E_3 - E_2 = -13.6\left(\frac{4-9}{36}\right)$
+$\Delta E = \frac{1240}{\lambda} = \frac{+13.6 \times 5}{36} = \frac{68}{36}$
+$\Delta E = 1.9\text{ eV (app)}$
+
+Question 29: (i) $\rightarrow$ Angle of incidence greater than critical angle.
+$\rightarrow$ When light travel from denser to rarer medium.
+
+(ii) For Total internal reflection as $\mu$ is inversely prop to critical angle.
+
+(iii) $\mu = \frac{1}{\sin c}$
+
+(iv) $\mu = \sqrt{2} \quad \sin c = \frac{1}{\sqrt{2}} \quad c = 45^\circ$
+
+Question 30: (i) $K_{\max} = h\nu - \phi$
+
+(ii) Photoelectric current will be doubled.
+
+(iii) $K_{\max}$ remain same
+
+(iv) $K_{\max} = 1.5\text{ eV}$
+
+Question 31: (a) Gauss law:- It state total electric flux through closed conduction is equal to $\frac{1}{\varepsilon_0}$ time total charge enclosed.
+$\phi_{\text{en}} = \frac{Q}{\varepsilon_0}$
+[Diagram of a cylindrical Gaussian surface of radius $r$ and length $l$ enclosing a line charge]
+$\phi = \oint_{\text{curved}} E \cdot ds = \frac{Q}{\varepsilon_0}$
+$E \cdot ds = \frac{Q}{\varepsilon_0}$
+$E \cdot ds = \frac{\lambda l}{\varepsilon_0} \quad \left(\frac{Q}{l} = \lambda\right)$
+$E(2\pi r l) = \frac{\lambda l}{\varepsilon_0} \quad (ds = 2\pi r l)$
+$E = \frac{\lambda}{2\pi r \varepsilon_0}$
+
+(b) $E = \frac{2\cdot \lambda}{2 \times 2\pi\varepsilon_0 r} = \frac{2\lambda}{4\pi\varepsilon_0 r}$
+$\lambda = 2 \times 10^{-6}\text{ C/m} \quad r = 2\text{ cm} = 0.02\text{ m}$
+$\frac{9 \times 10^9 \times 2 \times 2 \times 10^{-6} \times 100}{2}$
+$E = 18 \times 10^{11-6} = 18 \times 10^{-5}$
+$E = 1.8 \times 10^{-4}\text{ N/C}$.
+
+Question 32: (a) [Diagram of two parallel current-carrying conductors 1 and 2 carrying currents $I_1$ and $I_2$ separated by distance $d$]
+$B_2 = \frac{\mu_0 I_1}{2\pi d}$
+$F_{21} = I_2 B_1 l$
+$F_{21} = I_2 \frac{\mu_0 I_1}{2\pi d} l$
+$\frac{F_{21}}{l} = \frac{\mu_0 I_1 I_2}{2\pi d}$
+
+1 Ampere:
+when Force of $1\text{ N}$ applied b/w two wire when distance b/w them is $1\text{ m}$. Then current passing through it is of $1\text{ Ampere}$.
+
+(b) $d = 10\text{ cm} = 0.1\text{ m}$.
+$I_1 = 5\text{ A} \quad I_2 = 10\text{ A}$.
+$\mu_0 = 4\pi \times 10^{-7}\text{ T m A}^{-1}$
+$\frac{F_{21}}{l} = \frac{4\pi \times 10^{-7} \times 5 \times 10 \times 10}{2\pi \times 1}$
+$\frac{F_{21}}{l} = 10^{3-7} = 10^{-4}\text{ N/m}$.
+As current travel in same direction, so Force will be attractive.
+
+Question 33: Compound microscope
+[Ray diagram of compound microscope showing objective lens $O$, eyepiece $e$, object $AB$, intermediate real image $A'B'$, and magnified virtual image $A''B''$ at distance $d$]
+$\tan\beta = \frac{A''B''}{d} \quad \tan\alpha = \frac{AB}{d}$
+$m = \frac{\tan\beta}{\tan\alpha} = \frac{\text{Angle suspended at eye by Image}}{\text{Angle suspended at eye by obj.}}$
+$m = \frac{A''B'' \times d}{d \times AB} = \frac{A''B''}{AB}$ --- (1)
+
+$m_0 = \frac{A'B'}{AB} \quad m_e = \frac{A''B''}{A'B'}$
+$m_0 \times m_e = \frac{A'B'}{AB} \times \frac{A''B''}{A'B'} = \frac{A''B''}{AB}$ --- (ii)
+
+From (i) & (ii)
+$m = m_0 \times m_e$
+$m_0 = \frac{v_0}{u_0} \quad m_e = 1 + \frac{D}{f_e}$
+$m = \frac{v_0}{u_0}\left(1 + \frac{D}{f_e}\right)$.
+
+(b)
+$f_0 = 2\text{ cm} \quad f_e = 6.25\text{ cm}$
+$D = 25\text{ cm}$
+$L = 15\text{ cm}$
+$m_e = \left(1 + \frac{D}{f_e}\right) = \left(1 + \frac{25}{6.25}\right)$
+$= 1 + \frac{2500}{625} = 1 + 4 = 5$.
+$m_e = 5$.

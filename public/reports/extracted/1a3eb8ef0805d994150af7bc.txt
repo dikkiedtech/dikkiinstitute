@@ -1,0 +1,28 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: The current produced due to charge in magnetic field in a coil is known as electro-magnetic induction.
+The no. of Magnetic flux linked with a surface, is known as the magnetic field lines passing through a surface perpendicularly. ΦB = B.A = BA cos θ. It is a scalar quantity.
+Question 3: SI unit -> weber (Wb) or Tesla meter² (Tm²). Dimensional formula -> [ML²T⁻²A⁻¹]
+Question 4: Faraday law states that the electrostatic force (E) is equal to rate of charge on magnetic flux. E = -dΦB/dt
+Question 5: i) By increasing number of turns. ii) By moving a magnet rapidly towards and backwards of a coil.
+Question 6: Lenz's law for determining the polarity of induced EMF is such that it produces a charge which opposes the magnetic flux produced by it.
+Question 7: Back Emf is a type of self inductance. it is a voltage which drives in the coil which drives up opposite direction of original voltage driving in it. so the charge remains moving and constant.
+Question 8: • Maximum. It will be maximum when the magnetic field is perpendicular to the surface. ∴ Q=0 ΦB=BA. • Minimum - It will be minimum when the magnetic field is parallel to the surface. ∴ Q=90° ΦB=0
+Question 9: The self inductance will be (1 Henry). the rate of charge of current will be one ampere per second (1AS⁻¹) it induces a back emf which is one volt (1V). 1 Henry = 1V/1AS⁻¹. 1 Henry = 1V/1AS⁻¹
+Question 10: It will be maximum when the armature coil will be parallel to the magnetic field or surface. When the area vector (A) and angle between area vector (A) and magnetic field (B) is Q=90.
+Question 11: In experiment 6.1 of faraday and Henry it is explained that G is a stationery coil and a magnet is faced as North pole towards it. When the magnet is moved towards the Coil galvanometer shows deflection thus the magnetic field is produced and current is started revolving in the coil and EMF is induced. Conclusion: EMF is induced when a magnet is plus pushed towards it.
+Question 12: In experiment 6.3 of faraday and Henry there are two stationary: Coils C₁ is connected with a galvanometer and C₂ is a battery with key When the key is pressed the EMF is induced when the key is opened the galvanometer shows reading for a minimum time. Conclusion: It when the current is constet the EMF is induced and galvanometer shows reading.
+Question 13: Electric field is time varying and it is conservative and it makes closed loops while electrostatic field is non-conservative and it doesn't make loops.
+Question 14: The spokes act as individual electric source and connected parallel to axle and rim. The net EMF induced is simply as on single spoke making total no. of spokes immaterial.
+Question 15: The self inductance (L), the long solenoid length (l), a crossection cross section area (A), number of turns (n) per unit length, relative permeability (μr). It is represented as L= μr μ₀ n² Al. Geometric l=length A=Cross-section Area L=self inductance n=No. of turns. Medium μr > relative permeability μ₀ > free space permeability.
+Question 16: In mechanics, mass is inertia which resists the rest or motion of a body. In electrics self inductance acts same it helps to maintain the current flowing in the coil. If the current gets higher it decreases and maintain the flow when the current decreases it helps to inc it.
+Question 17: The EMF remains constant in the rectangular loop. • In rectangular loop - The wire is bounded in a straight path so the rate of charge of enclosed loop remains constant (dΦB/dt) thus induced EMF remains constant. In circular loop: The wire is bounded in a circular path the rate of charge of enclosed loop varies thus the induced EMF varies.
+Question 18: Section-C Suppose the north pole of magnet is faced towards the coil. • Suppose opposite of Lenz law: If a north pole is faced towards the coil and coil act as south pole. So the coil will attract the magnet towards it. Thus the external work isn't done. By Lenz law's statement the law of conservation of energy is not done. • By Lenz's law: The coil and magnet. The magnet is faced south pole towards the coil and coil act as south pole they repell each other. They need external work for moving the magnet. It states the law of conservation of energy.
+Question 19: φ = -DA ∴ cos θ = 180°. A=lxx. B x dx/dt. E=Blv
+Question 20: F=m. F=ws. W=B/q. E=qvB/q. E=Blv
+Question 21: NO ANSWER PROVIDED
+Question 22: AC Generator. It was converts mechanical energy into alternating energy. Principle It is a part of electromagnetic induction it pass current and it revolves around it. Elements- • Brushes • Slip rings • Armature coil • Magnets
+Question 23: Steady state - when the e⁻ starts moving it produces electrostatic radio interval radial electrostatic charge field which produces electric charge. eE = Fa + Fm
+a) As we know v=rω. For small elements v=rω. E=Blv. dE = Bωx dx. ∫dE = Bω ∫₀ˡ x dx. E = Bωl²/2. E = 1/2 Bωl². separation: When the angular rod moves the free conducting e⁻ set moves with velocity V and in magnetic field B. It moves it radially outward to the outer rings.
+Question 24: b) when the magnetic field line is parallel to the surface.
+Question 25: Let n no. of turns, r -> radius. Now B -> μ₀ni. Φ -> ∫B·ds. Φ = μ₀ni x πr². E -> -d(nμπr²)/dt. E = -μ₀nπr² di/dt. The net EMF across the E -> -(nl)(μ₀nπr²) di/dt. E = -μ₀n²πr²l di/dt. E = -L di/dt.
+b) P = dw/dt -> |El|i|. ∫dw -> ∫Lidi. w = 1/2 Li²

@@ -1,0 +1,79 @@
+Question 1: (c) pq
+Question 2: (b) 4
+Question 3: (C)
+Question 4: (a) 10
+Question 5: NO ANSWER PROVIDED
+Question 6: (c) 3
+Question 7: d)
+Question 8: NO ANSWER PROVIDED
+Question 9: (b) -2,3
+Question 10: (a) always parallel
+Question 11: NO ANSWER PROVIDED
+Question 12: (c)
+Question 13: 12, 15, 21
+2 | 12
+2 | 6
+3 | 3
+1
+3 | 15
+5 | 5
+1
+3 | 21
+7 | 7
+1
+12 = 2 x 2 x 3
+15 = 3 x 5
+21 = 3 x 7
+LCM = 2²x 3³ x 5x7= 4X27X5X7 = 3780
+Question 14: 3+2√5
+√5 is irrational
+3+2√5 is is equal to a/b gabbare co-prime but b≠0
+3+2√5 = a/b
+2√5 = a + 3 / b
+√5 = a+3 / 2b
+As shown above √5 is irrational.
+a, a-3, b,2 are in formed a&b
+so 3+2√5 is irrational
+Question 15: NO ANSWER PROVIDED
+Question 16: x + y = 14
+x - y = 4
+x = y-4
+x + y = 14
+y-4+y = 14
+y-y=14-4
+≠y = ≠10
+Question 17: Let assume that √3 is rational
+√3 = a/b, ha a&b are co-prime but b≠0
+√3 = a/b
+√3 b = a
+b = a/√3
+Squaring both sides
+(b)² = (a/√3)²
+b² = a/3
+3 divides a²
+∴ 3 divides a also
+Let a = 3c
+a = 3c
+Squaring
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: HCF of 420 & 130
+2 | 420
+2 | 210
+3 | 105
+5 | 35
+7 | 7
+1
+2 | 130
+5 | 65
+13 | 13
+1
+HCF=10
+(ii) No. of Burfis / HCF = 420/10 = 42
+(iii) No of Burfis / HCF = 130/10 = 13

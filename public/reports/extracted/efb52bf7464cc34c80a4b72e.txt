@@ -1,0 +1,83 @@
+Question 1: (c) Secondary productivity
+Question 2: (c) Less than 50%
+Question 3: (b) fragmentation
+Question 4: (b) pyramid of energy
+Question 5: (b) Standing crop
+Question 6: (b) Grazing food chain
+Question 7: (a) 0.02 J
+Question 8: (c) ecological succession
+Question 9: (a) Biomass of fishes far exceeds that of phytoplankton
+Question 10: (b) lion
+Question 11: (b) water-soluble inorganic nutrients going down into the soil horizon and precipitating as unavailable salts
+Question 12: (c) pond ecosystem
+Question 13: (A) Both A and R are true and R is the correct explanation of A.
+Question 14: (D) A is false but R is true
+Question 15: (A) Both A and R are true and R is the correct explanation of A.
+Question 16: (A) Both A and R are true and R is the correct explanation of A.
+Question 17: GPP: Total rate of organic matter production by producers through photosynthesis.
+NPP: orgonic matter remaining after respiratory losses, it is available to Consumers.
+Relationship: NPP = GPP - R, where R is respiration loss.
+Question 18: Energy flow in an ecosystem refers to the transfer of energy from the sun through various food levels via food chain so it is strictly unidirectional.
+Question 19: Grazing food chain (GFC)
+* Begins with living green plants.
+* Energy passes to Herbivores & the Carnivores.
+Detritus food chain (DFC)
+* Begins with dead organic matter.
+* Energy passes to decomposers & detritivores.
+Question 20: Humification: Accumulation of a dark colored amorphous substance called humus, which is highly resistant to microbial action.
+Mineralisation: Degradation of humus by microbes releasing inorganic nutrients into the soil.
+Question 21: ① They do not accomodate food webs.
+② They do not represent Organisms that occupy more than one trophic level.
+Question 22: (a) Grass -> Grasshopper -> Frog -> Snake -> Eagle.
+(b) Assuming 100,000 J is the energy available at the producer level:
+* Grass -> 100,000 J
+* Grasshopper -> 10,000 J
+* Frog -> 1,000 J
+* Snake -> 100 J
+Acc. to the 10% law, only 10% of energy passes to the next trophic level.
+Grass (T1/producer) -> Grasshopper (T2/Primary) -> Frog (T3/Secondary consumer) -> Snake (T4/Tertiary consumer) -> Eagle (T5/Quaternary consumer).
+Grass (T1) = 10,000 J
+Grasshopper (T2) = 1,000 J
+Frog (T3) = 100 J
+Snake (T4) = 10 J.
+Question 23: A pond exhibits all structural and functional aspects of an ecosystem.
+Abiotic components: Water with dissolved organic, inorganic substances, solar input, cycle of temperature and daylight.
+Producers: Phytoplankton, algae, floating and submerged plants.
+Consumers: Zooplankton, free-swimming and bottom-dwelling forms.
+Decomposers: Fungi, bacteria and flagellates especially abundant at the bottom.
+Question 24: ① Temperature
+Warm conditions generally increase microbial activity & decomposition; low temperatures slow it.
+② Soil moisture
+Moist conditions promote decomposition, while excessive water causes anaerobic conditions & slows it.
+③ Oxygen availability
+Adequate oxygen supports aerobic decomposition, oxygen deficiency slows the process.
+Question 25: NO ANSWER PROVIDED
+Question 26: ① Plant species & their photosynthetic capacity.
+② Availability of Sunlight.
+③ Temp.
+④ Availability of water & nutrients.
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: i) Fragmentation
+ii) oxygen deficient soil severly inhibits microbial growth enzymes action
+iii) Decomposition is slower if detritus is rich in complex like lignin and faster when the detritus is rich in nitrogen and sugar.
+Question 30: i) It refers to the total mass of living material
+ii) (T1 / ie: Primary)
+iii) Because it turns to carnivores
+Question 31: i) A food web is a network of interconnected food chains in an ecosystem. It is advantageous because it provides alternative food sources to organisms, ensuring survival if one food source fluctuates, thereby providing stability to the ecosystem.
+ii) Solar energy captured by producers is converted into chemical energy, the transfer of this energy flows from producer to primary consumer then to secondary consumer. PAR is <50%.
+Question 32: a) Fragmentation: Detritivores break down detritus in smaller particles.
+* Leaching: Water-soluble inorganic nutrients go down into the soil horizon and get precipitated as unavailable salts.
+* Catabolism: Bacterial and fungal enzymes.
+* Humification: Accumulation of a dark colored amorphous substance called humus.
+* Mineralisation: Degradation of humus by microbes, releasing inorganic nutrients into the soil.
+b) Detritus is the raw material for decomposition & its chemical composition heavily dictates the rate of decomposition.
+Slower rate: Decomposition is slower if the detritus is rich in complex structural polymers like lignin and chitin. These substance are tough and highly resistant to microbial breakdown.
+Faster rate: Decomposition is quicker if the detritus is rich in nitrogen and weaker soluble substance like sugar. Microbes can easily and rapidly break down these simple compo.
+Question 33: c) The length of a food chain is limited because energy transfer b/w trophic level is highly inefficient. According to the 10% law, 90% of the energy is lost as heat due to respiration and metabolic activities at each transfer. After 3 or 4 trophic levels, the amount of usable energy is too small to support a higher trophic level of organisms.
+a) The 10% law states that only 10% of the energy is transferred from one trophic level to the next trophic level to the next higher trophic level a food chain. It was proposed by Raymond Lindeman.
+b) Sunlight: 1,000,000 J
+Producers (Primary producers - T1): Plants capture only 1% of sunlight energy.
+Primary consumer (Herbivores - T2): 10% of 10,000 J = 1000 J
+Secondary consumer (Carnivores - T3): 10% of 1000 J = 100 J
+Tertiary consumer (Top Carnivores - T4): 10% of 100 J = 10 J

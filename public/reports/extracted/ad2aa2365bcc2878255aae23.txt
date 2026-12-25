@@ -1,0 +1,83 @@
+Question 1: Spherical wavefront.
+Question 2: The fringe width changes like this: (β' = B/n) where β' is the fringe width in water and β is fringe width in aire and n is the refractive index of water.
+Question 3: Δx = nλ where n= 0,1,2,3...
+Question 4: [A diagram is drawn with the following labels]:
+plane wavefront
+convex lens
+spherical wavefront
+rays converge
+Question 5: The coherent sources are the sources whose phase difference is constant. Two independent monochromatic light sources cannot produced a sustained interference pattern as they both have different atoms which go from excited to ground state.
+Question 6: Huygen's principle: It states that each point on the wavefront acts as a fresh source of new disturbance called secondary wavelet which travels in all directions with the velocity of light; amplitude in the form forward direction is maximum and backwards is zero.
+Question 7: I ∝ A²
+I = kA²
+I₁ = kA₁²
+I₂ = kA₂²
+∴ I₁/I₂ = kA₁²/kA₂² = (A₁/A₂)² = (1/3)² = 1/9
+∴ I₁ : I₂ = 1:9 ans.
+Question 8: Diffraction
+-> It is when light travels from one medium to another and doesn't remain straight and bends.
+Interference
+-> It consists of dark & bright fringes in constructive and destructive interference.
+Question 9: [A diagram is drawn showing reflection from a surface MN, with labels: incident wavefront, reflected wavefront, points A, E, B, C, N, and angles labeled i, r, 1, 2, 3.]
+∠i + ∠r + ∠2 = 90° - ①
+(AN is perpendicular to MN)
+∠r + ∠2 + ∠1 = 90° - ②
+(wavefront is perpendicular)
+from ① & ②
+∠1 = ∠i
+now, in ΔAEC,
+∠3 + ∠2 + ∠1 = 90° (angle sum of a triangle)
+but also, ∠r + ∠2 + ∠1 = 90°
+∴ ∠3 = ∠r
+In ΔAEC and ΔABC,
+∠AEC = ∠ABC (both 90°)
+AE = BC. (distance travelled is same in same medium)
+AC = AC common
+∴ ΔAEC ≅ ΔABC
+by (cpt), ∠3 = ∠1
+∴ ∠3 = ∠r and ∠1 = ∠i
+∴ ∠i = ∠r
+Hence, proved
+Question 10: [A diagram is drawn showing refraction at an interface between Med. 1 and Med. 2, with labels: A, E, B, C, D, angles i, r.]
+After time t,
+sin i = BC/AC = v₁t - ①
+sin r = AE/AC = v₂t - ②
+divide ① by ②
+sin i / sin r = (BC/AC) / (AE/AC) = v₁t / v₂t = v₁ / v₂
+(v ∝ 1/μ)
+∴ sin i / sin r = v₁/v₂ = μ₂/μ₁ = μ₂₁
+∴ sin i / sin r = μ₂₁
+∴ μ₁ sin i = μ₂ sin r
+Hence proved
+Question 11: d= 0.28 mm = 0.28 x 10⁻³ m
+D = 1.4 m
+n = 4
+x = 1.2 cm = 1.2 x 10⁻² m
+x = nλD/d
+1.2 x 10⁻² = (4 x λ x 1.4) / (0.28 x 10⁻³)
+∴ λ = (1.2 x 10⁻² x 0.28 x 10⁻³) / (4 x 1.4)
+λ = (336 x 10⁻⁵ x 10) / (1000 x 4 x 14)
+λ = (336 x 10⁻⁷) / 56 = 6x10⁻⁷ m
+λ = 600 nm ans.
+Question 12: b) if the monochromatic source is replaced by white light then the interference pattern becomes all white due to constructive interference overall.
+Question 13: NO ANSWER PROVIDED
+Question 14: a) In young's double slit experiment, young has one source S and then light passes through two pin holes S₁ and S₂. and this is important.
+β = nλD/d
+Question 15: a) when parallel beam of light passes through narrow slit of width a, it bends around sharp corners & spreads into region. This bending is diffraction.
+Δx = a sinθ
+for first minimum) n=1
+Δx. = λ
+λ/2
+for 2nd
+n=2
+#Δx'=2λ (crossed out)
+a sinθₙ = nλ, n=...
+sinθₙ = nλ/a (sinθₙ ≈ θₙ)
+θₙ = nλ/a
+
+b) [A graph is drawn with the following labels]:
+Y-axis: 0.2, 0.4, 0.6, 0.8, 0.10, 0.12.
+X-axis: π, 2π, 3π, 4π, 5π, 6π, 7π.
+The plot shows a central maximum with decaying secondary maxima.
+
+c) As order of secondary maxima increases, a smaller and smaller fraction of wavefront contributes to brightness, causing intensity to drop off.

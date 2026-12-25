@@ -1,0 +1,266 @@
+Question 1: 13 elements. Orders which is Possible = 1X13, 13x1 2
+Question 2: [x-y 2] = [-1 2]
+[3 x+y]   [3 5]
+x-y = -1 , x+y=5
+(x=-1+y)
+x = -1+3
+(x=2)
+-1+y+y=5
+-1+2y=5
+2y=6
+(y=3)
+x=2, y=3 Ans
+Question 3: zero matrix
+Question 4: A = [aij] aij = |-3i+j|/2
+a₁₁ = |-3x1+1|/2
+a₁₁ = |-3+1|/2 = |-2|/2 = 2/2 = 1
+a₁₂ = |-3x1+2|/2 = |-3+2|/2 = |-1|/2 = 1/2
+a₂₁ = |-3x2+1|/2 = |-6+1|/2 = |-5|/2 = 5/2
+a₂₂ = |-3x2+2|/2 = |-6+2|/2 = |-4|/2 = 4/2 = 2
+[ 1  1/2 ]
+[ 5/2 2 ] 2x2 Ans
+Question 5: A²=A find (I+A)² - 3A
+I²+A²+2IA-3A
+I+A+2IA-3A
+I+A+2A-3A
+I
+Put value of I = 1
+1 Ans
+Question 6: (AB)'=B'A'
+Question 7: A = [ 0 1 -2 ]
+[-1 0 3 ]
+[ x -3 0 ]
+A' = [ 0 -1 x ]
+[ 1 0 -3 ]
+[ -2 3 0 ]
+A' = -A
+A' = [ 0 -1 -x ]
+[ 1 0 +3 ]
+[ +2 -3 0 ]
+then (x=2)
+Question 8: NO ANSWER PROVIDED
+Question 9: Y = [ 3 2 ] 2X+Y = [ 1 0 ]
+[ 1 4 ]          [ -3 2 ]
+2X + [ 3 2 ] = [ 1 0 ]
+     [ 1 4 ]   [ -3 2 ]
+2X = [ 1 0 ] - [ 3 2 ]
+     [ -3 2]   [ 1 4 ]
+2X = [ -2 -2 ]
+     [ -4 -2 ]
+X = [ -1 -1 ] Ans.
+    [ -2 -1 ]
+Question 10: A'=A , B'=B
+Prove-> AB-BA is a skew symmetric
+We have to take transpose of AB-BA
+(AB-BA)'
+=(AB)'-(BA)'
+=B'A' - A'B'
+=BA-AB
+=-(-BA+AB) = -(AB-BA)
+.. AB-BA is skew symmetric Matrix
+Question 11: cosθ [ cosθ sinθ ] + sinθ [ sinθ -cosθ ]
+[ -sinθ cosθ]          [ cosθ sinθ ]
+[ cos²θ sinθcosθ ] + [ sin²θ -sinθcosθ ]
+[ -sinθcosθ cos²θ ]   [ sinθcosθ sin²θ ]
+[ sin²θ+cos²θ sinθcosθ-sinθcosθ ]
+[ -sinθcosθ+sinθcosθ sin²θ+cos²θ ]
+= [ 1 0 ] = I Ans.
+[ 0 1 ]
+Question 12: A = [ 1 -2 3 ] 2x3 B = [ 2 3 ]
+[-4 2 5 ]           [ 4 5 ]
+                     [ 2 1 ] 3x2
+AB = [ 1 -2 3 ] [ 2 3 ]
+     [-4 2 5 ] [ 4 5 ]
+              [ 2 1 ]
+= [ 2-8+6   3-10+3 ]
+  [ -8+8+10 -12+10+5]
+= [ 0 -4 ] 2x2 so it is a square
+  [ 10 3 ]     Matrix also
+Question 13: A= [ 3 5 ] as the sum of
+[ 1 -1 ] Symmetric and Skew
+         Symmetric
+A = P+Q
+A = 1/2(A+A') + 1/2(A-A')
+A' = [ 3 1 ]
+     [ 5 -1]
+(A+A') = [ 6 6 ]
+         [ 6 -2]
+1/2(A+A') = [ 3 3 ]
+            [ 3 -1]
+(A-A') = [ 0 4 ]
+         [ -4 0]
+1/2(A-A') = [ 0 2 ]
+            [ -2 0]
+A = P+Q
+A = [ 3 3 ] + [ 0 2 ] Ans
+    [ 3 -1]   [-2 0]
+Question 14: f(x) = [ cosx -sinx 0 ] show f(x).f(y)=f(x+y)
+[ sinx cosx 0 ]
+[ 0    0    1 ]
+Sol-> f(y) = [ cosy -siny 0 ]
+[ siny cosy 0 ]
+[ 0    0    1 ]
+f(x).f(y) = [ cosx -sinx 0 ] [ cosy -siny 0 ]
+[ sinx cosx 0 ] [ siny cosy 0 ]
+[ 0    0    1 ] [ 0    0    1 ]
+= [ cosxcosy-sinxsiny+0 -cosxsiny-sinxcosy+0 0 ]
+[ sinxcosy+cosxsiny+0 -sinxsiny+cosxcosy+0 0 ]
+[ 0                     0                     1 ]
+We Know the identity
+cosxcosy - sinxsiny = cos(x+y)
+sinxcosy + cosxsiny = sin(x+y)
+= [ cosxcosy-sinxsiny -(cosxsiny+sinxcosy) 0 ]
+[ sinxcosy+cosxsiny cosxcosy-sinxsiny 0 ]
+[ 0                  0                  1 ]
+= [ cos(x+y) -sin(x+y) 0 ] = f(x+y)
+[ sin(x+y) cos(x+y) 0 ]
+[ 0        0        1 ]
+f(x).f(y) = f(x+y) hence proved.
+Question 15: Find X Matrix.
+Let X = [ x y ]
+        [ z w ]
+[ x y ] [ 1 2 3 ] = [ -7 -8 -9 ]
+[ z w ] [ 4 5 6 ]   [ 2 4 6 ]
+[ x+4y 2x+5y 3x+6y ] = [ -7 -8 -9 ]
+[ z+4w 2z+5w 3z+6w ]   [ 2 4 6 ]
+x+4y=-7, 2x+5y=-8, 3x+6y=-9
+z+4w=2, 2z+5w=4, 3z+6w=6
+x+4y=-7
+x=-7-4y
+2x=-8-5y
+x = (-8-5y)/2
+(-8-5y)/2 = -7-4y
+-8-5y = -14-8y
+3y = -6
+y = -2
+x = (-8-5x-2)/2 = (-8+10)/2 = 2/2
+(x=1)
+z+4w=2
+z=2-4w
+2z+5w=4
+2z=4-5w
+z=(4-5w)/2
+(4-5w)/2 = 2-4w
+4-5w = 4-8w
+3w=0
+(w=0)
+z=(4-5w)/2
+z=4/2=2
+X = [ 1 -2 ] Ans
+    [ 2 0 ]
+Question 16: A = [ 3 1 ] show A²-5A+7I=0
+[-1 2]
+A² = [ 3 1 ] [ 3 1 ]
+     [-1 2] [-1 2]
+= [ 9-1 3+2 ] = [ 8 5 ] = A²
+  [-3-2 -1+4]   [-5 3 ]
+5A = [ 15 5 ]
+     [-5 10]
+7I = [ 7 0 ]
+     [ 0 7 ]
+A²-5A+7I
+[ 8 5 ] - [ 15 5 ] + [ 7 0 ]
+[-5 3 ]   [-5 10]   [ 0 7 ]
+= [ 0 0 ] Zero Matrix
+  [ 0 0 ]
+hence Proved.
+Question 17: A = [ 1 0 2 ] Prove A³-6A²+7A+2I=0
+[ 0 2 1 ]
+[ 2 0 3 ]
+A² = [ 1 0 2 ] [ 1 0 2 ]
+     [ 0 2 1 ] [ 0 2 1 ]
+     [ 2 0 3 ] [ 2 0 3 ]
+= [ 1+0+4 0+0+0 2+0+6 ] = A²
+  [ 0+0+2 0+4+0 0+2+3 ]
+  [ 2+0+6 0+0+0 4+0+9 ]
+= [ 5 0 8 ]
+  [ 2 4 5 ]
+  [ 8 0 13]
+A³ = [ 5 0 8 ] [ 1 0 2 ]
+     [ 2 4 5 ] [ 0 2 1 ]
+     [ 8 0 13] [ 2 0 3 ]
+= [ 5+0+16 0+0+0 10+0+24 ]
+  [ 2+0+10 0+8+0 4+4+15 ]
+  [ 8+0+26 0+0+0 16+0+39 ]
+A³ = [ 21 0 34 ]
+     [ 12 8 23 ]
+     [ 34 0 54 ]
+6A² = [ 30 0 48 ]
+      [ 12 24 30]
+      [ 48 0 78 ]
+7A = [ 7 0 14 ]
+     [ 0 14 7 ]
+     [ 14 0 21]
+2I = [ 2 0 0 ]
+     [ 0 2 0 ]
+     [ 0 0 2 ]
+A³-6A²+7A+2I
+[ 21 0 34 ] - [ 30 0 48 ] + [ 7 0 14 ] + [ 2 0 0 ]
+[ 12 8 23 ]   [ 12 24 30]   [ 0 14 7 ]   [ 0 2 0 ]
+[ 34 0 54 ]   [ 48 0 78 ]   [ 14 0 21]   [ 0 0 2 ]
+= [ 0 0 0 ] = 0 Null Matrix
+  [ 0 0 0 ]
+  [ 0 0 0 ]
+hence proved
+Question 18: Let one bond = Rs x
+" second " = Rs 30,000-x
+[x 30,000-x] [ 5/100 ] = 2000
+1x2             [ 7/100 ] 2x1
+we have to use matrix Multiplication
+[ 5x/100 + (210000-7x)/100 ] = 2000
+(5x+210000-7x)/100 = 2000
+-2x+210000 = 200000
+-2x = -10000
+x = 5000
+One bond = 5000
+Second " = 25000
+Ans
+Question 19: A = [ 2 -1 ], B = [ 5 2 ], C = [ 2 5 ]
+[ 3 4 ]      [ 7 4 ]      [ 3 8 ]
+Let D Matrix = [ a b ]
+               [ c d ]
+CD - AB = 0
+[ 2 5 ] [ a b ] - [ 2 -1 ] [ 5 2 ] = 0
+[ 3 8 ] [ c d ]   [ 3 4 ]  [ 7 4 ]
+[ 2a+5c 2b+5d ] - [ 10-7 4-4 ] = 0
+[ 3a+8c 3b+8d ]   [ 15+28 6+16]
+[ 2a+5c 2b+5d ] - [ 3 0 ] = [ 0 0 ]
+[ 3a+8c 3b+8d ]   [ 43 22]   [ 0 0 ]
+[ 2a+5c-3 2b+5d ] = [ 0 0 ]
+[ 3a+8c-43 3b+8d-22 ] [ 0 0 ]
+2a+5c-3=0 | 2b+5d=0 | 3a+8c-43=0 | 3b+8d-22=0
+2a+5c=3 , 3a+8c=43
+2a=3-5c
+a = (3-5c)/2
+3(3-5c)/2 + 8c = 43
+(9-15c)/2 + 8c = 43
+9-15c+16c = 86
+9+c=86
+c=77
+a = (3-5x77)/2
+a = (3-385)/2
+a = -383/2
+2b+5d=0, 3b+8d=22
+3(2b+5d)=0 -> 6b+15d=0
+2(3b+8d=22) -> 6b+16d=44
+-d=-44 -> d=44
+2b+5d=0
+2b+5x44=0
+2b+220=0
+2b=-220
+b=-110
+D = [ -383/2 -110 ] Ans
+    [ 77     44 ]
+Question 20: DA = [ 40 50 20 ] [ 25 ]
+[ 25 40 30 ] [ 100]
+[ 35 50 40 ] [ 50 ] 3x1
+3x3
+Multiply the Matrix
+DA = [ 1000+1250+500 ]
+     [ 625+4000+3000 ]
+     [ 875+5000+2000 ]
+DA = [ 2750 ]
+     [ 7625 ] Ans.
+     [ 7875 ]
+A school = Rs 2750, B School Rs 7625
+C School Rs 7875

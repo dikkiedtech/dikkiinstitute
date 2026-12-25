@@ -1,0 +1,42 @@
+Question 1: i²⁰²⁶ + i²⁰²⁷
+i⁽²⁰²⁶⁻¹⁾ + i⁽²⁰²⁷⁻¹⁾
+i²⁻¹ + i²
+i¹ + i⁻¹
+= i + i
+= 2i
+Question 2: z = 3-4i
+z = 3-4i
+(3-4i)/(3+4i) x (3+4i)/(3+4i)
+(3-4i)/((3+4i)²)
+≈ (3-4i)/(9+16i) = -i/25i
+Question 3: (1-i)⁴
+(1-i)⁴ = a+ib
+(1-i)⁴ = a+ib
+(1-i)⁴
+= 1 - i⁴
+Question 4: x + iy = (3+5i)/(2-3i)
+x + iy = (3+5i)/(2-3i)
+Question 5: NO ANSWER PROVIDED
+Question 6: NO ANSWER PROVIDED
+Question 7: NO ANSWER PROVIDED
+Question 8: z = 1/(2+i)
+1/(2+i) * 2i/2i
+(2-i)/2 (crossed out) 2-i = a+ib
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: [18 + (1/25)i⁴]³
+i² + i³ + i⁴ + i⁵?
+1. = 1+i x 5(-1)
+= -1 + i x -5
+= -6
+1/i
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: (2+√3i)²
+(2-√3i)²
+1/((2-√3i)²) + (2+√3i)²/((2+√3i)²)
+(2+√3i)²/(2-√3i)²
+= (2+√3i)/(2-√3i)
+Question 99: Section B
+(5+√2i)/(1-√2i)
+(5+√2i)/(1-√2i)

@@ -1,0 +1,93 @@
+Question 1: (C)
+Question 2: (b)
+Question 3: (C)
+Question 4: (a)
+Question 5: (b)
+Question 6: (C)
+Question 7: (a)
+Question 8: (C)
+Question 9: (a)
+Question 10: (d)
+Question 11: (a)
+Question 12: (a)
+Question 13: Carbon and silicon both belongs to group 14 of periodic table but carbon is an insulator while silicon is a semiconductor because the outler-most shell of carbon atom is close to nucleus of atom so they are electrons tightly packed, and will would not be lossed easily for conducting electricity. While, the outter-most shell of silicon atom is far away from the nucleus, so it becomes easy for silicon to release its electrons and gain Electrical conductivity.
+Question 14: [DIAGRAM: A 2D lattice structure labeled 'n-type semiconductor'. It consists of nine atoms in a 3x3 grid, represented by circles. Eight circles contain 'Si', and the central circle contains 'P'. Lines connect the atoms, each with a dot in the middle representing a shared electron. An arrow points from the central 'P' atom to a nearby dot, labeled 'extra electron'.]
+Question 15: Intrinsic Semiconductor
+* Intrinsic semiconductors are pure semiconducts.
+* They do not contain any foreign impurity.
+
+Extrinsic Semiconductor
+* Extrinsic semiconductors are impure semiconductors.
+* The contain some foreign impurities.
+Question 16: (a) depletion layer width -
+In forward biased p-n junction the width of depletion layer decreases, because p-type is connected to positive side of battery and n-type is connected to negative side of battery due to this holes from p-side starts moving towards n-side and the electrons from n-side starts moving towards p-side.
+
+(b) barrier potential of a p-n junction -
+The barrier potential of p-n junction in forward bias decreases.
+Question 17: Ni = 5x10²⁸ atoms/m
+1ppm = 10⁶
+5X10⁸ = 5X10⁸ / 10⁶
+Ni = 5x10²
+Ni ≈ ne
+ne = 5x10²
+Question 18: Half-wave rectifier :-
+[DIAGRAM: A circuit diagram of a half-wave rectifier. It shows an iron-core transformer with a primary coil labeled P₁P₂ and a secondary coil labeled S₁S₂. The top of the secondary coil is connected to the anode of a diode. The cathode of the diode is connected to the top of a load resistor RL. The bottom of the resistor RL is connected to the bottom of the secondary coil, completing the circuit.]
+Question 19: 
+n-type
+* n-type semiconductors are pentavalent.
+* n-type semiconductors have extra electrons.
+* n-type are doped by Phosphorous,
+
+p-type
+* p-type semiconductors are trivalent.
+* p-type semiconductors have extra no. of holes.
+* p-type semiconductors are doped by Aluminium or Germanium.
+Question 20: [DIAGRAM: A representation of a p-n junction. The diagram is a rectangle split into three sections. The left section has three rows of circles (holes). The middle section, the depletion region, shows a column of '-' ions on the left and a column of '+' ions on the right. The right section has three rows of 'e⁻' symbols (electrons). An arrow labeled 'h' shows holes moving to the right, and an arrow labeled 'e⁻' shows electrons moving to the left. Below the diagram is the equation: I diffusion = I drift.]
+Question 21: Forward Biased:
+- Width of depletion layer decreases.
+- Resistance is also very low.
+[DIAGRAM: A V-I characteristic curve for forward bias in the first quadrant. The vertical axis is I and the horizontal axis is V. The curve is flat along the V-axis and then rises sharply. The point where it starts rising is labeled 'Knee Voltage'.]
+
+Reverse Biased:
+- Width of depletion layer increases
+- Resistance is high.
+[DIAGRAM: A V-I characteristic curve for reverse bias in the third quadrant. The vertical axis is I and the horizontal axis is V. The curve shows a very small, constant negative current that suddenly drops sharply (becomes more negative) at a point labeled 'Breakdown Voltage'.]
+Question 22: (a) p-type
+(b) nh₁ (Silicon) = 1.5x10¹⁶ m⁻³
+nh₂ (Indium increase when doped with Indium) = 4.5x10²² m⁻³
+Δnh
+Δnh = nh₂ - nh₁
+= 4.5X10²² - 1.5X10¹⁶
+= 3X10³⁸ m³
+nh ≈ ne
+ne = 3X10³⁸
+Question 23: Metals:
+[DIAGRAM: An energy band diagram showing a lower hatched rectangular block labeled 'Valence Band' and an overlapping upper hatched rectangular block labeled 'Conducting Band'.]
+
+Insulators:
+[DIAGRAM: An energy band diagram showing a lower hatched block labeled 'Valence Band' and an upper hatched block labeled 'Conducting Band'. They are separated by a large vertical gap, indicated by an arrow and labeled 'forbidden gap > 3eV'.]
+
+Semiconductors:
+[DIAGRAM: An energy band diagram showing a lower hatched block labeled 'Valence Band' and an upper hatched block labeled 'Conducting Band'. They are separated by a small vertical gap, indicated by an arrow and labeled 'forbidden gap < 3eV'.]
+Question 24: We can not do so because for diffusion of holes electrons from p-type to n-type and drift of electrons from n-type to p-type will not occur until electricity/current is passed through it.
+When p-type is connected to +ve terminal of battery and n-type is connected to -ve terminal of battery they form forward bias.
+When p-type is connected to -ve terminal of battery and n-type is connected to +ve terminal of battery. they form reverse bias.
+Question 25: (i) Because a single diode will allow to pass current of only one direction.
+(ii) To allow the current flow in from both diode with different direction at a time.
+(iii) 120 Hz
+(iv) Filter circuits.
+Question 26: Case-Study-
+(i) The need of doping a semiconductor is to increase its conductivity. manifold.
+(ii) Trivalent: Aluminium
+Pentavalent: Phosphorous.
+(iii) Because at high temperature electrons can move more freely and cover the holes. Therefore, at high temperature intrinsic semiconductors behaves as intrinsic semiconductors.
+Question 27: (a) When the electrons from n-type starts moving to p-type at that time p-side is connected to +ve terminal of battery and n-side is connected to -ve terminal of battery because it is called forward bias. Because of force of repulsion width of depletion layer decreases. potential barrier decreases.
+When p-side is connected to -ve terminal of battery and n-side is connected to +ve terminal of batter the due to force of attraction width of depletion layer increases and potential barrier also increases, this is called reverse biased.
+(b) [DIAGRAM 1: Labeled 'Forward Bias'. A p-type region (with holes 'o') is connected to the positive terminal of a battery. An n-type region (with electrons 'e⁻') is connected to the negative terminal. The depletion region between them is narrow.]
+[DIAGRAM 2: Labeled 'Reverse Bias'. A p-type region is connected to the negative terminal of a battery. An n-type region is connected to the positive terminal. The depletion region between them is wide.]
+Question 28: (a) When p-side is connected to +ve terminal of battery and n-side is connected to -ve terminal of battery and depletion layer formed has small width, than it is called forward biased.
+(b) [DIAGRAM 1: Labeled 'Forward Bias'. A circuit showing a p-n junction diode. The p-type side is connected to the positive terminal of a battery, and the n-type side is connected to the negative terminal.]
+[DIAGRAM 2: Labeled 'Reverse Bias'. A circuit showing a p-n junction diode. The p-type side is connected to the negative terminal of a battery, and the n-type side is connected to the positive terminal.]
+(c) [DIAGRAM: A V-I characteristic curve for a diode. The vertical axis is I and the horizontal is V.
+In the first quadrant (labeled 'Forward Bias'), the current is near zero until the 'Knee Voltage', after which it increases sharply. This region is labeled 'Potential decreases'.
+In the third quadrant (labeled 'Reverse Bias'), a small, constant negative current flows until the 'Breakdown Voltage', where the current magnitude increases sharply. This region is labeled 'pottantIal Increases'.]

@@ -1,0 +1,26 @@
+Question 1: (b)
+Question 2: (a)
+Question 3: (a)
+Question 4: (c)
+Question 5: (d)
+Question 6: (c)
+Question 7: (c)
+Question 8: (b)
+Question 9: (a)
+Question 10: (a)
+Question 11: (c)
+Question 12: (a)
+Question 13: ns and (n-1)d electrons of transition metal have very little diff in energies. Hence both can participate in bonding which results in variable oxidation state when ns e⁻ take part in bonding, they exhibit lower oxidation state whereas when (n-1)d e⁻ along with ns electrons participate in bonding they exhibit variable oxidation state.
+Question 14: u = √n(n+1). Z=27. Mn -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁷. Mn²⁺ -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁷. No. valence electrons: 3. [↑↓|↑|↑|↑| ]. u = √3(3+1). = √3(4). = √12 = 3.78 BM.
+Question 15: Cu⁺ is colourless because of completely filled d-orbital but in case of Cu²⁺ d-orbital is not completely filled as in case of Cu²⁺ electronic configuration is 3d⁹. Cu²⁺ salts are coloured.
+Question 16: In the crystal lattice, transition element have interstitial vacant spaces into which small sized non metal atoms such as hydrogen, boron, carbon or nitrogen are trapped. These compounds are known as Interstitial compounds. They have higher melting point than that of pure metal due to strong metallic bond.
+Question 17: a) The enthalpy of transition metals atomization depends on the metallic bond. b) the catalytic activity of transition metals and their compound is ascribed mainly to the unfilled d orbitals and ability to adopt multiple oxidation state. b) Transition metals have ability to adopt multiple oxidation state and form complexes. Transition metals because of their variable valencies vacant d orbital for unstable intermediate compounds and provide a new path with lower activation energy for the reaction.
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: It is generally prepared from the ore called chromite ore FeO.Cr₂O₃ or FeCr₂O₄. Chromite ore -> chromates -> dichromate. Step 1 Fusion of chromite ore (FeCr₂O₄) with sodium or potassium carbonate in free access of air. 4FeCr₂O₄ + Na₂CO₃ + 7O₂ -> Na₂Cr₂O₇ + 2Na₂SO₄ + H₂O. 4FeCr₂O₄ + 8Na₂CO₃ + 7O₂ -> 8Na₂CrO₄ + 2Fe₂O₃ + 8CO₂. The yellow soln of sodium chromate Na₂CrO₄ + Fe₂O₃ is filtered. Step 2 Na₂CrO₄ is acidified with sulphuric acid to give a solution from which orange sodium dichromate, Na₂Cr₂O₇.2H₂O can be crystalised. 2Na₂CrO₄ + 2H₂SO₄ -> 2Na₂SO₄ + H₂O. Step 3 sodium dichromate is more soluble than potassium dichromate. Na₂Cr₂O₇ + 2KCl -> K₂Cr₂O₇ + 2NaCl.
+Question 22: NO ANSWER PROVIDED
+Question 23: i) due to the less nuclear effect and sheilding effect (diff in atomic no. of 14). ii) Cr. iii) because there is a lot of diff in their atomic no. of 14.
+Question 24: i) 2MnO₂ + 4KOH + O₂ -> 2K₂MnO₄ + 2H₂O. ii) 2K₂MnO₄ + Cl₂ -> 2KMnO₄ + KCl. MnO₄²⁻ + H⁺ -> Mn²⁺ + H₂O.
+Question 25: a) Transition form readily form alloys because in crystal lattice the Ions which are able to form alloys can replace each other. b) SC - 1s²2s²2p⁶3s²3p⁶4s²3d¹. Electronic config of ion 1s²2s²2p⁶3s²3p⁶4s⁰3d⁰. orbit is not fully filled. d orbital is not present. c) Mn²⁺ -> 1s²2s²2p⁶3s²3p⁶4s⁰3d⁵ - More stable <- half filled. Fe²⁺ -> 1s²2s²2p⁶3s²3p⁶4s⁰3d⁶ - Less Stable <- unfilled. d) Mn - 1s²2s²2p⁶3s²3p⁶4s²3d⁵. 1s²2s²2p⁶3s²3p⁶4s⁰3d⁵. only Mn have unpaired electrons.
+Question 26: a) potassium permanganate is prepared by fusion of MnO₂ with an alkali metal hydroxide and an oxidizing agent like KNO₃. 2MnO₂ + 4KOH + O₂ -> 2K₂MnO₄ + 2H₂O. This produced the dark green K₂MnO₄ which disproportionates in a neutral or acidic solution to give permanganate. 3MnO₄²⁻ + 4H⁺ -> 2MnO₄⁻ + MnO₂ + 2H₂O. b) Permanganate ion -> Tetrahedral shape. -> Purple in colour. -> The π-bonding takes place in overlap of p orbital of oxygen with d orbital of manganese. -> Permanganate is diamagnetic due to absence of unpaired electrons. B) Manganate ion • Tetrahedral shape. • Green in colour. • The π-bonding takes place by overlap of p-orbitals of oxygen with d orbital of manganese. • The green manganate is paramagnetic because of one unpaired electron.

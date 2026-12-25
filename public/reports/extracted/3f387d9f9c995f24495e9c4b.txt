@@ -1,0 +1,101 @@
+Question 1: ⓒ Insulators
+Question 2: ⑥ Holes and Electrons
+Question 3: ⓒ perfect insulator
+Question 4: ⓐ n-type semiconductor
+Question 5: ⓑ O.TV
+Question 6: ⓒ ne x nh = ni²
+Question 7: ⓐ Increases
+Question 8: ⓒ 100 Hz
+Question 9: ⓐ
+Question 10: d
+Question 11: a
+Question 12: a
+Question 13: carbon is a isulator because carbon has strong covalant bond as compare to silicon and the gap b/w the electron of carbon is more as compared to silicon.
+Question 14: At temp T>OK, the valance band is fully filled and conduction band is empty.
+→ Conduction band
+valance band ←
+Question 15: Intrinsic
+* It is pure semicond having no-actor impurities.
+* No need to do doping
+* e.g silicon, germanium.
+extrensic
+* semiconductor having some impurities
+* doping take place
+* e.g Cdgs
+Question 16: ⓐ depletion region decrease in the forward bais due to the depleted immobilistion of electrons and holes.
+ⓑ barrier potential increase due to depletion wall depleted barrier are formed by the holes on the n side and electrons on the p-side.
+Question 17: nh= 5x10²⁸ / 10⁶
+5x10²⁸⁻⁶
+5x10²² m³
+ne x nh = ni²
+ne = ni² / nh
+ne = (1.5x10¹⁶)² / 5X10²²
+ne = 1.5x1.5x10³² / 5x10²⁸x10x10
+ne = 4.5x10¹⁰ / 10x10
+ne = 4.5x10⁸ m³
+Question 18: half-wave rectifier
+only half wave is con direct current is converted to alternating current.
+[A diagram shows the output waveform of a half-wave rectifier, with three positive half-sine waves.]
+Question 19: P-type semiconductor
+* trivalant impurities are added.
+* holes are in majority
+* electrons are in minority
+* eg:- Boron, alluminium
+n-type semiconductor
+* Pentavalent impurities are added.
+* electrons are in majority.
+* electrons are in majority.
+* eg: Arsenic, silicon.
+Question 20: In p-n junction
+In forward bias, p-type semiconductor is p is attached to the positive terminal and n is attached to the negative terminal.
+In reverse bias, p is attached to the negative terminal and n type is attached to the positive terminal.
+deple diffusion
+When the holes from p diffuse to the electrons from n and similarly, electrons from n. diffuse to the holes from p create the potential barrier. the electron.
+Question 21: [A V-I characteristic curve for a diode is drawn.]
+Labels on the graph:
+voltage↑
+Current
+forward bias:
+knee voltage
+reverse bias
+breakdown voltage
+Question 22: ⓐ p-type semiconductor
+ⓑ ne x nh = ni²
+1.5 x 10¹⁶ x 1.5 x 10¹⁶ = ni²
+2.25 X 10³² = ni²
+1.5 x 10¹⁶ = ni
+ne x 4.5 x 10²² = (1.5 X 10¹⁶)²
+ne = 1.5 x 1.5 x 10³² / 4.5 x 10²²
+ne = 5x10⁹m
+Question 23: On the basis of energy band digram.
+* Conductor: The valance and conduction band overlap (Eg ≈ 0)
+* Semiconductor:- The valance and conductoion band had finite gap. (Eg>3)
+* Insulator:- The valance and conduction band has maximum gap. (Eg<3)
+Question 24: The n-type semiconductor and p-type semiconductor can't be present individually due to the impobilies ions and because of depletion region of a p-n junction is devoid of mobile charged. It is actually fabricated due to the mobile electrons and holes diffuse across the junction and recombine leaving behind imbolised ions.
+Question 25: i) it conducts only during the forward bias
+ii) to get output for two half cycles.
+iii) 60X2 = 120Hz (for full wave)
+60 Hz (for half wave)
+iv) load resistors
+Question 26: i) To increase the conductivity
+ii) Trivalent:- Boron
+Pentavalent: phosphorous.
+iii) As the temp. increased, the intrinsic carrier conc. ni increase significantly and at a very high temp. the semiconductor behaves effectively as an intrinsic semiconducto losing its internsic property.
+Question 27: ⓐ In p-n junction.
+In forward bias, p is attached to the positive terminal and n is attached to the negative terminal
+In reverse bais, p is attached to the negative terminal and n is attached to the positive terminal
+[A diagram of a p-n junction is drawn.]
+holes are in majority | P | N | electrons ar in majority
+depection layer
+when the holes from p diffuse to the electrons from n. and similarly electrons from n diffuse to the holes from p. it creates a potential barrier which makes current to follow in on direction and stop the further holes and electron to enter that side.
+(ii) In forward bias width of the depletion layer decreases. whereas in reverse bias width of depletion layer increases.
+Question 28: ⓐ when the p is attached to the positive terminal of battery and n-type is attached to the negative terminal of battery it is said to be forward bods in p-n junction.
+ⓑ In forward bias width of depletion decrease In backward bias width of depletion increase.
+Forward bias
+[Diagram of a forward-biased p-n junction]
+P is attached to +ve terminal
+n is attached to -ve terminal
+reverse bias
+[Diagram of a reverse-biased p-n junction]
+P is attached to -ve terminal and n is attached to +ve terminal
+ⓒ V-I curve graph donate the voltage-current graph. the how many voltage is produced on that current in reverse configration breakdown of voltage take take place. and knee to knee voltage the current increase rapidly due to increase in voltage.

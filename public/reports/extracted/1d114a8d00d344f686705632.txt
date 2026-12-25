@@ -1,0 +1,30 @@
+Question 1: 6.6 x 10⁻¹¹ Nm²kg⁻² N m²/kg is universal M⁻¹L³T⁻²
+Question 2: acceleration due to gravity, is the value of free falling object which is attracted towards the earth (value - 9.8 m/s²)
+Question 3: NO ANSWER PROVIDED
+Question 4: Kepler's first law states that the shape of the sun to elliptical which.
+Question 5: universal law of gravitation: It is the force through which the body is attracted towards the earth.
+F ∝ 1/r² - ①
+F ∝ M₁M₂ ②
+from ① & ②
+F ∝ M₁M₂/r²
+F = G M₁M₂/r²
+Question 6: 
+Mass
+(a) It is a scalar quantity
+(b) Its the S.I unit is ~~newton~~ kg
+Weight
+(a) It is a vector quantity
+(b) the SI unit is newton
+Question 7: geostationary sattelite:- These are the satellite that are used in comuncation and weather forecasting. They stay on the same...
+(4) polar:- They are above the earth surface to give field view of the earth.
+Question 8: A graph is drawn with an upward pointing arrow on the y-axis and 'r' on the x-axis. The line starts from the origin, increases linearly to a peak, and then decreases in a curve towards the x-axis.
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: (a) F ∝ 1/r² - ①
+F ∝ M₁M₂ ②
+from ① & ②
+F ∝ m₁m₂/r²
+F = G m₁m₂/R²

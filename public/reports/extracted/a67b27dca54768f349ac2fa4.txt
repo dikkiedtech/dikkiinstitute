@@ -1,0 +1,155 @@
+Question 1: In 1820, Hans Oersted's was discovered that a current carrying wire produces a magnetic field in its surrounding space, causes a nearby magnetic compass needle to deflect.
+Question 2: Lorentz Force :-
+F -> q [E + (VXB)]
+where, F -> Lorentz Force
+q -> Charge
+E -> Electric field
+V -> velocity
+B -> Magnetic field
+Question 3: 1. If charge is constant.
+2. If velocity vector is parallel or anti parallel to magnetic field.
+Question 4: Magnetic force is perpen always perpendicular to velocity vector (v) because the force is perpendicular to the directio of motion & the work done is zero.
+Question 5: (a) the shape is circular
+(b) the shape is helical
+Question 6: The magnetic force is perpendicular to the both containing Current and magnetic field.
+Question 7: Magnetic dipole moment is defined as the product of current (I) and area (A).
+m = IA
+S.I unit > Ampere m²
+Question 8: Radial magnetic field induces the plane of the coil parallel in all directions.
+Question 9: We can convert galvanometer into Ammeter by adding a low resistance device called 'Shunt'. Voltmeter have high resistance it keeps a negligible current from main circuit by avoiding altering.
+Question 10: Bio Savart's Law:-
+-> It states that the magnetic field is directly proportional to current element dl and inversely proportional to square of distance.
+Mathematical form :-
+In vector form
+dB -> (μ₀ / 4π) (I x dl x r) / r³
+In scalar form
+dB is (μ₀ / 4π) (I dl sin 90°) / r²
+Question 11: NO ANSWER PROVIDED
+Question 12: magnetic field - Magnetic field produced by the Vector source I.dl Magnetic field is perpendicular to I and length vector dl.
+Electric field / Electric field produced by the scalar source called charge (q).
+Question 13: Ampere 's Circuital Law
+-> It states that the line Integral of magnetic field is equal to the μ₀ times total net current in enclosed loop.
+Mathematical form /
+∮ B.dl -> μ₀ x ienc
+Question 14: (a) Parallel lines (same dirn) / In Same direction electric field produce on wire 1 and magnetic field produce on wire 2. by using right hand rule wire 2 have some attraction from wire 1. Hence it attracts.
+(b) Anti parallel (Repel) It reverse the current and reverse the product of on one wires Hence it repels.
+Question 15: Current Senstivity/- It is defined as the deflection (Φ) per unit current (i).
+Mathematical form
+Φ/i = NAB/K
+where, N -> No. of turns
+B -> Magnetic field
+K -> Constant.
+we know/-
+Φ/V = NAB/KR
+If we doubled the no. of turns to double current senstivity the length becomes also double making the resistance double.
+New voltage senstivity/-
+Φ/V -> 2NAB / K2R
+Φ/V = NAB/KR
+voltage senstivity remains unchanged
+Question 16: NO ANSWER PROVIDED
+Question 17: Shunt/- Shunt is a low resistance device which is used to convert galvanometer into ammeter.
+* It is connected parallel because
+* -> Galvanometer is a sensitive device to protect it from burns we connect shunt to it.
+Question 18: we know/-
+dB = (μ₀ / 4π) (I x dl) / r² (Biot savart's law)
+dB = (μ₀ / 4π) (I dl sin 90°) / r²
+Now,
+r = √R²+x²
+Also,
+sinθ = P/H = R/√R²+x²
+Now, Substitute the values /-
+∫dB = ∫ (from coil) (μ₀ / 4π) (idl / (R²+x²)) (R / √R²+x²)
+B = ∫ (from coil) (μ₀ / 4π) (idlR / (R²+x²)³/²)
+Bnet = (μ₀iR / 4π(R²+x²)³/²) ∫ (from coil) dl
+Bnet = (μ₀iR / 4π(R²+x²)³/²) x 2πR
+Bnet = (μ₀iR² / 2(R²+x²)³/²)
+Special case/-
+If point p lies at the centre, x->0
+When n=1
+Bnet = (μ₀iR²) / (2R³)
+Bnet = μ₀i / 2R
+Question 19: we know /- Ampere circuital law /-
+∮ B.dl = μ₀ x ienclosed
+∮ Bdl cos 0° = μ₀ x ienclosed
+B . ∫dl = μ₀i
+B x 2πr = μ₀i
+B = μ₀i / 2πr
+Question 20: (a) Let a and b two parallel wires with current I₁ and I₂ and distance d. wire 1 wire 2
+we know F = ixlxB
+F₂₁ = i₂lB sin 90°
+F₂₁/l = I₂ (μ₀I₁ / 2πr)
+F₂₁/l = (μ₀I₁ x I₂) / 2πr
+(b) One Ampere/- It is the S.I unit of current.
+Question 21: NO ANSWER PROVIDED
+Question 22: (a) -> To Convert galvanometer into Ammeter we connected a low resistance device.
+-> This low resistance device is called shunt.
+-> Shunt protects the sensitive device Galvanometer from burning.
+(b) voltmeter
+-> We can convert galvanometer to voltmeter by adding high resistance.
+we know/-
+V = IR (ohm's law)
+V = I (R+G)
+Question 23: (a) we know /-
+dB = (μ₀ / 4π) (Ixdl / r²)
+dB = (μ₀ / 4π) (Idl sinθ / r²)
+Now,
+r = √R²+x²
+also,
+sinθ = R / √R²+x²
+Now,
+dB = (μ₀ / 4π) (Idl / (R²+x²)) (R / √R²+x²)
+∫dB = ∫ (from coil) (μ₀ / 4π) (idl R / (R²+x²)³/²)
+B = (μ₀iR / 4π(R²+x²)³/²) ∫ (from coil) dl
+B = (μ₀iR / 4π(R²+x²)³/²) x 2πR
+B = (μ₀iR²) / (2(R²+x²)³/²)
+for, N no. of loops /-
+B -> (Nμ₀iR²) / (2(R²+x²)³/²)
+Multiply and Divide by π.
+B = (Nμ₀iπR²) / (2π(R²+x²)³/²)
+B = (μ₀NiA) / (2π(R²+x²)³/²)
+(b) At centre of loop /- x -> 0
+B -> (μ₀NiR²) / (2(R²+0²)³/²)
+B = (μ₀NiR²) / (2R³)
+for N=1
+B = μ₀i / 2R
+Question 24: (a) Solenoid/- It consists of insulated wires wound strongly.
+* Magnetic field outside :- At outside magnetic field cancels out each other and spreading the magnetic fields very away which making the magnetic field week and approaching to zero.
+* Magnetic field Inside/- Inside the magnetic field These field lines are runs parallel to magnetic field waking it strong and uniform.
+(b) we know/-
+∮ B.dl = μ₀ x ienclosed
+∫(from a to b) B.dl + ∫(from b to c) B.dl + ∫(from c to d) B.dl + ∫(from d to a) B.dl
+Now, BC and Ad are lar to B.
+so, ∫(from b to c) B.dl -> ∫B.dl = 0
+Now,
+∫(from a to b) B.dl cos 0° + ∫(from c to d) B.dl cos 90°
+=> ∫(from a to b) B.dl
+and μ₀ = nhi
+Question 25: (a) dB -> (μ₀ / 4π) (idl sinθ / r²)
+Now,
+r -> √r²+x²
+sinθ -> P/H -> R / √R²+x²
+dB -> (μ₀ / 4π) (idl R) / (R²+x² √R²+x²)
+∫dB = ∫ (from coil) (μ₀ / 4π) (idl R / (R²+x²)³/²)
+∫dB = ∫ (from coil) (μ₀iR / 4π(R²+x²)³/²) dl
+B = (μ₀iR / 4π(R²+x²)³/²) x 2πR
+B = (μ₀iR²) / (2(R²+x²)³/²)
+for n no. of loops
+B -> (μ₀NiR²) / (2(R²+x²)³/²)
+Multiply and Divide by π.
+B -> (μ₀NiA) / (2π(R²+x²)³/²)
+Special case/-
+at centre
+x=0
+at N=1
+B = (μ₀iR²) / (2R³)
+B = μ₀i / 2R
+(b) -> τ = r x F
+-> r . F sin 90°
+-> r . F
+-> F₁r + F₂r
+-> ilB x a/2 + ilB x a/2
+-> ilb x a
+-> I B A
+for n loops /-
+-> n I A B
+-> m B Proved ---

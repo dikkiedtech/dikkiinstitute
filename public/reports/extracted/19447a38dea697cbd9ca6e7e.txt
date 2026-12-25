@@ -1,0 +1,86 @@
+Question 1: scalour (dot) Product is defined as scalaur Quanity Calculated By Magnitude of vectour (|A|) and Magnitude of vector |B| x cosθ
+A·B = |A||B|cosθ
+
+Question 2: work done = 0
+Bcz, W = Fxdx Cos(90)
+W = 0
+
+Question 3: No, linear momentum and Kinetic energy Both Depend's on Velocity. if Kinetic.E=0 means V=0
+But momentum = mxv, where v≠0.
+
+Question 4: work Energy Theorem states That change in Kinetic energy is Exactly = Work done.
+KF - Ki = W.D
+
+Question 5: Bcz Frictional Force Acts on opposite Side i.e (θ=180)
+Therefore W.D = F x D x Cos(180)
+W.D = - F.D.
+
+Question 6: Power is a Time of Rate at which work is done our energy is Transformed
+S.I unit = Watt
+
+Question 7: Mechanical energy is conserved only when There is No Conservative Force.
+
+Question 8: Conservative Force = It is independent of The Path of The Bodies. Dependent on Initial and Final Position For ex = Gravitational Force.
+* Non Conservative Force = It is dependent on the path of The Bodies. For ex = friction
+
+Question 9: E = 1/2 kx²
+if x= +ve our x=-ve if we Square It Ans will Be (+ve), elastic Potential energy will Increase in Both Case.
+
+Question 10: law of Conservation of energy states That states That energy is constant. energy Can Niether Be Created Nor Be Destroyed. But it can Transform into other Fourm of energy.
+# law of Conservation of Mechanical energy states That,
+Total Mechanical energy is only Conserved when Force is Conservative.
+
+Question 11: elastic Collision = when Both Kinetic energy & Potential energy Momentum is Conserved.
+* inelastic Collision = when Momentum is Conserved But Kinetic energy is Not Conserved.
+
+Question 12: It is Inelastaic Collision
+Missing Kinetic energy will Convert into other Fourm of energy
+
+Question 13: Mass (m₁) Has greater linear Momentum.
+p = √2mK.E
+(K.E = Same Four Both Masses)
+p ∝ √m
+(Momentum is Directly Propotional To Mass.)
+
+Question 14: Inelastic Collision = when momentum is conserved But Kinetic energy is not Conserved !
+when the Two Bodies Collides They Attach and move with Same Velocity.
+
+Question 15: work Energy Theorem states That change in Kinetic energy = Work done.
+Ki = 1/2 m₁u₁² + 1/2 m₂u₂²
+Kf = 1/2 m₁v₁² + 1/2 m₂v₂²
+Kf - Ki = 1/2 m₂v₂² + 1/2 m₃v₃² - 1/2 m₁u₁² + 1/2 m₁u₂²
+Kf-Ki = 1/2 m
+Kf-Ki = 1/2 m v² - 1/2 m u²
+Kf-Ki = 1/2 m (v²-u²)
+(v²-u²=2as)
+Kf-Ki = 1/2 m x 2as
+Kf - Ki = m x a x s
+Change in Kinetic energy = work done.
+
+Question 16: ∫dw = ∫v₁v² Fxdx
+∫dw = ∫ m x a x dx
+∫dw = ∫v₁v² m xdx/dt xdx
+∫dw = m ∫v₁v² v x dv
+W.D = m x [v²/2]v₁v²
+W = m x V₂²/2 - V₁²/2
+W = m x (V₂² - V₁²)/2
+
+Question 17: NO ANSWER PROVIDED
+
+Question 18: NO ANSWER PROVIDED
+
+Question 19: (At Point A)
+K.E=0
+P.E = mgh , T.E = mgh + 0 = mgh
+(At Point B)
+P.E = 0
+v² - u² = 2gh
+v² = 2gh
+K.E = 1/2 m v²
+K.E = 1/2 x m x 2gh
+= mgh , Total = mgh+o=mgh
+(At Point C)
+P.E = mg(h-x)
+P.E = mgh - mgx
+K.E = 1/2 m x 2gx = mgx , TE = mgh-mgx+mgx
+TE = mgh

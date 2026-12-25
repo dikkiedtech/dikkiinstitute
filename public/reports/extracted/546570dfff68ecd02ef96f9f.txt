@@ -1,0 +1,16 @@
+Question 1: M⁻¹L³T⁻²
+Question 2: Accⁿ of a freely falling Body in TH earth (g=9.8m/s²)
+Question 3: Minimum Velocity Required To escape The earth By escaping The gravitational force on The Body
+Question 4: Kepler's First law states That Planet's Revolve Around The sun in an eliptical order.
+Question 5: universal gravitation law states That every Body on Th earth Attract every other Body with some Force. F ∝ M₁m, F ∝ 1/r², F = G Mm/r²
+Question 6: Mass is a scalar Quanty. Mass is Th Matter contained in Th Body. S.I unit = kg. weight is a Vector Quantity. weight is The Force exerted By The earth on Th centre of it's Body
+Question 7: A graph showing g increasing linearly from the origin and then decreasing hyperbolically. The axes are labeled g and (r). To the right of the graph is the formula F = GM / (R+h)².
+Question 8: g=g(1-d/R)
+Question 9: expression For orbital Velocity of Satellite. GMm/r² = mv²/r. V = √(GM/r)
+Question 10: Time = Distance/Speed = 2πr² / √(GM/r). T = 2πr^(3/2) / √GM. S.B.S T² = 4π²r³ / GM. T² ∝ r³
+Question 11: A diagram of a planet with radius r and a satellite at an altitude h. mxg = GMm/r². a = GM / (r+h)². a = GM / r²(1+h/r)². a = go x (1+h/r)⁻². (go = Accⁿ Due To g). a = go(1-2h/r)
+Question 12: NO ANSWER PROVIDED
+Question 13: Kepler 1st law states That Planet Revolve Around The sun in an eliptical order. Kepler 2nd law states That T² ∝ R³
+Question 14: (a) F = GMm/r², mxa = GMm/r², a = GM/r². (a) g = GM/r², g ∝ M, g ∝ 1/r²
+Question 15: (a) Gravitational Potential energy = -Gmm/r. (b) Kinetic energy = 1/2 mv². K.E = 1/2 x m x (√(GM/r))². K.E. = GMm/2r. Potential energy = -GMm/r. T.E = GMm/2r - GMm/r = (GMm - 2GMm)/2r = -GMm/2r
+Question 16: (a) A diagram of a body at point A on the surface of a planet and point B at infinity. Energy at A = P.E + K.F = -GMm/r + 1/2 mv². energy at B = P.E + 1/2 mv² (P.E=0, V=0). E_A = E_B. -GMm/r + 1/2 mv² = 0 + 0. +GMm/r = 1/2 mv². V = √(2GM/r) → substitute Ve escape Vel. (b) A diagram of an elliptical orbit with two equal shaded areas, ABC and DEC. Area(ABC) = Area(DEC).

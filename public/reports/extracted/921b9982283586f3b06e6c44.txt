@@ -1,0 +1,99 @@
+Question 1: (b) Loss of electron
+Question 2: (c) 0
+Question 3: (d) +7
+Question 4: (c) +6
+Question 5: (b) Copper(II) oxide
+Question 6: b) A substance that lose electrons
+Question 7: b) Cu²⁺
+Question 8: b) C + O₂ -> CO₂
+Question 9: (c) A is true but R is false
+Question 10: (c) A is true but R is false
+Question 11: b) Both A and R are true but R is not the correct explanation of A
+Question 12: a) Both A and R are true and R is the correct explanation of A
+Question 13: (a) Oxidation is a process in which substance loses a electron. Reduction is a process in which substance gain a electron.
+(b) Electronic Concept: Oxidation :- Loss of one or more electrons by an atom, ion, or molecule.
+Reduction :- Gain of electron by an atom, ion or molecule.
+Ex -> Zn -> Zn²⁺ + 2e⁻
+Zinc loses 2 electron so its oxidised
+Cu²⁺ + 2e⁻ -> Cu
+Copper ion gains 2 electron so is reduced.
+Question 14: (a) K₂Cr₂O₇
+2(+1) + 2x + 7(-2) = 0
+2 + 2x - 14 = 0
+2x = 12
+x = +6
+(b) HNO₃
++1 + x + 3(-2) = 0
+1 + x - 6 = 0
+x = +5
+Question 15: a) FeCl₃
+(b) MnO₂
+(c) FeO
+(d) SnCl₂
+(a) Fe + 3(-1) = 0
+Fe = +3
+Fe atomic no: 26 [Ar] 3d⁶4s²
+Fe³⁺ :- [Ar] 3d⁵
+(b) MnO₂
+Mn + 2(-2) = 0
+Mn = +4
+Mn atomic no 25 :- [Ar] 3d⁵4s²
+Mn⁴⁺ [Ar] 3d³
+(c) FeO
+Fe + (-2) = 0
+Fe = +2
+Fe²⁺ -> [Ar] 3d⁶
+(d) SnCl₂
+Sn + 2(-1) = 0
+Sn = +2
+[Kr] 4d¹⁰5s² 5p²
+Sn²⁺ = [Kr] 4d¹⁰5s²
+Question 16: A reaction in which the small element under goes oxidation and reduction simultaneously
+Eg = 2Cu⁺ -> Cu²⁺ + Cu
+Oxidation Cu⁺ -> Cu²⁺ [loss of electron]
+Reduction Cu⁺ -> Cu [gain of electron]
+Question 17: The oxidation no of an element in its free state is always zero. The oxid
+The oxidation no of monoatomic ion is equal to its charge
+The oxidation no of oxygen in general -2.
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: (a) Combination :- Two or More substance combine to form single product.
+Eg :- 2Mg + O₂ -> 2MgO
+(b) Decompostion reaction
+One compound break down into two or more similar compounds
+CaCO₃ ->Δ CaO + CO₂
+(c) Displacement reaction
+A more reactive element displace less reactive compound.
+Zn + CuSO₄ -> ZnSO₄ + Cu
+(d) Disproportion Reaction
+A reaction in which the small element under goes oxidation and reduction.
+Question 24: (i) in acidic
+2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ -> 2Mn²⁺ + 10CO₂ + 8H₂O
+(ii) in basic
+2MnO₄⁻ + 6I⁻ + 4H₂O -> 2MnO₂ + 3I₂ + 8OH⁻
+Question 25: (a) H₃PO₄
+3(+1) + x + 4(-2) = 0
+3 + x - 8 = 0
+x = +5
+(b) KClO₃
+Cl = x
++1 + x + 3(-2) = 0
+1 + x - 6 = 0
+= +5
+(c) SO₄²⁻
+S = x
+x + 4(-2) = -2
+x - 8 = -2
+x = +6
+(d) NH₄⁺
+N = x
+x + 4(+1) = +1
+x + 4 = 1
+x = -3
+(e) CO₂
+x + 2(-2) = 0
+x - 4 = 0
+x = +4

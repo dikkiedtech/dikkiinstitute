@@ -1,0 +1,50 @@
+Question 1: b) 5x6.022x10²⁵
+Question 2: a)
+Question 3: c) 2
+Question 4: b) Balmer Series
+Question 5: c) Flourine
+Question 6: b) Atomic Number
+Question 7: b) sp²
+Question 8: c) Bent/V-Shaped
+Question 9: c) + b
+Question 10: b) 2H₂O₂ -> 2H₂O + O₂
+Question 11: d) CN⁻
+Question 12: c) Position isomerism
+Question 13: a) Both A and R are true and R is the correct explanation of A.
+Question 14: a) Both A and R are true and R is the correct explanation of A.
+Question 15: (c) A is true but R is false
+Question 16: (b) Both A and R are true but R is NOT the Correct explanation of A.
+Question 17: Mass % of sulfur :- 32/142 X 100 = 1600/71 = 22.5 Approx
+Mass % of oxygen:- 16 X 100 / 142 = 40% approx
+Question 18: Pauli's Exclusion Principle:- no two e⁻ in same orbital has same e⁻ configuration.
+Hund's rule of Maximum Multiplicity :- Pairing can only take place when all the orbital of same later are filled single.
+Question 19: The first ionization enthalpy of Beryllium (Be) is higher than that of Boron Because Be has half filled orbital whereas Boron (B) has unfilled orbital. Half filled orbital is more stable than the unfilled orbital.
+Question 20: (i) K₂Cr₂O₇
+2(1)+2(x)+7(-2)=0
+2+2x-14=0
+2x=12
+x=6
+(ii) KMnO₄
+1+x+4(-2)=0
+x=7
+Question 21: [A diagram illustrating the resonance of phenol. It starts with the phenol structure and shows electron delocalization from the hydroxyl group into the benzene ring. This results in structures with a double bond between carbon and oxygen (O becomes O⁺H) and a negative charge delocalized at the ortho, para, and subsequently the other ortho positions of the ring.]
+Question 22: NO ANSWER PROVIDED
+Question 23: λ = h/mv
+λ = 6.626x10⁻³⁴ J-s / (9.1x10⁻³¹x2.05x10⁷) = 0.35x10⁻¹⁰
+Question 24: a) Isoelectronic species:- Cation of anion which have same no of e⁻ are called electronic species.
+(b) Atomic Radii:- It is basically the distance b/w two atoms.
+(c) Electronegativity:- It is the tendency to attract the shared pair of e⁻ electrons towards itself.
+Example: HCl
+Hᵟ⁺ Clᵟ⁻
+Question 25: N₂
+1s² σ1s²* σ2s² σ2s²*
+[A non-standard and likely incorrect molecular orbital diagram is drawn, showing boxes representing orbitals and arrows for electrons.]
+Question 26: NO ANSWER PROVIDED
+Question 27: Inductive Effect:- It is the effect when one or more electronegative element attract the shared pair of electrons.
+Question 28: [A two-column table comparing Molarity and Molality]
+Column 1 (Molarity):
+- no of mol
+- Volf
+Column 2 (Molality):
+- no of mol
+- mass of solvent

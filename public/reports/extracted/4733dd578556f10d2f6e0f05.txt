@@ -1,0 +1,166 @@
+Question 1: (b)
+Question 2: (c)
+Question 3: (d)
+Question 4: (a)
+Question 5: (b)
+Question 6: (b)
+Question 7: (a)
+Question 8: (b)
+Question 9: (b)
+Question 10: (d)
+Question 11: (b)
+Question 12: (b)
+Question 13: (a)
+Question 14: (b)
+Question 15: (c)
+Question 16: (d)
+Question 17: (b)
+Question 18: (d)
+Question 19: (A)
+Question 20: (A)
+Question 21: $\cos^{-1}\left(\frac{1}{2}\right) + 2\sin^{-1}\left(\frac{1}{2}\right)$
+$\text{Sol}^n :-$
+$\cos^{-1}\left(\cos\frac{\pi}{3}\right) + 2\sin^{-1}\left(\sin\frac{\pi}{6}\right)$
+$= \frac{\pi}{3} + \frac{\pi}{3} = \frac{2\pi}{3}\text{ Ans}$
+Question 22: $\text{Volume of Sphere} = \frac{4}{3}\pi r^3, \quad r = 10\text{ cm}$
+$\frac{dv}{dr} = 4\pi r^2$
+$= 4 \times \pi \times 100$
+$= 400\pi\text{ cm}^3/\text{s}$ Ans
+Question 23: $\int \frac{e^{\tan^{-1}x}}{1+x^2} dx$
+Let, $\tan^{-1}x = t$
+$\frac{1}{1+x^2} dx = dt$
+$\int e^t dt$
+$= e^t = e^{\tan^{-1}x} + C\text{ Ans}$
+Question 24: $\vec{a} = 2\hat{i} + \lambda\hat{j} + \hat{k}$
+$\vec{b} = \hat{i} - 2\hat{j} + 3\hat{k}$
+$\vec{a} \cdot \vec{b} = 2 - 2\lambda + 3$
+$= 5 - 2\lambda$
+
+Now, $\vec{a} \cdot \vec{b} = |\vec{a}| \cdot |\vec{b}| \sin\theta \quad \theta \to 90\text{ (Perpendicular)}$
+$5 - 2\lambda = \sqrt{5+\lambda^2} \sqrt{14}$
+Question 25: $E = \{1, 3, 5\} = \frac{3}{6}, \quad F = \{2, 3\} = \frac{2}{6}, \quad P(E \cap F) = \frac{1}{6}$
+$P(E/F) = \frac{P(E \cap F)}{P(F)}$
+$= \frac{\frac{1}{6}}{\frac{2}{6}} = \frac{1}{2}$
+
+$P(F/E) = \frac{P(E \cap F)}{P(E)}$
+$= \frac{\frac{1}{6}}{\frac{3}{6}}$
+$P(F/E) = \frac{1}{3}\text{ Ans}$
+Question 26: $x = a(\theta - \sin\theta), \quad y = a(1 + \cos\theta)$
+$\frac{dx}{d\theta} = -a\cos\theta, \quad \frac{dy}{d\theta} = -2a\sin\theta$
+Now, $\frac{dy}{dx} = \frac{-2a\sin\theta}{-a\cos\theta} = \tan\theta\text{ Ans}$
+Question 27: $\int x \tan^{-1}x \, dx$
+let $f(x) = \tan^{-1}x \quad g(x) = x$
+$f'(x) = \frac{1}{1+x^2} dx \quad \int g(x) = \frac{x^2}{2}$
+$\frac{x^2}{2}\tan^{-1}x - \int \frac{x^2}{2(1+x^2)} dx$
+$\frac{x^2\tan^{-1}x}{2} - \frac{1}{2} \int \frac{x^2}{(1+x^2)} dx$
+$\frac{x^2}{2}\tan^{-1}x - \frac{1}{2} \int \frac{x^2+1-1}{1+x^2} dx$
+$\frac{x^2}{2}\tan^{-1}x - \frac{1}{2} \left[ \int \frac{x^2+1}{x^2+1} dx - \int \frac{1}{1+x^2} dx \right]$
+$\frac{x^2}{2}\tan^{-1}x - \frac{x}{2} + \frac{1}{2}\tan^{-1}x + C\text{ Ans}$
+Question 28: $\int_0^{\pi/4} \log(1+\tan x) \, dx$
+$\int_0^{\pi/4} \log(\sec x)$
+Question 29: $\frac{dy}{dx} + y\sec x = \tan x \to Q$
+$P = \sec x$
+$\text{I.F} = e^{\int \sec x \, dx}$
+$= e^{\log(\tan x)}$
+$\text{I.F} = \tan x$
+Question 30: $z = 200x + 500y$
+$x + 2y = 10$
+| x | 0 | 10 |
+|---|---|----|
+| y | 5 | 0  |
+
+$3x + 4y = 24$
+| x | 0 | 8 |
+|---|---|---|
+| y | 6 | 0 |
+
+$(0, 5) \to z = 2500$
+$(10, 0) \to z = 2000$
+$(0, 6) \to z = 3600$
+$(8, 0) \to z = 1600\text{ Minimal at }(8, 0)$
+Question 31: $P(A) = \frac{1}{2}, \quad P(B) = \frac{1}{3}$
+(i) $P(A \cap B) = P(A) \cdot P(B)$
+$= \frac{1}{2} \times \frac{1}{3} = \frac{1}{6}$
+
+(ii) $P(A/B) = \frac{P(A \cap B)}{P(B)} = \frac{\frac{1}{6}}{\frac{1}{3}} = \frac{3}{6} = \frac{1}{2}$
+$P(B/A) = \frac{\frac{1}{6}}{\frac{1}{2}} = \frac{2}{6} = \frac{1}{3}\text{ Ans}$
+Question 32: $A = \{1, 2, 3, 4, 5\}$
+$R \to \{(a, b) : (a-b)\text{ is even}\}$
+
+(i) Reflexive :- $b \in A$
+$R \to \{(a, a) : (a-a)\text{ is even}\}$
+So, It is reflexive
+
+(ii) Transitive :- this relation is also transitive as the above conditions
+$R \to \{(a, b) : a-b\text{ is even}\} \quad (a, b) \in (b, c)$
+
+(iii) Symmetric :- $(a, b) \in (b, a) \in$
+This relation is also a symmetric $\text{rel}^n$
+
+So, this is a equivalence relation because it has all categories.
+Also,
+$\{1, 3, 5\}$ related to each other because each element of same set.
+Hence, $\{2, 4\}$ also related to each other
+but $\{1, 3, 5\} \quad \{2, 4\}$ does not related because both has different elements.
+Question 33: $A = \begin{pmatrix} 2 & -3 & 5 \\ 3 & 2 & -4 \\ 1 & 1 & -2 \end{pmatrix}$
+$|A| = 2(0) + 3(-2) + 5(1) = -6 + 5 = -1$
+$M_{11} = 0 \quad a_{11} = 0$
+$M_{12} = -2 \quad a_{12} = 2$
+$M_{13} = 1 \quad a_{13} = 1$
+$M_{21} = 1 \quad a_{21} = -1$
+$M_{22} = -9 \quad a_{22} = -9$
+$M_{23} = 5 \quad a_{23} = -5$
+$M_{31} = 2 \quad a_{31} = 2$
+$M_{32} = -23 \quad a_{32} = 23$
+$M_{33} = 13 \quad a_{33} = 13$
+$\operatorname{adj} A = \begin{bmatrix} 0 & 2 & 1 \\ -1 & -9 & -5 \\ 2 & 23 & 13 \end{bmatrix}$
+
+$A^{-1} = \frac{1}{|A|}\operatorname{adj} A$
+$= -1 \begin{bmatrix} 0 & 2 & 1 \\ -1 & -9 & -5 \\ 2 & 23 & 13 \end{bmatrix}$
+$\text{eq}^n\text{s} :-$
+$2x - 3y + 5z = 11$
+$3x + 2y - 4z = -5$
+$x + y - 2z = -3$
+$X = A^{-1} B$
+$\begin{bmatrix} x \\ y \\ z \end{bmatrix} = \frac{1}{-1}\begin{bmatrix} 0 & 2 & 1 \\ -1 & -9 & -5 \\ 2 & 23 & 13 \end{bmatrix}\begin{bmatrix} 11 \\ -5 \\ -3 \end{bmatrix}$
+$= \frac{1}{-1}\begin{bmatrix} 0 - 10 - 3 \\ -11 + 45 + 15 \\ 22 - 115 - 39 \end{bmatrix}$
+$= \frac{1}{-1}\begin{bmatrix} -13 \\ 49 \\ -132 \end{bmatrix} = \begin{bmatrix} 13 \\ -49 \\ 132 \end{bmatrix}$
+$\begin{bmatrix} x \\ y \\ z \end{bmatrix} = \begin{bmatrix} 13 \\ -49 \\ 132 \end{bmatrix}$
+$2(13) - 3(-49) + 5(132) = 11$
+$26 +$
+Question 34: $x^2 + y^2 = 16$
+$y^2 = 16 - x^2$
+$y = \sqrt{4^2 - x^2}$
+Now,
+$dA = \int y \, dx$
+$A = \int \sqrt{4^2 - x^2} \, dx$
+$A = \frac{x}{2}\log |x + \sqrt{16-x^2}| + 8\sin^{-1}\frac{x}{4} + C\text{ Ans}$
+Question 35: $\vec{r} = (\hat{i} + 2\hat{j} + 4\hat{k}) + \lambda(2\hat{i} + 3\hat{j} + 6\hat{k})$
+$\vec{r} = (3\hat{i} + 3\hat{j} - 5\hat{k}) + \mu(2\hat{i} + 3\hat{j} + 6\hat{k})$
+$\vec{a_1} = \hat{i} + 2\hat{j} + 4\hat{k}$
+$\vec{a_2} = 3\hat{i} + 3\hat{j} - 5\hat{k}$
+$(\vec{a_2} - \vec{a_1}) = (3-1)\hat{i} + (3-2)\hat{j} + (-5-4)\hat{k}$
+$\vec{a_2} - \vec{a_1} = 2\hat{i} + \hat{j} - 9\hat{k}$
+$\vec{b} = (2\hat{i} + 3\hat{j} + 6\hat{k})\text{ [}\parallel\text{ lines]}$
+$\vec{b} \times (\vec{a_2} - \vec{a_1}) = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 2 & 3 & 6 \\ 2 & 1 & -9 \end{vmatrix}$
+$= (-27-6)\hat{i} - (-18-12)\hat{j} + (2-6)\hat{k}$
+$= -33\hat{i} + 30\hat{j} - 4\hat{k}$
+Now,
+$d = \frac{|\vec{b} \times (\vec{a_2} - \vec{a_1})|}{|\vec{b}|}$
+$d = \frac{-33\hat{i} + 30\hat{j} - 4\hat{k}}{7}\text{ Ans}$
+Question 36: (i) $h = 6r$
+because, $r = \frac{1}{6}h$
+(ii) $S(r) = 2\pi r^3$
+Question 37: (i) $P(E_2) = \frac{0.5}{100} = \frac{5}{1000} = 0.005$
+$P(E_1) = 0.999$
+Question 38: $\vec{F_1} = 2\hat{i} - \hat{j} + \hat{k}$
+$\vec{F_2} = \hat{i} + 3\hat{j} - 2\hat{k}$
+$\vec{F_3} = -2\hat{i} + \hat{j} - 3\hat{k}$
+(i) $\vec{F} = \vec{F_1} + \vec{F_2} + \vec{F_3}$
+$\vec{F} = \hat{i} + 3\hat{j} - 4\hat{k}$
+(ii) $\vec{PQ} = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}$
+$= \sqrt{(5-1)^2 + (4-2)^2 + (1-3)^2}$
+$= \sqrt{4^2 + 2^2 + (-2)^2}$
+$= \sqrt{16+4+4}$
+$d = \sqrt{24}$
+(iii) $\vec{F} \cdot \vec{d} =$

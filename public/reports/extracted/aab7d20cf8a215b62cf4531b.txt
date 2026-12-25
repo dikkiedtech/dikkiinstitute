@@ -1,0 +1,36 @@
+Question 1: (b)
+Question 2: (a)
+Question 3: (a)
+Question 4: (c)
+Question 5: (d)
+Question 6: (c)
+Question 7: (c)
+Question 8: (b)
+Question 9: (a)
+Question 10: (a)
+Question 11: (a)
+Question 12: (a)
+Question 13: Transition element exhibit variable oxidation state because of unfilled d-orbital. The element showing the maximum no of oxidation state is: Manganese (Mn) from +2 to +7.
+Question 14: Mn²⁺ No. of unpaired electron: 5 μ=√n(n+2) μ=√5(5+2) μ=√35 μ = 5.92 BM
+Question 15: The electronic configuration of Cu¹⁺ is 4s⁰3d¹⁰ and Cu²⁺ is 4s⁰3d⁹. Cu¹⁺ is colourless because of fullyfilled d-orbital and Cu²⁺ is coloured because of unfilled d orbital.
+Question 16: Interstitial Compounds: Interstitial compounds are those compounds that are formed when small atoms are trapped inside the crystal lattice of metals. They have high melting point because of crystal lattice of metals.
+Question 17: (a) Enthalpy of atomization of zinc is lowest in 3d-series because of fullyfilled d-orbital. (b) Transition metals and their many compounds act as good catalysts because they can form d-d interactions due to unfilled d-orbitals
+Question 18: (a) Electronic configuration of Cr²⁺: [Ar] 4s⁰ 3d⁴. Electronic configuration of Mn³⁺: [Ar] 4s⁰ 3d⁴. Cr²⁺ is a reducing agent because of by giving a small amount of energy 4s orbital gives its electrons. When Mn³⁺ is highly stable metal with 4s²3d⁵ it requires high amount of energy to removes electrons that's why it is an oxidising agent.
+Question 19: (a) Because in oxidation state they requires high amount of energy for removal of electrons. (b) Because oxygen can form two bonds at a time while fluorine can form only one bond. (c) CrO₄²⁻ is yellow while Cr₂O₇²⁻ is orange because of amount of no. of oxygen atoms.
+Question 20: (a) 2MnO₄⁻ + 8H⁺ + 5C₂O₄²⁻ -> 2Mn⁺ + 10CO₂ + 8H₂O
+(b) 2MnO₄⁻ + 5Fe²⁺ + 8H⁺ -> 2Mn⁺ + 4H₂O + 5Fe³⁺
+(c) 10I⁻ + 2MnO₄⁻ + 16H⁺ -> 2Mn⁺ + 8H₂O + 5I₂
+Question 21: NO ANSWER PROVIDED
+Question 22: The trend in atomic radii of the 3d series element from Scandium (Sc) to zinc (Zn.). Firstly, the atomic radii decreases due to decrease in density and then suddenly starts increasing till Cu and then atomic radii of zinc (Zn) decreases. Sc > Ti > V > Cr < Mn < Fe < Co < Cu > Zn
+Question 23: Case Study- (i) Because atomic radii of transition metals decrease with increase in atomic number. (ii) Copper (Cu) (iii) The second ionization enthalpies at Cr and Cu as compared to their neighbours because they have stable d-orbital. Electronic Configuration of Cr: [Ar] 4s¹ 3d⁵ Electronic configuration of Cu: [Ar] 4s¹ 3d¹⁰
+Question 24: NO ANSWER PROVIDED
+Question 25: (a) Transition metals readily form alloys. Alloys are formed by mixing two or more metals.
+(b) Sc³⁺ is colourless in aqueous solⁿ because in +3 ionic state, Sc scadium d-orbital is empty. Sc³⁺: [Ar] 4s⁰ 3d⁰
+(c) Because Mn²⁺ has fully filled d-orbital where as Fe²⁺ has unfilled d-orbital.
+(d) E°(Mn³⁺/Mn²⁺) value is highly positive becaus Mn is a strong oxidising agent.
+Question 26: (b) manganate [A drawing of a central Mn atom double-bonded to an O atom above and to the left, and single-bonded to an O atom below and to the right] - Green - diamagnetic.
+Paramanganate [A drawing of a central Mn atom double-bonded to O atoms above, below, and to the left, and single-bonded to an O atom to the right] - Purple - Paramagnetic
+Question 27: (a) (i) Cr₂O₇²⁻ + 3H₂S + H⁺ -> 2Cr + 6H⁺ + 3S + H₂O
+(ii): 2MnO₄⁻ + H₂O + I⁻ -> 2Mn + OH⁻ + IO₃⁻
+(iii) 2CrO₄²⁻ + 2H⁺ -> 2Cr + 2H₂O₂
+(b) Because HCl is a strong acid that's why it is not used to acidify a permanganate solution in volumetric estimation.

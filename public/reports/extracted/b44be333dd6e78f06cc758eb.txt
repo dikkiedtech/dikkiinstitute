@@ -1,0 +1,118 @@
+Question 1: Glyacine.
+Question 2: Glycosidic linkage.
+Question 3: Bear foot.
+Question 4: Zwitterion :- when In aqueous solution :- Carboxylic acid present in amino acid loose proton & -NH₂ grp present in amino acid accept the proton.
+CH₃-CH(NH₂)-COOH ⇌ CH₃-CH(NH₃⁺)-COO⁻
+(Zwitter ion)
+Question 5: Sucrose is classified as a non-reducing sugar because free aldehydic grp is not present.
+Question 6: Purine base present in DNA & RNA are adenine and Gaunine.
+Question 7: Glycogen
+Question 8: Polynucleotidester char linkage.
+Question 9: globular Protein :- when polypeptide chain are present as 3-D star structure.
+They are water insoluble
+For ex:- Insulin & Albumins.
+Fibrous protein :- when polypeptide chains run parallel, held together with hydrogen & disulphide.
+They are water soluble.
+For ex:- Keratin & myosin.
+Question 10: Essential amino acids :- which can't be synthesis in our body & important to take diet.
+For ex:- Leucine & isoleucine.
+Non-essential amino acid :- which can be synthesis in our body
+For ex:- Glyacine
+Question 11: Chemical Rxn of D-Glucose with
+(i) HI
+On prolonged heating of D-glucose with HI, give n-hexane which suggest six C-atom are present in straight chain.
+CHO-(CHOH)₄-CH₂OH --HI--> CH₃-(CH₂)₄-CH₃
+(ii) Bromine water
+On heating of D-glucose with mild oxidising agent like Bromine water suggest that aldehydic grp is present in place of Carbonyl grp.
+CHO-(CHOH)₄-CH₂OH --Br₂--> COOH-(CHOH)₄-CH₂OH
+Question 12: Nucleoside
+(i) Base is present at 1' position of β-D-Ribose.
+(ii) [Image of a nucleoside structure]
+Nucleotide
+(i) when nucleoside is linked with phosphoric acid at 5' position
+(ii) [Image of a nucleotide structure]
+Question 13: Denaturation of Proteins :- When protein lose it biological 3-D structure, globular unfold, helix uncoiled due to chemical changes such as effect on pH, H-bonding deffected, Physical changes such as temp. & pressure change;
+No, Denaturation doesn't effect 1° structure of proteins it only affect 2° & 3° structure of protein.
+Question 14: (i) Lactose :- B-D-galactose + B-D-glucose.
+(ii) Maltose :- B-glucose + glucose.
+Question 15: Water soluble :- Vitamine C & vitamin B₆
+Fat soluble :- Vitamin A & vitamin D.
+Question 16: Secondary structure of Protein :- when polypeptide chain is rotated.
+α Helix :- when polypeptide is rotated acc. to Right hand screw rule in form of helix
+β-pleated sheet :- when polypeptide chain is streched out completely and held by H-bonding with another chain
+Question 17: (i) On Rxn of D-glucose with hydroxlamine (NH₂OH) give oxime which suggest the presence of carbonyl grp.
+CHO-(CHOH)₄-CH₂OH --NH₂OH/-H₂O--> HC=N-OH-(CHOH)₄-CH₂OH
+D-glucose Oxime.
+(ii) On rxn of D-glucose with acetic anhydride, give glucose pentacetate which confirm the presence of hydroxy grp.
+CHO(CHOH)₄CH₂OH --(CH₃CO)₂O--> CHO(HCOCOCH₃)₄CH₂OH
+D-glucose glucose pentacetate.
+Question 18: Starch.
+(i) It consist of α-Glucose.
+(ii) Held together by α-links.
+(iii) consist of amylose & amylopectine.
+[Image showing two alpha-glucose units linked by an alpha-glycosidic bond, labeled α-Glucose, α-link, α-Glucose]
+Question 19: (i) Anomers :- Two cytais cyclic compounds different due to position Hydroxy grp at C1.
+For ex α-Glucose & β-Glucose.
+[Image of α-Glucopyranose] α-Glucopyranose
+[Image of β-Glucopyranose] β-Glucopyranose
+(ii) Haworth structure of α-Glucopyranose.
+[Image of α-Glucopyranose labeled with carbons 1-6]. α-Glucopyranose.
+Question 20: DNA.
+(i) Sugar moiety is B-D-deoxyribose
+(ii) [Image of β-D-deoxyribose]
+(iii) Adenine, Gaunine, Thymine, Cytosine.
+RNA.
+(i) sugar moiety is B-D-ribose
+(ii) [Image of β-D-ribose]
+(iii) adenine, Gaunine, cytosine, Uracil.
+Question 21: (i) Vitamin C be supplied regularly in our diet because it is water soluble vitamin and excetred by urine easily.
+(ii) Bleeding of Gums.
+(iii) Enzymes are biocatalyst that catalyse biochemical rxn.
+Dec activation energy.
+Maltase, lactase etc.
+Question 22: (i) Hydrogen cyanide :- when D-glucose is treated with HCN, gives hydroxy cyanio confirm the presence of Carbonyl grp.
+CHO-(CHOH)₄-CH₂OH --HCN--> CN-C(OH)-(CHOH)₄-CH₂OH
+(ii) Nitric acid (HNO₃) :- Both glucose & gluconic acid react with nitric acid to give di carboxylic acid, saccharide which confirm the presence of 1° ol.
+CHO-(CHOH)₄-CH₂OH --HNO₃--> COOH-(CH-OH)₄-COOH <--HNO₃-- COOH-(CHOH)₄-CH₂OH
+Question 23: (a) open chain structure of D-glucose. (C₆H₁₂O₆)
+CHO-CH(OH)-CH(OH)-CH(OH)-CH(OH)-CH₂OH
+(i) Rxn with HI
+On prolonged heating with HI, gives n-hexane which suggest that all six C-atom are in straight chain.
+CHO-(CHOH)₄-CH₂OH --HI--> CH₃-CH₂-CH₂-CH₂-CH₂-CH₃
+(ii) Rxn with HCN :- when glucose is treated with HCN, gives hydroxylcyano grp which suggest presence of carbonyl grp.
+CHO-(CHOH)₄-CH₂OH --HCN--> CN-C(OH)-(CHOH)₄-CH₂OH
+(iv) Rxn with Bromine water
+when glucose is heated with mild oxidising agent like Bromine water confirm that carbonyl grp is present at aldehydic grp as it give carboxylic acid as product
+CHO-(CHOH)₄-CH₂OH --Br₂--> COOH-(CHOH)₄-CH₂OH
+(iii) Rxn with NH₂OH :- when glucose is heated with hydroxylamine (NH₂OH) gives oxime as product which confirm the presence carbonyl grp.
+CHO-(CHOH)₄-CH₂OH --NH₂OH--> CH=NOH-(CHOH)₄-CH₂OH Oxime.
+Aldehyde grp contain
+(b) Glucose contain aldehyde grp but does not give 2,4-DNP test. This indicate that aldehydic grp is not free.
+Question 24: (a) -> Primary structure of Protein :- specific sequence of amino grp.
+-> Secondary structure of Protein :- consist of 2 structure
+(i) α-Helix :- when peptide polypeptide chain is rotated acc to Right hand screw rule & give helix like structure
+(ii) β-pleated sheet :- when polypeptide chain is extend completely & held by H-bonding.
+=> Tertiary structure of protein :- when secondary structure to rotate for further to give 3D structure.
+=> Quaternary structure of protein :- wispatial arrangment of sub-units
+(b) Types of bond stabilize the tertiary structure.
+(i) H-bonding
+(ii) Electrostatic forces
+(iii) Van-der waals forces
+(iv) Disulphide Bond.
+(C) Due to denaturation of egg, water present in egg loose its biological character. Coagulation of egg take place.
+Question 25: (a) Nucleic acid :- Polymer of nucleotide.
+Two primary biological function :-
+(i) Transmission of Heredity character.
+(ii) biosynthesis of protein.
+(b) Chemical composition of DNA.
+(i) Adenine (ii) Thymine (iii) Cytosine (iv) Gaunine.
+Base pair in DNA.
+Adenine link with Thymine by double bond (A=T).
+Gaunine link with Cytosine by Trible bond (C≡G).
+(C) Structure of RNA.
+Sugar moiety is B-D-Ribose.
+Single strand Helix.
+Contains.
+(m-RNA) -> messenger RNA.
+(t-RNA) -> transfer RNA.
+(r-RNA) -> Ribosome RNA.

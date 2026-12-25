@@ -1,0 +1,135 @@
+Question 1: 13X1 and 1X13
+Question 2: [x-y 2; 3 x+y] = [-1 2; 3 6]
+x-y = -1
+x+y = 3 - (1) [as it is equal matrics]
+By elimination
+x-y = -1
+x+y = 3
+2x = 2
+x=1
+put value of x=1 in eq n - (1)
+1+y = 3
+y = 2
+Question 3: zero matrix
+Question 4: a_2x2
+a_22 = |-3(2)+2|/2
+a_22 = (6+2)/2 = 8/2
+a_22 = 4
+Question 5: Given A²=A
+I + A² + 2IA - 3A
+I + A + 2IA - 3A
+I + 2IA - 2A
+Question 6: AᵀBᵀ - BᵀAᵀ
+Question 7: 2
+Question 8: 2X2 Square matrix
+Question 9: Y = [3 2; 1 4] - (1)
+2X + Y = [1 0; -3 2] - (2)
+2X = [1 0; -3 2] - [3 2; 1 4] from eq (1) and (2)
+2X = [-2 -2; -4 -2]
+x = [-1 -1; -2 -1]
+Question 10: Let
+A = [0 2; 2 3] B = [0 4; 4 3]
+Aᵀ = [0 2; 2 3] Bᵀ = [0 4; 4 3]
+∴ it's a symetric matrix
+AB - BA
+[0 2; 2 3] [0 4; 4 3] - [0 4; 4 3] [0 2; 2 3]
+[(0+8) (0+6); (0+12) (8+9)] - [(0+8) (0+12); (0+6) (8+9)]
+[8 6; 12 17] - [8 12; 6 17]
+[0 -6; 6 0]
+i. it's a screw symetric matrix As it's sum is 0.
+Question 11: Cos θ [cos θ sin θ; -sin θ cos θ] + Sin θ [sin θ -cos θ; cos θ sin θ]
+[cos²θ sinθcosθ; -sinθcosθ cos²θ] + [sin²θ -cosθsinθ; sinθcosθ sin²θ]
+[cos²θ+sin²θ sinθcosθ-cosθsinθ; -sinθcosθ+sinθcosθ cos²θ+sin²θ]
+[1 0; 0 1]
+Question 12: A = [1 -2 3; -4 2 5] B = [2 3; 4 5; 2 1]
+AB = [1 -2 3; -4 2 5] [2 3; 4 5; 2 1]
+[(2-8+6) (3-10+3); (-8+8+10) (-12+10+5)] = [0 -10; 10 3]
+As transpose of (AB)ᵀ is same as AB
+[0 10; -10 3] != [0 -10; 10 3]
+As AB is 2x2 order matrix ∴ It's a square matrix
+Question 13: A = [3 5; 1 -1]
+Sum of symmetric and screw symmetric = 1/2(A+Aᵀ) + 1/2(A-Aᵀ)
+Aᵀ = [3 1; 5 -1]
+Sum of symmetric and screw symmetric = 1/2 ([3 5; 1 -1] + [3 1; 5 -1]) + 1/2 ([3 5; 1 -1] - [3 1; 5 -1])
+1/2 ([6 6; 6 -2] + [0 4; -4 0])
+1/2 [6 10; 2 -2] = [3 5; 1 -1]
+Sum of Symmetric and screw Symmetric = [3 5; 1 -1]
+Question 14: f(x) = [cosx -sinx 0; sinx cosx 0; 0 0 1]
+let : f(y) = [cosy siny 0; -siny cosy 0; 0 0 1]
+LHS
+f(x) . f(y)
+[cosx -sinx 0; sinx cosx 0; 0 0 1] [cosy -siny 0; siny cosy 0; 0 0 1]
+[(cos²x+sin²x) (cosxsinx-sinxcosx) (0+0+0); (sinxcosx-cosxsinx) (sin²x+cos²x) (0); (0+0+0) (0+0+0) (0+0+1)]
+[1 0 0; 0 1 0; 0 0 1]
+RHS F(x+y)
+fx+fy
+[cosx -sinx 0; sinx cosx 0; 0 0 1] + [cosx sinx 0; -sinx cosx 0; 0 0 1]
+[1 0 0; 0 1 0; 0 0 1]
+∴ LHS = RHS
+Question 15: X [1 2 3; 4 5 6] = [-7 -8 -9; 2 4 8]
+X = [-7 -8 -9; 2 4 8] [1 2 3; 4 5 6]⁻¹
+X = [-7 -8 -9; 2 4 8] [1 4; 2 5; 3 6]
+X = [(-7-16+27) (-48+20+48); (2+8+24) (8+20+48)]
+X = [(-43-7); (34)] [(28+48); (28+48)]
+X = [-50; 34] [86; 76]
+Question 16: A = [3 1; -1 2]
+A² = [3 1; -1 2] [3 1; -1 2]
+[(9-1) (3+2); (-3-2) (-1+4)]
+[8 5; -5 3]
+5A = 5 x [3 1; -1 2] = [15 5; -5 10]
+7I = 7 [1 0; 0 1] = [7 0; 0 7]
+To prove: A² - 5A + 7I = 0
+[8 5; -5 3] - [15 5; -5 10] + [7 0; 0 7]
+[-7 0; 0 -7] + [7 0; 0 7] = 0
+Hence proved
+Question 17: Section - D
+A = [1 0 2; 0 2 1; 2 0 3]
+To prove :- A³ - 6A² + 7A + 2I = 0
+A² = A X A
+[1 0 2; 0 2 1; 2 0 3] [1 0 2; 0 2 1; 2 0 3]
+[(1+0+4) (0+0+0) (2+0+6); (0+0+2) (0+4+0) (0+2+3); (2+0+6) (0+0+0) (4+0+9)]
+[5 0 8; 2 4 5; 8 0 13]
+A³ = A² x A
+[5 0 8; 2 4 5; 8 0 13] [1 0 2; 0 2 1; 2 0 3]
+[(5+0+16) (0+0+0) (10+0+24); (2+0+10) (0+8+0) (4+4+15); (8+0+26) (0+0+0) (16+0+39)]
+[21 0 34; 12 8 23; 34 0 55]
+6A²
+6 x [5 0 8; 2 4 5; 8 0 13]
+[30 0 48; 12 24 30; 48 0 78]
+7A
+7 [1 0 2; 0 2 1; 2 0 3] = [7 0 14; 0 14 7; 14 0 21]
+2I = [2 0 0; 0 2 0; 0 0 2]
+To prove A³ - 6A² + 7A + 2I = 0
+[21 0 34; 12 8 23; 34 0 55] - [30 0 48; 12 24 30; 48 0 78] + [7 0 14; 0 14 7; 14 0 21] + [2 0 0; 0 2 0; 0 0 2]
+[-9 0 -14; 0 -16 -7; -14 0 -23] + [7 0 14; 0 14 7; 14 0 21] + [2 0 0; 0 2 0; 0 0 2]
+[-2 0 0; 0 -2 0; 0 0 -2] + [2 0 0; 0 2 0; 0 0 2] = 0
+Hence Proved
+Question 18: 
+| | Interest |
+|---|---|
+| trust A | 5% |
+| trust B | 7% |
+Question 19: A = [2 -1; 3 4] B = [5 2; 7 4] C = [2 5; 3 8] D = [5 2; 7 2]
+To find - D matrix
+AB = [2 -1; 3 4] [5 2; 7 4]
+= [10-7 4-4; 15+28 6+16]
+= [3 0; 43 32]
+If D matrix is [5 2; 7 2]
+then CD - AB
+[2 5; 3 8] [5 2; 7 2] - [3 0; 43 32]
+Question 20: 
+| School | fans | Mats | Plates |
+|---|---|---|---|
+| A | 40 | 50 | 20 |
+| B | 25 | 40 | 30 |
+| C | 35 | 50 | 40 |
+Cost of 1 fans - 25
+Cost of 1 Mat - 100
+Cost of 1 Plates - 50
+[40 50 20; 25 40 30; 35 50 40] [25; 100; 50]
+[(1000+5000+1000); (2500+4000+3000); (875+5000+2000)]
+[7000; 9500; 7875]
+∴ fund Collected by
+School A = 7000
+School B = 9500
+School C = 7875

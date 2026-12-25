@@ -1,0 +1,173 @@
+Question 1: d/dx Sin(x²+5) = cos(x²+5) x d/dx (x²+5)
+= cos(x²+5) x 2x
+= 2x cos(x²+5) (b) ✓
+
+Question 2: y = e^sinx
+dy/dx = d/dx e^sinx = e^sinx x d/dx sinx
+= e^sinx x cosx (b)✓
+
+Question 3: tan⁻¹x + cot⁻¹x
+d/dx tan⁻¹x + d/dx cot⁻¹x
+1/(1+x²) - 1/(1+x²) = 0 (b) ✓
+
+Question 4: x = a cost y = a sint
+dx/dt = d/dt a cost → dx/dt = -a x Sint
+dy/dt = d/dt a sint → dy/dt = a cost
+dy/dx = (dy/dt) x (dt/dx) = a cost / -a sint
+dy/dx = -cot t (d)✓
+
+Question 5: d/dx log(cose^x)
+= 1/cose^x x d/dx cose^x
+= 1/cose^x x -Sine^x x d/dx e^x
+= 1/cose^x x -Sine^x x e^x
+= -Sine^x/cose^x x e^x
+= -tane^x x e^x
+
+Question 6: y = sec(tan√x)
+dy/dx = d/dx sec(tan√x)
+= sec(tan√x)tan(tan√x) x d/dx tan√x
+= sec(tan√x)tan(tan√x) x sec²√x x d/dx √x
+= sec(tan√x)tan(tan√x)sec²√x x 1/(2√x)
+(b) ✓
+
+Question 7: (b) ✓
+
+Question 8: (a) ✓
+
+Question 9: (b) ✓
+
+Question 10: (c) ✓
+
+Question 11: (b) ✓
+
+Question 12: (a) ✓
+
+Question 13: (a) ✓
+
+Question 14: (d) ✓
+
+Question 15: (a) ✓
+
+Question 16: (b) ✓
+
+Question 17: (b)
+
+Question 18: (c)
+
+Question 19: (b) ✓
+
+Question 20: (a) ✓
+
+Question 21: y = cos⁻¹((1-x²)/(1+x²))
+x -> tanθ
+y = cos⁻¹((1-tan²θ)/(1+tan²θ))
+y = cos⁻¹(cos2θ)
+y = 2θ
+θ -> tan⁻¹x [From above]
+y = 2tan⁻¹x
+dy/dx = 2 x 1/(1+x²) = 2/(1+x²) Ans
+
+Question 22: find dy/dx 2x+3y = siny
+d/dx 2x + d/dx 3y = d/dx siny
+2 + 3 dy/dx = cosy x dy/dx
+2 = cosy dy/dx - 3 dy/dx
+2 = dy/dx [cosy-3]
+dy/dx = 2/(cosy-3) Ans
+
+Question 23: y = log(√x + 1/√x)
+dy/dx = d/dx log(√x + 1/√x)
+= 1/(√x+1/√x) x [d/dx √x + d/dx 1/√x]
+= 1/(√x+1/√x) x [1/(2√x) -1/2 x^(-3/2)]
+dy/dx = 1/(√x+1) [1/(2√x) - 1/(2(√x)³)] Ans
+
+Question 24: y = (sinx)^cosx
+logy = log(sinx)^cosx
+diff w.r.t x logy = cosx . log(sinx)
+d/dx logy = d/dx cosx . log(sinx)
+1/y dy/dx = cosx x d/dx log(sinx) + log(sinx) x d/dx cosx
+1/y dy/dx = cosx x 1/sinx x d/dx sinx + log(sinx) x -sinx
+1/y dy/dx = cosx/sinx x cosx + log(sinx) (-sinx)
+1/y dy/dx = cotx cosx - log(sinx)sinx
+dy/dx = y[cotx cosx - log(sinx)sinx]
+dy/dx = (sinx)^cosx [cotx cosx - log(sinx)sinx] Ans
+
+Question 25: y = A Sinx + Bcosx
+Prove d²y/dx² + y = 0
+dy/dx = d/dx Asinx + d/dx Bcosx
+= A d/dx sinx + B d/dx cosx
+dy/dx = A cosx - B sinx
+d²y/dx² = d/dx Acosx - d/dx Bsinx
+d²y/dx² = -A sinx - B cosx
+Now
+y + d²y/dx² = Asinx + Bcosx - Asinx - Bcosx = 0
+
+Question 26: Siny = x Sin(a+y) Prove dy/dx = Sin²(a+y)/Sina
+d/dx Siny = d/dx x.Sin(a+y)
+cosy x dy/dx = x x d/dx Sin(a+y) + Sin(a+y) x d/dx x
+cosy x dy/dx = x x cos(a+y) x d/dx(a+y) + Sin(a+y)
+cosy x dy/dx = x x cos(a+y) x dy/dx + Sin(a+y)
+cosy x dy/dx = x cos(a+y) dy/dx + Sin(a+y)
+Cosy dy/dx - xcos(a+y)dy/dx = Sin(a+y)
+dy/dx (cosy - xcos(a+y)) = Sin(a+y)
+dy/dx = Sin(a+y)/(cosy - xcos(a+y))
+
+Question 27: x=a(cost+tsint). y=a(sint-tcost) find d²y/dx
+x = a(cost + t sint)
+logx = log a (cost + tsint)
+d/dt logx = d/dt log a (cost + tsint)
+1/x dx/dt = loga x d/dt(cost+tsint) + (cost+tsint) x d/dt loga
+1/x dx/dt = log a x (-sint+cost) + cost+tsint x 0
+1/x dx/dt = -loga sint + loga tcost
+dx/dt = x[loga tcost - loga sint]
+y = a(sint - tcost)
+
+Question 28: NO ANSWER PROVIDED
+
+Question 29: y = (logx)ˣ + x^logx
+Let y = u+v
+dy/dx = du/dx + dv/dx
+u = (logx)ˣ
+logu = log(logx)ˣ
+logu = x.log(logx)
+d/dx logu = d/dx x.log(logx)
+1/u du/dx = x * 1/logx * 1/x + log(logx) x 1
+1/u du/dx = 1/logx + log(logx)
+du/dx = u[1/logx + log(logx)]
+du/dx = (logx)ˣ[1/logx + log(logx)]
+v = x^logx
+logv = log x^logx
+logv = logx.logx
+d/dx logv = d/dx logx.logx
+1/v dv/dx = logx * 1/x + logx * 1/x
+dv/dx = v[2logx/x]
+dv/dx = x^logx [2logx/x]
+dy/dx = (logx)ˣ[1/logx + log(logx)] + x^logx[2logx/x]
+
+Question 30: NO ANSWER PROVIDED
+
+Question 31: NO ANSWER PROVIDED
+
+Question 32: NO ANSWER PROVIDED
+
+Question 33: NO ANSWER PROVIDED
+
+Question 34: NO ANSWER PROVIDED
+
+Question 35: y = x^sinx + (sinx)^cosx
+dy/dx = du/dx + dv/dx
+u = x^sinx
+logu = logx^sinx
+logu = sinx . logx
+d/dx logu = d/dx sinx.logx
+1/u du/dx = sinx x 1/x + logx x cosx
+du/dx = u[sinx/x + logx cosx]
+du/dx = x^sinx[sinx/x + logx cosx]
+V = (sinx)^cosx
+logV = log(sinx)^cosx
+logV = cosx . log Sinx
+d/dx logV = d/dx cosx . log Sinx
+1/v dv/dx = cosx x 1/sinx x cosx + logSinx x -Sinx
+1/v dv/dx = cotx cosx - log(sinx)Sinx
+dv/dx = V[cotx cosx - log(sinx)Sinx]
+dv/dx = (Sinx)^cosx[cotx cosx - log(sinx)Sinx]
+dy/dx = x^sinx[sinx/x + logxcosx] + (Sinx)^cosx[cotxcosx - logsinx]

@@ -1,0 +1,214 @@
+All of the student's transcribed answers already correctly correspond to their true question numbers in the test paper and marking scheme. Below is the verified list with identical numbering, steps, and wording preserved:
+
+---
+
+**Question 1:** 
+$T_n = 5n - 3$
+$T_{10} = 5 \times 10 - 3$
+$= 50 - 3$
+$= 47$
+
+**Question 2:** 
+First term = 2
+Common difference = 3
+
+**Question 3:** 
+No, the sequence of prime nubers is not an A.P. because the difference between them is not fixed.
+
+**Question 4:** 
+$1, 4, 7, 10, 13, 16, 19 \dots\dots$
+
+**Question 5:** 
+We can find the combined average of two collection by simply adding their averages and dividing by 2 when the two collections are not in the form of fraction or decimal.
+
+**Question 6:** 
+$10\% + 20\% = 30\%$
+
+$30\%$ is the combined concentration of jaggery when both glasses are combined.
+
+**Question 7:** 
+$t_n = 3n - 4$
+
+$t_1 = 3 \times 1 - 4$
+$= 3 - 4$
+$= -1$
+
+$t_2 = 3 \times 2 - 4$
+$= 6 - 4$
+$= 2$
+
+$t_3 = 3 \times 3 - 4$
+$= 9 - 4$
+$= 5$
+
+$t_4 = 3 \times 4 - 4$
+$= 12 - 4$
+$= 8$
+
+$t_5 = 3 \times 5 - 4$
+$= 15 - 4$
+$= 11$
+
+**Question 8:** 
+$t_n = 2 - 5n$
+
+$t_1 = 2 - 5 \times 1$
+$= 2 - 5$
+$= -3$
+
+$t_2 = 2 - 5 \times 2$
+$= 2 - 10$
+$= -8$
+
+$t_3 = 2 - 5 \times 3$
+$= 2 - 15$
+$= -13$
+
+$t_4 = 2 - 5 \times 4$
+$= 2 - 20$
+$= -18$
+
+$t_5 = 2 - 5 \times 5$
+$= 2 - 25$
+$= -23$
+
+**Question 9:** 
+$t_n = 3n - 7$
+
+$t_{12} = 3 \times 12 - 7$
+$= 36 - 7$
+$= 29$
+
+$t_{18} = 3 \times 18 - 7$
+$= 54 - 7$
+$= 47$
+
+**Question 10:** 
+Yes, the sequence $-5, -1, 3, 7 \dots$ is an A.P. because the difference between the terms is equal.
+$t_n = -5 + 4n$
+
+**Question 11:** 
+$S_n = \frac{n(n+1)}{2}$
+
+$S_{100} = \frac{100(100+1)}{2}$
+$= \frac{100 \times 101}{2} = \frac{10100}{2} = 5500$
+
+**Question 12:** 
+Section A:
+Students = 30
+Average score = 72
+
+Section B:
+Students = 25
+Average score = 76
+
+Combined average =
+$= \frac{76 + 72}{2}$
+$= \frac{148}{2} = 74$
+
+The average score is 74.
+
+**Question 13:** 
+Concentration of jaggery in 500 ml lemonade
+$500\text{ ml} \times 10\% = 50\text{ g}$
+Concentration of jaggery in 200 ml lemonade
+$200\text{ ml} \times 20\% = 40\text{ g}$
+
+Combined average $= \frac{500 + 200}{50 + 40} = \frac{700}{90} \approx 7.7\%$
+
+Concentration will be less than $15\%$ because the volume of solvent is more than the concentration of solute.
+
+**Question 14:** NO ANSWER PROVIDED
+
+**Question 15:** 
+$t_n = 3n - 7$
+
+(i) $t_n = 3n - 7 = 332$
+$3n - 7 = 332$
+$3n = 339$
+$n = \frac{339}{3} = 113$
+$n^{\text{th}} = 113$
+
+(ii) $t_n = 3n - 7 = 557$
+$= 3n - 7 = 557$
+$= 3n = 564$
+$n = \frac{564}{3} = 188$
+$n = 188$
+
+$557$ is $188^{\text{th}}$ term in sequence.
+
+**Question 16:** 
+$t_n = n^2 - 2n + 3$
+
+$t_1 = (1)^2 - 2 \times 1 + 3$
+$= 1 - 2 + 3$
+$= -1 + 3$
+$= 2$
+
+$t_2 = (2)^2 - 2 \times 2 + 3$
+$= 4 - 4 + 3$
+$= 3$
+
+$t_3 = (3)^2 - 2 \times 3 + 3$
+$= 9 - 6 + 3$
+$= 3 + 3$
+$= 6$
+
+$t_4 = (4)^2 - 2 \times 4 + 3$
+$= 16 - 8 + 3$
+$= 8 + 3$
+$= 11$
+
+$t_5 = (5)^2 - 2 \times 5 + 3$
+$= 25 - 10 + 3$
+$= 15 + 3$
+$= 18$
+
+**Question 17:** NO ANSWER PROVIDED
+
+**Question 18:** 
+marbles in 1st row = 1
+marbles in 2nd row = 2
+marbles in 3rd row = 3
+upto $25^{\text{th}}$ row
+
+Total marbles used = $S_n = \frac{n(n+1)}{2}$
+$S_{25} = \frac{25(25+26)}{2}$
+$= \frac{25(51)}{2} = \frac{1276}{2}$
+$= 638\text{ marble}$
+
+The child used 638 marbles in total.
+
+**Question 19:** 
+Avg. Height of seniors = $165.5\text{ cm}$
+Avg. Height of junior = $149.33\text{ cm}$
+
+(i) Combined average $= \frac{165.5 + 149.33}{2} = 157.415\text{ cm}$
+
+**Question 20:** 
+Three pieces of gold = 9 units of 12 varna
+5 units of 10 varna
+17 units of 11 varna
+
+Purity of gold combined
+$= \frac{12 + 10 + 11}{3} = \frac{33}{3} = 11\text{ varna}$
+
+**Question 21:** NO ANSWER PROVIDED
+
+**Question 22:** NO ANSWER PROVIDED
+
+**Question 23:** NO ANSWER PROVIDED
+
+**Question 24:** NO ANSWER PROVIDED
+
+**Question 25:** 
+Total volume $= 600 + 300 = 900\text{ ml}$
+
+(i) V. of salt $= 600 \times 5\% = 30\text{ ml}$
+V. of sugar $= 300\text{ ml} \times 8\% = 24\text{ ml}$
+
+(ii) Salt concentration $= \frac{30}{900} \times 100 = \frac{30}{9} \approx 3.33\%$
+
+(iii) Sugar concentration $= \frac{24}{900} \times 100 = 2.67\%$
+
+(iv) The final concentrations are lower than $5\%$ and $8\%$ respectively because the volume of solution is higher.

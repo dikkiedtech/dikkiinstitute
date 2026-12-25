@@ -1,0 +1,120 @@
+Question 1: momentum is known as product of mass and velocity S.I unit = N.S
+Question 2: Mass is quantative measure of inertia inertia is a property of body's inability to change its state of motion by itself
+Question 3: property of caused irregularities of surface which causes interlocking between surfaces and resists motion to move is known as friction
+Question 4: work is known as dot product of applied force and displacement S.I unit - J = (Joules)
+Question 5: spring force is known as restoring force applied by deformed spring. As per Hooke's law spring force is directly proportional to displacement from the mean position (F = -Kx)
+Question 6: Inertia is known as body's inability to change it's state by itself
+Inertia of rest = Inability of body to change it's state from rest
+Inertia of motion = Inability of body to change it's state from motion
+Inertia of direction = Inability of body to chang it's state from direction from state of motion
+Question 7: Newton's first law of motion
+- if external force acting on body is 0 then its accelaration must be zero
+Newton's second law of motion
+- if external force acting on body is 0 then it's mass must be non zero
+F = dP/dt
+Newtons' third law of motion
+- To every action there is always a equal and opposite reaction
+Question 8: friction=
+Static force = force acting which don't allows body to move
+Limiting friction: maximum static friction just before The body starts moving
+Kinetic friction = force that opposes motion of a body while in motion
+Question 9: Angle of friction is formed by repose of limiting friction
+fs and N reacts and causes normal reaction
+tanθ = fs & N=μs
+Question 10: Total sum of kinetic and potential energy in known as mechanical energy
+- gravitational Energy: due to positional gravitational field
+- Elastic Energy = it causes due to force applied by deformed spring
+Kinetic energy = due to motion
+Question 11: Conservative force
+- It is independent of its own path choosen
+eg - gravitational force, spring force
+Non - Conservative force
+- It is dependent of its path choosen
+eg - frictional force
+Question 12: elastic collision
+Linear momentum and total Kinetic energy is conserved
+inelastic collision
+Linear momentum and t is conserved but Total kinetic energy is lost
+Question 13: NO ANSWER PROVIDED
+Question 14: if no external force acts on a system of interacting bodies then the total linear momentum of the system remains constant
+initial total momentum is
+P₁ = m₁v₁ + m₂v₂
+Let the body exert forces F₁₂ and F₂₁
+According to Newtons third Law
+F₁₂ = -F₂₁
+By using it
+F₁₂ = m₁(v₁-u₁)/t
+multiply by t
+m₁(v₁-u₁) = -m₂(v₂-u₂)
+Rearranging
+m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂
+therefore, Pi = Pf
+Question 15: The angle of repose is angle created by a sliding body on a rough surface θ = 90°
+cos 90° = 0
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: Apparent weight of man in lift changes in different conditions as shown below
+- Lift at rest
+In Lift is stationary here in no motion a = 0
+R - mg = R=mg
+The apparent weight of man is equal to it's actual weight
+- moving up with constant velocity
+Lift is moving with constant velocity so acceleration is zero
+R-mg = R=mg
+The apparent weight of man is equal to it's actual weight
+- accelerating upwards
+velocity is increasing so acceleration is also increasing
+R-mg = ma
+R = m(g+a)
+apparent weight of man increases
+- accelerating downward
+velocity in increasing so accleration is also increasing
+mg - R = ma
+R = m(g-a)
+apparent weight of man decreases
+- Free fall
+as if Rope of lift breaks. it causes free fall which means a = g
+R=m(g-g)=0
+Apparent weight of man become zero also known weightlessness
+Question 22: Ra Slightly to raing
+Question 23: Slightly raising the outer edge of loads at turns which make the centre of gravity of car towards inwards position which makes it easy for car to take turns at high speed
+Question 24: a) It states that the net work done by all the forces acting on a particalea is equal to the change in its Kinetic energy
+Wnet = ΔK = Kƒ - Kᵢ
+b = dW = F·dx
+Newton second law,
+F = ma = m dv/dt
+F = m(dv/dx)(dx/dt) = mv dv/dx
+into work equation
+dW = (mv dv/dx) dx
+dW = mv dv
+Total work done -
+W = ∫ᵥᵤ mvdv
+W = m [v²/2]ᵥᵤ
+W = 1/2 mv² - 1/2 mu²
+1/2 mv² = final Kinetic energy (Kƒ)
+1/2 mu² = initial Kinetic energy (Kᵢ)
+W = Kƒ - Kᵢ = ΔK
+Question 25: At Point A (Highest Point height=h)
+U=0
+Kinetic Energy (K.Eₐ) = 1/2 mu² = 0
+Potential Energy (P.Eₐ) = mgh
+Total Energy = K.Eₐ + P.Eₐ = 0 + mgh = mgh
+At point B (Distance x below A)
+h = h-x
+v = v₁
+v² = u² + 2as
+v₁² = 0² + 2gx = 2gx
+(K.Eₙ) = 1/2 mv₁² = 1/2 m(2gx) = mgx
+(P.Eₙ) = mg(h-x) = mgh - mgx
+(T.Eₙ) = K.Eₙ + P.Eₙ = mgx + (mgh - mgx) = mgh
+At point C (Just before hitting the ground)
+h=h
+v=v₂
+v₂² = 0² + 2gh = 2gh
+(K.E𝒸) = 1/2 mv₂² = 1/2 m(2gh) = mgh
+Potential Energy = mg(0) = 0
+Total Energy = K.E𝒸 + P.E𝒸 = mgh + 0 = mgh
+Total energy remains constant

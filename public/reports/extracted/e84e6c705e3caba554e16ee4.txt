@@ -1,0 +1,135 @@
+Question 1: (A)
+Question 2: (B)
+Question 3: (D)
+Question 4: (B)
+Question 5: (D)
+Question 6: (B)
+Question 7: (B)
+Question 8: (B)
+Question 9: (C)
+Question 10: (D)
+Question 11: (A)
+Question 12: (C)
+Question 13: (A)
+Question 14: (A)
+Question 15: (D)
+Question 16: (C)
+Question 17: Two fundamental properties of magnetic field lines are:-
+* They form closed loop.
+* They do not intersect with eachother.
+Electric field lines :-
+* They exist from +ve and enters in -ve.
+Question 18: B = 0.2
+θ = 30°
+τ = 0.06
+τ = MB sinθ
+0.06 = M x 0.2 x sin 30°
+0.06 = M x 0.2 x 1/2
+M = (0.06 x 2 x 100) / (0.2 x 100)
+M = 0.6 J/T
+Question 19: • Magnetic Intensity [H]:-
+The ability of the magnet to magnetise any matirial.
+H = B₀/μ₀
+• Magnetization (M):-
+It means magnetizing any material like iron, cobalt, nickel, etc with the help of any magnet.
+Question 20: Paramagnetic substance show temperature-dependent magnetism, whereas diamagnetism is essentially independent of temperature because diamagnetic substances remains constant with the increase in temperature and paramagnetic substance decrease their magnetic susceptibility (χ) with the increase in temperature.
+Question 21: Permanent Magnets :-
+The magnets which does not loose its property of magnetization even if they are not placed in any magnetised body.
+If These magnets are magnetised once, they will remain magnetised always.
+• Lordstone is an alloy used to make permanent magnets.
+Question 22: (b) Physical significance of Gauss's Law in magnetism :-
+The number of field lines entering any Gaussian surface, the same number of field lines will exist that Gaussian surface. So the flux will be equal to zero.
+(a) Gauss's Law in magnetism :-
+It states that the surface integral of magnetic field ∮B.ds over any closed surface is zero.
+∮B.ds = 0
+(c) If a magnetic monopole were to exist, the Gauss's Law in magnetism be modified as
+∮ B.ds = mμ₀
+But in magnets monpole doesn't exist.
+Question 23: M = 1.5
+B = 0.22
+(a) work done = force x Area
+= 2 M.B.
+= 2 x 1.5 x 0.22
+= 0.660
+(b) Torque = M x B
+τ = 1.5 x 0.22
+τ = 0.330
+Question 24: The relation between magnetic susceptibility (χ) and relative permeability (μᵣ) of a magnetic material :-
+B = μ₀I
+B₀ = μ₀H
+B_net = B₀ + B
+μ_m H = μ₀H + μ₀I
+μ_m = (μ₀H/H) + (μ₀I/H)   χ=I/H
+μ_m = μ₀(1 + χ)
+μ_m/μ₀ = 1 + χ    ∴ μᵣ = μ_m/μ₀
+μᵣ = 1 + χ
+Question 25: • Diamagnetic materials :-
+[Diagram of a bar magnet with North and South poles, showing magnetic field lines curving away from the material.]
+μᵣ < 1
+when a diamagnetic substance is placed in an external uniform magnetic field, the field lines will repel.
+• Paramagnetic substance :-
+[Diagram of a bar magnet with North and South poles, showing magnetic field lines concentrating through the material.]
+μᵣ > 1
+when a paramagnetic substance is placed in an external, uniform magnetic fied, only "few" field lines will get attracted towards it. So only few field lines will pass through that substance.
+Question 26: NO ANSWER PROVIDED
+Question 27: Difference between diamagnetic and ferromagnetic materials :-
+[Table with two columns: Diamagnetic and Ferromagnetic]
+Diamagnetic
+• They are weakly repelled by magnet
+• They do not have unpaired electrons.
+• Their μᵣ is less than 1, due to this they are always negative. μᵣ < 1
+
+Ferromagnetic
+• They are strongly attracted by magnet
+• They have many unpaired electrons.
+• Their μᵣ is very large than 1, due to this they are always very positive. μᵣ >> 1
+Question 28: The equivalent of a bar magnet as a current-carrying solenoid :-
+Due to the bar magnet the current-carrying solenoid will act as a magnet and it will produce magnetic field lines.
+• The magnetic field on the axis of a finite solenoid :-
+B = (μ₀/4π) * (I/l²)
+[Diagram of a solenoid of length 2l.]
+Question 29: (i) χ = 0
+(ii) μᵣ = 1
+(iii) A magnet levitates when placed over a superconducting material. due to perfect diamagnetism. when a material transition into the superconducting state, it complete expels all magnetic field lines from its interior.
+Question 30: (i) P.E. = MB
+(ii) maximum = 90°
+minimum = 180°
+(iii) work done = force x Area
+w = MB x 2l
+w = M x B.
+↓
+magnetic moment M=2ml
+Question 31: (a)
+[Diagram of a bar magnet with poles m and -m separated by distance 2l, and a point P on the axial line at distance r from the center.]
+B_m = (μ₀/4π) * (m/(r+l)²)
+B_-m = (μ₀/4π) * (m/(r-l)²)
+B_net = B_+m - B_-m
+B_net = (μ₀/4π) * (m/(r-l)²) - (μ₀/4π) * (m/(r+l)²)
+B_net = (μ₀m/4π) * [1/(r-l)² - 1/(r+l)²]
+B_net = (μ₀m/4π) * [((r+l)² - (r-l)²)/((r-l)²(r+l)²)]
+B_net = (μ₀m/4π) * (4rl / (r²-l²)²)
+Assumption r >> l, l can be neglected.
+B_net = (μ₀ m 4rl) / (2 4π r³)
+B_net = μ₀M / 2πr³
+M=2ml
+(b) M = 0.48
+l = 10
+B = (μ₀/4π) * (M/l²)
+B = 9 x 10⁹ x (0.48 / (10)²)
+B = 9 x 48 x 10⁹ x 10⁻⁴
+B = 432 x 10⁵
+Question 32: (a) Curie's Law of paramagnetic substances :-
+It states that the temperature in which ferromagnetic material are converted into parmagnetic substances.
+(b) ferromagnetic substances converts into paramagnetic substances when heated above the Curie temperature.
+(c) μᵣ = 400
+χ = ?
+μᵣ = 1 + χ
+χ = μᵣ - 1
+χ = 400 - 1
+χ = 399
+Question 33: (b) M = nIR
+M = 16 x 0.75 x 10
+M = 1200
+τ = M x B
+τ = 1200 x 5.0 x 10⁻²
+τ = 6000 x 10⁻²

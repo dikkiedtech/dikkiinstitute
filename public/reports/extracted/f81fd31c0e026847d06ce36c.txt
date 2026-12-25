@@ -1,0 +1,137 @@
+Question 1: (a)
+Question 2: (c)
+Question 3: (b)
+Question 4: (c)
+Question 5: (b)
+Question 6: (b)
+Question 7: (b)
+Question 8: (a)
+Question 9: (a)
+Question 10: (b)
+Question 11: (a)
+Question 12: (c)
+Question 13: (a)
+Question 14: (a)
+Question 15: (a)
+Question 16: (a)
+Question 17: Section-B
+p = 4 × 10⁻⁹ C m
+Angle made by p with uniform electric feild θ = 30°
+E = 5 × 10⁴ N C⁻¹
+τ = p E sin θ
+= 4 × 10⁻⁹ × 5 × 10⁴ × sin 30°
+= 20 × 10⁻⁹ × 1/2
+= 10⁻⁴ N m
+Question 18: Two rules are:
+• Kirchoff's current law: The total current entering a junction equals the total current leaving it, so the algeberic sum of currents at a junction is zero
+This reflects the conservation of electric charge
+• Kirchoff's voltage law: The algeberic sum of all potential diff around any closed loop is zero. This reflects the conservation of energy.
+Question 19: NO ANSWER PROVIDED
+Question 20: a) X-rays
+b) Infrared rays
+Question 21: Given
+(ϕ) = 2.0 eV
+(e) = 1.6 × 10⁻¹⁹ C
+(h) = 6.63 × 10⁻³⁴ J s
+(c) = 3.0 × 10⁸ m/s
+
+ϕ₀ = 2.0 eV × 1.6 × 10⁻¹⁹ J/eV
+ϕ₀ = 3.2 × 10⁻¹⁹ J
+
+ν₀ = ϕ₀ / h
+
+ν₀ = (3.2 × 10⁻¹⁹ J) / (6.63 × 10⁻³⁴ J s)
+
+ν₀ = 4.83 × 10¹⁴ Hz
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: An AC generator works on the principle of EMI
+Rotating coil at a uniform agular vel. ω in a uniform magnetic feiled B induces EMF
+e = e₀ sin(ωt) = NBA sin(ωt)
+θ = ωt
+ϕ = NBA cos θ = NBA cos(ωt)
+
+Applying faraday's law
+e = - dϕ/dt
+
+Differentiating
+e = - d/dt (NBA cos(ωt))
+e = -NBA · (-ω sin(ωt))
+e = NBAω sin(ωt)
+Question 27: The relation for refraction at a single convex spherical surface is n₂/v - n₁/u = (n₂ - n₁)/R
+
+1) Angles from triangles
+In ΔAOC, ext. angles γ equals the sum of ext opp. angles
+γ = α + i ⇒ i = γ - α
+
+In ΔAIC, ext. angles γ eq. to the sum of int. opp. angles
+γ = r + β ⇒ r = γ - β
+
+Applying Snell's law
+n₁ sin i = n₂ sin r
+
+For small angles
+n₁ i ≈ n₂ r
+
+substitute i and r
+n₁ (γ - α) = n₂ (γ - β)
+n₁γ - n₁α = n₂γ - n₂β
+
+Rearranging given
+n₂β - n₁α = (n₂ - n₁)γ
+
+small angle approximation
+α ≈ tan α = h / ON ≈ h / OP
+β = tan β = h / IN ≈ h / IP
+γ = tan γ = h / CN ≈ h / CP
+
+Apply cartesian sign convention
+α = h / -u, β = h / v, γ = h / R
+
+substitute and simplify
+n₂ (h / v) - n₁ (h / -u) = (n₂ - n₁) (h / R)
+
+n₂/v - n₁/u = (n₂ - n₁)/R
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: a) electric potential along the axial line
+electric dipole consist of two equal and opposites point charges -q and +q seperated by a small dist 2a
+
+• Setup: Consider an electric dipole AB with charge at point A and +q at point B
+let O be the center of the dipole. so the
+dist OA = OB = a
+
+• Find distances from each charges:
+dist of point P from charge +q is BP
+= r - a
+
+dist of point p from charge
+• Dist of point P (+q) = r - a
+• Dist of point P (-q) = r + a
+
+• Individual potential
+V₁ = 1/(4πε₀) · q/(r - a)
+
+The point of potential off due to -q
+V₂ = 1/(4πε₀) · (-q)/(r + a)
+
+sum the potentials
+V = V₁ + V₂
+V = 1/(4πε₀) · q/(r - a) - 1/(4πε₀) · q/(r + a)
+V = q/(4πε₀) [ 1/(r - a) - 1/(r + a) ]
+
+simplify
+V = q/(4πε₀) [ ((r + a) - (r - a)) / ((r - a)(r + a)) ]
+V = q/(4πε₀) ( 2a / (r² - a²) )
+
+By substituting V = 1/(4πε₀) · p/(r² - a²)
+
+Special case = 1/(4πε₀) · p/r²
+
+On equitorial line
+AQ = BQ = √(r² + a²)
+Veq = V₁ + V₂
+Veq = 0

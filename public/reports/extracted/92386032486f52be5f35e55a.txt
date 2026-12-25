@@ -1,0 +1,96 @@
+Question 1: (a) Cm⁻¹
+Question 2: (b) From anode to Cathode through the external Circuit.
+Question 3: (b) 0.0V
+Question 4: (c) They Convert the energy of Combustion of fuels directly into electrical energy.
+Question 5: (b) Decreases linearly with an increase in Concentration.
+Question 6: (c) Chlorine Gas
+Question 7: (c) 3F
+Question 8: (a) Λm = (K x 1000) / M
+Question 9: NO ANSWER PROVIDED
+Question 10: (a)
+Question 11: (b)
+Question 12: (d)
+Question 13: (a)
+Question 14: (b) Zn | Zn²⁺ || Cu²⁺ | Cu
+Question 15: (b) Both A & R are Correct & R is the correct exp. of A.
+Question 16: (a) Both A & R are true & R is the correct exp of A.
+Question 17: (d) A is False, but R is true.
+Question 18: (a) Both A & R are true & R is the correct exp. of A.
+Question 19: (i) Cell Constant
+It is defined as the ratio of the distance b/w the electrodes to the cross-sectional area of the electrodes. G* = L/A
+(ii) Primary Battery
+It is the batteries / Cells in which the Cell rⁿ occurs only once.
+Question 20: M(Cu) = 63.5g/mol 1F = 96500 C/mol → Cu²⁺ + 2e⁻ → Cu
+1.27 = (63.5 x t) / 965000 = 1930 seconds.
+Question 21: At Anode
+Zn(s) → Zn²⁺ + 2e⁻
+At Cathode
+MnO₂ + NH₄⁺ → MnO(OH) + NH₃
+Question 22: The mass of a substance deposited on fluid at any electrode during electrolysis is ∝ the quantity of electricity passed through it. 5 x 96500.
+Question 23: Conductivity dec inc. It is the conductance of 1 cm³ of solⁿ & the no. of ions per unit Vol. dec upon dilution Molar conductivity inc bec Λm = k x V The total V containing 1 mole of electrolyte significantly which over compelates for the dec. in K.
+Question 24: Λ°m (CH₃COOH) = Λ°m(CH₃COONa) + Λ°m(HCl) - Λ°m(NaCl)
+= 91.0 + 425.9 - 126.4
+= 390.5 S cm² mol⁻¹
+Question 25: ① Completes the inner circuit by allowing movement of ions without mixing Sol.ⁿ
+② Maintained electrical neutrality in both half cells.
+Question 26: Mg(s) + Mg²⁺(0.001M) || Cu²⁺(0.0001M) + Cu(s)
+Anode (oxid.): Mg(s) → Mg²⁺(aq) + 2e⁻
+Cathode (Redu.): Cu²⁺(aq) + 2e⁻ → Cu(s)
+Overall rxn: Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s) (n=2)
+E°cell = E°cathode - E°anode
+E°cell = E°Cu²⁺/Cu - E°Mg²⁺/Mg = 0.34V - (-2.37V) = 2.71V.
+Nernst Equation.
+Ecell = E°cell - (0.0591/n) log ([Mg²⁺]/[Cu²⁺])
+Calculation of EMF at 298 K
+Ecell = 2.71 - (0.0591/2) log (0.001/0.0001)
+Ecell = 2.71 - 0.02955 log(10)
+Ecell = 2.71 - 0.02955
+= 2.68V
+Question 27: (i) Resistivity
+R = ρ l/A => ρ = RA/l
+ρ = (5.55 x 10³ x 0.785) / 50
+= 87.135 Ω.cm
+(ii) Conductivity
+K = 1/P = 1 / 87.135 Ω.cm = 0.01148 S cm⁻¹
+(iii) Molar Conductivity
+Λm = (K x 1000) / C
+Λm = (0.01148 x 1000) / 0.05
+= 229.65 Cm² mol⁻¹
+Question 28: At Anode
+Iron loses electrons & gets oxidised to ferrous ions (Fe²⁺).
+Fe(s) → Fe²⁺(aq) + 2e⁻
+(E°Fe²⁺/Fe = -0.44V)
+At Cathode
+The electrons flow through metal to Cathode spots, where dissolved oxygen is reduced in the presence of H⁺ ions:
+O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)
+(E° = 1.23V)
+Overall rxn
+2Fe(s) + O₂(g) + 4H⁺(aq) → 2Fe²⁺(aq) + 2H₂O(l)
+(E°cell = 1.67V)
+Rust Formation
+Ferrous ions are further oxidized by the atmospheric oxygen to form hydrated Ferric oxide (rust).
+4Fe²⁺(aq) + O₂(g) + 4H₂O(l) → 2Fe₂O₃(s) + 8H⁺(aq)
+Fe₂O₃(s) + nH₂O(l) → Fe₂O₃.nH₂O (Rust)
+Question 29: (a)
+At Anode
+Ag(s) → Ag⁺(aq) + e⁻
+At Cathode
+Ag⁺(aq) + e⁻ → Ag(s)
+Result
+Silver dissolves at anode & deposits at Cathode.
+Question 30: NO ANSWER PROVIDED
+Question 31: (a) HCl, KNO₃ or NH₄NO₃
+It is a straight line with a small negative slope.
+(b) For weak electrolytes, as concentration approaches zero dissociation inc. rapidly becomes || to y axis making extrapolation into Zero Concentration inc.
+(c) α = 16.55 / 390.05
+= 0.424 or 4.24%
+Question 32: (a) Mercury Cell
+(b) 38% dilute sulphuric acid sol.
+(c) 2PbSO₄ + 2H₂O → Pb + PbO₂ + 2H₂SO₄
+Question 33: NO ANSWER PROVIDED
+Question 34: NO ANSWER PROVIDED
+Question 35: (b)
+S.No. | Feature | Metallic Conduction | Electrolytic Conduction
+---|---|---|---
+1 | Flow Mechanism | Involves movement of free electrons without chemical change. | Involves movement of ions with Chemical decomposition.
+2 | Temperature Effect | Conductivity decreases with increases in temp due to lattice resistance | Conductivity increases with increase in temp. due to enhanced Ionic mobility.

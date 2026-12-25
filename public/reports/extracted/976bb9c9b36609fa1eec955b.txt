@@ -1,0 +1,30 @@
+Question 1: ~~Vapour pressure of atom⁻¹~~
+Question 2: Vapour pressure of the solution is less than that of pure solvent
+Question 3: Molality
+Question 4: Osmotic pressure
+Question 5: 42
+Question 6: Positive deviations from Raoult's law
+Question 7: ~~Osmotic pressure Colligative property~~
+Question 8: Equal to 1
+Question 9: Large positive deviation from Raoult's Law.
+Question 10: Pressure greater than osmotic pressure is applied on the solution side.
+Question 11: 0, 0
+Question 12: Nature of the solvent
+Question 13: Both A and R are true and R is the correct explanation of A
+Question 14: Both A and R are true and R is the correct explanation of A
+Question 15: A is true but R is false.
+Question 16: Both A and R are true and R is the correct explanation of A.
+Question 17: Henry's Law states that the ~~vapour pressure~~ partial pressure of the solute is proportional to the mole fraction of the solute in solution. P = KH X. Application => CO2 is gave stronger high pressure to be dissolved in cold drinks bottles. Sea divers use helium gas with oxygen of their oxygen cylinder to avoid while diving to avoid the situation of bends.
+Question 18: C₂H₆O₂ molar mass = 62 g/mol. No. of moles of C₂H₆O₂ => 24+6+32 => 62. No. of moles of H₂O => 2+16 => 18. mole fraction => ~~moles of C₂H₆O₂ / moles of C₂H₆O₂ + H₂O~~ Methylene glycol / Methylene glycol + H₂O => 62 / 18+62 => 62 / 80 => 31 / 40
+Question 19: Ans-19-: Molality (m) = ~~moles of solute / mass of solvent (in kg)~~ Molality is preffered instead of molarity for expressing concentration of solution because it is temperature independent.
+Question 20: Raoult's Law states that the partial pressure of gas in the solution is proportional to the mole fraction of the solute in the solution. P ∝ KH x. PA = P°A xA. PB = P°B xB. Mole fraction = ~~nA / nA+nB~~ xA + xB = 1. PT = PA + PB = P°A xA + P°B xB = P°A xA + P°B (1-xA) ~~= P°A + P°B(1+xA)xB~~
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: Azeotropes are the mixtures in which ~~A-A~~ interaction and B-B interaction are similar to the A-B interactions. ~~Minimum boiling azeotropes: The azeotropes are called minimum boiling azeotropes.~~ Minimum boiling azeotropes are those whose boiling point is less than that of the freezing point. Maximum boiling azeotropes are those which boils to receive maximum bond after breaking their interactions.
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: a) Henry's Law. b) Scuba tanks are often filled with with a mixture diluted with helium because to avoid situation of bends and to avoid formation of bubbles in blood. c) People living at higher altitudes suffer from anoxia because atmospheric pressure decreases as the altitude increases. d) If the value of KH increases solubility of gas increases in solution.

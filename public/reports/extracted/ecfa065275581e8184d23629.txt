@@ -1,0 +1,67 @@
+Question 1: Tapetum (d)
+Question 2: upon the entry of a sperm into cytoplasm of the ovum (d)
+Question 3: LNG-20 (d)
+Question 4: Down's syndrome (c)
+Question 5: RNA polymerase II (b)
+Question 6: CH₄, H₂, NH₃ (a)
+Question 7: IgE (c)
+Question 8: Monascus purpureus (b)
+Question 9: Proteins involved in the replication of the plasmid (c)
+Question 10: PCR (b)
+Question 11: Growing (c)
+Question 12: Habitat loss and fragmentation (d)
+Question 13: (a)
+Question 14: (a)
+Question 15: (a)
+Question 16: (a)
+Question 17: Apomixis: It is a form of asexual reproduction that mimics sexual reproduction resulting in the production of seeds without fertilisation
+Advantage: Farmers can keep replanting seeds year after year without losing hybrid vigor
+Question 18: It is legally banned in India to check inc. menace of females foeticides as it was being misused to determine the sex of unborn fetus
+Legitimate medical use: It is used to test for the presence of genetic disorder in the fetus. Such as down syndrome, haemophilia etc.
+Question 19: Homologous Organ
+• Have the same basic structural design and development origin but perform diff functions.
+• Example: Thorns of bougainvillea and tendrils of cucurbita
+
+Analogous organ
+• Have diff basic structures and developmental organs but perform similar functions.
+• Example: Sweet potato and potato
+Question 20: Flocs: Masses of bacteria associated with fungal filaments to form mesh-like structures during secondary treatment of sewage. While growing in aeration tanks, these vigorous aerobic microbes consume the major part of the organic matter in the effluent. This reduces the BOD of the sewage
+Question 21: Each trophic level has a certain mass of living material at a particular time called the standing crop.
+• It is measured as the mass of living organism or the no. in a unit area. It is expressed in terms of dry weight.
+Question 22: NO ANSWER PROVIDED
+Question 23: Multiple allelism: When more than two allele govern the same character in the population it is called multiple allele in human ABO blood grouping the gamete into three alleles: Iᴬ, Iᴮ and i Although one individual posses only two alleles.
+Co-dominance: When both alleles in a heterozygous condition express themselves fully and equally without blending. It is called co-dominance. Alleles Iᴬ and Iᴮ are present together both express their own types of sugar resulting in the AB blood group.
+Question 24: Splicing: Removal of non-coding sequences and joining of coding sequences in a defined order by spliceosomes
+• Capping: Add of an unusual nucleotide methyl guanosine triphosphate, to the 5-end of the hnRNA.
+• Tailing: Add of adenylate residues at the 3 end in a template independent manner. The fully processed hnRNA is now called functional mRNA.
+Question 25: NO ANSWER PROVIDED
+Question 26: Restriction endonuclease: Act as 'molecular scissors' that inspect the length of DNA sequences. Find their specific palindromic recognition sequences, bind to the DNA and cut each of the two strands of the double helix.
+• Example
+5'-GAATTC-3'
+3'-CTTAAG-5'
+• selectable markers: Genes antibiotic resistance like ampʳ or tetʳ present on a cloning vector that help in identifying and eliminating non-transformants and selectively permitted the growth.
+• Chilled ethanol: Added to the aq. cell lysate containing purified DNA to precipitate out the DNA as collection of suspension allowing to be removed by spooling.
+Question 27: Bacillus thuringiensis produces crystal proteins during a particular phase of its growth that contain a toxic insecticidal protein.
+• The Bt toxin protein exists as an inactive protoxin inside the bacterium. Once an insect ingests the inactive toxin, it is converted into an active form of toxin due to the alkaline pH of the insect's gut. that cause cell swelling and lysis, eventually causing death of insect.
+Question 28: Fragmentation: Detritivores break down detritus into smaller particles.
+• Leaching: Water soluble inorganic nutrients go down into the soil horizon and get precipitated at unavailable salts.
+• Catabolism: Bacterial and fungal enzymes degrade detritus into simpler inorganic matters.
+• Humification: Dark coloured amorphous called humus which is highly resistant to microbial action
+• Mineralisation: The humus is further degraded by some microbes resulting in the release of inorganic nutrients back into the soil.
+Question 29: i) karyotype of Klinefelter's syndrome: 47, XXY
+ii) karyotype of Turner's syndrome: 45, XO
+iii) Symptoms:
+• Overall masculine development, however feminine development is also expressed.
+• such individuals are sterile.
+Question 30: i) Most commonly used type of bioreactor: Stirred-tank bioreactor
+ii) A curved base is preferred because it facilitates better mixing of the reactor contents and prevents dead zones.
+iii) Agitator system: keeps the culture medium well mixed so that cells remain in uniform suspension and nutrients, temp are evenly distributed.
+• Oxygen delivery system: Supplies sterile air/oxygen throughout the bio-reactor to ensure oxygen availability.
+Question 31: a)
+• Occurs in the seminiferous tubules of the testes starting at puberty
+• Spermatogenesis (2n) on the inside wall of seminiferous tubules multiply by mitotic division and inc. in numbers.
+• Some spermatogonia grow and differentiate into primary spermatocytes which periodically undergoes meiosis.
+• A primary spermatocytes completes the first meiotic division leading to the formation of two equal, haploid cells called secondary spermatocytes
+• The secondary spermatocytes undergoes the second meiotic division.
+• The spermatids are transformed into spermatozoa
+Spermatogonia (2n) -> Primary Spermatocytes (2n) -> Secondary

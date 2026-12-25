@@ -1,0 +1,139 @@
+Question 1: (a) atm⁻¹
+Question 2: (b) Vapour pressure of the sol. is less than that of the pure solvent
+Question 3: (b) Molarity
+Question 4: (a) Osmotic pressure
+Question 5: (c) 3
+Question 6: (b) Positive deviation from Raoult's law
+Question 7: (d) Osmotic pressure
+Question 8: (C) Equal to!
+Question 9: (b) large positive deviation from Raoult's law
+Question 10: NO ANSWER PROVIDED
+Question 11: (C) 0.0
+Question 12: (C) Temp. of the sol.
+Question 13: (b) Both A & R are true & R is the correct exp. of A.
+Question 14: (a) Both A & R are true & R is the correct exp. of A
+Question 15: (C) A is true but R is false.
+Question 16: (a) Both A & R are true & R is the correct exp. of A.
+Question 17: => Henry's law
+-> It states that the partial pressure of gas in Vapour pressure is directly proportional to its mole fraction.
+Mathematical form
+P ∝ x
+P = KHx
+where, P => Partial Pressure
+KH => Henry's Constant
+x => mole fraction
+☆ Application
+• Scuba divers must cope with high concⁿ of dissolved gases with breathing air at high pressure underwater.
+• Increased pressure increases the solubility of atmospheric gases in blood. When the divers come towards the surface, the pressure gradually decreases. This releases the dissolved gases & leads to the formation of bubbles of nitrogen in the blood, Creating a medical conch known as bends.
+Question 18: Given
+A => C₂H₆O₂ => 20%
+B => H₂O => 80%
+nA => 20/62
+nB => 80/18
+xA => nA / (nA + nB)
+=> (20/62) / (20/62 + 80/18)
+Question 19: => Molality: It is defined as the no. of moles of solute by mass of solvent in kg.
+mathematical => m => no. of moles of solute / mass of solvent (in kg)
+• Molality preffered more for expressing concⁿ because we can easily measure the exact or nearby concⁿ by mass of solvent.
+Question 20: => ☆ Raoult's law
+-> for a solⁿ of two volatile liquids the vapour pressure of each liquid is less than the partial vapour pressure of pure liquid & equilibrium its partial vapour pressure is directly proportional to its mole fraction.
+Mathematical forms
+P ∝ x
+P = Kx
+For solⁿ A :-
+PA => KxA
+Here, k = P°A
+so,
+PA = P°A xA
+Similarly, PB => P°B xB
+Now,
+PT = PA + PB
+PT => P°A xA + P°B xB
+PT => P°A (1-xB) + P°B xB
+PT => P°A - P°A xB + P°B xB
+PT => P°A - (P°A + P°B)xB
+Question 21: Given:-
+Acetic acid -> 75g
+M.M ->
+Ascorbic acid
+M.M => 12x6+8+16x6
+=> 72+8+96
+=> 80+96
+=> 176g mol⁻¹
+ΔTb => 1.5°, kf => 3.9 K kg mol⁻¹
+Question 22: ☆ Positive deviation :- when (A-A) interactions and (B-B) interactions are weaker than (A-B) interactions then it is said to be positive deviation from raoult's law.
+Mathematically
+PT > PA+PB
+ΔHmix > 0
+ΔVmix > 0
+Eg: Ethanol & Acetone
+CCl₄ & CH₃Cl
+☆ Negative deviation
+-> when (A-A) interactions & (B-B) interactions are stronger than (A-B) interaction than it is said to be negative deviation from raoult's law.
+Mathematically
+PT < PA + PB
+ΔHmix < 0
+ΔVmix < 0
+Eg:
+Question 23: • Osmotic pressure
+π = cRT
+π = n/V RT
+① Because it depends on the no. of solute per volume.
+② Because it also depends on Temperature.
+③ It accurates determining the M.M of macromolecules.
+Question 24: Given
+Glucose -> 18g
+M.M -> 180g mol⁻¹
+n = 18/180 = 1/10 mol
+m => 0.1 m
+ΔTb => Kb m
+ΔTb => 0.52 x 0.1
+ΔTb => 0.052 K
+ΔTb => Tb - Tb°
+Tb = ΔTb + Tb°
+Tb => 0.052 + 373.15
+Tb = 373.202
+Question 25: NO ANSWER PROVIDED
+Question 26: => Azeotrope : Such mintures which can distill unchanged in composition & have definite composition & boil like a pure liquid are known as Azeotropic minture or Azeotropes.
+☆ Min. boiling Azeotropes
+-> Azeotropes which show positive deviation from Raoult's law
+Eg:
+☆ Max. boiling Azeotropes
+-> Azeotropes which show negative deviation from Raoult's law
+Eg: H₂O + CS₂
+Question 27: Given
+P°A => 450 mm Hg
+P°B => 700 mm Hg
+T => 350K
+PT => 600 mm Hg
+PT => PA + PB
+PT => P°A xA + P°B xB
+PT => P°A (1-xB) + P°B xB
+600 => P°A - P°A xB + P°B xB
+600 => P°A + P°B xB - P°A xB
+600 => P°A + xB (P°B - P°A)
+600 => 450 + xB (700-450)
+600-450 => xB(250)
+150 => 250 xB
+xB => 150/250 => 3/5
+xA => 1 - 3/5 => 2/5
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) Because it used as an antifreeze.
+(ii) Nacl
+Question 30: (i) To prevent it from medical condition people live as hill side as compared to plain.
+(ii) Ppl living at high alt- have low amount of oxygen in blood. They form an anoxia. The value of KH increases and the solubility of gas decreases or has inversely relation.
+Question 31: (i) Given
+222.6 g of ethylene glycol
+MM of ethylene glycol => 62 gmol⁻¹
+n => 222.6/62
+mass of solvent => 200 => 200/1000 => 1/5
+m => 222.6 x 5 / 62
+ΔTf => Kf m => 1.86 x 222.6 x 5 / 62
+ΔTf => 1.86 x 1113.0 / 62
+=> 1.86 x 1113 / 62
+=> 2070.18 / 62
+(ii) Osmotic pressure:- The pressure that must be applied on the liquid to just prevent its penetration through the semi permeable membrane is called osmotic pressure.
+mathematical form
+π => cRT
+π => n/V RT
+Here, osmotic pressure is directly proportional to that depending osmotic pressure.

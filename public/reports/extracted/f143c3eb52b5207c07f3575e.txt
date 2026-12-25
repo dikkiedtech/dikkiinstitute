@@ -1,0 +1,75 @@
+Question 1: small inaccuracies is the cause.
+Question 2: Trait A is likely to have arisen earlier because it is more in population and likely to be large in number.
+Question 3: > shape -> round and wrinkled
+> height or length -> Short and tall
+Question 4: DNA (Deoxyribonuclic acid)
+Question 5: a) XX
+b) XY
+Question 6: Dominant trait
+① It is a greater characteristic that is expressed when an individual inherits at least one copy of dominant gene inherited from parent.
+② It is represent by big letters (ex, TT)
+
+Recessive trait
+① A physical character that only appears when parents inherit two copies of same gene variation from one each plant.
+② It is represent by Small letters. Exaple (zz)
+Question 7: i) Sugarcanes are axesually vegetation propogation, where new plants arise from single parent. Thus, cvariatios are mimial and occur only due to rare DNA coping.
+ii) Humans and other animals reproduce sexual reproduction which involves fusion of male and female gametes, the process of maximise variation through single parent segretion from parents.
+Question 8: Due to the enviornmental Crisis, the enviornment exerts a pressure on population. If a species, has diuisty some individuals will possess variation that makes them better suited to survival the Crisis - These suited variation survive and reproduce, preserving the species from complete extinction.
+Question 9: During gametongenesis, sexually reproducing organism form specialised germ cell that undergo a reduction division (meiosis) so that they contain only one set of chromosomes. when male gamete fuses with female gamete during fertalsation, the resulting zygote inherits double set of Chromessomes.
+Question 10: NO ANSWER PROVIDED
+Question 11: a) Physical appearance was Tall.
+b) The fractiow was 1/4th or 25%, because when the plants were self pollinated 85% of the plants were dominant which contains Tall plant and 1/4 of it was recessive which contains Short plant.
+c) 3:1
+Question 12: i) Cellular DNA series as a information sources of making proteins and a specific section of DNA coding for a protein.
+ii) Plant height is regulated by the growth hormone produced. The synthesis of this hormone depends on efficiency of specific enzyme (which is protein)
+iii) If the gene for that enzyme works efficiently, leading to high hormone synthesis, and a tall plant. If the gene has a alternate (mutation), the enzyme becomes less efficient.
+Question 13: a) X chromosome
+b) Y chromosome
+c) The sex of newborn child is determined by father not mother because the mother has both matched cromosome that is XX, and father has XY chromosomes which determines that the child would be boy or a girl.
+Question 14: a) No, this information is not suffuient.
+b) If blood group A is dominant (let allel be I^A) and group O (let allel be i) the father can be heterozygous (I^A i) and the mother recessive (ii). In this case, the daughter inherits a recessive 'i' allel from both parent and has a blood group O. (ii)
+Conversely, if O were dominant, the daughter could still be group O depending upon other genotype. Without knowing if the father is homozygous or heterozygous or without having further generational offspring, we cannot determine.
+Question 15: NO ANSWER PROVIDED
+Question 16: a) Mendal also studied the inheritance of two pairs of characters simultaneously, which is a Dihybrid Cross. The experiment show the traits are inherited independently.
+① Parental generation :- Mendel crossed plants with round and green seeds (genotype RRyy) and plants having wrinkled and yellow seeds. (rrYY)
+② Cross Pollination :- Round yellow x wrinkled green -> Round yellow
+(F1 generation) (RRYY) (rryy) (RrYy)
+phenotype of f1 generation >
+③ Self Pollination :- when f1 progeny were self pollinated, the f2 generation showed new combination of traits, not just the parental ones.
+b) 
+RY rY Ry ry
+RY RRYY RrYY RRYy RrYy
+rY RrYY rrYY RrYy rrYy
+Ry RRYy RrYy RRyy Rryy
+ry RrYy rrYy Rryy rryy
+The observed ratio was 9:3:3:1 (9 round yellow: 3 round green: 3 wrinkled yellow: 1 wrinkled green)
+c) 9 round yellow
+3 round green
+3 wrinkled yellow
+1 wrinkled green
+Question 17: a) If all gene were physically linked on a single long thread of DNA, the traits for Seed shape(R) and seed Color 'y' would be physically tied, to one another, They would always be inherited together, a single block during Cell division, making independant segregation.
+b) To resolve this, gene are not arranged on a single DNA thread. Instead they are distributed across separate, independent physical paries of DNA called Chromosomes. Somantic Cell have two copies of each chromosome. During Gamete formation, each germ cell independent of other pairs, different traits on different chromosomes.
+c) 23 pair of Chromosomes.
+Question 18: a)
+X Y
+X XX XY
+Y XY YY
+b) Mother produce eggs that are uniformly carry only X Chromosome. Father produce sperm of which mathematically 50% carry X chromosome and 50% carry Y chromosome due to segretion of XY sex chromosome pair during meiosis. Since fertilisation is random :-
+c) P(of girl) (XX) = 1 (from Mother) x 0.5 (from father) = 0.5 (or 50%)
+P(of boy) (XY) = 1 (from mother) x 0.5 (from father) = 0.5 (or 50%)
+c) No, mother does not play role. She is homozygous XX and can only pass down on X chromosome to offspring regardless of sex. The variable factor is determined solely by father's sperm (X or Y).
+Question 19: a) 1:2:1
+b)
+T t
+T TT Tt
+t Tt tt
+c) 25%
+d) dominant is Tallness
+recessive is shortness
+Question 20: a) In asexual reproduction, an original organism produces two similar offspring but with subtitle diffrenes, due to Small DNA coping errors. When this first generation reproduces, their offspring produces inherit their existing differences from their parent plus newly created copying differences of their own. Over sucessive generations, these minor variations accumulate sequentially.
+b) Original Parent
+|
+Offspory 1 -------> Offspring 2 (have minor parental difference)
+| | | |
+Child A Child B Child C Child D (have inherited + new variation)
+c) No, all variations do not have equal survival chances. Survival depends entirely on the nature of variation and how it interacts with environmental selection pressure. For example, In bacterial Copy Colony, those variants that possesses a specific heat-resistance variation will survive better.

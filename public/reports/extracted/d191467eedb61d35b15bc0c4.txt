@@ -1,0 +1,65 @@
+Question 1: G = 6.67 X 10⁻¹¹ NM²
+G = M² L⁻³ T⁻¹
+Question 2: Acceleration due to gravity is the force as exerted by earth to over body. It is known as free fall its value is 9.8 m/s
+Question 3: Escape velocity is the minimum velocity required for a body to escape earth's atmosphere and never come back
+Question 4: Kelper first law - Every body attracts each other with some force. It is directly proportional to the product of their masses inversely proportional to the sqr of distance between them
+F α Mm
+F = 1/r²
+F α Mm/r²
+F = G Mm/r²
+gravitational Constant = 6.67 x 10⁻¹¹
+Question 5: NO ANSWER PROVIDED
+Question 6: **mass**
+* It is matter of body
+* It is a scaler quantity
+* It doesn't changes planet to planet
+
+**weight**
+* It is due to gravitational force
+* It is a vector quantity
+* It changes planet to planet
+Question 7: geostationary sta satelite
+* They are around at 38,500 Km away from earth
+* They motes rotates at speed as of earth so there rotating time is also 1 day
+* They are used for predicting weather forecast
+
+Polar satelites
+* They rotates from North to south
+* They are closer to earth which makes for them makes it easy to take a full picture of earth
+* They rotates at different speed from earth
+* They are used for weather forecast
+Question 8: we knows,
+F = G Mm/r²
+F = mv²/r
+mv²/r = G Mm/r
+so if the object is closer to centre of gravity will be most and decreases while moving away. gravity at centere is zero
+Question 9: mv²/r = √GMm/r
+Question 10: NO ANSWER PROVIDED
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: a) Fext and Fg are equal and apposi-
+Fext = Fg
+Fg = G Mxm / x²
+Fext = - G Mxm / x²
+dw = Fext * dx
+dw = Fext * dx Cosθ
+dw = Fext * dx Cos 180°
+dw = - Fext dx
+dw = G Mxm dx / x²
+w = ∫-dw
+w = ∫ᵣ^∞ (G Mxm / x²) dx
+W = G Mm ∫ᵣ^∞ (1/x²) dx
+W = G Mm ∞ r (-1/x)²
+W = G Mm (-1/∞ - (-1/r))
+W = -G Mm/r
+
+b
+Kinetic Energy of satelite orbiting earth
+Kinetic Energy = 1/2 mv₀²
+V = √GM/r
+Kinetic Energy = 1/2 m (√GM/r)²
+Kinetic Energy = 1/2 m GM/r²
+Potential Energy of satelite orbiting earth
+W = -G Mm / r

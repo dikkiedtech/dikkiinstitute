@@ -1,0 +1,136 @@
+Question 1: Nalue :- 6.67x10⁻¹¹ Nm²/kg²
+Question 2: Acceleration due to gravity is the force with which earth attracts a body towards itself. Acceleration due to gravity is maximum on the surface of earth. g=9.8m/s²
+The uniform acceleration produced on a freely moving body on due to gravitational pull on earth is called acceleration due to gravity.
+Question 3: Escape velocity is defined as the minimum velocity required to exit the earth's gravitational force and enter more in interstellar space.
+~~Escape velocity is the minimum velocity required to exit the gravitational force of the earth and move in interstellar space.~~
+Question 4: Every planet revolves around the sun in an eliptical orbit and sun is at it's one focus
+Question 5: Universal Law of Gravitation:-
+Everybody attracts every other body towards itself. This force is directly proportional to the product of their mase masses and inversely proportional to the square of distance between them.
+F ∝ M₁ x M₂
+F ∝ 1/r²
+Question 6: 
+Mass
+* Mass is the quantity of matter contained in a body.
+* It is a scaler quantity.
+Weight
+* Weight is the force with which earth attracts a body towards it's centre.
+* It is a vector quantity.
+Question 7: Polar satellites are the satitites that orbits around or near to the poles of the earth.
+Geostationary satellites are the satellites that rotates on the same spot around the earth matching the speed of rotation of earth.
+Question 8: NO ANSWER PROVIDED
+Question 9: [Diagram of a mass m orbiting a mass M]
+FG = GMm/r² [Gravitational force]
+↓
+Cause Centripetal Force
+GMm/r² = mv²/r
+v² = GM/r
+Orbital Velocity v₀ = √(GM/r)
+Vo is independent of the mass of satellite
+Time Period = Distance / Speed
+T = 2πr/v₀
+T = 2πr/√GM/r = 2πr x r¹/²/√GM
+T = 2πr³/²/√GM
+T² = 4π²r³ / GM
+T² = (4π²/GM) r³
+T² ∝ r³ } Kepler's 3rd Law
+Question 10: [Diagram of a mass m orbiting a mass M]
+FG = GMm/r² [Gravitational Force]
+↓
+Cause Centripetal
+GMm/r² = mv²/r
+v² = GM/r
+Orbital Velocity v₀ = √(GM/r)
+Vo is independent of the mass of satellite
+T² ∝ r³ } Kepler's 3rd Law
+Orbital Velocity v₀ = √(GM/r)
+Kinetic Energy = 1/2 mv²
+K.E = 1/2 m (GM/r)
+K.E = GMm/2r
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: Kepler's Law:-
+* First Law:- Every planet revolves around the sun in an elliptical orbit and the sun is at it's one focus.
+* Second Law:- the radius vector drawn from the sun to a planet sweeps out equal areas in equal intervels of time, i-e, areal velocity of planet around the sun is constant.
+* Third law:- The square of time period of revolution of a planet around the sun is directly proportional to the cube of semi-major axis of its elliptical orbit
+Question 14: a) [Diagram of rotating Earth showing a point P at latitude θ, radius R, and distance r from axis of rotation]
+Centripetal force F = mv²/r
+V = rω
+Fc = m(rω)²/r = mrω²
+Fnet = mg - mrω²cos(90-θ)
+Fnet = mg - mrω²sinθ
+mg' = mg - mrω²sinθ
+g' = g - rω²sinθ
+From diagram: sinθ = r/R => r = Rsinθ
+g' = g - Rsinθ ω²sinθ
+g' = g - Rω²sin²θ
+At pole θ = 0°
+g' = g - Rω²sin²0°
+g' = g - 0
+g' = g
+At equator θ = 90°
+g' = g - Rω²sin²90°
+g' = g - Rω²
+
+b) ~~The uniform acceleration produced in a freely falling object due to the gravitational pull of the earth is called acceleration due to gravity.~~
+Value for Earth
+Mass of Earth = 6x10²⁴kg
+Radius of Earth = 64x10⁵m
+g = M G / R²
+g = 6.67x10⁻¹¹ x 6x10²⁴ / (64x10⁵)²
+g = 9.8 m/s
+Question 15: a) [Diagram showing mass M (Fixed) and mass m being moved from distance r to infinity (B)]
+FG = GMm/x²
+Fext = -FG Balanced Force
+Fext = -GMm/x²
+dW = Fext · dx
+dW = Fdx cos180° ∴ cos180° = -1
+dW = -Fdx
+dW = -[-GMm/x² dx]
+∫dW = ∫r^∞ +GMm/x² dx
+W = GMm ∫r^∞ 1/x² dx
+W = GMm ∫r^∞ x⁻² dx
+W = GMm [x⁻²⁺¹/-2+1] from r to ∞
+W = GMm [-1/x] from r to ∞
+W = GMm [-1/∞ - {-1/r}]
+W = -GMm/r } Work done stored as potential energy of system
+U = -GMm/r = P.E
+-ve sign represents energy of binded system.
+
+b) [Diagram of a mass m orbiting a mass M]
+FG = GMm/r² [Gravitational Force]
+↓
+Cause Centripetal force
+GMm/r² = mv²/r
+v² = GM/r
+Orbital Velocity v₀ = √(GM/r)
+Vo is independent of the mass of satellite
+Time Period = Distance/Speed
+T = 2πr/v₀
+T = 2πr/√GM/r = 2πr x r¹/²/√GM
+T = 2πr³/²/√GM
+Question 16: a) Derivation:
+EA = PE + KE
+EA = -GMm/r + 1/2 mu²
+u -> Initial velocity of Projection
+v -> Final velocity in interstellar space
+EB = PE + KE
+PE = 0 ∴ r = ∞ ; -GMm/∞ = 0
+EB = 0 + 1/2 mv²
+By Energy conservation
+EA = EB
+-GMm/R + 1/2 mu² = 1/2 mv²
+For escaping the body [Limiting case] v=0
+-GMm/R + 1/2 mu² = 0
+1/2 mu² = +GMm/R
+Escape velocity:- u = √(2GM/R)
+
+b) [Diagram of Earth (M, R) and a point mass m at a height h above the surface]
+F = GMm/(R+h)² = m x a
+a = -GM/(R+h)²
+a = -GM/[R(1+h/R)]²
+a = -GM/R²x(1+h/R)²
+g₀ = GM/R² gravity on the surface of earth
+g -> acceleration at height h
+g = g₀(1+h/R)⁻²
+(1+x)ⁿ ≈ 1+nx if x -> 0
+g ≈ g₀(1-2h/R) Gravity at height h

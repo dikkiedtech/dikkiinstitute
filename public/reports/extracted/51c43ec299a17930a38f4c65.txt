@@ -1,0 +1,79 @@
+Question 1: (c) Insulators:
+Question 2: (b) Holes and Electrons.
+Question 3: (c) Perfect insulator.
+Question 4: (d) Insulator.
+Question 5: (b) 0.7 V
+Question 6: (c) ne X nh = ni²
+Question 7: (a) Increases
+Question 8: (c) 100 Hz
+Question 9: (a) Both (A) and (R) are true and (R) is the correct explanation of A.
+Question 10: (d) A is false but (R) is true.
+Question 11: (c) A is true but (R) is false.
+Question 12: (a) Both (A) and (R) are true and (R) is the correct explanation of A.
+Question 13: Energy band theory states that according to the Bohr model,
+Question 14: At temp T>0K, the valance band is fully filled and conduction band is empty. [An energy band diagram is drawn showing a filled valence band and an empty conduction band above it.]
+Question 15: Intrinsic
+* It is pure semicond having no-uctor impurities.
+* No need to do doping
+e.g silicon, gernanium.
+extrensic
+* semiconductor having some impurities
+* doping take place
+e.g. Cdgs
+Question 16: (a) depletion region decrease in the forward bais due to the depleted immobilistion of electrons and holes.
+(b) barrier potential increase due to depletion wall depleted barrier are formed by the the holes on the n side and electrons on the p-side.
+Question 17: nh = 5 x 10²⁸
+1ppm = 10⁶
+ni = 5x10²⁸ / 10⁶
+ni = 5x10²²
+ne X nh = ni²
+ne = ni²/nh
+ne = (5x10²²)² / 5 X 10²⁸
+ne =
+Question 18: Circuit diagram of half-wave rectifier: [A diagram shows a rectangle representing a circuit with a component labeled W (resistor) and a diode in series. The diode's anode (p) and cathode (n) are marked.]
+Question 19: Difference between n-type and p-type semiconductors:
+[A table with two columns]
+n-type semiconductors
+(i) In n-type semiconductors
+p-type semiconductors
+(i) In p-type semiconductors
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: (a) p-type semiconductor
+(b) ne x nh = ni²
+1.5 x 10¹⁶ x 1.5 x 10¹⁶ = ni²
+2.25 X 10³² = ni²
+1.5 x 10¹⁶ = ni
+nex 4.5x10²² = (1.5x10¹⁶)²
+ne = 1.5x1.5x10³² / 4.5 x 10²²
+ne = 5 x 10⁹ m⁻³
+Question 23: Metals: [An energy band diagram showing an overlapping valence band (Ev) and conduction band (Ec).] -> valence band. Conduction band. overlapping conduction.
+Insulators: [An energy band diagram showing a valence band (Ev) and a conduction band (Ec) separated by a large energy gap labeled Eg > 3eV.] -> conduction band. -> valence band.
+Semiconductors: [An energy band diagram showing a valence band (Ev) and a conduction band (Ec) separated by a small energy gap labeled Eg < 3eV.] -> conduction band. -> valence band.
+Metals : (Conductors) In conductors metals overlapping of conduction takes places in the metals.
+Insulators: Insulators have large energy band gap in the conduction band and valence band.
+Semiconductors: semiconductors have energy band gap is equal to the Eg < 3ev.
+on the basis of energy band digram:
+* Conductor: The valance and conduction band overlap (Eg ≈ 0)
+* Semiconductor:- The valance and conductoion band had finite gap (Eg > 3)
+* Insulator:- The valance and conduction band has maximum gap. (Eg < 3)
+Question 24: The n-type semiconductor and p-type semiconductor can't be present individually due to the immobilities ions and because of depletion region of a p-n junction is devoid of moble charged. It is actually fabricated due to the mobile electrons and holes diffuse across the junction and recombine leaving behind imbolised ions.
+Question 25: (i) it conducts only during the forward bias
+(ii) Role: a center-tapped transformer in a full wave-rectifier because it joins the midpoint position and joined by a center to get output for two half cycles. two diodes are used
+(iii) f(out) = 2 x f(in)
+f(out) = 2 x 60
+f(out) = 120 Hz.
+60 x 2 = 120 Hz (for full wave)
+60 Hz (for half wave)
+(iv) Capacitor is used as filter to smooth out the pulsating DC output.
+load resistors
+Question 26: (i) To increase the conductivity
+(ii) Trivalent :- Boron
+Pentavalent: phosphorous.
+(iii) extrinsic semiconductor behave like an intrinsic semiconductor at very high temperature (T>0K) because, at very high temperature, there is no covalent bonds are forming it breaks covalent bonds so, it behaves like an intrinsic semiconductor.
+As the temp. increased, the intrinsic carrier semi conc. ni increase significantly and at a very high temp. the semiconductor behaves effectively as an intrinsic semicondu losing its internsic property.
+Question 27: (a) formation of the depletion layer: In the formation of depletion layer, the.
+(b) forward biasing: When an external voltage V is applied then p is connect to the positive terminal and n to the negative terminal, then the diode is said to be in forward biasing.
+Question 28: (a)
+(b) forward biasing: [A diagram shows a p-n junction. The p-side has negative ions and holes. The n-side has positive ions and electrons. Arrows indicate 'Electron Drift' to the left and 'Electron Diffusion' to the right.]
+Reverse biasing: [A diagram shows a p-n junction with a wider depletion layer. Labels include 'Electron Diffusion', 'Hole diffusion', 'Electron drift', 'Hole drift', and 'Depletion layer'.]

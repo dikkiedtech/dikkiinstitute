@@ -1,0 +1,117 @@
+Question 1: d. osmotic pressure
+Question 2: a. 390.5 Scm²molJ⁻¹
+Question 3: c. idependent of initial. conc. [A]₀
+Question 4: c. Sc³⁺
+Question 5: c. Pentaaminechlorocotbat(II) chloride
+Question 6: b. Aqueous KOH
+Question 7: b. Diethyl ether
+Question 8: c. Methanal
+Question 9: c. C₂H₅NH₂
+Question 10: d. Vitamin K
+Question 11: c. 0.5M
+Question 12: (c) SiO₂
+Question 13: d
+Question 14: d
+Question 15: a
+Question 16: a
+Question 17: Henry Law state that the partial vapour pressure is directly propotional to the mole fraction
+Pₐ ∝ molecuranity
+Pₐ = KₕX
+Henry constant
+Question 18: order
+• It can't be zero frictional or more than
+Order is sum of the powers in a rate law expression
+• It can zero friction and more three
+• It is applicable for complex reaction
+
+molecularity
+• molecularity is total no. of molecules present in the reaction
+• It can't be zero frictional or more than 3
+• It is applicable for single step elementary reaction
+Question 19: Lathanoid contraction is steady decrease in atomic raadi and ionic raddi of lathanoids from La to Lu.
+consequences:
+• Lathanoid contraction cause Zr and Hf to have nearly identical atomic raddi.
+• Poor sheilding effect.
+Question 20: Rieman-tieman
+(i) kolbes reaction
+[A diagram shows a phenol molecule. An arrow labeled "CHCl₃, aq NaOH" points to an intermediate benzene ring with O⁻Na⁺ at the top and CHCl₂ at the ortho position. Another arrow labeled "NaOH" points from this intermediate to a benzene ring with O⁻Na⁺ at the top and CHO at the ortho position. To the right of this, another product is drawn: a benzene ring with O⁻Na⁺ at the top and COOH at the ortho position. An arrow labeled "(ii) H⁺" points from this COOH intermediate to a final product of a benzene ring with OH at the top and COO at the ortho position. Another arrow labeled "H⁺/CO₂" points from the CHO intermediate to this same final product.]
+(ii) william synthesis of ether.
+R-Na⁺
+Question 21: peptide bond :- the bond present b/w two secondary protien is caued peptide bond.
+Secondary structure of protein
+• gulcose and fractose.
+Question 22: depression in frezing = (Tf)solution - T°f point (ΔTf)
+ΔTf = (Tf)solution - T°f
+10g - CH₃CHClCOOH - Solute
+250g - water - Solvent
+Ka = 1.4 x 10⁻³
+Kf = 1.86 K kg mol⁻¹
+molar mass = 122.5 gmol⁻¹
+CH₃CHClCOOH
+i n= na / na+nb
+n = 10 / 122.5
+10/122.5 + 250/18
+100/1225 20/245 10/53
+10/53 100/125 + 250/18
+0.53 / (0.53 + 13.8) = 0.53 / 14.331
+53 / 1433
+=0.2
+Question 23: @ faraday first Law of electrolytes
+Faraday first law of electrolytes states that the amount of waste collected on Electrode is derectly propotional to the electrical current pass through.
+Question 24: ΔG = -nFE
+MnO₄⁻ -> Mn²⁺ + 4e⁻
+ΔG = -9 x 96500
+ΔG = -193000
+section-C
+t₁/₂ = k/k
+t₉₉% = Log(A₀/At) = K/0.693
+t₉₉% = Log(100/1) = K/0.693
+Log(10)² = K+8 / 0.693
+2 Log 10 = K/0.693
+t₉₉% = 2 x 0.693 / k
+Log 90% = Log(100/10) = K/0.693
+Log(10) = K/0.693
+t₉₀% = 1 x 0.693 / K
+t₉₉%/t₉₀% = (2 x 0.693) / (1 x 0.693) = 2
+t₉₉%/t₉₀% = 2
+Question 25: hybridsation: sp³ hybridisation
+magnetic behaviour:- paramagnetic
+Question 26: @. Haloarenes has resonace between them as we take e.g of Phenol there is Haloarenes has resonance and has partial bond b/w them. as we take example of phenol it forms phenoxide ion, and Haloarenes such as alchol for alcholxic ion so the elemth elmination take place .. phenox
+Haloalkures are more reactive towards nucleophilic reaction.
+due to resonac, steric hidrnance and +I effect.
+(ii) when acid any reliction is... the phenol formic phenoxide-ion and occurs and made more stable, whereas is ethand ethanoic ion is form and its unstable this is the reason phenol is more acidic than ethanol.
+Question 27: NO ANSWER PROVIDED
+Question 28: @ due to resonance, steric hidrance and +I effect in amines it has higher boilling points than hydrocarbo
+Question 29: (i) anode: 2H₂ + 4OH⁻ -> 4H₂O
+Cathode: O₂ + 2H₂O -> 4OH⁻
+(ii) Overall reaction: 2H₂ + O₂ -> 2H₂O
+(iii) eco frendily as bio products is..
+to cheap and afforable!
+Question 30: @ due to steric and electronic factors
+(iii) ClCH₂COOH > CH₃COOH > FCH₂COOH [Cl>F]
+Chlorine is more reactive than F and (CH₃COOH)
+order of acidic strugh
+Question 31: @ Kohlraush's Law of independent migration of ions.
+Kohlraush law of independent migration of ions states that the molar conouctivity is equal to the sum of individual cation and ion taking part in the reaction
+Λ°m = d⁺Λ°₊ + d⁻Λ°₋
+ⓑ Λ°m = 390.5 scm² mol⁻¹ (acetic acid)
+molar Conductivity = Λm/Λ°m = 4.95 x 10⁻⁵ scm⁻¹ / 0.01028 mol L⁻¹
+αm = 1 + α(n-1)
+(Λm/Λ°m - 1) / (n-1) = α
+390.5-1 / 2-1 = α
+389.5 = α
+389.5 = α/1
+Question 32: b
+[A d-orbital splitting diagram is shown with an energy gap labeled Δ₀. An arrow points up to an upper level labeled t₂g containing three empty boxes. An arrow points down from Δ₀ toward a representation of five boxes, labeled 'e.g.', containing |↑|↑|↑|↑|↑|.]
+when Δ₀ > P
+then,
+the eg orbit is fully filled
+and t₂g is empty
+Question 33: @ primary:- No turibity
+Secondary: Turibity in 5 mins
+Tertitary -- instant, turibity
+(c)
+| Sugar | RNA | DNA |
+|---|---|---|
+| | Ribos | dioxyRibos |
+| pyrimidine bases | | |

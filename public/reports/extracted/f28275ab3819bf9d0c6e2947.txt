@@ -1,0 +1,20 @@
+Question 1: Inertia in the state when an object adopts to the state of change it is also relative to the 1st equation of motion, when an object is a rest it remains at rest & when an object is in motion it remains to be in motion at a uniform speed when an external force is applied. It is a vector quantity.
+Question 2: Yes, an object can have a zero displacement even it has moved a certain distance because it started and reached back the place from where it started so, the displacement is zero.
+Question 3: The physical quantity and velocity-time graph is vector
+Question 4: the si unit of momentum is ms⁻¹, it is a scalar quantity.
+Question 5: NO ANSWER PROVIDED
+Question 6: Speed: It refers to the change in distce per unit time. It is reffered to as a scaler quantity.
+Velocity: It hefers to the change in displacement per unit time. It is refered to as a vector quantity.
+Question 7: when a moving bus applies: break the people sitting inside tend to fall in forward direction because ussually when a body comes at rest. So the friction applies a backward force and the body tends to move forward & same happens in the case of when the bus aclerates from rest the bus applies forward force & the body tends to move backward & the same force which is applied forward is also applied backward.
+Question 8: The kind of accleration it shows when a ball falls downwards its shows pegative acderation & its initial velocity will be zero.
+Question 9: It is usally difficult for a firemon to event the same amount of force in the backward direction as it applies in the forward direction.
+Question 10: NO ANSWER PROVIDED
+Question 11: 1. A balanad force is applied when the force applied on both the direction is equal. Eg. [A diagram of a box with an arrow pointing left labeled 10N and an arrow pointing right labeled 10N]. Net Force=0. The object will not move.
+2. Unbalance force is applied when there is unequal amount of force applied Eg- [A diagram of a box with an arrow pointing left labeled 10N and an arrow pointing right labeled 5N]. Netforce=5N. The object will move towards the left side.
+Question 12: Momentum is refered to the state in charge of motion. The mathematical formulation is F=ma
+Question 13: Uniform circular motion is the when it moves with a constant velocity of a circular path. It is acclerated because it has magnitude but not direction.
+Question 14: L
+Question 15: Distance: The total distance travelled. It is a scalar quantity.
+Displacement: The shortest path covered. It is a vector quantity.
+Question 16: When a carpet is beaten with a stick the dust particles come out because the molecules inside the carpet are disturbed because they have dust present on it so they tend to come out.
+Question 17: a) Uniform acderation is refered to as the constant speed toer Change of momentum per unit time.

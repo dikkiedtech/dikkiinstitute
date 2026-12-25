@@ -1,0 +1,98 @@
+Question 1: (b) Work and torque
+Question 2: (c) distance (b) velocity
+Question 3: (c) Zero
+Question 4: (a) Force and Inertia
+Question 5: (c) Watt (W)
+Question 6: (b) Angular momentum
+Question 7: (c) Zero
+Question 8: (b) Pressure
+Question 9: (c) Temperature
+Question 10: (c) Radiation
+Question 11: (b) Heat
+Question 12: (b) 5
+Question 13: A Option option A
+Question 14: Option A
+Question 15: Option A
+Question 16: Option A
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: Section-C
+OR
+Let $\rho$ be the uniform density of earth of mass $M$ and radius $R$
+$g = \frac{GM}{R^2} = \frac{G(\frac{4}{3}\pi R^3 \rho)}{R^2} = \frac{4}{3}\pi G R \rho$ (1)
+$g_d = \frac{GM'}{(R-d)^2} = \frac{G[\frac{4}{3}\pi (R-d)^3 \rho]}{(R-d)^2} = \frac{4}{3}\pi G(R-d)\rho$ (2)
+Dividing (2) by (1)
+$= g(1 - \frac{d}{R})$
+• Centre
+$g(1 - \frac{R}{R}) = g(1-1) = 0$
+Question 27: Acc. to the first law of thermodynamics
+$dQ = dU + dW = dU + PdV$
+Case 1
+$dQ_v = C_v dT$
+$dV = 0, dW = 0$
+$dU = C_v dT$ (1)
+Case 2
+$dQ_p = C_p dT$
+$C_p dT = dU + PdV$ (2)
+Substituting $dU$ from (1) into (2)
+$C_p dT = C_v dT + PdV$ (3)
+• $PdV = R dT$
+$C_p dT = C_v dT + R dT$
+$C_p - C_v = R$
+Question 28: $dW = PdV$
+$W = \int_{V_1}^{V_2} PdV$
+$W = \int_{V_1}^{V_2} \frac{nRT}{V} dV$
+$W = nRT \int_{V_1}^{V_2} \frac{1}{V} dV = nRT [\ln V]_{V_1}^{V_2}$
+$W = nRT \ln\left(\frac{V_2}{V_1}\right) = 2.303 nRT \log_{10}\left(\frac{V_2}{V_1}\right)$
+Question 29: Section-D
+i) Within the elastic limit the stress developed in a body $\propto$ the strain produced in it
+ii) Young's modulus is defined as the ratio of longitudinal stress to longitudinal strain within the elastic limit
+SI : $\text{N/m}^2$ or $\text{Pa}$
+iii) Consider wire of length $L$ and cross sectional area $A$ stretched by an amount $l$ under a deforming force $F$.
+$f = \frac{YA}{L}x$
+$dw = fdx = \frac{YA}{L}xdx$
+$W = \int_0^l \frac{YA}{L} x dx = \frac{YA}{L}\left[\frac{x^2}{2}\right]_0^l$
+$= \frac{1}{2}\left(\frac{YAl}{L}\right)l = \frac{1}{2}Fl$
+$u = \frac{\frac{1}{2}Fl}{AL} = \frac{1}{2}\left(\frac{F}{A}\right)\left(\frac{l}{L}\right) = \frac{1}{2} \times \text{stress} \times \text{strain}$
+Question 30: i) The backward viscous drag force ($F$) acting on a small smooth spherical body of radius $r$ moving with uniform velocity $v$ through a viscous fluid of coefficient of viscosity $\eta \propto \eta, r \text{ and } v$
+$F = 6\pi\eta rv$
+ii) For the steady, streamline flow of an incompressible, non-viscous fluid through a pipe of varying cross-section the product of the area and the fluid velocity remains constant at every point ($Av = \text{constant}$)
+iii) Consider an incompressible fluid of density $\rho$ flowing steadily through a tube with cross sectional areas are $A_1$ and $A_2$ end 1 and 2 with vel. $v_1$ and $v_2$.
+• Volume of fluid entering at 1 in time $\Delta t$
+$\Delta V_1 = A_1 v_1 \Delta t$
+• Mass of fluid entering at 1 in $\Delta t$:
+$\Delta m_1 = \rho A_1 v_1 \Delta t$
+• Mass leaving $\Delta t : \Delta m_2 = \rho A_2 v_2 \Delta t$
+$\rho A_1 v_1 \Delta t = \rho A_2 v_2 \Delta t \Rightarrow A_1 v_1 = A_2 v_2$
+Question 31: A projectile is launched from the origin $(0,0)$ with initial speed $u$ at an angle $\theta$ above the horizontal
+• Horizontal component of velocity
+$u_x = u \cos\theta, acc = a_x = 0$
+• Vertical component of velocity
+$u_y = u \sin\theta, acc = a_y = -g$
+1) equation of trajectory
+$x = u_x t = (u\cos\theta)t \Rightarrow t = \frac{x}{u\cos\theta}$
+$y = u_y t + \frac{1}{2}a_y t^2 = (u\sin\theta)t - \frac{1}{2}gt^2$
+$y = (u\sin\theta)\left(\frac{x}{u\cos\theta}\right) - \frac{1}{2}g\left(\frac{x}{u\cos\theta}\right)^2$
+$y = x\tan\theta - \left(\frac{g}{2u^2\cos^2\theta}\right)x^2$
+a) i) time of flight -
+$0 = (u\sin\theta)T - \frac{1}{2}gT^2$
+$T\left(u\sin\theta - \frac{1}{2}gT\right) = 0$
+$T = \frac{2u\sin\theta}{g}$
+ii) Maximum height -
+$0 = (u\sin\theta)^2 - 2gH$
+$H = \frac{u^2\sin^2\theta}{2g}$
+iii) Horizontal range -
+$R = u_x T = (u\cos\theta)\left(\frac{2u\sin\theta}{g}\right) = \frac{u^2(2\sin\theta\cos\theta)}{g}$
+$R = \frac{u^2\sin 2\theta}{g}$
+b) Condition for Maximum Horizontal range -
+$R = \frac{u^2\sin 2\theta}{g}$
+For a given speed $u$ and acceleration due to gravity $g$, $R$ is Maximum when $\sin 2\theta$ has its $\text{max}^m$ value, which is 1
+$\sin 2\theta = 1 = \sin 90^\circ \Rightarrow 2\theta = 90^\circ \Rightarrow \theta = 45^\circ$
+$R_{max} = \frac{u^2}{g} \text{ at } \theta = 45^\circ$

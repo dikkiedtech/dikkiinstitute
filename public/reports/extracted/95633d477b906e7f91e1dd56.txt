@@ -1,0 +1,134 @@
+Question 1: d- M¹L¹T⁻²
+Question 2: C- Displacement
+Question 3: b- 45°
+Question 4: a- Rocket Propulsion
+Question 5: C- Zero
+Question 6: v= W/r
+Question 7: a- 9.8 m/s²
+Question 8: d- 6
+Question 9: c- Remains constant
+Question 10: d- Momentum
+Question 11: C- 3x10⁸ m/s
+Question 12: C- Law of Periods
+Question 13: a- Both A and R are true and R is the correct explanation of A.
+Question 14: C- A is true but R is false
+Question 15: a- Both A and R are true and R is the correct explanation of A
+Question 16: a- Both A and R are true and R is the correct explanation of A
+Question 17: S = ut + 1/2 at²
+S -> Distance
+u -> Initial velocity
+t -> Time
+a -> Acceleration
+Question 18: Work done = FxS
+= 10X24.5
+= 245J
+Question 19: Shock absorbers are used in cars and motorcycles to prevent the breaking of delicate parts.
+Question 20: NO ANSWER PROVIDED
+Question 21: Escape velocity is the minimum velocity required to get out of the gravitational pull of any planet.
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: Newton's second law states that force acting on a body is directly proportional to the product of mass and acceleration.
+Derivation
+Let, initial velocity=u
+Let, Final velocity=V
+Let, time taken=t
+Let, mass of the body=m
+Change in momentum ΔP
+Final momentum = mv
+Initial momentum = mu
+Change in Momentum = Pf - Pi
+= mv-mu
+= m(v-u)
+Change in momentum time Δt = t-0
+=t
+Change in momentum ΔP/Δt
+ΔP/Δt = m(v-u)/t
+Since
+a = v-u/t
+Therefore,
+ΔP/Δt = ma
+Since,
+ma=F
+ΔP/Δt = mxa = Force F
+Hence, Proved
+Question 25: Work-Energy Theorem states that net force acting on an object an object
+Work-Energy Theorem states that work done by net force on an object is equal to change in kinetic energy.
+Proof:-
+let,
+Mass = m
+Initial velocity = u
+Final velocity = v
+Ki = 1/2 mu²
+Kf = 1/2 mv²
+ΔKE = 1/2 mv² - 1/2 mu²
+ΔKE = 1/2 m(v²-u²)
+ΔKE = 1/2 m 2as
+ΔKE = 1/2 m x 2as
+ΔKE = mas
+F=ma
+ΔKE = F x S
+ΔKE = Work done
+∴ F x S = Work done
+ΔKE = Work done
+∴ Change in Kinetic energy = Work done
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: Conservative force is the force in which mechanical energy is conserved.
+since,
+In gravitational force
+θ=90°
+Work done = Fx S x cosθ
+Work done = FxSxcos90
+Work done = FxSx0
+Work done = 0
+Question 29: i.) Apparent weight of the person is equal to true weight of the person.
+ii.) The apparent weight of the person remains constant.
+iii.) The reading will change.
+Question 30: i.) Orbital velocity = √(GMm/2r)
+ii.) No, orbital velocity of satellite does not depends upon the mass of satellite.
+iii.) Time period of revolution is 24 Hours.
+Approximate height is 3x10⁸ m.
+Question 31: a.) Parallelogram Law of vector addition states that two opposite sides of a parallelogram are equal.
+b.) R² = A→ . B→ cosθ
+Question 32: a.) Law of conservation of linear momentum states that momentum of remains constant if no external force acts on the body.
+b.) Let two bodies of masses m₁ and m₂.
+Initial velocity be u₁ and u₂
+Final velocity be V₁ and V₂
+According to the Newton's Second Law
+force acting on first body
+F₁ = m₁(v₁-u₁)/t
+Force acting on second body
+F₂ = m₂(v₂-u₂)/t
+According to Newton's third Law, force acting on two bodies are equal and opposite.
+F₁ = -F₂
+m₁(v₁-u₁)/t = -m₂(v₂-u₂)/t
+m₁(v₁-u₁) = -m₂(v₂-u₂)
+m₁v₁ - m₁u₁ = -m₂v₂ + m₂u₂
+m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂
+Total initial momentum = Total Final Momentum
+Hence the total linear momentum acting on a body is conserved.
+Question 33: a.) Mechanical energy is the sum of potential energy and kinetic energy.
+Principle of conservation of mechanical energy states that mechanical energy remains constant for a freely falling body if and only if sum of kinetic energy and potential energy remains constant.
+b) Proof:-
+Let final velocity be 0
+KE = 1/2 mv² = 0
+PE = mgh
+Therefore,
+Total Mechanical Energy = KE+PE
+Total Mechanical Energy = 0+mgh
+Total Mechanical Energy = mgh
+Let the distance be x and height of a freely falling body be (h-x).
+Using the equation:-
+v²=2gx
+KE = 1/2 mv²
+KE = 1/2 mx(2gx)
+KE=mgx
+PE = mgh
+PE = mg(h-x)
+Therefore,
+Total mechanical energy = KE+PE
+Total mechanical energy = mgx + mg(h-x)
+Total mechanical energy = mgx + mgh - mgx
+Total mechanical energy = mgh
+So, KE+PE for a freely falling body remains constant.
+So, total mechanical energy remains conserved.

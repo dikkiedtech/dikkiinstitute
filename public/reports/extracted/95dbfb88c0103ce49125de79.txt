@@ -1,0 +1,157 @@
+Question 1: pî + 2ĵ + 3k̂ = √14
+formula √(A)² + (B)² + (C)² = √14 M.
+√(p)² + (2)² + (3)² = √14
+p² + 4 + 9 = 14
+p² + 13 = 14
+p² = 14-13
+p² = 1
+p = √1 = 1 Answer!
+Question 2: A⃗ = 2î + λĵ + k̂ & B⃗ = 4î - 2ĵ - 2k̂
+⊥ ar to each other.
+(2x4)î + (λx-2)ĵ + (1x-2)k̂
+8î + (-2λ)ĵ - 2k̂
+8î - 2λĵ - 2k̂
+8 - 2λ - 2 = 0
+6 - 2λ = 0
+-2λ = -6
+λ = 3
+Question 3: u = 10m/s θ = 15° g = 10m/s²
+R = (2u²sinθ)/g = (2x(10)²xsin15°)/10 = (2x10x10x(√3-1))/(10x2√2) = 10(√3-1)/√2
+sin15° -> sin(45-30°)
+sin45cos30 - cos45sin30
+1/√2 x √3/2 - 1/√2 x 1/2 = √3/2√2 - 1/2√2 = (√3-1)/2√2
+(10(√3-1))/√2 x √2/√2 = (10√2(√3-1))/2
+(10√6 - 10√2)/2 Ans)
+Question 4: T= 2H/g
+T=2sec H=? g=10m/s²
+2=2H/10
+10x2=H
+10m = H Answer!
+Question 5: Calculate Magnitude
+A⃗ = 3î+4ĵ-5k̂ formula = √(A)²+(B)²+(C)²
+√(3)²+(4)²+(-5)²
+√9+4+5 = √18 = 3√2 Ans.
+Question 6: P⃗ = 2î + ĵ & Q⃗ = 3î - ĵ
+Dot product -> ABcosθ (2î+ĵ) . (3î-ĵ)
+In P⃗.Q⃗ ->
+(2x3) + (1x-1)
+6 + 0 = 6
+Question 7: A⃗ = î+ĵ
+√(a)²+(b)²+(c)²
+√(1)²+(1)²+(0)²
+√1+1 = √2 units
+Â = î/√2 + ĵ/√2
+Question 8: 2ĵ x 3k̂ =
+(2x3) -> 6 Ans.
+Question 9: Unit Vector P⃗ = 2î-ĵ+2k̂ = √(A)²+(B)²+(C)²
+√(2)²+(-1)²+(2)²
+√4+1+4 = √9 -> 3 units.
+P̂ -> 2/3 î - 1/3 ĵ + 2/3 k̂ Answer!
+Question 10: Magnitudes of A⃗ & B⃗ = 3 & 4
+If their dot is 6
+ABcosθ = 6.
+3x4cosθ=6
+3x4cosθ=6
+12cosθ=6
+cosθ = 6/12
+cosθ = 1/2
+cosθ = cos60°
+θ = 60° Answer
+Question 11: θ = 45°
+R = 4H
+R = (2u²sinθ)/g
+Question 12: 3km East, 4km North
+√(3)²+(4)² = √9+16 = √25 = 5 units
+Now,
+√A²+B²+2ABcosθ
+√(3)²+(4)²+2x12cosθ = 5 units
+√9+16+24cosθ = 5 units
+√25+24cosθ = 5 units
+Question 13: A⃗ = 2î+3ĵ & B⃗ = 6î-4ĵ are Orthogonal.
+(2x6) + (3x-4)
+12-12 = 0 -> :. 0 -> It is Orthogonal.
+cos90°=0.
+Question 14: θ=30°, u=20m/s g=10m/s²
+formula -> (2u²sinθ)/g -> (2x20x20xSin30°)/10
+(2x20x20x1/2)/10 = 40
+H=40m Answer.
+Question 15: NO ANSWER PROVIDED
+Question 16: A⃗ x B⃗
+A⃗ = 2î+3ĵ-k̂ B⃗ = î-ĵ+2k̂
+| î   ĵ   k̂ |
+A⃗= | 2   3  -1 |
+B⃗= | 1  -1   2 |
+(-1+4)-(3-2)+(6+1)
+(-1+4)-(1)+(7)
+3-1+7
+2+7= 9 Answer!
+Question 17: ux = ucosθ t = (2usinθ)/g
+ax = 0
+Speed = distance/Time
+Speed x Time = R
+Speed x (2usinθ)/g = R
+ux x (2usinθ)/g = R
+(2u²sinθ)/g = R Ans.
+Now Given θ=45° g=10ms⁻²
+(2u² x 1/√2 x 1/√2)/10 = (2xu²x1)/(10x2) = u²/10 Answer!
+Question 18: NO ANSWER PROVIDED
+Question 19: θ=30° u=28m/s g=9.8m/s²
+a) H = (u²sinθ)/2g -> ((28)² x Sin30°)/(2x9.8) = (28x28x1/2)/(2x9.8) = (28x28x1x10)/(2x98x2) = 20m
+b) T = (2u²sinθ)/g = (10x2x28x28)/(98 49x) = 80sec = (u²/g) = (2x28x1x10)/(7 49 98) = 20/7 = 2.8 sec
+Question 20: X-Axis
+ux = ucosθ
+ax = 0
+sx = x
+sx = ux x t
+x = ucosθxt
+x/ucosθ = t
+Y-Axis
+uy = usinθ
+a = -9.8
+t = x/ucosθ
+V = u + gt
+v = usinθ + (-g)t
+V = usinθ - gt
+Time of ascent = descent
+S = ut + 1/2gt²
+S = usinθt + (-1/2g(x/ucosθ))
+S = utanθx - (1gx)/(2ucosθ)
+Question 21: NO ANSWER PROVIDED
+Question 22: Proove mathematically, that horizontal range is the sam for the θ & (90-θ)
+ax=0 ux=ucosθ t = (2usinθ)/g
+Speed = Dis/Time
+∴ Speed x Time = Range
+u x (2usinθ)/g = R
+(2u²sinθ)/g = R
+Putting Values
+a) (2u²sinθ)/g ... θ=θ ... (2u²sinθ)/g
+a) (2u²sinθ)/g θ = 90-θ
+(2u²(90-θ))/g = (u²(180-2θ))/g
+Question 23: (a)
+(c) Max height = (u²sinθ)/2g
+(e) Total time of flight = (2usinθ)/g ( (usinθ)/g + (usinθ)/g )
+(a) time to reach at max height = (usinθ)/g
+(b)
+u = 100 m/s θ=60° g=10m/s²
+Total time =
+T => (2usinθ)/g = (2x100xsin60)/10 = (2x100x√3/2)/10 = 10√3 sec
+Question 24: NO ANSWER PROVIDED
+Question 25: General Eq of Motion.
+X-Axis
+ux = ucosθ
+ax = 0
+sx = x
+sx = uxt
+x = ucosθxt
+x/ucosθ = t
+Y-Axis
+uy = usinθ
+ay = -g
+v = u+at
+v = usinθ-gt
+Time of ascent = Descent
+S = ut + 1/2gt²
+S = usinθt + 1/2(-g)t²
+S = usinθ(x/cosθ) - 1/2g(x/cosθ)
+S = utanθx - (1gx)/(2cosθ)
+Question 26: NO ANSWER PROVIDED

@@ -1,0 +1,137 @@
+Question 1: Electromagnetic Induction:- It is the physical phenomenon which opposes the change in any circuit.
+Question 2: Magnetic flux :- The number of magnetic field lines passing through a particular area. It is a Scalar quantity.
+Question 3: The SI unit of magnetic flux is Wb (Weber) or Tm². Its dimentional formula is ML²T⁻²A⁻¹.
+Question 4: Faraday's Law :- The rate of Change of magnetic flux is directly proportional to emf induced.
+E ∝ dφ/dt
+E = -dφ/dt
+Question 5: The induced EMF in a closed coil can be increased :- By increasing the no. of turns (N).
+E = -N dφ/dt
+Question 6: Lenz's Law States that the polarity of induced EMF is such it produces current which opposes the change in the magnetic flux produced by it.
+Question 7: Self-Induction is also known as "back emf", because it shows the direction of which it opposes the change in the magnetic flux.
+Question 8: (a) Maximum :- when θ=0° = BAcos0°
+φ = BA
+Minimum :- When θ=90° = BA Cos90°
+φ = 0
+Question 9: 1 Henry is defined as the rate of Change of one Ampere per second to back emf of 1 volt.
+Question 10: The orientation of the armature coil relative to the magnetic field when the induced EMF is maximum θ=90°.
+Question 11: Experiment 6.1 of Faraday and Henry :-
+[Drawing of a coil connected to a galvanometer, with a bar magnet (N and S poles) entering the coil.]
+Taking a coil with galvanometer attached to it and a bar magnet. When the north side of the bar magnet will enter the coil. Magnetic field lines will also enter the coil.
+Conclusion :- Magnetic flux will generate and due to that emf will be induced.
+Question 12: Experiment 6.3 of Faraday and Henry :-
+[Drawing of two coils side-by-side. Coil ① is connected to a galvanometer. Coil ② is connected to a battery and a key.]
+Taking two coils, coil ① will be connected to galvanometer and coil ② will be connected to a battery and key.
+When we will on and off the switch magnetic field lines will be produced.
+Due to that magnetic flux will occur on coil ① and Emf will be induced.
+- It proves that relative physical motion is not an absolute requirement for electromagnetic induction as we are not moving any coil but still a magnetic flux on coil ① due to coil ② is generated.
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: Self-Inductance of a long Solenoid:-
+Let us take a solenoid with N no. of turns.
+[Drawing of a solenoid]
+Nφ = LI
+N BA = LI
+N (μ₀N I A)/l = LI
+B = μ₀nI
+B = μ₀(N/l)I
+L = (μ₀N²A)/l
+Question 16: Self inductance is referred to as the "electrical inertia of a circuit" because magnetic flux is directly proportional to current.
+Question 17: NO ANSWER PROVIDED
+Question 18: Lenz's Law is directly consequence of the law of conservation of energy :-
+[Drawing showing a bar magnet with S pole approaching a ring in diagram ①, causing a clockwise current. In diagram ②, the S pole moves away, causing an anti-clockwise current.]
+When bar magnet's South side comes towards the ring, the Charge in it will move clockwise and oppose the magnet. as shown in figure one.
+when bar magnet's South side will move away from the ring, the Charge in it will move anticlockwise and makes North face to attract the bar magnet.
+This shows that the current opposes the Change in the magnetic flux. Hence it is directly consequences of the law of conservation of energy.
+Question 19: Motional Emf Induced :-
+[Drawing of a straight conductor of length 'l' moving with velocity 'v' downwards across a magnetic field pointing into the page.]
+A Straight conductor of length 'l' moving with the velocity 'v' perpendicular to a uniform magnetic field 'B' using Faraday's Law :-
+E = -dφ/dt
+E = -dBA/dt
+E = -B d(A)/dt
+E = -B d(l x x)/dt
+E = -B l (dx/dt)
+E = Blv
+∴ φ = BA Cos0° = BA
+∴ v = dx/dt
+A = l x x
+Question 20: Motional Emf by invoking the Lorentz force :-
+Fm = qvB
+workdone = force x dx
+W = qvB x l
+E = W/q = qvBl/q
+E = vBl
+Question 21: Mutual Inductance :- When two mutual charge carrying solenoids opposes the change in magnetic flux mutually is known as Mutual Inductance.
+φ₁ ∝ I₂
+φ₁ = M I₂
+[Drawing of two coaxial solenoids, labeled ① and ②.]
+The mutual inductance M of two long coaxial solenoids of length l, with inner radius r₁, outer radius r₂, and turn densities n₁ and n₂ :-
+[Drawing showing cross-section of two concentric circles with radii r₁ and r₂.]
+n₂φ₁ = MI₂
+n₂ BA = MI₂
+n₂ (μ₀n₁I₂/l) A = MI₂
+n₂ μ₀ n₁ A = M
+M = μ₀n₁n₂r₂
+B = (μ₀n₁I₂)/l
+Question 22: AC Generator :-
+Working principle:- It depends on the electromagnetic Induction. When the current is passed through it the magnets starts producing magnetic field lines and the generator starts moving and deflection is generator.
+Diagram :-
+[Diagram of a rectangular coil placed between the North and South poles of a magnet. The coil is connected to a galvanometer. Arrows indicate Force (F) and Current (I).]
+Rectangular Coil
+Magnet
+F -> Force
+I -> Current
+Question 23: (a) Rotational Emf :-
+[Diagram of a rod rotating in a circle, with a segment labeled dx at a distance x from the center.]
+If a conducting rod is rotating in a magnetic field then an emf is induced in it, then the rotational emf is given by,
+dE = B dr v
+∫dE = ∫B dr ωr
+E = ∫₀ᴿ Bωrdr
+E = Bω ∫₀ᴿ rdr
+E = Bω [r²/2]₀ᴿ
+E = 1/2 BωR²
+v = ωR
+ω = angular velocity
+Charge Separation :- As the metallic rod rotates, the free conduction electrons inside the metal move with a velocity V in the magnetic field B. They experience a magnetic Lorentz force fm = -e(v x B) which drives them radially outward toward the outer rim of the ring, leaving the center positively Charged.
+Steady State :- eE = eVB => Fe + Fm = 0
+Question 24: (a) The flux through Coil Changes due to the rotation of the coil.
+φ = BA Cosθ
+Also we know
+θ = ωt
+So
+E = -dφ/dt
+φ = BA Cos ωt
+E = -dφ/dt
+E = -d/dt (BA Cos ωt)
+E = BA d/dt Cos ωt
+E = -BA (-Sin ωt) x d/dt (ωt)
+E = ωBA sin ωt
+If no. of turns = N
+E = NABω sin ωt
+E = E₀ Sin ωt
+NABω = E₀
+Question 25: (a) Self-Inductance :- It is the property of the coil by which it opposes any Change in the strength of current flowing through it by inducing an opposition EMF.
+φ = B ⋅ A
+φ = BA cosθ , θ=0°
+φ = BA
+φ = μ₀nI x πr²
+E = -dφ/dt = μ₀πnr² x dI/dt
+Total no. of loops = n x l
+E = -(μ₀nπr²) nl x dI/dt
+E = μ₀n²πr²l x dI/dt ---(i)
+E = -LdI/dt ---(ii)
+from eqⁿ (i) and (ii)
+L = μ₀n²πr²l
+(b) P = dW/dt = v x i = E ⋅ i
+|E| = L dI/dt
+P = L (dI/dt) ⋅ i
+dW/dt = L i dI/dt
+∫₀ᵂ dW = ∫₀ⁱ Lidi = Li²/2
+W = 1/2 Li²
+(c) Magnetic energy density :- It is defined as the magnetic potential energy stored per unit volume of the magnetic field.
+U = 1/2 LI²
+L = μ₀πr²n²l
+u = 1/2 x μ₀πr²n²l i²
+u = (1/2) (πr²l/μ₀) (μ₀ni)²
+u = 1/2 x (πr²l/μ₀) x B² (∵ μ₀ni = B)
+U/V = B²/2μ₀
+uB = B²/2μ₀

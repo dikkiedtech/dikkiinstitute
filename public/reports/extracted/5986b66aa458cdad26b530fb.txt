@@ -1,0 +1,173 @@
+Question 1: a) [M⁻¹ L³ T⁻²]
+Question 2: c) Displacement
+Question 3: 45°
+Question 4: c) A car moving on a circular track.
+Question 5: e) Zero
+Question 6: D) v = w²r
+Question 7: a) 9.8 m/s²
+Question 8: b) 4
+Question 9: c) Remains constant
+Question 10: NO ANSWER PROVIDED
+Question 11: b) 8 km/s
+Question 12: c) Law of Periods
+Question 13: A) Both A and R are true and R is the correct explanation of A.
+Question 14: C) A is true but R is false.
+Question 15: A) Both A and R are true and R is correct explanation of A.
+Question 16: c) Power
+A) Both A and R are true and R is correct explanation of A.
+Question 17: s = ut + 1/2 at²
+distance = speed x Time = m/s x t = [M⁰L¹T⁻¹]
+ut = velotiy x Time = m/s x t = M⁰L¹T⁻¹
+M¹L¹T¹ = ut + 1/2 at²
+1/2 at² = a = ms⁻² x t²
+1/2 M⁰L¹T⁻² t² So Half of this is M⁰L²T⁻¹
+M⁰L¹T⁻¹ = M⁰L¹T⁻¹ + M⁰L¹T⁻¹
+All are equal This implies This eqn is correct
+Question 18: mass = 2kg
+force = 10 N
+T = 5
+v = 0
+Work done = Force x displacement
+Work done = 10 x 0 x 5 = 0 Joule :: disp = V x T
+Work done = 10 x 2 x 5 = 20 x 5
+Workdone = 100 Joule
+Question 19: Shock absorbers used in cars and motorcycles to prevent shocks. and currents basiclly on the basis of Impulse (ΔP) means final momentum - minus Initial momentum.
+Question 20: u=0 v=100 rad/s T=10s
+angular acceleration = (100-0)/10 = 100/10 = 10 m/s²
+angular displacement (θ) = V x T = 100 x 10 = 1000 ms⁻¹
+Question 21: Escape velocity is the minimum speed velocity that required to travel with which an object must be projected upward, from the surface of classical body so that it overcomes the gravitational influence of the body.
+Ve = √(2GM/R)
+Ve = escape velocity
+G = Gravitational force
+M = Mass of earth
+R = radius of earth.
+Question 22: NO ANSWER PROVIDED
+Question 23: (iii) Time of flight =>
+As we known
+a = -g v=0 Uy = usinθ
+V = u + at
+0 = usinθ + (-g)t
+t = usinθ/g
+This is the Time of ascent time to reach at high point but we should calculated Total time so,
+T = 2usinθ/g }- Total Time of Flight
+(ii) Maximum height (H)
+a=-g Uy=usinθ V=0
+By Newton's third law :-
+v² = u² + 2as
+0² = u²sin²θ + 2a(H) :: s=h
+-u²sin²θ = 2(-g)(H)
+H = u²sin²θ / 2g
+H => Max. Height of flight
+Question 24: NO ANSWER PROVIDED
+Question 25: Work energy Theorm by calculs method
+As we know dW = Fdx
+dW = madx :: F=ma
+dW = m(dv/dt)dx :: a = dv/dt
+dW = mvdu :: dx/dt = v
+Now integrate both sides
+∫₀ʷ dW = ∫₀ʷ mvdu
+W = m ∫₀ʷ vdv
+W = m ∫₀ʷ vdvcosθ
+W = m [v²/2]₀ʷ
+W = 1/2 m |V²-u²|
+W = kf - ki = 1/2 mv² - 1/2 mu²
+W = ΔK.E
+Hence Proof
+Question 26: (ii) v=w u=w₀ s=h a=g
+1) v = u + at => W = W₀ + gt } -> 1st eqn of rotational motion
+2) v²-u² = 2as => W²-W₀² = 2gh } -> 2nd eqn of rotational motion
+3) s = ut + 1/2 at² -> h = W₀t + 1/2 gt² } -> 3rd eqn of rotational motion
+Question 27: accⁿ due to gravity above the earth :-
+(Diagram of earth with mass M, radius R, and an object at height h from the surface)
+F_earth = G M m / (R+h)²
+G M m / (R+h)² = m a :: F = ma
+a = G M / (R+h)²
+a = G M / (R²(1 + h/R)²)
+a = g₀(1+h/R)⁻² :: GM/R² = g₀
+a = g₀(1+h/R)⁻²
+1+xⁿ = 1+nx when x≠0
+a = g₀(1+(-2h)/R)
+a = g₀(1-2h/R)
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) (Diagram of person in an elevator accelerating upwards 'a')
+FBD
+(Free body diagram with Normal force N upwards, weight mg downwards)
+ma = N - mg
+ma + mg = N
+m(a+g) = N
+This implies apparent weight increases when lift goes up.
+(ii) (Diagram of person in an elevator accelerating downwards 'a')
+FBD
+(Free body diagram with Normal force N upwards, weight mg downwards)
+ma = mg - N
+N = mg - ma
+N = m(g-a)
+This implies apparent weight decreases when lift goes down.
+(iv) (Diagram of person in an elevator with its cable cut, free falling)
+freely falls this means a=g
+FBD
+(Free body diagram with Normal force N upwards, weight mg downwards)
+ma = Mg - N :: a=g
+N = mg - mg
+N = 0
+It means weightlessness no weight appears.
+Question 30: (i) F = GMm/r²
+(Diagram of satellite orbiting Earth)
+GMm/r² = mv²/r
+V = √(GM/r) so V₀ = √(GM/r)
+V₀ is orbital velocity
+(ii) No, orbital velocity of a satellite is independent on the mass of the satellite.
+(iii) Time = distance / speed
+T = 2πr / √(GM/r)
+T = 2πr x √r / √GM
+T = 2πr x r¹/² / √GM
+T = 2π r³/² / √GM
+S.B.S
+T² = 4π²r³ / GM
+T = √(4π²r³ / GM)
+Question 31: a) (Diagram of projectile motion)
+u = projectile fired AB is the Maximum Height.
+b) (Diagram of horizontal projectile from a height of 490m)
+u = 15 m/s
+H = 490 m
+g = 9.8 m/s²
+θ = 90
+T = 2usinθ/g = (2 x 15 x sin90)/9.8 = (30 x 1)/9.8 = 300/98
+T = 150/49 = 3.009 seconds Ar-
+Question 32: a) Law of conservation of linear momentum. Linear momentum of an isolated system of interacting body units conserved if no external force acts on it.
+(b) for two bodies collides the force external on body 1 is equal and opposite on body 2 is equal and opposite to the force of Body 2 on Body 1.
+Question 33: a) Elastic collisions is the collision in which both momentum and kinetic energy are conserved. in this case one Body pushes another and body does not stick on it and moves forward.
+Inelastic collision is the collision in which momentum is conserved but kinetic energy is not conserved and Body sticks on each other and moves forward with same velocities.
+b) Elastic collision in one dimensions.
+Before collision (Diagram of mass m₁ with velocity u₁ and mass m₂ with velocity u₂)
+Pi = m₁u₁ + m₂u₂
+K.Ei = 1/2 m₁u₁² + 1/2 m₂u₂²
+After collision (Diagram of mass m₁ with velocity v₁ and mass m₂ with velocity v₂)
+Pf = m₁v₁ + m₂v₂
+Kf = 1/2 m₁v₁² + 1/2 m₂v₂²
+As we know, If the external force of object is zero then momentum is conserved.
+(Diagram of mass m with velocity u becoming mass m with velocity v)
+Pi = mu Pf = mv
+ΔE = Pf - Pi
+ΔE = Pf - Pi = mv - mu
+ΔE = m(v-u)
+F = ma
+F = m x (v-u)/t
+Ft = m(v-u)
+ΔFt = m(v-u)
+So momentum is conserved.
+Pf = Pi
+m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂
+m₁u₁ - m₁v₁ = m₂v₂ - m₂u₂
+m₁(u₁ - v₁) = m₂(v₂ - u₁) (1)
+m₁ = m₂(v₂ - v₁)/(u₁ - v₁)
+Kinetic energy is also conserved.
+Kf = Ki
+1/2 m₁u₁² + 1/2 m₂u₂² = 1/2 m₁v₁² + 1/2 m₂v₂²
+m₁u₁² - m₁v₁² = m₂v₂² - m₂u₂²
+m₁(u₁-v₁)² = m₂(v₂-u₂)² (II)
+Divide (II) and (I)
+m₁(u₁ - v₁)² / m₁(u₁ - v₁) = m₂(v₂ - u₂)² / m₂(v₂ - u₂)
+m₁(u₁ - v₁)(u₁ + v₁) / m₁(u₁ - v₁) = (v₂ - u₂)(v₂ + u₂) / (v₂ - u₂)
+u₁ + v₁ = v₂ + u₂
+v₁ = v₂ + u₂ - u₁ (III)

@@ -1,0 +1,220 @@
+Question 1: b)
+Question 2: b)
+Question 3: c)
+Question 4: a)
+Question 5: c)
+Question 6: b)
+Question 7: a)
+Question 8: b)
+Question 9: c)
+Question 10: b)
+Question 11: b)
+Question 12: b)
+Question 13: a)
+Question 14: a)
+Question 15: a)
+Question 16: a)
+Question 17: NO ANSWER PROVIDED
+Question 18: [Diagram: mass $m$ moving with velocity $u$, $K.E = \frac{1}{2}mu^2$; mass $m$ moving with velocity $v$, $K.E = \frac{1}{2}mv^2$]
+Final $K.E$ - Initial $K.E$
+$\frac{1}{2}mv^2 - \frac{1}{2}mu^2$
+$\frac{1}{2}m(v^2 - u^2)$
+Third $eq^n$ of Motion:
+$\because v^2 - u^2 = 2as$
+$\frac{1}{2} \times m \times 2as$
+$ma \times s$
+$F \times s$
+Change in $K.E = \text{Work done}$
+Ans.
+Question 19: OR.
+$g = \frac{GM}{R^2}$
+$F = ma$
+$F = ma = \frac{GMm}{R^2}$
+$a = \frac{GM}{R^2}$
+
+Torque $\rightarrow$ Force on momentum
+angular Momentum $\rightarrow$ The product of linear momentum and velocity.
+$\vec{r} = \vec{F} \times \vec{p}$
+$\vec{L} = \vec{v} \times \vec{p}$
+
+Relation: -
+$\vec{\tau} = \frac{d\vec{L}}{dt}$
+Question 20: [Diagram showing vertical forces: $F_1$, $F_2$, and downward $mg$]
+$F_1 + mg = F_2$
+$mg = F_2 - F_1$
+$mg = \frac{F_2}{A_1} - \frac{F_1}{A_2}$
+$P =$
+Question 21: $\text{Area} = a \times b$
+$\frac{\Delta A}{A} = a\Delta b + b\Delta a$
+$\frac{\Delta A}{A} = \frac{a\Delta b}{A} + \frac{b\Delta a}{A}$
+$\frac{\Delta A}{A} = \frac{a\Delta b}{ab} + \frac{b\Delta a}{ab}$
+$\frac{\Delta A}{A} = \frac{\Delta b}{b} + \frac{\Delta a}{a}$
+Multiply the whole $eq^n$ by $\Delta T$
+$\frac{\Delta A}{A\Delta T} = \frac{\Delta b}{b\Delta T} + \frac{\Delta a}{a\Delta T}$
+$\beta = \alpha + \alpha$
+$\beta = 2\alpha$
+Hence proved
+Question 22: $v = u + at$
+We know
+$a = \frac{dx}{dt}$
+$adt = dx$
+$dx = adt$
+$\int_{u}^{v} dx = \int_{t_0}^{t} adt$
+$(v - u) = a \int_{t_0}^{t} dt$
+$(v - u) = a(t - 0)$
+$v - u = at$
+$v = u + at$
+
+$S = ut + \frac{1}{2}at^2$
+$v = \frac{dx}{dt}$
+$v dt = dx$
+$dx = v dt$
+From first $eq^n$ of motion
+$dx = (u + at)dt$
+$dx = u dt + at dt$
+$\int_{x_0}^{x} dx = \int_{t_0}^{t} u dt + \int_{t_0}^{t} at dt$
+$\int_{x_0}^{x} dx = u \int_{t}^{t_0} dt + a \int_{t}^{t_0} t dt$
+$(x - x_0) = ut + \frac{at^2}{2}$
+$S = ut + \frac{1}{2}at^2$ --- (II)
+
+$v^2 - u^2 = 2as$
+$a = \frac{dv}{dt} \cdot \frac{dx}{dx}$
+$a = \frac{dx}{dt} \cdot \frac{dv}{dx}$
+$a = v \cdot \frac{dv}{dx}$
+$a dx = v dv$
+$a \int_{x_0}^{x} dx = \int_{u}^{v} v dv$
+$a \int_{x}^{x_0} dx = v \int_{u}^{v} dv$
+$a(x_0 - x) = \frac{v^2 - u^2}{2}$
+$2as = v^2 - u^2$
+Hence proved.
+Question 23: $n\cos\theta = mg$ -- (I)
+$n\sin\theta = \frac{mv^2}{r}$ -- (II)
+$n\sin\theta \tan\theta = \frac{rg}{v^2}$
+Question 24: [Diagram showing axes with "Top view" and "Side view", normal force $N$, gravity $mg$, and friction $f$]
+$N = mg$ -- (1)
+$f_s = \mu N$
+$f_s = \mu N = \frac{mv^2}{r} - \text{centripetal } acc^n$
+$\mu mg = \frac{mv^2}{r}$
+$f_s = \mu mg = \frac{mv^2}{r}$
+$\mu g = \frac{v^2}{r}$
+$f_s = \sqrt{\mu rg} = v$
+Question 25: $F = \tau$
+$a = \alpha$
+$\text{mass} = I$
+$F = mv$, $\tau = Iv$
+$F = m\left(\frac{v-u}{t}\right)$, $\tau = I\left(\frac{v-u}{t}\right)$
+$F = ma$, $\tau = I\alpha$
+(HP)
+Question 26: $g = \frac{GM}{R^2}$
+at height '$h$'
+$g' = \frac{GM}{(R+h)^2}$
+$g' = \frac{GM}{(R+h)^2}$
+$= \frac{GM}{R^2}(R+h)^{-2}$
+$= \frac{GM}{R^2}\left(1 + \frac{h}{R}\right)^{-2}$
+$= \frac{GM}{R^2}\left(1 - \frac{2h}{R}\right)$
+$\frac{GM}{R^2} = g$
+$g' = g\left(1 - \frac{2h}{R}\right)$
+hence proved
+Question 27: We know $\Delta U = \Delta Q - \Delta W$
+$\Delta W = nC_v dt$
+$\Delta H = nC_p dt$
+$nC_v dt = nC_p dt - \Delta W$
+$P dV = n R dt$
+$nC_v dt + nC_p dt = nRdt$
+$n dt (C_v + C_p = R)$
+$C_p - C_v = R$ hence proved.
+Question 28: in isothermal process
+$\Delta Q = 0$
+from $1^{st}$ law of thermodynamics
+$\Delta U = \Delta Q - \Delta W$
+$\Delta U = 0 - \Delta W$
+$\Delta U = -\Delta W$
+The internal energy is the negative of the work done.
+Question 29: i) Hooke's law:- The stress is directly proportional to strain within elastic limit.
+ii) The ratio of tensile or compressive stress corresponding to the longitudinal strain.
+$N/m^2$ or Pascal $Pa$.
+iii) $l = 2m.$
+$A = 2 \times 10^{-6} m^2$
+$F = 200N$
+$\Delta L = 10^{-6}$
+Young's Modulus $= \frac{FL}{A\Delta L}$
+$= \frac{200 \times 2}{2 \times 10^{-6} \times 10^{-6}}$
+$= \frac{200}{10^{-12}}$
+$= 200 \times 10^{12} Pa$ Ans.
+Question 30: i) The viscous force acting on radius $r$ with the velocity $v$ on a viscous fluid.
+Mathematical expression $\rightarrow (6\pi\eta rv)$
+ii) The cross sectional area of the fluid, which is at the same speed at all the time is known as Equation of continuity.
+iii) OR. terminal velocity:-
+$P_0 + \rho g h_1 + \frac{1}{2}\rho v_1^2 = \rho g h_2 + \frac{1}{2}\rho v_2^2$
+$P_0 + \frac{1}{2}\rho v_1^2 = \frac{1}{2}\rho v_2^2$
+By Equation of continuity $A_1 V_1 = A_2 V_2$
+$V_1 = \frac{A_2 V_2}{A_1}$
+$P_0 + \frac{1}{2}\rho \left(\frac{A_2 V_2}{A_1}\right)^2 = \frac{1}{2}\rho V_2^2$
+$P_0 = \frac{1}{2}\rho V_2^2 - \frac{1}{2}\rho \left(\frac{A_2}{A_1}\right)^2 V_2^2$
+$P_0 = \frac{1}{2}\rho V_2^2 \left(\frac{A_2}{A_1}\right)^2$
+hence proved
+Question 31: a) $u_y = u\sin\theta$
+$g = -g / -9.8 m/s^2$
+From $1^{st}$ $eq^n$ of Motion
+$v = u + at$
+$v = u\cos\theta - gt$
+$gt = u\sin\theta$
+$t = \frac{u\sin\theta}{g}$
+Time of Ascent = Time of decent
+Total time $= \frac{u\sin\theta}{g} + \frac{u\sin\theta}{g}$
+$T = \frac{2u\sin\theta}{g}$
+
+$v^2 - u^2 = 2as$
+$0^2 - (u\sin\theta)^2 = 2(-g)s$
+$\frac{-u^2\sin^2\theta}{-2g} = s$
+$\frac{u^2\sin^2\theta}{2g} = H$
+
+$u_x = u\cos\theta$
+$acc^n = g$
+Range $= u_x \times t$
+$= u\cos\theta \times \frac{2u\sin\theta}{g}$
+$= \frac{2u^2\sin\theta\cos\theta}{g}$
+$2\sin\theta\cos\theta = \sin 2\theta$
+$\text{Range} = \frac{u^2\sin 2\theta}{g}$ Ans.
+
+b) $\text{Range} = u_x \times t$
+$= \frac{u^2\sin 2\theta}{g}$
+$= \frac{u^2\sin 2(45^\circ)}{g}$
+$= \frac{u^2\sin 90^\circ}{g} \quad \because \sin 90^\circ = 1$
+$= \frac{u^2}{g}$
+$\therefore$ The horizontal range is maximum at $45^\circ$
+Question 32: Escape velocity:-
+The minimum velocity required of body to escape the gravitation pull of planet.
+Escape Velocity $= P.E + K.E$
+$K.E = \frac{1}{2}mu^2$
+$P.E = mgh$
+$\frac{1}{2}mu^2 + mgh = \frac{1}{2}mv^2$
+$v = 0$ limiting case
+$\frac{1}{2}mu^2 + mgh = 0$
+$\frac{1}{2}mu^2 = -mgh$
+$V_e = \sqrt{2gR}$
+
+Orbital Velocity:-
+The minimum velocity required to pull the satellite into a given orbit of earth.
+$F = \frac{GMm}{r^2}$
+$F = \frac{GMm}{r^2} = \frac{mv^2}{r}$
+$\frac{GM}{r} = v^2$
+$\sqrt{\frac{GM}{r}} = v$
+Question 33: Consider a particle of mass($m$) executing SHM along a straight line about its mean position ($x=0$) with amplitude $A$ and angular frequency $\omega$.
+The displacement of the particle at any instant $t$ is given by
+$x = A\sin(\omega t + \phi)$
+$v = \frac{dx}{dt} = A\omega\cos(\omega t + \phi)$
+$\cos = \sqrt{1 - \sin^2\theta}$
+$v = A\omega\sqrt{1 - \sin^2(\omega t + \phi)} = \omega\sqrt{A^2 - A^2\sin^2(\omega t + \phi)}$
+$v = \omega\sqrt{A^2 - x^2}$
+
+2. The Kinetic energy
+The $K.E$ of the particle at displacement $x$ is:-
+$K = \frac{1}{2}mv^2$
+$v = \omega\sqrt{A^2 - x^2}$
+$K = \frac{1}{2}m\omega^2(A^2 - x^2)$
+
+b) $t = mgl\cos\theta$
+$\cos\theta = \theta$
+$t = -mgl\theta = \sqrt{\frac{-g}{l}}$
+$T = 2\pi\sqrt{\frac{l}{g}}$

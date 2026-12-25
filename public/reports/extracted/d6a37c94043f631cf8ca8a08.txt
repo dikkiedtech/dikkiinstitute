@@ -1,0 +1,61 @@
+Question 1: (b.)
+Question 2: (C)
+Question 3: (b.)
+Question 4: (a)
+Question 5: (d)
+Question 6: (C)
+Question 7: (C)
+Question 8: (a)
+Question 9: (a.)
+Question 10: (a)
+Question 11: (C)
+Question 12: (a)
+Question 13: Competitive Release is an avreteasc of a Phenomenon where species whose distribution is restricted to a small geographical area due to a competisvely superior ispecies expand so its distributional Mange dramatically when the completing species is experiment -tally removed.
+Question 14:
+| Rarameter | Emponential growth | Logistic |
+|---|---|---|
+| Resources Availability | Resources are Unlimited | Resources are finite linisig |
+| Curve Shape | Resultion S- shaped. growth curve | Resulting sig signified growth |
+| Mathematically Equation | dN/dt = rN | dN/dt = rN(K-N) |
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: In a Amensalism one species is larmed while the other is unaffected Example: Penicillium secens-ing penisillin an antibiotic that unhibits bacterial growth without affecting penicillum.
+Question 18: (i) Expanding Population : Has a broad rose with a very high proportional of pre-reproductive individuals compared to Reproductive and past-reproductive groups forming a singular pyramid shape.
+(ii) Stable Population => Pre-reproductive and age groups are almost in equal proportion producing a bull shaped pyramid with zend or no elligble growth.
+(iii) Declining => The pre-reproductive group is smaller than the reproductive group, resulting in wren shaped pyramid reflecting a swinking population size.
+Question 19: one to one specif one to one-relationship => A given species of a tree can be pollinated only by it's partner wasp species and no other wisl it.
+Benefits => The female cuasp uses the fig fruits as position site and using the developing seeds with in the fruit so nourish its growth ilent.
+figgtrees => The cuasp pollinates the fig. inflorances outside while searching for suitable Bigg laying site.
+co-evolution => The revolution of the flower and its pollination species are sightly linked so safeguard against Cheaters.
+Question 20: It is a Mechanism where ispecies competing for the same limiting resource avoid competition and co-exist by crossing diff. feeding thues or different foraging patterns.
+MacArthur showed that five closely related species of waba sowar leless living on the same still avoiding competition and co-ent -ed due to behavioural of diff. in the foraging activities.
+Question 21: Natality (B) = No. of births added to the initial Population growth of the in a given Period.
+Mortality (D) = No. of deaths in population during given Period.
+Immigration (I) => No. of Individuals of the same species that entered the la levital from else where.
+Emigration (E) => No. of Individual who left the Habi initial during a time period.
+Mathematical
+If Nt is the population density at time t+1 is given by:
+Nt+1 = Nt + [(B+I) - (D+E)]:
+Population density inc. if (B+I) > (D+E) and decreases if (B+I) < (D+E).
+Question 22: (a) Conduits for energy transfer: They act as energy conducts transferring solar energy fixed by autotrophic plants to Higher.
+(b) Regulation of pre-polution => They keep pre-species under control prevalentine them for reaching on normal high population densisies that cause ecosystm instabiliting.
+(c) They reduce the intensity of interspecific completion among competing per pre-specific for removing starfish pistars.
+Question 23: (i) The Student obtain a sigmoid curve instead of a J-Shaped curve because he was cultivating yeast in a laboratory flask J-Shaped curve sigmod is important for it.
+(ii)
+(iii)
+Question 24: i) Loss of unnecessary sense organs &
+High reproductive capacity.
+Loss of digestive system
+Question 25: (a) Crause's Competitive exclusion principle states That two closely related species competing for the ecto-san lilimiting resources can't co-exists indifinetly, and the competitively inferiours species will unesually be eleceliminated.
+Question 26: In Madualism both species benifit Example lichens or fig tree pollinate el exclusively by its partener wasp.
+Question 27: (a) It is the max possible population size of a species that a ging laluisat ofinitecresour can support beyond the further growth is possible.
+(b) conditions => occurs when resources in the nitt are unlimited
+Equation
+dN/dt = (b-d) X N
+let (b-d) = r
+dN/dt = rN
+Integral form
+Nt = No e^rt
+Growth Curve
+[A graph shows 'Population density' on the y-axis and 'time (t)' on the x-axis. A straight line is drawn originating from the (0,0) coordinate and extending upwards and to the right.]
+(S) Shaped Curve = dN = rN / dt

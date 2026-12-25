@@ -1,0 +1,180 @@
+Question 1: d) dimensionless☑
+Question 2: b) vapour pressure of solution is less than that of pure solvent ☑
+Question 3: b) Molality ☑
+Question 4: d) osmotic pressure ☑
+Question 5: c) 3 ☑
+Question 6: b) positive c) ideal behaviour ☑
+Question 7: d) osmotic pressure ☑
+Question 8: c) equal to 1 ☑
+Question 9: b) Large positive deviation from raoult's law ☑
+Question 10: d) pressure greater than osmotic pressure is applied on solution side ☑
+Question 11: c) 0,0 ☑
+Question 12: b) nature of solvent ☑
+Question 13: a) ☑
+Question 14: a) ☑
+Question 15: c) ☑
+Question 16: a) ☑
+Question 17: Henry's law states that the partial vapour pressure of a gas in vapour phase is proportional to the mole fraction of gas in its solution and is expressed as:
+Pa = KH . Xa
+where KH is henry's constant and Xa is the mole fraction and Pa is partial vapour pressure.
+One biological application of this law is that when scuba divers go under deep sea water, they must cope with high concentrations of dissolved gases, due to high pressure solubility of atmospheric gases increase in the blood. When they come towards the surface, pressure gradually decreases. This releases the dissolved gas and leads to formation of nitrogen blood, creating medical condition called bends. For this condition, Henry's law is used.
+Question 18: given mass of C₂H₆O₂ = 20g
+molar " " " = 2x12 + 6x1 + 2x16
+= 24+6+32
+= 62g
+no. of moles of C₂H₆O₂ (na) = 20/62 = 10/31 mol
+no of moles of water (nB) = 40 mol
+Xa = na / (na + nB)
+Xa = 10/31 / (10/31 + 40/9)
+Xa = 10/31 / ((90+1240)/279)
+Xa = 10/31 / (1330/279) = 10/31 x 279/1330 = 9/133 ans.
+Question 19: Molality is defined as the no. of moles of solute per kg mass of the solvent. It is represented by 'm'.
+Molality is preferred over molarity in expressing the concentration of a solution as molarity depends on temperature and can change with changing temperature but molality does not.
+Question 20: Raoult's law states that "for a solution of two volatile liquids, the vapour pressure of each component liquid is less than that of the respective P vapour pressures of the pure liquids" and also "the partial vapour pressure is proportional to the mole fraction". and
+Mathematically, for a solution of two liquids A & B:
+PA = P⁰A + (P⁰B - P⁰A) XB
+Here, P⁰A is the vapour pressure of pure liquid X B represents the mole fraction.
+Question 21: C₆H₈O₆
+molar mass = 6x12 + 8x1 + 6x16
+of C₆H₈O₆
+= 72 + 8 + 96
+= 80 + 96
+= 176 g
+given mass of acetic acid = P = 75g
+Kf = 3.9 K kg/mol
+ΔTb = 1.5°C
+ΔTb (in K) = 273.15 + 1.50 = 274.65 K
+ΔTb = Kf m
+ΔTf = Kf x m x 1000 / m x m
+274.65 = 3.9 x m x 1000 / 176 x 75
+m = 274.65 x 176 x 75 / 3.9 x 1000
+m = 274.65 x 176 x 75 / 3.9 x 100
+m= 929.96 gam approx.
+Question 22: Non-ideal solutions either positive or negative deviations from raoult's law.
+In Positive deviation, the solute-solvent interaction is weaker than that of the solute-solute and solvent-solvent interaction, and vapour pressure is greater than that of the given by raoult's law.
+PA > P⁰A XA , PB > P⁰B XB
+Hence, PT > P⁰A XA + P⁰B XB
+ΔH mix > 0 , ΔV mix > 0
+[A graph shows positive deviation from Raoult's law. The Y-axis is labeled "vapour pressure" and the X-axis is "mole fraction". At the left, Xa=1 and Xb=0. At the right, Xa=0 and Xb=1. The total pressure curve PT and partial pressure curves PA and PB are shown arching above the ideal straight lines.]
+one example is ethanol + water
+In negative deviation, the solute-solvent interaction is stronger than that of solute-solute and solvent-solvent interactions and the vapour pressure is lower than given by Raoult's law.
+PA < P⁰A XA , PB < P⁰B XB
+PT < P⁰A XA + P⁰B XB
+ΔH mix < 0 , ΔV mix < 0
+[A graph shows negative deviation from Raoult's law. The Y-axis is labeled "vapour pressure" and the X-axis is "mole fraction". At the left, Xa=1 and Xb=0. At the right, Xa=0 and Xb=1. The total pressure curve PT and partial pressure curves PA and PB are shown dipping below the ideal straight lines.]
+one example is nitric acid + water.
+Question 23: NO ANSWER PROVIDED
+Question 24: given mass of C₆H₁₂O₆ = 1.8g
+molar " " " = 6x12 + 12x1 + 6x16
+= 72 + 12 + 96
+= 84 + 96
+= 180 g
+nB = 1.8 g / 180 g = 1/10 = 0.1 mol
+molar mass of water = 18g
+given " " " = 1000 g
+nA = 1000 / 18 = 500/9 = 55.5 mol
+P = 1.013 bar
+Kb = 0.52 K kg/mol
+T=?
+T⁰b = 373.15 K
+ΔTb = Kb m
+ΔTb = 0.52 x 0.1 x 1000 / 1000
+ΔTb = 0.52 x 0.1
+ΔTb = 0.052
+ΔTb = Tb - T⁰b
+0.052 = Tb - 373.15
+Tb = 373.15 - 0.052
+= 373.098 K
+= 373.0 K approx.
+Question 25: π = 0.293 atm
+T = 25°C = 298 K
+π = iCRT
+0.293 = i x 0.01 x 0.821 x 298
+i = 0.293 / (0.01 x 0.821 x 298)
+i = 1.5 approx
+α = (i-1) / (n-1) = (1.5-1) / (2-1) = 0.5 ans.
+Question 26: Azeotropes are those liquids solutions which on boiling at a particular temperature and still doesn't distil and remains in the same composition are called azeotropes.
+They're of two types
+1) Minimum boiling azeotropes are formed by those liquid pairs who show positive deviation from raoult's law.
+example: C₂H₅OH (95.57%) + H₂O (4.43%)
+2) Maximum boiling azeotropes are formed by those liquid pairs which show negative deviation from raoult's law.
+Example: H₂O (20.22%) + HCl (79.78%)
+Question 27: P⁰A = 450 mm Hg
+P⁰B = 700 mmHg
+T = 350 K
+PT = 600 mmHg
+PT = P⁰A + (P⁰B - P⁰A) XB
+PT = 450 + (700-450) XB
+600 = 450 + 250 XB
+600-450 = 250 XB
+150 / 250 = XB => XB = 15/25 = 3/5
+XA + XB = 1
+XA = 1 - 3/5 = 2/5
+Question 28: given mass of sugar cane = 5g
+molar " " " = 12x12 + 22x1 + 11x16
+= 342 g
+given mass of water = 95g
+molar " " " = 18g
+ΔTf = 273 - 2.15 K
+ΔTf = kf m
+ΔTf = 1.86 x 5 x 1000 / 342 x 95
+ΔTf = 1.86 x 5 x 10³ / (342 x 95) = 0.2 k ans.
+Question 29: (i) As salt is a non volatile solute it is used to clear snow on roads as it depresses the freezing point of the solvent (in the form of snow).
+(II) Nacl
+(III) ΔTf = Kp m
+given mass of ethylene glycol = 222.6g
+molar " " " = 62g
+n = 222.6 / 62
+ΔTf = 1.86 x 222.6 x 1000 / 62 x 100
+ΔTf = 186 x 2226 x 5 / (10 x 100 x 62)
+ΔTf = 186 x 359 x 5 / 10000
+ΔTf = 33.16 K ans.
+Question 30: (i) Henry's law
+(ii) so that when scuba divers go upwards and pressure gets low again, the bubble nitrogen formation doesn't happen in blood so that we can avoid bends which can even lead to death.
+(III) low concentration of O₂ gas in the human body at high altitudes causes anoxia.
+(IV) KH's value decreases on the increase in the solubility of gas.
+Question 31: (a) Osmotic pressure is the hydro-pic pressure exerted by the dilute to solvent solution through the semi-permeable membrane.
+It is denoted by π and π = CRT
+Yes, it is a colligative property as it depends on the nature of the solvent and amount of solute.
+b) mass of solute = 0.85g
+volume of solvent = 35 / 1000 l
+π = 0.885 torr
+Question 32: a) Raoult's law for two volatile liquids states that the vapour pressure of each liquid is less than the respective vapour pressures of the pure liquids.
+PA = P⁰A + (P⁰B - P⁰A) XB
+b) [A graph is drawn with 'vapour pressure' on the y-axis and 'mole fraction' on the x-axis. Xa=1, Xb=0 on the left, and Xa=0, Xb=1 on the right. Lines for PA and PB are drawn, and the total pressure line PT is drawn connecting P⁰A and P⁰B. It's a standard Raoult's law graph for an ideal solution.]
+Here PT = PA + PB
+c) given mass of methanol = 32g
+molar " " = 32g
+given " " ethanol = 23g
+molar " " = 46g
+T = 300K
+P⁰A = 90 mmHg P⁰B = 51 mmHg
+PT = 141 mmHg
+na = nmethanol = 1, nb = nethanol = 2
+∴ Xa = 1/3 Xb = 2/3
+(90 - P⁰A) / P⁰A = 2/3
+270 - 3P⁰A = 2P⁰A
+5P⁰A = 270
+P⁰A = 270/5 = 55 mmHg
+51/P⁰B = 1/3
+153 = 5P⁰B
+153 = 4P⁰B
+P⁰B = 153/4 = 38.2 mmHg
+PT = 55 + (55 - 38.2) 2/3
+PT = 55 + 16.8 x 2/3 mmHg
+Question 33: a) Abnormal molar mass is that in some cases the calculated colligative mass is different from that of the expected one so we use van't hoff factor 'i'.
+b) i = 2.47
+V = 2L
+π = 0.75 atm
+T = 273+27 = 300 K
+π = iCRT
+0.75 = 2.47 x C x 0.0821 x 300
+C = 0.75 / (2.47 x 0.0821 x 300)
+C = 75 x 100 x 10000 / (100 x 247 x 821 x 300)
+C = 7500 / (2463 x 247)
+C = n/V
+7500 / (2463 x 247) = n/2.5
+n = 7500 x 2.5 / (10 x 247 x 2463)
+m = 3750 x 2.5 x 111 / (70 x 247 x 2463)
+m = 3750 x 5 x 111 / (247 x 2463)
+m = 75.9 x 111 / 2463 = 3.41g ans.

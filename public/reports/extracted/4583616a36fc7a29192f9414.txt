@@ -1,0 +1,156 @@
+Question 1: a) A
+Question 2: a) 121π/540
+Question 3: d) (-∞, 2]
+Question 4: b) 3/25 + 4/25 i
+Question 5: d) √2
+Question 6: a) x ∈ (-∞, 10)
+Question 7: a) n+1Cr
+Question 8: a) 8!
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: a) 8
+Question 14: c) -√3
+Question 15: c) (-∞, ∞)
+Question 16: NO ANSWER PROVIDED
+Question 17: b) 8
+Question 18: c) 4
+Question 19: d) A is false but R is true
+Question 20: a) Both A and R are true and R is the correct explanation of A.
+Question 21: U = {1, 2, 3, 4, 5, 6, 7, 8, 9}
+A = {2, 4, 6, 8} B = {2, 3, 5, 7}
+Taking LHS (A U B)'
+(A U B)' = A U B
+A U B => 2, 4, 6, 8, 3, 5, 7
+(A U B)' => {1, 9}
+Now RHS
+A' = {1, 3, 5, 7, 9}
+B' = {1, 4, 6, 8, 9}
+A' ∩ B' = {1, 9}
+LHS = RHS Hence Proved.
+Question 22: NO ANSWER PROVIDED
+Question 23: sinx + sin3x / cosx + cos3x = tan2x
+Taking LHS
+sinx + sin3x = 2sin( (x+3x)/2 )cos( (x-3x)/2 )
+cosx + cos3x = 2cos( (x+3x)/2 )cos( (x-3x)/2 )
+Now
+2sin2x x cos(-2x/2) / 2cos2x x cos(-2x/2)
+=> tan2x = RHS
+LHS = RHS Hence Proved.
+Question 24: 5 x ⁴Pr = 6 x ⁵Pr-1
+P = n! / (n-r)!
+5 x 4! / (4-r)! = 6 x 5! / (5-(r-1))!
+5 x 4! / (4-r)! = 6 x 5! / (6-r)!
+5 x 4! / (4-r)! = 6 x 5 x 4! / (6-r)(5-r)(4-r)!
+5 = 6 x 5 / (6-r)(5-r)
+1 = 6 / (6-r)(5-r)
+(6-r)(5-r) = 6
+30 - 6r - 5r + r² = 6
+30 - 11r + r² = 6
+-11r + r² = -24
+r² - 11r + 24 = 0
+Now!
+r² - 8r - 3r + 24 = 0
+r(r-8) -3(r-8) = 0
+(r-3)(r-8) = 0
+r=3 r=8
+So, the value of r is 8
+Question 25: NO ANSWER PROVIDED
+Question 26: 5 + √2i / 1 - √2i in form a + ib.
+= 5 + √2i / 1 - √2i x 1 + √2i / 1 + √2i
+= (5 + √2i)(1 + √2i) / 1² - (√2i)² => 5 + 5√2i + √2i + 2i² / 1 + 2
+=> 5 + 6√2i - 2 / 3 => 3 + 6√2i / 3
+=> 3(1 + 2√2i) / 3
+=> 1 + 2√2i
+Question 27: 5x - 3 < 3x + 1 and -2x > -6
+Add +3 both sides
+5x - 3 + 3 < 3x + 1 + 3
+5x < 3x + 4
+5x - 3x < 4
+2x < 4
+Divide +2 both sides
+2x/2 < 4/2
+x < 2
+On number line => -∞ to 2
+Now
+-2x > -6
+Divide by -2 both sides
+-2x/-2 < -6/-2 sings (<) changes bcz of -ve dividation
+x < 3
+On no. line => (-∞, 3)
+Question 28: cos(3π/2 + x)cos(2π + x)[cot(3π/2 - x) + cot(2π+x)] = 1
+cos(3π/2 + x) = sinx
+cos(2π + x) = cosx
+cot(3π/2 - x) = tanx
+cot(2π + x) = cotx
+by the Identities
+Now Put all values in eq
+=> cosx sinx . [tanx + cotx]
+=> cosx sinx . [sinx/cosx + cosx/sinx]
+=> cosx sinx . [ (sin²x + cos²x) / cosx sinx ] :: sin²x + cos²x = 1
+=> 1 = RHS
+LHS = RHS Hence Proved.
+Question 29: tan π/8 = √2 - 1
+tan(2θ) = sinθ / 1+cosθ
+Question 30: Total persons are = 5 person
+A committee of = 3 person
+so 5x4x3/3x2x1 = 10 Ways
+committees would consist 1 man and 2 woman =)
+Total = ) 2/1 x 3/2 = 6/2 = 3 = 3 x 2 = 6/1 = 6
+consist person
+6 ways would consist 1 man and 2 women.
+Question 31: NO ANSWER PROVIDED
+Question 32: cos²x + cos²(x + π/3) + cos²(x - π/3) = 3/2
+Taking LHS
+cos(A+B) = cosAcosB - sinAsinB
+cos(A-B) = cosAcosB + sinAsinB
+cos²x + [cosxcos(π/3)]² - [sinxsin(π/3)]² + [cosxcos(π/3)]² + [sinxsin(π/3)]²
+cos²x + cos²x cos²60° - sin²x sin²60° + cos²x cos²60° + sin²x sin²60²
+cos²x + cos²x(1/2)² - sin²x(√3/2)² + cos²x(1/2)² + sin²x(√3/2)²
+cos²x + cos²x(1/4) - sin²x(3/4) + cos²x(1/4) + sin²x(3/4)
+1/4(cos²x + cos²x - sin²x + cos²x + sin²x)
+(1/4)² + (3/4)² (cos²x + 2cos²x)
+1/16 + 9/16 (3cos²x) = 10/16 x 3cos²x = 3/2 = RHS
+LHS = RHS
+Question 33: f(x) = x²-9 / x-3
+Domain = x-3 ≠ 0
+x ≠ 3
+Domain is R/{3}
+Range is =) x-3 ≠ 0
+y = x-3+3
+x+3+3
+x=6
+Range = 6
+Graph of f(x) = (x²-9)/(x-3) is
+A graph of a line is drawn, passing through (0,3) with a hole at point (3,6).
+Question 34: NO ANSWER PROVIDED
+Question 35: 'AGAIN'
+letters
+Total words = 5
+Total words => 5!
+= 5x4x3x2 = 120 words
+Question 36: i) U=400 A=100 B=150 and 75 taking both
+so i) 100 + 150 = 250
+Total students = 400
+students taking at least one = 400-250 = 150 students
+ii) Those students neither apple juice or nor orange is => 100+150+75 = 325
+Total - 325 = 400 - 325 = 75
+Question 37: NO ANSWER PROVIDED
+Question 38: i) let marks of third test = x
+Average = (70+75+x)/3 = (145+x)/3
+(145+x)/3 ≥ 60
+145+x ≥ 60x3
+145+x ≥ 180
+x ≥ 180-145
+x ≥ 35
+ii) Minimum marks Ravi should get
+145 + x ≥ 180
+x ≥ 180-145
+x ≥ 35
+35 marks or more
+35 is the minimum marks.
+iii) maximum marks = 100
+minimum marks = 35
+Possible range for his average marks will be...
+[35, 100]

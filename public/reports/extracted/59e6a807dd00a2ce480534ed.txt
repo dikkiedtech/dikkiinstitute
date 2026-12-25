@@ -1,0 +1,59 @@
+Question 1: (b)
+Question 2: (c)
+Question 3: (b)
+Question 4: (a)
+Question 5: (d)
+Question 6: (c)
+Question 7: (c)
+Question 8: (a)
+Question 9: (a)
+Question 10: (a)
+Question 11: (c)
+Question 12: (a)
+Question 13: A phenomenon where species whose distribution is restricted to a small geographical area due to a competitively superior species expands to its distributional range dramatically when the competing species is experimentally removed.
+Question 14: Parameter | Exponential growth | Logistic growth
+Resources availibility | Resources are unlimited | Resources are finite and limiting
+Curve shape | Resulting in a J- shaped growth curve | Results in a sig-moid growth
+Mathematical quation | dN/dt = rN | dN/dt = rN(K-N/K)
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: In amensalism one species is harmed while the other is unaffected. Example: Penicillium secreting penicillin antibiotic that inhibits bacterial growth without affecting penicill-ium
+Question 18: 1) Expanding population: Has a broad base with a very high proportion of pre-reproductive individuals compared to reproductive and post-reproductive groups, forming a triangular pyramid shape.
+2) Stable population: Pre-reproductive and reproductive age groups are same almost in equal proportion producing a bell shaped pyramid with zero or negligible growth
+3) Declining population: The pre-reproductive group is smaller than the reproductive group, resulting in urn shaped pyramid reflecting a shrinking population size.
+Question 19: one to one specificity: A given species of fig tree can be pollinated only by its partner wasp species and no other will do it
+Benefits of the wasp: The female wasp uses the fig fruit as oviposition (egg-laying) site and uses the developing seeds within the fruit to nourish its growing larvae
+benefits to the fig tree: the wasp pollinates the fig infloresence while searching for a suitable egg laying sites.
+Co-evolution: The evolution of the flower and its pollinator species are tightly linked to safeguard against "cheaters".
+Question 20: It is a mechanism where species competing for the same limiting sources/resource avoid competition and co-exist by choosing diff. feeding times or different foraging patterns.
+MacArthur showed that five closely related species of warblers living on the same tree avoided competition amongst them and co-existed due to behavioral differences in the foraging activities.
+Question 21: Natality (B): No. of births added to the initial population density in a given period.
+Mortality (D): No. of deaths in population during a given period
+Immigration (I): No. of individuals of the same species that entered the habitat from elsewhere
+Emigration (E): No. of individuals who left the habitat during a time period
+Mathematical: If N_t is the population density at time t+1 is given by: N_t+1 = N_t + [(B+I)-(D+E)]
+Population density inc. if (B+I) > (D+E) and decreases if (B+I) < (D+E)
+Question 22: a) Conduits for energy transfer: They act as energy conduits transferring solar energy fixed by autotrophs/plants to higher trophic levels.
+b) Regulation of prey population: They keep prey species under control, preventing them for reaching abnormally high population densities that cause ecosystem instability.
+c) Maintaining species diversity: They reduce the intensity of interspecific competition among competing prey species, for ex. removing the starfish pisaster from american pacific
+c) intertidal zones led to the extinction of over 10 invertebrate species.
+Question 23: NO ANSWER PROVIDED
+Question 24: i). Loss of unnecessary sense organs
+High reproductive capacity
+Loss of digestive system
+iii) a) Ectoparasites: Parasites that feed on the external surfaces the host organism. example Lice on humans, ticks on dogs or the Cuscuta on hedge plants.
+b) Endoparasites: Parasites that live inside the host body at the liver, kidney, Lungs or red blood cells. Example: Human liver fluke or plasmodium.
+Question 25: a) Gause's competitive exclusion principle states that two closely related species competing for the exact same limiting sources can't co-exist indefinitely, and the competitively inferior species will eventually be eliminated.
+Question 26: b) sexual deceit: A mechanism where a plant tricks male insect into pseudocopulation by mimicking a female insects appearance to ensure population.
+Mechanism in ophrys: One petal of the orchid flower ophrys bears an uncanny resemblance to the female of specific bee species in size, color, and markings. The male bee is attracted, pseudo-copulates with the flower, gets dusted with pollen and transfers it to another flower during subsequent pseudocopulation.
+a) In mutualism both species benefit. Example: Lichens or fig tree pollinated exclusively by its partner wasp.
+Question 27: a) It is the max. possible population size of a species that a give habitat finite resources can support beyond the which the further growth is possible.
+b) Conditions: Occurs when resources in the habitat are unlimited
+Differential growth: equation:
+dN/dt = (b-d) x N
+Let (b-d) = r
+dN/dt = rN
+Integral form: N_t = N_o e^rt
+Growth curve
+plotting N against time & yields a J shaped curve.
+[A graph is drawn showing a J-shaped curve for Population density vs. time(t) with the note: J shaped curve: dN/dt = rN]

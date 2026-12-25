@@ -1,0 +1,25 @@
+Question 1: N-methylpropan-2-amine-
+Question 2: (CH₃)₂NH > CH₃NH₂ > (CH₃)₃N
+Question 3: Benzenesulphonyl chloride [A drawing of a benzene ring bonded to a S atom. The S atom is double bonded to two O atoms and single bonded to a Cl atom.]
+Question 4: Isocyanide is formed.
+Question 5: [Reaction: C₆H₅NH₂ (Aniline) + 3Br₂ --(Br₂/water)--> 2,4,6-tribromoaniline + 3HBr] (2,4,6-Tribromoaniline)
+Question 6: Primary amines (R-NH₂) has 2 N-H bonds and have more hydrogen bonding whereas, Tertiary amines (R₃-N) do not have intermolecular hydrogen bonding. More hydrogen bonding means higher boiling point.
+Question 7: When nitrobenzene is reduced using Sn/HCl primary amines are formed. Reaction:- [Reaction: nitrobenzene --(Sn/HCl)--> aniline]
+Question 8: In Hoffmann Degradation One-carbon atom less in product.
+Question 9: (A)
+Question 10: (A)
+Question 11: i) Methylamine and Dimethylamine. (a) Methylamine (By Carbylamine test) CH₃-NH₂ + CHCl₃ + 3KOH ↓ H₃C-NC + 3KCl + 3H₂O Isocyanide (b) Dimethylamine -> No reaction because Carbylamine Test only for primary amines. ii) Aniline and N-Methylaniline:- C₆H₅NH₂ + HNO₃ -> [Incomplete reaction shown with aniline as a product]
+Question 12: i) Amines are basic in nature because they are nucleophile (electron rich) ii) Aeromatic primary amines Cannot be prepared by Gabriel pthalimide Synthesis because R-X does not undergo S-N2 reaction and there are partial double bond character which does not substituted easily.
+Question 13: C₆H₆ + HNO₃ -> C₆H₅NH₂
+Question 14: (C₂H₅)₂NH < C₆H₅NH₂ < C₂H₅NH₂
+Question 15: (a) Carbylamine reaction:- In this reaction primary amines are treated with Chloroform and 3KOH to form isocyanide (Foul smelling Compound). Reaction:- R-NH₂ + CHCl₃ + 3KOH -> R-NC + 3KCl + 3H₂O Isocyanide (b) Diazotisation:- [Reaction: C₆H₅NH₂ + NaNO₂ -> C₆H₅N₂⁺Cl⁻]
+Question 16: i) C₆H₅NH₂ + CHCl₃ + 3KOH ->Δ C₆H₅N≡C + 3KCl + 3H₂O ii) C₆H₅N₂⁺Cl⁻ + H₃PO₂ + H₂O -> iii) CH₃CONH₂ + Br₂ + 4NaOH -> CH₃-NH₂ + Na₂CO₃ + 2NaBr + 2H₂O
+Question 17: (i) Because at nitration NO₃⁺ produced which is meta directing so it yields a significant amount of m-nitroaniline (ii) NO ANSWER PROVIDED (iii) CH₃NH₂ is more basic then C₆H₅NH₂ because has high Kb value.
+Question 18: C₆H₅NO₂ --(Fe/HCl)-->
+Question 19: (i) [Reaction sequence: C₆H₅NH₂ --((CH₃CO)₂O/Pyridine)--> C₆H₅NHCOCH₃ --(Br₂/CH₃COOH)--> p-Br-C₆H₄-NH₂ (Major)] (ii) [Reaction: C₆H₅NH₂ (Aniline) + 3Br₂ --(Br₂/water)--> C₆H₂Br₃NH₂ + 3HBr] (2,4,6-Tribromoaniline) (iii) [Reaction: C₆H₅NH₂ --(NaNO₂ + HCl / 273-278K)--> C₆H₅N₂⁺Cl⁻]
+Question 20: i) (C₆H₅)₂NH > C₂H₅NH₂ > (C₂H₅)₃N > NH₃ ii) C₂H₅NH₂ > C₂H₅OH > (CH₃)₂NH iii) (C₂H₅)₂NH > C₆H₅NH₂ > C₆H₅NHCH₃
+Question 21: (i) Ethanoic acid to methanamine C₂H₅COOH
+Question 22: Hinsberg's test used for identify primary, secondary and tertiary amines. Hinsberg's reagent:- [Drawing of C₆H₅SO₂Cl] Reactions:- (i) for Primary amines + [Reaction: Benzenesulfonyl chloride + H₂NCH₃ -> N-methylbenzenesulfonamide + HCl] (ii) for secondary amines :- [Reaction: Benzenesulfonyl chloride + HN(C₂H₅)₂ -> N,N-diethylbenzenesulfonamide + HCl] (iii) tertiary amines do not participate
+Question 23: A -> C₆H₅NH₂ (Aniline) B -> C -> C₆H₇N
+Question 24: (a) (i) Gabriel thalamide synthesis * thalamide |- [Drawing of Phthalimide] Reaction:- [Reaction sequence: Phthalimide --(KOH)--> Potassium Phthalimide --(R-X)--> N-Alkylphthalimide --(aq. NaOH)--> C₆H₄(COONa)₂ + RNH₂] (ii) Hoffmann Bromamide degradation :- CH₃CONH₂ + Br₂ + 4NaOH -> CH₃-NH₂ + Na₂CO₃ + 2NaBr + 2H₂O (b) (i) NO ANSWER PROVIDED (ii) NO ANSWER PROVIDED
+Question 25: (a) (i) [Reaction: C₆H₅N₂⁺Cl⁻ --(CuCN/KCN)--> C₆H₅CN + N₂ + CuCl] (ii) [Reaction: C₆H₅N₂⁺Cl⁻ --(KI)--> C₆H₅I + N₂↑ + KCl] (iii) [Reaction: C₆H₅N₂=NCl + C₆H₅OH -> p-HOC₆H₄N=NC₆H₅]

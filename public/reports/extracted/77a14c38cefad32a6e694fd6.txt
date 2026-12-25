@@ -1,0 +1,50 @@
+Question 1: (b) dN/dt = rN (K-N)/K
+Question 2: (c) An expanding population
+Question 3: (b) Commensalism
+Question 4: (a) Two closely related species competing for the same resources cannot co-exist indefinitely.
+Question 5: (d) Commensalism
+Question 6: (c) Cuscuta growing on hedge plants
+Question 7: (c) Carrying capacity
+Question 8: (a) Fungi and roots of higher plants.
+Question 9: (A) Both A and R are true and R is the correct explanation of A.
+Question 10: (A) Both A and R are true and R is the correct explanation of A.
+Question 11: (C) A is true, but R is false.
+Question 12: (A) Both A and R are true and R is the correct explanation of A.
+Question 13: Competitive release - A phenomenon where, a species whose distribution is restricted to a small geographical area due to a competitively superior species expands its distributional range dramatically when the competing species is experimentally removed.
+Question 14: exponential growth
+- Resources are unlimited
+- Results in a J-shaped growth curve.
+- dN/dt = rN
+
+logistic growth
+- Resources are finite and limited
+- Results in a sigmoid (S-shaped curve).
+- dN/dt = rN (K-N)/K
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: Amensalism - one species is harmed, while the other is unaffected.
+example- penicillium secreting penicillin antibiotic that inhibits bacterial growth without affecting penicillium.
+Question 18: expanding population - Has a broad base with a very high proportion of pre-reproductive individuals. Compared to reproductive and post-reproductive groups, forming a triangular pyramid of shape.
+stable population - pre-reproductive and reproductive groups are almost equal in proportion, producing a bell-shaped pyramid with zero or negligible growth.
+declining population - The pre-reproductive group is smaller than the reproductive group, resulting in an urn-shaped pyramid reflecting a shrinking population size.
+Question 19: One-to-one specificity - A given species of a fig tree can be pollinated only by its partner wasp species and no other insect.
+- Benefits to the wasp - The female wasp uses the fig fruit as an oviposition site and uses the developing seeds within the fruit to nourish its growing larvae.
+- Benefits to the fig tree - The wasp pollinates the fig inflorescence while searching for suitable egg-laying sites.
+- Co-evolution - The evolution of the flower and its pollination species are tightly linked to safeguard against "cheaters".
+Question 20: Resource partitioning - It is a mechanism where species competing for the same limiting resource avoid competition and co-exist by choosing different feeding times or different foraging patterns.
+Question 21: four - growth processes-
+- Natality (B)- No. of birth added to the initial population density during a given period.
+- Mortality - (D) - No. of Deaths in the population during a given period.
+- Immigration - (I)- No. of individuals of the same species that entered the habitat from elsewhere.
+- Emigration (E) - No. of individuals who left the habitat during the same time period.
+=Nt+1 = Nt + [(B+I) - (D+E)]
+if increase = (B+I) > (D+E)
+if decrease = (B+I) < (D+E)
+Question 22: Conduits for energy transfer - They act as conduits transferring solar energy fixed by autotrophs/plants to higher trophic levels.
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: a) Gause's Competitive exclusion states that two closely related species competing for the exact same limiting resources cannot co-exist indefinitely, and the competitively inferior species will eventually be eliminated.
+Question 26: a) Mutualism (+,+) = Both species benefit.
+example- lichens or fig tree pollinated exclusively by its partner wasp.
+b) Sexual deceit - A mechanism where a plants tricks a male insect into pseudocopulation by mimicking a female insects appearance to ensure pollination.
+- Ophrys - The petal of orchid flower ophrys bears an uncanny resemblance to the female of a specific bee in size, colour and markings. The male bee is attracted, pseudocopulates with the flower, gets dusted with pollen and transfers it into another flower during subsequent pseudo-copulation.

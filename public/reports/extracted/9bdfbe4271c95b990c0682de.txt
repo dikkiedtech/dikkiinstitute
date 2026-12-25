@@ -1,0 +1,119 @@
+Question 1: 1/2 e²ˣ⁺⁵ + C
+Question 2: 2/3 x³/² + 2x¹/² + C
+Question 3: tan x - x + C
+Question 4: 1/8 log |(x+4)/(x-4)| + C
+Question 5: log |1+x²| + C
+Question 6: ∫ (x³ + 5x² - 4)/x² dx
+= ∫ (x³/x² + 5x²/x² - 4/x²) dx
+= ∫ (x + 5 - 4x⁻²) dx
+= ∫ x dx + 5dx - 4x⁻² dx
+= x²/2 + 5x - 4x⁻¹/-1 + C
+Question 7: ∫ ((log x)²)/x dx
+(log x)² = t
+((log x)³)/3 + C
+Question 8: ∫ 1/(x+xlogx) dx
+∫ 1/(x(1+logx)) dx
+1+logx = t
+1/x dx = dt
+∫ 1/t dt = log[t]
+=> log[1+logx] + C
+Question 9: ∫ sin²(2x+5) dx
+(2x+5) = t
+2dx = dt
+dx = dt/2
+Question 10: ∫ sec²x/√(tan²x+4) dx
+√tan²x+4
+tan x + 4 = t
+tan²x = 2.t dt
+2 tan x . sec²x dx = 2t dt
+Question 11: ∫ 1/√(1+4x²) dx
+=> ∫ 1/√(1+(2x)²) dx
+u = 2x
+du = 2 dx
+dx = du/2
+=> 1/2 ∫ 1/√(1+u²) du
+1/2 log |u + √u²+1| + C
+1/2 log |2x + √1+4x²| + C
+Question 12: ∫ sin2x dx - 4∫e³ˣ dx
+= -cos2x/2 - 4 (e³ˣ/3) + C
+= -cos2x/2 - 4e³ˣ/3 + C
+Question 13: ∫ sin 3x cos 4x dx
+2 sin A cos B = sin(A+B) + sin(A-B)
+1/2 ∫ 2sin3x cos4x dx
+= 1/2 ∫ [sin(7x) + sin(-x)] dx
+= 1/2 ∫ (sin7x - sinx) dx
+= 1/2 [-cos7x/7 - (-cosx)] + C
+= -cos7x/14 + cosx/2 + C
+Question 14: ∫ 1/(x-√x) dx
+∫ 1/(√x(√x-1)) dx
+Let t = √x - 1
+dt = 1/(2√x) dx
+=> 1/√x dx = 2dt
+∫ 2/t dt = 2 log[t] + C
+2 log|√x-1| + C
+Question 15: ∫ e^(tan⁻¹x)/(1+x²) dx
+t = tan⁻¹x
+=> dt = 1/(1+x²) dx
+∫ eᵗ dt = eᵗ + C
+e^(tan⁻¹x) + C
+Question 16: ∫ (cos2x - cos2α)/(cosx - cosα) dx
+cos2θ = 2cos²θ - 1
+=> ∫ ((2cos²x-1) - (2cos²α-1))/(cosx - cosα) dx
+=> ∫ 2(cos²x - cos²α)/(cosx - cosα) dx
+∫ 2(cosx - cosα)(cosx + cosα)/(cosx-cosα)
+=> 2∫(cosx+cosα) dx
+=> 2(sinx + xcosα) + C
+Question 17: ∫ (cosx - sinx)/(1+sin2x) dx
+1 = sin²x + cos²x
+sin2x = 2sinxcosx
+=> 1+sin2x = sin²x + cos²x + 2sinxcosx
+=> (sinx+cosx)²
+∫ (cosx - sinx)/(sinx+cosx)² dx
+t = sinx + cosx
+dt = (cosx - sinx) dx
+∫ 1/t² dt = -1/t + C
+=> -1/(sinx+cosx) + C
+Question 18: ∫ 1/(x²-6x+13) dx
+=> x²-6x+13 = (x-3)² - 9 + 13
+= (x-3)² + 4
+= (x-3)² + (2)²
+∫ 1/(t²+a²) dt => 1/a tan⁻¹(t/a) + C
+∫ 1/((x-3)²+(2)²) dx
+=> 1/2 tan⁻¹((x-3)/2) + C
+Question 19: ∫ 1/√(7-6x-x²) dx
+7-6x-x² => 7-(x²+6x)
+=> 7-((x+3)²-9)
+=> 16-(x+3)² => (4)²-(x+3)²
+=> ∫ 1/√(a²-t²) dt => sin⁻¹(t/a) + C
+=> sin⁻¹((x+3)/4) + C
+Question 20: ∫ (cos2x + 2sin²x)/cos²x dx
+=> ∫ (cos²x-sin²x + 2sin²x)/cos²x dx
+=> ∫ (cos²x+sin²x)/cos²x dx
+=> ∫ 1/cos²x dx => ∫ sec²x dx
+=> tanx + C
+Question 21: I = ∫ 1/(1+tanx) dx
+= ∫ 1/(1+sinx/cosx) dx => ∫ cosx/(cosx+sinx) dx
+1/2 ∫ 2cosx/(cosx+sinx) dx
+=> 1/2 ∫ (cosx+sinx + cosx-sinx)/(cosx+sinx) dx
+I = 1/2 [∫ 1dx + ∫ (cosx-sinx)/(cosx+sinx) dx]
+I = 1/2 [x + log|cosx+sinx|] + C
+=> I = x/2 + 1/2 log|cosx+sinx| + C
+Question 22: ∫ (x+2)/(2x²+6x+5) dx
+x+2 = 1/4 (4x+6) - 6/4 + 2
+=> 1/4(4x+6) + 1/2
+I = 1/4 ∫ (4x+6)/(2x²+6x+5) dx + 1/2 ∫ 1/(2x²+6x+5) dx
+I = I₁ + I₂
+I₁ = 1/4 log|2x²+6x+5|
+2x²+6x+5 = 2(x²+3x+5/2)
+=> 2((x+3/2)² - 9/4 + 5/2)
+=> 2((x+3/2)² + 1/4)
+=> 2((x+3/2)² + (1/2)²)
+I₂ = 1/2 * 1/2 ∫ 1/((x+3/2)²+(1/2)²) dx
+=> 1/4 * 1/(1/2) tan⁻¹((x+3/2)/(1/2))
+=> 1/2 tan⁻¹(2x+3)
+=> 1/4 log|2x²+6x+5| + 1/2 tan⁻¹(2x+3) + C
+Question 23: ∫ sin²(2x+5) dx
+∫ (1-cos(2(2x+5)))/2 dx
+= 1/2 ∫ (1-cos(4x+10)) dx
+= 1/2 [x - sin(4x+10)/4] + C
+= x/2 - sin(4x+10)/8 + C

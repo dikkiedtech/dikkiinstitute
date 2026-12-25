@@ -1,0 +1,207 @@
+Question 1: a) M⁻¹L³T⁻² ✓
+Question 2: c) displacement ✓
+Question 3: b) 45° ✓
+Question 4: b) A freely falling body ✓ a) ✓
+Question 5: c) zero ✓
+Question 6: b) ✓
+Question 7: c) ✓
+Question 8: b) ✓
+Question 9: c) ✓
+Question 10: c) ✓
+Question 11: b) ✓
+Question 12: c) ✓
+Question 13: a) ✓
+Question 14: c) ✓
+Question 15: a) ✓
+Question 16: a) ✓
+Question 17: S = ut + 1/2 at
+[LT⁻¹] = [LT⁻¹][T] + [LT⁻²][T]
+LT⁻¹ = L + LT⁻¹
+LT⁻¹ = LT⁻¹
+LHS = RHS
+hence proved
+*They are dimensionally Correct!
+Question 18: mass = 2kg
+= 200g
+Force = 10 N
+time = 5s.
+
+F = mxa
+10/200 = a
+1/20 m/s² = a
+
+S = ut + 1/2 at²
+S = u(5) + 1/2(1/20)25
+
+V = u + at
+= 0 + 10x5
+V = 50m
+
+Work = Force x displacement
+= 10 X 50
+= 500M
+Ans.
+Question 19: Shock absorbers used in cars and motorcycles because to increase the impact time, to prevent others from shock. implusive - force momentum is used in this to minimalize the impulsive force.
+Question 20: u = 0
+w₀ = 100 Rad/s
+t = 10s
+w = w₀ + αt
+100 = 0 + α(10)
+α = 100/10 = 10rad/s²
+θ = w₀t + 1/2αt²
+θ = (0x10) + 1/2 x 10 x 10²
+= 500 radian
+Question 21: Escape Velocity -> The minimum velocity required to escape the Gravitational force of earth move in instatue space.
+U = √2GM/r
+Question 22: V² = u² + 2as
+
+We know
+a = dv/dt = dv/dx . dx/dt
+a = dx/dt . dv/dx
+a = V.dv/dx
+adx = Vdv
+∫x₀^x a dx = ∫v₀^vf V dv
+a = V²-u²/2
+2as = v²-u²
+Hence proved
+
+For uniformly accelerated motion; let initial velocity be u, final velocity V, acceleration a, time t and displacement S.
+From the slope velocity-time graph
+a = v-u/t
+t = v-u/a
+Displacement equals the area under the velocity-time graph
+S = 1/2 (u+v) t
+Substituting t:
+S = (v+u)/2a (v-u)
+2as = v²-u²
+v²=u²+2as
+Question 23: i) Maximum height reached:
+Uy = usinθ
+a = -g | 9.8m/s²
+S = uyt + 1/2 gt²
+0.S = usinθ - 1/2(gt²)
+gt² = usinθ
+t = usinθ/g -> Time of flight
+Time of ascent = Time of descent
+using t = usinθ/g
+H = 2usinθ/g
+
+i) v²-u² = 2as
+0-(usinθ)² = -2gh
+u²sin²θ = 2gh
+u²sin²θ/2g = h
+↓
+Hence proved
+
+ii) Uy = usinθ
+g
+V = u+at
+usinθ = 0-gt
+usinθ = gt
+t = usinθ/g
+Time of ascent = Time of descent
+∴ usinθ/g + usinθ/g
+Total = 2usinθ/g
+↓
+Time of flight
+hence proved
+Question 24: F = ma
+Newton's second law: The ratio of change of momentum of a body is diradly proportional to the applied net force and ocavis in the direction
+p = mv
+F α mv-mu/t
+Question 25: Work-Energy Theorem
+Ei = 1/2 mu²
+Ef = 1/2 mv²
+W.E.T = Ef-Ei
+= 1/2 mv² - 1/2 mu²
+= 1/2 m(v²-u²)
+∵ v²-u² = 2as
+↓ Third Eqn of motion
+= 1/2 m x 2as
+= m a x s
+F = ma
+WD = FS
+[Change in Kinetic Energy = Work done]
+hence proved!
+Question 26: i) m₁=2kg
+m₂=3kg
+Formula = x cm = m₁x₁ + m₂x₂ / m₁+m₂
+x cm = 2(1)+3(4)/2+3 = 14/5
+x cm = 2.8m
+Ans.
+
+ii) Three eqn of rotational motion:-
+1) ω = ω₀+αt
+2) θ-θ₀ = ω₀t + 1/2 αt²
+3) ω²-ω₀² = 2α(θ-θ₀)
+Question 27: mg = G m₁ x m₂ / r²
+G = Gm/r²
+gravity at 'g' height 'h'
+mg' = Gmm₂ / (r+h)²
+g'h = Gm/(r+h)²
+Question 28: Conservative force -> if the work done against a force is independent of the actual path is defined as Conservative force.
+Because it does not depend upon the mass of the body
+Question 29: i) The apparent Weight of man will increases
+ii) The apparent Weight of man will decreases
+iii) it will be in a free fall, if elevator breaks down then there will be gravitational force and mg will Cancel out (N=0).
+Question 30: i) G m₁xm₂/r² = mv²/r
+√GM/r = V
+Orbital Velocity
+ii) No, the Orbital Velocity of a satellite do not depend on the mass.
+iii) Time period = 2πr/V
+height = 1/2 m(R+h)
+= 2πr / √GM/r
+= 1m(1 + h/R)
+= 2πr³/²/√GM
+T.P. => T² = 4π²r³/GM
+Question 31: a) Parallelogram Law of vector addition :- It states that if the the two vectors are represents by magnitude and direction are the adjacent sides of the parallelogram that is represent by the magnitude and direction of the resultants vector of the third side.
+
+b) Magnitude = √A²+B²+2ab
+Direction = 2ab/a+b
+
+OR
+
+a) The path of a projectile fired at an angle θ with the horizontal is a parabola. because if we take an example of an aeroplane, the object throw by it, the man who is on the ground will see it as a parabola because it will come as a horizontal velocity and it will create a parabola.
+
+b) S=ut + 1/2 gt²
+480 = 1/2 x 9.8 t²
+980/9.8 = t² => 100=t²
+√100 = t
+10s = t Ans
+√(15)² + (98)² = √225+9604 = √9829
+Question 32: a) Law of conservation of linear Momentum:- Total linear momentum limiting constant or an isolating body if no external force is applied on it.
+b) NO ANSWER PROVIDED
+Question 33: a) elastic Collision -> In elastic Collision kinetic energy is Conserved.
+Inelastic Collision -> In which both kinetic and Potential energy is Conserved
+
+b) m -> u   m -> v
+F = mxa
+F = m(v-u/t)
+Ft = mv-mu
+F = m(v-u)
+m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂
+m₁u₁ - m₁v₁ = m₂v₂ - m₂u₂
+m₁(u₁-v₁) = m₂(v₂-u₂) ①
+Ei = Ef (K.E is conserved)
+1/2 m₁u₁² + 1/2 m₁v₁² = 1/2 m₂u₂² + 1/2 m₂v₂²
+1/2 m₁u₁² - 1/2 m₂u₂² = 1/2 m₂v₂² - 1/2 m₁v₁²
+1/2(m₁u₁² - m₂u₂²) = 1/2(m₂v₂² - m₁v₁²) ②
+
+Divide ②/①
+m₁u₁² - m₂u₂² / m₁(u₁-v₁) = m₂v₂² - m₁v₁² / m₂(v₂-u₂)
+m₁(u₁-v₁)(u₁+v₁) = m₂(v₂-u₂)(v₂+u₂)
+m₁(v₁-v₁) = -m₂(v₂-u₂)
+u₁+v₁ = v₂+u₁
+v₁ = v₂+u₂-u₁
+m₁(u₁-v₁) = m₂(v₂-u₂)
+m₁v₁ = m₁u₁
+m₂(v₂+v₁-u₁) - u₁) = m₂(v₂-u₂)
+m₁v₂ + m₁v₁ - m₁u₁ - m₂u₁ = m₂v₂-m₂u₂
+v₂(m₁+m₂)
+V₂ = 2m₁u₁ + m₁v₁ + m₂u₂ / (m₁+m₂)
+
+v₁ = v₂ + u₂ - u₁
+V₁ = 2m₁u₁ + m₁v₁ + m₂u₂ / (m₁+m₂) + u₂ - u₁
+= 2m₁u₁ + m₁v₁ + m₂u₂ + (m₁+m₂)u₂ - u₁ / m₁+m₂
+= 2m₁u₁ + m₁v₁ + m₂u₂ + u₂m₁ + u₂m₂ - u₁m₁ - u₁m₂ / m₁+m₂
+Perfectly Elastic Collision

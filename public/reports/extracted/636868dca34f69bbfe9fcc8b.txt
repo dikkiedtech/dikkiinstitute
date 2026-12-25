@@ -1,0 +1,174 @@
+Question 1: (B)
+Question 2: (C)
+Question 3: (A)
+Question 4: (B)
+Question 5: (B)
+Question 6: (C)
+Question 7: (D)
+Question 8: (B)
+Question 9: (C)
+Question 10: (D)
+Question 11: (D)
+Question 12: (A)
+Question 13: (B)
+Question 14: (D)
+Question 15: (A)
+Question 16: (D)
+Question 17: (A)
+Question 18: (A)
+Question 19: (C)
+Question 20: (C)
+Question 21: Quantization of Charge :- The total Charge on any body is always an integral multiple of a basic quantum of charge e.
+Q = ne
+Question 22: Yes, we can ignore the quantization of electric Charge when dealing with macroscopic charges because the value of one electron is very small and while dealing with macroscopic Charges we can ignore it.
+Question 23: Electric dipole moment :- It is defined as twice the half of the distance and multiply by charge.
+It is denoted by p.
+p = 2aq
+* It is a scalar quantity.
+* Its SI unit is
+Question 24: E = 9 X 10⁴ N/C
+r = 2 cm = 0.02 m
+E = KQ / r²
+9x10⁴ = (9x10⁹ x Q) / (0.02)²
+Q = (9x10⁴ x (0.02)²) / (9x10⁹)
+Q = (0.02)² X 10⁴ X 10⁻⁹
+Q = (0.02)² X 10⁻⁵
+Linear Charge Density λ = Q/l
+λ = ((0.02)² X 10⁻⁵) / ∞
+λ = (0.0004 x 10⁻⁵) / ∞
+λ = (4 x 10⁻⁹) / ∞ = 0
+Question 25: NO ANSWER PROVIDED
+Question 26: (i) Two equal and positive point Charges:-
+[DIAGRAM of electric field lines repelling from two positive point charges.]
+(ii) An electric dipole:-
+[DIAGRAM of electric field lines for a dipole, originating from the positive charge and terminating at the negative charge.]
+Question 27: Gauss's Law :-
+It states that the electric flux is equals to 1/ε₀ times the Charge induced by the surface.
+* The electric field due to a uniformly Charged plate sheet.
+σ = Q_enclosed / A
+Q_in = σA
+[DIAGRAM showing a Gaussian surface (a cylinder) passing through a charged sheet with positive charges.]
+According to Gauss's Law:-
+∮ E . dA + ∮ E . dA = Q_in / ε₀
+2 ∮ E . dA = Q_in / ε₀
+2 ∮ E dA cos0° = Q / ε₀
+2E ∮ dA = Q_in / ε₀
+2EA = σA / ε₀
+E_net = σ / 2ε₀
+Question 28: The electric field intensity at a point on the equatorial line of an electric dipole:
+[DIAGRAM of an electric dipole with charges -q and +q, and a point P on the equatorial line. Vectors E₁, E₂, E₁sinθ, E₂sinθ, E₁cosθ, E₂cosθ are shown.]
+E₁ = E₂ = (1 / 4πε₀) * (Q / (√(r²+a²))²)
+E_net = E₁ + E₂ sinθ
+E_net = -2x * (1 / 4πε₀) * (Q / (√(r²+a²))) * (a / √(r²+a²))
+E_net = -2Q * (a / (4πε₀(r²+a²)^(3/2)))
+assumption r >> a, a² can be neglected.
+E_net = -2Qa / (4πε₀r³)
+p = 2aq
+E_net = -p / (4πε₀r³)
+Question 29: q_A = 2 µC
+q_B = -5 µC
+q_C = 2 µC
+q_D = -5µC
+side of square = 10 cm = 0.10 m
+Q_net = q_A + q_B + q_C + q_D
+Q_net = 2 + (-5) + 2 + (-5)
+Q_net = -6
+E = (1 / 4πε₀) * (-6 / (0.10)²)
+E = (9x10⁹ x (-6)) / (100 X 10⁻⁴)
+E = -54 x 10⁹ x 10⁻² x 10⁺⁴
+E = -54 x 10⁻³
+Force on a charge of 1µC placed at the center of the square is
+F = qE
+F = 1 x -5 x 10⁻³
+F = -5 x 10⁻⁵ N
+Question 30: NO ANSWER PROVIDED
+Question 31: The torque experienced by an electric dipole placed in a uniform electric field is
+τ = r x F
+[DIAGRAM of a dipole in an electric field with charges +q and -q.]
+τ = r F sinθ
+τ = 2a x qE sinθ
+τ = 2aq x E sinθ
+τ = p x E sinθ
+τ = p x E
+Torque maximum :-
+Torque minimum :-
+Question 32: q₁ = +0.2 C
+q₂ = +0.4 C
+r = 0.1 m
+E = K q₁ x q₂ / r²
+E = (9x10⁹ x (0.2) x 0.4) / (0.1)²
+E = (9 x 2 x 4 x 10⁹ x 10) / (1 x 10 x 10)
+E = 64 x 10¹⁰ x 10⁻²
+E = 64 x 10⁻⁸ NC⁻¹
+Question 33: The principle of Superposition of electrostatic forces :- It states that the net force exerted by a charge is the sum of forces exerted by that charge.
+F_net = F₁ + F₂ + - -
+The vector form of the force exerted on a Charge q₁ by a system of Charges q₂, q₃, - - + qn is -
+Question 34: (i) The electric field inside a hollow metallic conductor is zero because when any charge tries to enter the metallic conductor it repels the charge from outside, so the Charge doesn't enters inside the Conductor.
+(ii) zero
+(iii) electrostatic shielding.
+(iv) zero.
+Question 35: (i) Q = ne (n=1, 2, 3, - - -)
+n = integral multiple.
+(ii) q = mg / E
+(iii) f = mg --- ①
+f = qE --- ②
+Equating ① and ②
+qE = mg
+q = mg / E
+(iv) No, a body can't have a charge of 0.32 x 10⁻¹⁹ C. because 1C of Charge have 6.25 x 10¹⁹ no. of electrons.
+Question 36: (i) F_net = F₁ + F₂
+F_net = (1/4πε₀) * (q₁q₂/r₁²) + (1/4πε₀) * (q₁q₂/r₁²)
+(ii) P.E =
+(iii) 180°
+(iv) W = FxA
+Question 37: (a) Electric flux :- It is defined as the number of electric field lines passing through an closed surface.
+Φ = ∫ E . dA
+SI unit of electric flux is weber (W).
+(b) The expression for the electric field due to a uniformly Charged thin spherical shell of radius R at a point :-
+(i) Outside the shell :- (r > R)
+[DIAGRAM of a spherical shell with radius R and a concentric Gaussian surface with radius r.]
+∮ E . dA = Q_in / ε₀
+∮ E . dA cos0° = Q_in / ε₀
+E ∮ dA = Q_in / ε₀
+E x 4πr² = Q / ε₀
+E = Q / 4πε₀r²
+(ii) Inside the shell (r < R)
+∮ E . dS = Q / ε₀
+∮ E dS cos0° = Q / ε₀
+E ∮ dS = 0 / ε₀
+E x 4πr² = 0 / ε₀
+E = 0 / 4πε₀r²
+E = 0
+Electric field inside the shell will be zero.
+Question 38: (a) electric field lines :- The lines which shows the electric field of any charge is known as electric field lines.
+Properties of electric field lines :-
+* They originate from positive charges and terminate at negative Charges.
+* Two field lines can never intersect each other.
+* They do not form closed loop.
+(b) An expression for the electric field intensity at a point on the axial line of an electric dipole.
+[DIAGRAM of an electric dipole -q and +q separated by 2a, with a point A on the axial line at distance r from the center.]
+E₁ = Q / (4πε₀(r-a)²)
+E₂ = -Q / (4πε₀(r+a)²)
+E_net = E₁ + E₂
+= Q / (4πε₀(r-a)²) + (-Q / (4πε₀(r+a)²))
+E_net = Q / (4πε₀) [ 1/(r-a)² - 1/(r+a)² ]
+E_net = Q / (4πε₀) [ ((r+a)² - (r-a)²) / ((r-a)²(r+a)²) ]
+E_net = Q / (4πε₀) [ (r² + a² + 2ar) - (r² + a² - 2ar) / ((r-a)²(r+a)²) ]
+E_net = Q / (4πε₀) [ (r² + a² + 2ar - r² - a² + 2ar) / ((r²-a²)²) ]
+E_net = Q / (4πε₀) [ 4ar / ((r²-a²)²) ]
+E_net = (Q x 4ar) / (4πε₀ r⁴(1-a²/r²)²)
+Assumption r >> a, a=0
+E_net = (2aQ x 2) / (4πε₀ r³)
+E_net = 2p / (4πε₀ r³)
+E_net = 2p / (4πε₀ r³) -> in vector form.
+Question 39: (a) Coulombs' Law :-
+It states that force is directly proportional to q₁ x q₂ and inversly proportional to square of distance.
+F ∝ q₁ x q₂
+F ∝ r²
+F ∝ (q₁ x q₂) / r²
+F = K (q₁ x q₂) / r²
+K = 1 / 4πε₀ -> ε₀ = permitivity of free space
+In vector form :-
+F₂₁ = (1 / 4πε₀) * ((q₁ x q₂) / |r₁₂|²) * r₁₂
+[DIAGRAM showing two point charges q₁ and q₂ with position vectors and the force vectors F₁₂ and F₂₁.]
+F₁₂ = (1 / 4πε₀) * (q₁ q₂ / |r₁₂|³) * r₁₂

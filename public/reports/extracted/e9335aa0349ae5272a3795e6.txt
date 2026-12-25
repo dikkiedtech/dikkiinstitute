@@ -1,0 +1,105 @@
+Question 1: a cm⁻¹
+Question 2: b. from anode to cathode through the external circuit
+Question 3: b 0.0V
+Question 4: b They cause significant enviormen tal polution
+Question 5: b Decreased linearly with increase in conc
+Question 6: c. chlorine gas
+Question 7: c. 3F
+Question 8: a Λm = kx1000 / M
+Question 9: a 38% of solution of H₂SO₄
+Question 10: b
+Question 11: b
+Question 12: b
+Question 13: b
+Question 14: c
+Question 15: a.
+Question 16: a
+Question 17: d
+Question 18: a.
+Question 19: (i) cell constant:- cell constant is the space b/w two electrolytes.
+(ii) primary batteries:- primary batteries are non-rechargable batteries. which is once used than can't be recharged again. e.g:- mercury cell.
+Question 20: 63.5 / 1.27 = 50g
+50x2x96500 / 100x96500 = 965x10^4 s
+Question 21: anode:- Zn -> Zn²⁺ + 2e⁻
+cathode:- MnO₂ + ANH₄⁺ -> MnO(OH) + NH₃⁺
+Question 22: Faraday law of electrolysis can be defined as the the the substrance at electrode is directly propotional to the current passed through electrode 2F is the charge required.
+Question 23: Because of no. of ions the conductivity of a solⁿ decrease with dilution and due to property of ionization the molar conductivity increase with increase in temp.
+Question 24: 91.0 + 425.9 - 126.4
+516.9 - 126.4
+=> 390.5
+Question 25: function of salt bridge
+* Cell bridge is used a metal blow two attached on two electrolyte. used to transfer anions from one electrolyte to another.
+Anode and Cathode
+Na Cl are two electrolytes
+Question 26: Section-C
+Mg -> Mg²⁺ + 2e⁻
+Cu²⁺ + 2e⁻ -> Cu
+Q = [Mg²⁺][Cu] / [Mg][Cu²⁺] = 0.0001 / 0.001 = 10
+E°cell = 0.34 - (-2.37) = 2.71
+Ecell = E°cell - 0.059/n Log Q
+= 2.71 - 0.059/2 Log 10
+= 2.71 - 0.0591(1)/2
+= 2.71 - 0.2955
+≈ 2.42 V
+Question 27: diameter = 1cm
+radius = 0.5cm
+A = πr²
+3.14 x 0.5 = 1.570
+R = 5.55x10³ Ω
+Resistivity = ρ A/L
+5.5 x 10³ x 50 / 1.540 = ρ
+550 x 10³ / 3 = 183.3 x 10³
+= 0.183
+Conductivity = 1/Resistivity
+= 1x1000 / 0.183 = 5.4
+Λm = k x 1000 / c
+Λm = 5.4 x 1000 / 0.05
+= 0.18
+Question 28: anode:- Fe -> Fe²⁺ + 2e⁻
+2Fe -> 2Fe²⁺ + 4e⁻
+Cathode:- O₂ + 4H⁺ + 4e⁻ -> 2H₂O
+Overall reaction
+2Fe + O₂ + 4H⁺ -> 2Fe²⁺ + 2H₂O
+Rusting of iron take place when iron come in contact with air.
+Question 29: Anode Ag -> Ag²⁺ + 2e⁻
+Cathode Ag²⁺ + 2e⁻ -> Ag
+b) 2H₂ + O₂ -> 2H₂O
+Question 30: ΔrG° = -nF E°cell
+= -2 X 96500 x 1.10
+= -2x 96500X 110/100
+= -2 x 106150
+= -212300
+Log kc = 2.3141 / 0.0951
+Log kc = ... kc = 2.4 x 10⁻⁶
+Question 31: Section-D
+(i) [A graph is drawn with Λm on the y-axis and √c on the x-axis. A downward curve labeled 'KCe' is shown, starting high on the y-axis and decreasing as √c increases.]
+(ii) Because the variation is very large at lower conc. and Λ°m cannot be obtained my extrapolating the graph.
+(iii) 24.2%
+Question 32: (a) Mercury cell.
+(b) H₂SO₄ (sulphuric acid)
+(c) Pb + PbO₂ + H₂SO₄ -> 2PbSO₄ + 2H₂O
+Question 33: SectionE
+(a) kohlraush's law of independent in migrating of ions can be defined as the limiting molar conductivity of i conductivity is sum of individual contribution of cations and anions.
+(b) BaCl₂
+Ba + 2ce -> BaCl₂
+Λm = Λ°Ba + Λ°2ce
+(b) Λ° = 0.00241
+K = 0.00241 + 7.896x10⁻⁵ S.cm⁻¹
+Λ°m = 390.55 cm²·mol⁻¹
+Λm = K x 1000 / c
+c = 7.896x10⁻⁵ / 0.00241 = 32.5
+molar conductivity = Λm/Λ° = 390.55/32.5
+Kα = ... / 1-α²
+Question 34: standard electrode potential:- standard electrode potential is a electrode used to measure the individual half cell contribution.
+Construction:- It consists of the platanium electrode coated with black platanium dipped in the the acidic solution.
+Working :-
+Question 35: Sn(s) -> Sn²⁺ + 2e⁻
+2H⁺ + 2e⁻ -> 2H₂
+Q = [Sn²⁺][H₂]² / [H⁺]²[Sn] = 0.050 / (0.020)² = 25x10²
+E°cell = 0.00 - (-0.14) = 0.14V
+Ecell = E°cell - 0.0591/n log Q
+= 0.14 - 0.0591/2 Log 10² x 25
+= 0.14 - 0.0591/2 2 Log 10 x 25
+= 0.14 - 0.0591 x 50 / 2
+= 0.14 - 0.295x50 / 1000
+= 147.4V

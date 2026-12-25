@@ -1,0 +1,210 @@
+All student answers are already correctly numbered and directly correspond to Questions 1 through 25 of the exam paper. The transcribed answers with their verified question numbers are presented below without any changes to the student's steps, wording, or mistakes:
+
+Question 1: 
+$t_{10} = 5(10) - 3$
+$= 50 - 3$
+$= 47 \text{ Ans}$
+
+Question 2: 
+first term = 2
+common difference = 5 - 2 = 3
+
+Question 3: 
+Yes, because the numbers are not dividing each other.
+
+Question 4: 
+(i) $a = 1$
+$d = 4 - 1 = 3$
+$t_6 = 1 + (6 - 1)3$
+$= 1 + 5 \times 3$
+$= 1 + 15$
+$= 16$
+
+(ii) $t_7 = 1 + (7 - 1) \times 3$
+$= 1 + 6 \times 3$
+$= 19$
+
+Question 5: 
+When they are given
+
+Question 6: 
+$\frac{10 + 20}{100} \times 100$
+$= 30\%$
+
+Question 7: 
+(i) $t_m = 3(2) - 4$
+$= 6 - 4$
+$= 2$
+
+(ii) $t_m = 3(3) - 4$
+$= 9 - 4$
+$= 5$
+
+(iii) $t_4 = 3(4) - 4$
+$= 12 - 4$
+$= 8$
+
+(iv) $3(5) - 4$
+$= 15 - 4$
+$= 11$
+
+(v) [labeled as (111)] $3(6) - 4$
+$= 18 - 4$
+$= 14$
+
+Question 8: 
+(I) $t_m = 2 - 5(2)$
+$= 2 - 10$
+$= -8$
+
+(II) $t_m = 2 - 5(3)$
+$= 2 - 15$
+$= -13$
+
+(III) $t_m = 2 - 5(4)$
+[crossed out: $= 2 - 20$]
+$= -18$
+
+(iv) $t_m = 2 - 5(6)$
+$= 2 - 30$
+$= -28$
+
+$t_m = 2 - 5(7)$
+$= 2 - 35$
+$= -33$
+
+Question 9: 
+$t_{12} = 3(12) - 7$
+$= 36 - 7$
+$= 29$
+
+$t_{18} = 3(18) - 7$
+$= 54$
+
+Question 10: 
+$-5, -1, 3, 7$
+$a = -5$
+$d = -1 - (-5)$
+$= -1 + 5$
+$= 4$
+$t_m^{\text{th}} = -5 + (m - 1) \cdot 4$
+$= -5 + (-4m + 4)$
+$= -5 + 4$
+$= \text{[crossed out: } 4m\text{]} - 1$
+
+Question 11: 
+[crossed out: $\frac{100}{100} \times 160 \times 100 \quad 1047 \times$]
+
+Question 12: 
+$\frac{72 + 76}{100} = \frac{148}{100}$
+Side calculations:
+$72 + 76 = 148$
+$\frac{148}{2} = 74$
+$\frac{74}{2} = 37$
+
+Question 13: 
+[crossed out: $500 + 1000$]
+$\frac{30}{100} \times 3$ [crossed out: $1000$]
+$\frac{4300}{14070}$
+less than $15\%$
+
+Question 14: 
+Stacked bar chart - it did not show the exact $100\%$ stacked bar chart - it show exact data
+Section - C
+
+Question 15: 
+$332 = 3m - 7$
+$3m = 332 - 7$
+$3m = 325$
+$m = \frac{325}{3} \approx 108$
+
+(ii) No
+
+Question 16: 
+$t_2 = (2)^2 - 2(2) + 3$
+$= 4 - 4 + 3$
+$= 3$
+
+$t_3 = (3)^2 - 2(3) + 3$
+$= 9 - 6 + 3$
+$= 3 + 3$
+$= 6$
+
+$t_4 = (4)^2 - 4(2) + 3$
+$= 16 - 8 + 3$
+$= 8 + 3$
+$= 11$
+
+$t_5 = (5)^2 - 4(2) + 3$
+$= 25 - 20 + 3$
+$= 8$
+
+$t_6 = (6)^2 - 2(6) + 3$
+$= 36 - 12 + 3$
+$= 24 + 3$
+$= 27$
+
+Question 17: 
+$t_4 = 4$
+$t_5 = 5$
+$t_6 = 6$
+$t_7 = 7$
+$t_8 = 8$
+
+Question 18: 
+$\frac{1 + 2 + 3 + 25}{1 \times 2 \times 3 \times 25} = \frac{31}{150}$
+
+Question 19: 
+$\frac{165.5 + 149 \cdot 33}{2} = \frac{314 \cdot 8}{2} = 157.4$
+
+Question 20: 
+$\frac{12 + \text{[crossed out: } 60\text{]} + 115}{4 \times 5 \times 17} = \frac{33 \cdot 765}{765 - 33}$
+
+Question 21: 
+$\frac{3 \times 60 + 2 \times 64 + 5 \times 73}{60 + 64 + 73}$
+$= \frac{180 + 128 + 365}{200} = \frac{675}{200} = \frac{135}{40} = \frac{27}{8}$
+
+Question 22: 
+(i) $200 + 40(1) = 240$
+$200 + 40(2) = 280$
+$200 + 40(3) = 320$
+$200 + 40(4) = 360$
+
+(ii) $240, 280, 320, 360$
+$a = 240$
+$d = 280 - 240 = 40$
+
+(iii) $200 + 40x$
+
+(iv) $200 + 40(10)$
+$= 200 + 400$
+$= 600$
+
+Question 23: 
+(i) $a = 1$
+$d = 5 - 1 = 4$
+$t_m = 1 + (m - 1)4$
+$= 1 + 4m - 1$
+$= 4m$
+
+(ii) $(1, 5), (4, 13), (7, 21)$
+
+(iii) It's a rectangle
+
+Question 24: 
+(i) $x\% \text{ of } y(100)$
+
+(ii) [crossed out: $x$] $45\% \text{ of } 100y$
+$y = \frac{100}{45} \times 20 = \frac{20}{9} = 60\text{ kg}$
+
+(iii) $55\% \text{ of } y(100) = 20\text{ kg}$
+
+Question 25: 
+(i) $\frac{5}{100} \times 600 = 30\text{ ml Salt}$
+$\frac{300 \times 8}{100} = 24\text{ ml Sugar}$
+
+(ii) $\frac{5 \times 600^2}{600 + 300} = \frac{0.10}{600} = 0.05\text{ ml}$
+
+(ii) $\frac{8 \times 300}{600 + 300} = 60\text{ ml}$
+
+(iii) because the solution got bigger volume and quantity of sugar and salt remain same

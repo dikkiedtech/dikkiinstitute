@@ -1,0 +1,23 @@
+Question 1: C
+Question 2: A
+Question 3: D.
+Question 4: A.
+Question 5: A
+Question 6: C
+Question 7: D
+Question 8: B
+Question 9: A
+Question 10: A
+Question 11: C
+Question 12: C
+Question 13: NO ANSWER PROVIDED
+Question 14: The spin-only magnetic moment of an M²⁺ ion (Z=27) in an aqueous solution is :- µ = √n(n+2) n=1 µ = √1(1+2) µ = √3
+Question 15: Cu⁺ salts are colourless, whereas Cu²⁺ salts are coloured in aqueous solutions because the oxidation number of Cu is increased by 2+ and if oxidation occurs in aqueous solution. colourless ions also becomes colourful.
+Question 16: Interstitial compounds :- Interstitial compounds are those compounds which are formed when small atoms are trapped inside the crystal lattice of metals. The property of interstitial compounds are:- • They have high melting point • They are very hard • They are chemically very reactive → They have melting points higher than those of pure metals because they do not retain metallic conductivity and they are chemically very reactive.
+Question 17: (a) Enthalpy of atomisation of zinc is the lowest in the 3d series because there are 10 electrons present in d orbital of Zinc and it is completely filled. so the minimum energy required to break that will be low. (b) Transition metals and their many compounds acts as good catalysts because transition metals exhibit properties of metals. And so metals act as good catalysts as they are ductile, malleable etc.
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: The trend in atomic radii of the 3d series elements from Scandium (Sc) to zinc (Zn) :- The atomic radii of transition metals decrease with an increase in atomic number. From Scandium (Sc) to zinc (Zn) the number of atoms in the d orbital increases so their atomic radii decreases when we move from Scandium to zinc, the atomic radii decreases.
+Question 23: (i) The decrease in atomic radii becomes less pronounced in the middle of the 3d series because due to the progressive filling of the d-orbitals. (ii) The element in the 3d. series which has the highest density is (iii) The second ionisation enthalpies of Cr and Cu usually high compared to their neighbours because they are exception case. To make the d orbital stable in Cr and Cu their 4s orbital gives one electron to 3d orbital and makes it stable. Cr | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁵ Cu | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹⁰ (Cr) d orbital is half filled so it is stable. (Cu) d orbital is fully filled so it is stable.

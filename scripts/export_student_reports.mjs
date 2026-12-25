@@ -21,6 +21,7 @@ const PORTAL_ROOT = '/Users/gagandeepwadhawan/Library/Mobile Documents/com~apple
 const REPORTS_DIR = path.join(PORTAL_ROOT, 'public', 'reports');
 const DETAIL_DIR = path.join(REPORTS_DIR, 'detail');
 const KEYS_DIR = path.join(REPORTS_DIR, 'keys');
+const EXTRACTED_DIR = path.join(REPORTS_DIR, 'extracted');
 const ROSTER_PATH = path.join(PORTAL_ROOT, 'public', 'tests', 'roster-verify.json');
 const OFFLINE_REPORTS_ROOTS = [
   '/Users/gagandeepwadhawan/Desktop/Test_Grading/Dikki Institue Student Reports',
@@ -57,8 +58,9 @@ const normSubj = (s) => {
 fs.mkdirSync(REPORTS_DIR, { recursive: true });
 fs.mkdirSync(DETAIL_DIR, { recursive: true });
 fs.mkdirSync(KEYS_DIR, { recursive: true });
+fs.mkdirSync(EXTRACTED_DIR, { recursive: true });
 
-// Clean old exported report JSONs, detail MDs & keys so stale hashes don't linger
+// Clean old exported report JSONs, detail MDs, keys & extracted TXTs so stale hashes don't linger
 for (const f of fs.readdirSync(REPORTS_DIR)) {
   if (f.endsWith('.json')) fs.unlinkSync(path.join(REPORTS_DIR, f));
 }
@@ -67,6 +69,9 @@ for (const f of fs.readdirSync(DETAIL_DIR)) {
 }
 for (const f of fs.readdirSync(KEYS_DIR)) {
   if (f.endsWith('.md') || f.endsWith('.pdf')) fs.unlinkSync(path.join(KEYS_DIR, f));
+}
+for (const f of fs.readdirSync(EXTRACTED_DIR)) {
+  if (f.endsWith('.txt') || f.endsWith('.md')) fs.unlinkSync(path.join(EXTRACTED_DIR, f));
 }
 
 // Build index of available Question Paper + Marking Scheme files (.md/.markdown preferred, then .pdf)
@@ -382,6 +387,29 @@ function readOfflineReportFile(relPath) {
   return null;
 }
 
+function readExtractedAnswerFile(relPath) {
+  if (!relPath) return null;
+  const candidates = [
+    relPath.replace(/_report\.(txt|md)$/i, '_extracted_and_corrected.txt'),
+    relPath.replace(/\.(txt|md)$/i, '_extracted_and_corrected.txt'),
+  ];
+  for (const candRel of candidates) {
+    if (candRel === relPath) continue;
+    for (const base of OFFLINE_REPORTS_ROOTS) {
+      const full = path.join(base, candRel);
+      if (fs.existsSync(full)) {
+        try {
+          const raw = fs.readFileSync(full, 'utf-8').trim();
+          if (raw) return { rel: candRel, text: raw };
+        } catch {
+          continue;
+        }
+      }
+    }
+  }
+  return null;
+}
+
 const students = db.prepare(`
   SELECT s.id, s.roll_no, s.name, s.admitted_subjects_json, s.subjects, b.name AS cls
   FROM students s
@@ -562,6 +590,7 @@ try {
 const rosterOut = {};
 let exportedCount = 0;
 let detailFilesExported = 0;
+let extractedFilesExported = 0;
 
 for (const s of students) {
   const roll = normRoll(s.roll_no);
@@ -621,12 +650,21 @@ for (const s of students) {
       ? Math.round(tr.report_pct * 10) / 10
       : (maxM > 0 && tr.marks !== null ? Math.round((tr.marks / maxM) * 1000) / 10 : null);
     let detailKey = '';
+    let extractedTextPath = '';
     if (tr.report_file) {
       const mdText = readOfflineReportFile(tr.report_file);
       if (mdText) {
         detailKey = sha24(`dikki_detail:${roll}:${tr.tr_id}:${tr.report_file}`);
         fs.writeFileSync(path.join(DETAIL_DIR, `${detailKey}.md`), mdText, 'utf-8');
         detailFilesExported++;
+      }
+      const extObj = readExtractedAnswerFile(tr.report_file);
+      if (extObj) {
+        const extHash = sha24(`dikki_ext:${roll}:${tr.tr_id}:${extObj.rel}`);
+        const extName = `${extHash}.txt`;
+        fs.writeFileSync(path.join(EXTRACTED_DIR, extName), extObj.text, 'utf-8');
+        extractedTextPath = `/reports/extracted/${extName}`;
+        extractedFilesExported++;
       }
     }
     const { answerKeyPath, answerKeyType } = tr.source === 'online_mcq'
@@ -648,6 +686,7 @@ for (const s of students) {
       improvements: safeJson(tr.improvements_json, []),
       remarks: tr.overall_remarks || '',
       reportDetailKey: detailKey,
+      extractedTextPath,
       answerKeyPath,
       answerKeyType,
       mappedSkills: tr.source === 'online_mcq' ? null : findMappedSkills(s.cls, tr.subject, tr.title),
@@ -761,5 +800,5 @@ for (const s of students) {
 }
 
 fs.writeFileSync(ROSTER_PATH, JSON.stringify(rosterOut, null, 2));
-console.log(`EXPORTED: ${exportedCount} private student report(s) + ${detailFilesExported} offline Typora Markdown report(s) + ${keyCopiedCache.size} unique Question Paper/Marking Scheme file(s) -> public/reports/`);
+console.log(`EXPORTED: ${exportedCount} private student report(s) + ${detailFilesExported} offline Typora Markdown report(s) + ${extractedFilesExported} extracted answer text file(s) + ${keyCopiedCache.size} unique Question Paper/Marking Scheme file(s) -> public/reports/`);
 console.log(`UPDATED: ${ROSTER_PATH}`);

@@ -1,0 +1,35 @@
+Question 1: (d)
+Question 2: (b)
+Question 3: (b)
+Question 4: (c)
+Question 5: (b)
+Question 6: (c)
+Question 7: (c)
+Question 8: (a)
+Question 9: (a)
+Question 10: (b)
+Question 11: (a)
+Question 12: (d)
+Question 13: (a)
+Question 14: (b)
+Question 15: (a)
+Question 16: (a)
+Question 17: (d)
+Question 18: (a)
+Question 19: (i) Cell constant:- (ii) Primary Batteries:- Primary batteries are the temporary batteries, these batteries can't be recharged once used.
+Question 20: NO ANSWER PROVIDED
+Question 21: Anode → Zn - 2e⁻ → Zn²⁺. Cathode → Cu²⁺ + 2e⁻ → Cu. Overall Reaction → Zn + Cu²⁺ → Zn²⁺ + Cu
+Question 22: NO ANSWER PROVIDED
+Question 23: The conductivity of a solution decrease with dilution because large amount of water is added in it. Where as, molar conductivity increases with dilution because.
+Question 24: Λ°NaCl = Λ°Na + Λ°Cl = 126.4 -(1). Λ°HCl = Λ°H + Λ°Cl = 425.9 -(2). Λ°CH₃COONa = Λ°CH₃COO + Λ°Na = 91.0 -(3). Λ°CH₃COOH = (3)-(1)+(2) = 91-126.4+425.9 = -35.4+425.9. Λ°CH₃COOH = 390.5 S.cm²/mol
+Question 25: Salt bridge plays an important function in galvanic cell because it helps the flow of electrons from anode to cathode and from negatively charged solution to positively charged solution. The two slectrolytes commonly used in salt bridge are:- (i) KCl (ii) KNO₃
+Question 26: Given, E°Mg²⁺/Mg = -2.37V n=2. E°Cu²⁺/Cu = 0.34V. Mg+Cu²⁺ → Mg²⁺+Cu. E°cell = E°cathode - E°anode = 0.34-(-2.37) = 2.71V. Ecell = E°cell - 0.059/n log Q. Ecell = 2.71 - 0.059/2 log (0.001)/(0.0001). Taking the round-off value of 0.059 as 0.06. Ecell = 2.71 - 0.06/2 log (10⁴)/(10³). Ecell = 2.71 - 0.03 log 10. Ecell = 2.68 V
+Question 27: M=0.05M. d=1cm → radius=0.5cm. l=50cm. R=5.55X10³ Ω. (i) P=RA/l. P=(5.55X10³)(3.14)/50. P=17.4X10³/50. P = 174X10²/50. P=3.014X10² Ω.m
+Question 28: Rusting of Iron:- When iron metal is exposed to air, the moisture present in air oxidises the iron metal which is known as rusting. Anode → 2Fe - 4e⁻ → 2Fe²⁺. Cathode → O₂+2H⁺+4e⁻ → 2H₂O. Overall reaction → 2Fe + O₂ + 2H⁺ → 2Fe²⁺ + 2H₂O
+Question 29: NO ANSWER PROVIDED
+Question 30: Given, F=96500C/mol. E°cell = 1.10V. n=2. ΔG° = -nFE°cell. ΔG° = -(2)(96500)(1.10). ΔG° = -212300 J
+Question 31: Case Study- (i) NO ANSWER PROVIDED (ii) NO ANSWER PROVIDED (iii) NO ANSWER PROVIDED
+Question 32: Case Study: (i) NO ANSWER PROVIDED (ii) It consists of a lead anode and a grid of lead packed with lead dioxide as cathode. (iii) NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED
+Question 34: NO ANSWER PROVIDED
+Question 35: (a) n=2. E°cell = 0-(-0.14). E°cell = 0.14V. Ecell: Sn + 2H⁺ → Sn²⁺ + H₂. Ecell = E°cell - 0.059/n log Q. = 0.14 - 0.059/2 log [0.050]/[0.020]². = 0.14 - 0.06/2 * 5x10⁻²/(2x10⁻²)². = 0.14 - 0.03 * 5x10⁻²/4x10⁻⁴. = 0.11 * 5x10²/4. = 0.01 log[1.25x10²]. = 0.11 log₁₀². = 0.11 * 2 * (1). Ecell = 0.22V

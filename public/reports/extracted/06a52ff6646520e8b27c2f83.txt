@@ -1,0 +1,63 @@
+Question 1: (b) 4-methylpentan-2-ol
+Question 2: (d) pentan-1-ol
+Question 3: (a) Conc. HCl and anhydrous ZnCl₂
+Question 4: (c) 2-methylpropan-2-ol
+Question 5: (d) 2-4-6- Tribromophenol
+Question 6: (c) pyridinium chlorochromate (PCC)
+Question 7: (b) phenol and methyliodide
+Question 8: (b) p-cresol < phenol < p-Nitrophenol
+Question 9: (c) 443 K
+Question 10: (c) nucleophilic substitution
+Question 11: (b) Acetone
+Question 12: -
+Question 13: -
+Question 14: (a) Both A and R are true and R is the correct explanation of A.
+Question 15: (d) A is false but R is true
+Question 16: (c) A is true but R is false
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: propan-2-ol - gives turbidity within 5 minutes.
+propan-1-ol - does not give turbidity at room temperature.
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: i) propane to propan-2-ol -
+Treat propane with water in the presence of dilute sulfuric acid following Markovnikov's rule.
+ii) phenol to Benzoquinone-
+oxidize phenol using acidified sodium dichromate.
+iii) phenol to salicylic acid -
+Treat sodium phenoxide with CO₂ at 400 K under 4-7 atm pressure, followed by acidification.
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: i) phenol + dilute HNO₃ at 298K-
+mixture of o-Nitrophenol and p-nitrophenol.
+ii) ethanol over heated copper at 573K-
+-ethanol (CH₃CHO) (dehydrogenation)
+iii) Anisole + CH₃Cl
+mixture of 2-methoxytoulene and 4-methoxytoulene.
+Question 28: i) phenol reacts with Zn dust - phenol is reduced to benzene.
+ii) ethanol reacts with sodium Metal
+forms sodium ethoxide and hydrogen gas.
+2CH₃CH₂OH + 2Na → 2CH₃CH₂ONa + H₂↑
+iii) methanol reacts with salicylic acid in presence of Conc H₂SO₄ -
+It forms methyl salicylate (oil of wintergreen).
+Question 29: i) phenol is a weaker acid than carbonic acid and Carboxylic acids are stronger than carbonic acid therefore phenol cannot be decomposed to release CO₂ gas.
+ii) p-Nitrophenol is more acidic
+iii) 2,4-Dinitrophenol > o-nitrophenol > phenol > p-cresol.
+Question 30: i) It yields tert-butyl iodide and methanol an SN1 mechanism due to stability of the tertiary carbocation.
+ii) Because the O-C₆H₅ bond has partial double-bond character due to resonance with the benzene ring, making it much stronger than the O-CH₃ bond.
+iii) Isopropyl iodide and ethanol
+Question 31: a) • protonation -
+• Nucleophilic Attack-
+CH₃CH₂-O⁺H₂ + HO-CH₂CH₃ → (CH₃CH₂)₂O⁺H + H₂O
+• Deprotonation
+(CH₃CH₂)₂O⁺H → (CH₃CH₂)₂O + H⁺
+b) Grignard Reagent preparations -
+i) primary alcohol- React grignard reagent with formaldehyde (HCHO) followed by acid hydrolysis (H₂O/H⁺).
+ii) Tertiary alcohol- React grignard reagent with a ketone followed by acid hydrolysis.
+Question 32: NO ANSWER PROVIDED
+Question 33: a) i) phenol to Anisole
+• Treat phenol with aqueous NaOH to form sodium phenoxide, then react it with chloromethane.
+ii) ethanol to ethanoic acid-
+• oxidize ethanol using acidified potassium permanganate (KMnO₄/H⁺).

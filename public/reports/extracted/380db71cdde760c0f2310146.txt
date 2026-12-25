@@ -1,0 +1,39 @@
+Question 1: (b) 8.85x10⁻¹² C² N⁻¹ m⁻²
+Question 2: (c) Giving some e⁻ to it.
+Question 3: (a) F/K
+Question 4: (d) J/C 4 (b) Vm.
+Question 5: (a) P.E.
+Question 6: (c) They form closed loops.
+Question 7: (b) q / 6ε₀
+Question 8: (b) -1/2
+Question 9: (a) 6.25 x 10¹⁸.
+Question 10: (a) It remains the same.
+Question 11: (d) Remain the same.
+Question 12: (a) MLT⁻³ A⁻¹
+Question 13: (b) zero.
+Question 14: (c) Both a net force & a torque.
+Question 15: (a) -q.
+Question 16: (c) It can be produced by stationary charges
+Question 17: (a) Both (a) & R are true and R is correct explanation
+Question 18: (d) A is false but R is true
+Question 19: (a) Both a & R are true and R is correct explanation.
+Question 20: (a) Both a & R are true & R is correct explanation
+Question 21: Quantization of charge: Total charge on body is always integral multiple of e [q=±ne]. h -> no. of electron e -> charge of e⁻. While dealing with macroscopic charges quantization of charge is ignored because it is small. it does not effect the object.
+Question 22: -q -----0.90m-----> +Q After bringing them in contact, Charge of each speares will be same. Let final charge is Q₂ = (Q-q)/2. F = K|q₁||q₂|/r² = K(Q₂)(Q₂)/(0.9)². 0.025 x 81 / (9x10⁹ x 100) = Q₂². √(225/10¹⁴) = Q₂. Q₂ = 15x10⁻⁷C Or 1.5x10⁻⁶C.
+Question 23: Electric dipole moment: when two equal & opposite charges are separated by distance 2a then it is known as electric dipole. P = (2a)q. It is vector quantity dir -> (-) to (+ve). SI units :- Cm.
+Question 24: E = 9x10⁴ N/c. r = 2cm = 2/100 m. E = λ / 2πε₀r = 2λ / 4πε₀r. 9x10⁴ = (2λ x 100) / (9x10⁹ x 2). (81 x 10¹³) / 100 = λ. λ = 8.1x10¹².Cm⁻¹.
+Question 25: A (+q) ---O---(6a-x)---B(+4q). Let O is point where net electric field is zero. Let OA = x. OB = 6a-x. E_A - E_B = 0. E_A = E_B. Kq/x² = K(4q)/(x+6a)². (x+6a)² = 4x². (x+6a)² = (2x)². -x+6a = 2x. 3x=6a. x=2a. Net electric field is zero at x=2a from charge +q.
+Question 26: Electric field lines. (i) Two equal & +ve point charges. [Image showing electric field lines repelling from two adjacent positive charges]. (ii) An electric dipole. [Image showing electric field lines originating from a positive charge and terminating on a negative charge].
+Question 27: Gauss's law. It state that, total electric flux is 1/ε₀ times the total charge enclosed by the surface. Electric field due to infinite long plane sheet. Only curved part will participate. Φ = ∫E⋅ds = Q/ε₀. E x 2πrl = Q/ε₀. {λ=Q/l, Q=λl}. E = λl/2πε₀rl = λ/2πε₀r. For circular part. Angle b/w E & ds is 90°. ... Electric flux will be zero. Hence, Net electric field = E = λ/2πrε₀. In vector form E = (λ/2πrε₀) r̂.
+Question 28: E₁ is electric field due to Charge +q. E₂ is electric field due to Charge -q. E₁ & E₂ has 2 comp. E₁cosθ, E₂cosθ, E₁sinθ, E₂sinθ. E₁cosθ & E₂cosθ are equal & opp. therefore they will cancel. E_net = E₁sinθ + E₂sinθ. sinθ = a/√(r²+a²). E₁ = Kq / (√(r²+a²))². E₂ = Kq / (√(r²+a²))². E_net = (E₁+E₂)sinθ. = (Kq/((√r²+a²)²) + Kq/((√r²+a²)²)) a/√(r²+a²). (2Kq / (√(r²+a²))²) x (a / √(r²+a²)) = (2qa)K / (r²+a²)³/². E_net = PK/(r²+a²)³/². Dir of electric field is opp to that of Electric dipole moment vector. For short dipole r>>a. E_net = PK/(r²)³/² = PK/r³.
+Question 29: Force on Point O, due to qB & qD will cancel because of equal charges. Force on Point O, due to qA & qC will cancel because of equal charge and applying in opp. dir. ∴ Net force on O will be zero.
+Question 30: (i) Net flux through cylinder. Φ_net = 2∫_circular E⋅ds + ∫_cylinder E⋅ds. Φ_net = 2∫E ds cos0° + ∫E ds cos90°. Φ_net = 2 x E x A. = (2 x 50x x 25) / (100x100) = 0.25(1). Φ_net = 0.25 Nm²C⁻¹. (ii) Charge enclosed by cylinder. Φ = Q/ε₀. Q = 0.25 x 8.8x10⁻¹². Q = 4.4x10⁻¹²C.
+Question 31: Let AB is electric dipole. τ = F x dr. τ = qE(2a)sinθ. τ = (2aq)Esinθ. τ = PEsinθ. This Torque is max at (θ=90°). τ = PEsin90° = PE. Min at (θ=0°). τ = PEsin0 = 0.
+Question 32: q₁=+0.2C, q₂=+0.4C, r=0.1m. E_at O = E₂-E₁. = Kq₂/r² - Kq₁/r². = K(q₂-q₁)/r². 4 x 9x10⁹(0.4-0.2) / (0.1)² = 7.2x10¹¹ N/C.
+Question 33: Principle of superposition. Total force on given charge is equal to sum of all force exerted on that point by no of charges. F₁⃗ = F₁₂⃗ + F₁₃⃗ + --- F₁n⃗. = Kq₁q₂/r₁₂² + Kq₁q₃/r₁₃² + --- --- Kq₁q_n/r₁n². = Kq₁ Σ(from i=2 to n) qᵢ/r₁ᵢ². Net force of q₁ due to no. of charge = Kq₁ Σ(from i=2 to n) qᵢ/r₁ᵢ².
+Question 34: (a) Electric field inside a hollow metallic conductor is zero because electric field cross a body twice hence electric field is zero. (ii) -q. (iii) Electrostatic shielding. (iv) +q charge will induce induced on its outer surface.
+Question 35: (i) q=±ne. (ii) +q. (iii) F=qE. mg=qE. q=mg/E. (iv) q=ne. 0.32x10⁻¹⁹ = n * 1.6x10⁻¹⁹. n = (0.32x10⁻¹⁹)/(1.6x10⁻¹⁹). n = (32x10)/(16x100) = 0.2. No, charge on body can't be 0.32x10⁻¹⁹ as for this charge no. of e is 0.2 which is not possible.
+Question 36: (i) zero. (ii) U = PE(cosθ₁ - cosθ₂). (iii) θ = 0°. (iv) W = PE(cos0 - cos180). PE(1-(-1)) = 2PE.
+Question 37: (a) Electric flux is no of field line crossing unit area. Φ = ∫E⋅ds. SI unit. Nm²C⁻¹. (b) (i) Outside the shell (r>R). Φ = ∫E⋅ds = Q/ε₀. E⋅4πr² = Q/ε₀. E = Q/4πε₀r². E ∝ 1/r². (ii) Inside the shell (r<R). Q=0. Φ = Q/ε₀ = 0. [Includes graph of E vs r for a spherical shell].
+Question 38: Electric field lines :- actual path on which a point test charge actual move in an electric field. Three properties. (i) Electric field lines never intersect each other. (ii) Electric field lines do not form closed loop. (iii) For +ve charge. [Image showing field lines radiating outwards from a positive charge]. For -ve charge. [Image showing field lines converging inwards to a negative charge]. (b) Electric field intensity at a point on axial line. E₁ = Kq₁/(r+a)². E₂ = Kq₂/(r-a)². E_net = E₂-E₁. = Kq₂/(r-a)² - Kq₁/(r+a)². Charges are equal & opp. Kq [1/(r-a)² - 1/(r+a)²]. Kq[(r²+a²+2ar - (r²+a²-2ar))/(r²-a²)²]. 2Kq(2aq)/(r²-a²)² = 2Krp/(r²-a²)². For short dipole, r>>a. E = 2Krp/r⁴ = 2PK/r³.
+Question 39: (a) Coulomb's law :- It state that force is directly proportional to product of magnitude of charge and inversely proportional to square of distance b/w them. F = K|q₁||q₂|/r². K = 1/4πε₀ = 9x10⁹ Nm²C⁻². In vector form. F⃗ = (K|q₁||q₂|/r²) r̂ = (K|q₁||q₂|/r³) r⃗. F₂₁⃗ = K|q₁||q₂|/r₂₁³ r₂₁⃗. r₂₁⃗ = r₂⃗ - r₁⃗. F₂₁⃗ = K|q₁||q₂|(r₂⃗ - r₁⃗)/|r₂⃗ - r₁⃗|³. Vector form net Tell the dir of force.

@@ -1,0 +1,61 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: NO ANSWER PROVIDED
+Question 3: (c)
+Question 4: (b)
+Question 5: (b)
+Question 6: (c)
+Question 7: (b)
+Question 8: (c)
+Question 9: (a)
+Question 10: NO ANSWER PROVIDED
+Question 11: Noble gaus Have Fully filled Configurations, Therefore Next e⁻ which Has To enter, Requires Absorbtion of energy (endothermic Process). Therefore They Have +ve ΔegH.
+Question 12: NO ANSWER PROVIDED
+Question 13: (d)
+Question 14: (c)
+Question 15: (c)
+Question 16: NO ANSWER PROVIDED
+Question 17: Na₂CO₃
+[23x2] + 12 + 16x3
+46 + 12 + 48
+60 + 48 = 106
+Question 18: Cr = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁵
+Cu = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹⁰
+Question 19: Heisenberg uncartanity principle states That it's unable To find Position and velocity of particle simuntaneously
+Δx . Δp ≤ h/4π
+Question 20: Cations are smaller Bcz Removal of e⁻, Increase The Attraction of Remang e⁻ with Nucleus, Making the size more smaller.
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: Quatom Numbers Means principal Quantum No. Determines The ishape; n=1, n=2, 3; l etc.
+n l m
+3 0 0
+  1 -1, 0, 1
+  2 -2, -1, 0, 1, 2
+Question 25: Variation of Atomic Radius
+* left To Right Atomic Radus Reducus
+* Top To Bottom Atomic Radius increases
+
+A Variation of ionization enthalpy
+* left To Right ionization enthalpy Increases
+* Top To Bottom ionization enthalpy Decreases
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) Balmer series
+(iii) E = -13.6 x Z²/n
+= -13.6 x 4/1 = (-54.4 ev)
+(ii) nᵢ = 3
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: (a) First Ionization enthaply is The Minimum energy Requir ed By an electron in it's gaseous state To eject out
+(b) Be = 1s² 2s²
+B = 1s² 2s² 2p¹
+ΔᵢH = Be > B
+Be⁺ = 1s² 2s¹
+B⁺ = 1s² 2s²
+Δ₂H = B⁺ > Be⁺
+B⁺ is fully filled
+(∵ ns² > ns¹)
+(c) N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺
+Size: N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺
+* Reason = Zeff is (N³⁻) is lower, Therefore Size is (↑) lly (O²⁻) Zeff Comparetively lower

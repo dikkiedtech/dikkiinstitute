@@ -1,0 +1,205 @@
+Question 1: Momentum is the measurement of the mass of moving object. SI unit is k.m/s
+Question 2: Mass: It is the quantative measurement of the matter present in the body
+Inertia: It is the inherent property of a body by which virute of which its changes it position of body.
+Question 3: Friction: It is happens when body makes contact with surface. It is the restivative contact force that opposes the relative motion
+Question 4: Work is the product of force and the displacement. Mathematical expression W = F . S cosθ
+Question 5: Spring force: This happens when a spring is strecthed or compressed. Hooke's law give concept regarding this that displacement is directly popotional to spring force.
+Question 6: Inertia: It is the inherent property of a body by virtue of which it resists changes in it position of a body. There are there types eg Inertia of rest: Tendency of a body to stay at rest
+Inertia of motion: Tendency to hold the linear velocity.
+Inertia of direction: Tendency to hold the direction of motion of an object.
+Question 7: Newton's third law: A Every action, has equal and opposite reaction. ex: recoil of gun.
+Newton's first law:
+Newton's second law:
+Question 8: Static friction: It is the opposing Friction that happens after the Relative velosity motion
+Limiting friction: It is the maximum value of static friction and happens like sliding of velocity. motion
+Kinetic friction: It is the opposing friction by the relative motion this play in mid of two motions
+Question 9: Angle of friction: Angle maky when the Resultant (R') and the limiting friction with normal reaction and angle makes made with normal line.
+[diagram showing a block with vectors for Normal force, mg, friction f, and Resultant R at an angle θ to the Normal force]
+Question 10: Mechanical energy: It is the sum of the kinetic energy and the potential energy.
+* Some types of Mechanical energy
+(i) Kinetic energy posses during the motion K.E = 1/2 m v²
+(ii) P.E: Potential energy posseses during the position of object.
+Gravitational => U = mgh {In this, gravity depends}
+Elastic U = 1/2 kx² {This happens in elastic collision}
+Question 11: Conservative: i) It is independent of path taken. ii) Work done in closed path is zero ex: gravitational force
+Non-conservative: i) It is dependent of path taken ii) Work done in closed path is non-zero ex: Spring force
+Question 12: Elastic collision: In this collision both momentum and kinetic energy are conserved.
+Inelastic collision: In this, only momentum is conserved kinetic energy is not conserved.
+*Key differences regarding kinetic energy
+Kinetic energy is elastic collision is conserved but in Inelastic collision they not.
+Question 13: As we know
+F ∝ dp/dt
+P(momentum) = mv
+F = d(mv)/dt
+as mass is constant due to relative motion so,
+F = m dv/dt = ma
+F⃗ = dp⃗/dt
+Hence Prooved.
+Question 14: Law of conservation of linear momentum.
+Before [diagram of two spheres m₁ and m₂ moving with velocities u₁ and u₂]
+Pi = m₁u₁ + m₂u₂
+By Newton 3rd law
+F₁₂ = - F₂₁
+After [diagram of two spheres m₁ and m₂ moving with velocities v₁ and v₂] Pƒ = m₁v₁ + m₂v₂
+To Before velocity (change in velocity) = (v₁-u₁)/t = a₁
+After (change in velocity) = (v₂-u₂)/t = a₂
+To prove Pi = Pƒ
+F₁₂ = -F₂₁
+m₁a₁ = -m₂a₂
+m₁ x (v₁-u₁)/t = -m₂ x (v₂-u₂)/t
+m₁v₁ - m₁u₁ = -m₂v₂ + m₂u₂
+m₁v₁ + m₂v₂ = m₂u₂ + m₁u₁
+Pi = Pƒ Hence proved
+Question 15: Angle of repose: Angle made the Horizontal inclined plane life that the object placed on it slides down.
+const. vel.
+[diagram of a block on an incline with angle θ]
+ΣFy = 0
+N = mgcosθ
+ΣFx = f + mgsinθ
+mg = μN + mgsinθ
+mg = μmgcosθ + mgsinθ
+sinθ = μcosθ
+sinθ/cosθ = μs
+tanθ = μs
+-> Independent of mass
+-> Independent of nature
+Question 16: [diagram of a block on an incline] Rough.
+ΣFy = 0
+N = mgcosθ
+ΣFx = mgsinθ + f = ma
+mgsinθ + μN = ma
+mgsinθ + μmgcosθ = ma
+mg(sinθ + μcosθ) = ma
+a = g(sinθ + μcosθ)
+Question 17: [diagram of a car turning on a banked road] Side view
+ΣFy = 0
+mgcosθ = N
+ΣFx = mgsinθ + f = mv²/r
+mgsinθ + μN = mv²/r
+mgsinθ + μmgcosθ = mv²/r
+mg(sinθ + μcosθ) = mv²/r
+g(sinθ + μcosθ) = v²/r
+gr(sinθ + μcosθ) = v²
+Question 18: NO ANSWER PROVIDED
+Question 19: F ∝ -k
+dx = -kdx
+F = -(-kdx)/dx
+F = kdx
+F = -dx
+dw = kdx
+dw = -(-k)dx
+dw = +kdx
+W = ∫₀ˣ Kdx
+W = K[x²/2]₀ˣ
+U = 1/2 Kx² Hence Proved
+Question 20: NO ANSWER PROVIDED
+Question 21: Case I
+accⁿ ↑ If lift goes up [diagram]
+ΣFy = N-mg
+N - mg = ma
+N = ma + mg
+N = m(a+g)
+This implies, Weight increases.
+Case II
+accⁿ ↓ If lift goes down [diagram]
+ΣFy = mg - N
+mg - N = ma
+mg - ma = N
+m(g-a) = N
+Weight decreases if lift goes down
+Case III
+[diagram] Free Fall a=g
+ΣFx = mg - N = ma
+mg - N = mg
+mg - mg = N
+N = 0
+weightlessness in this case
+Case IV
+accⁿ ↑ at constant a=0 [diagram]
+ΣFy = mg - N = ma
+mg - N = 0
+mg = N
+{Correct weight}
+Question 22: [diagram of a pulley with two masses m₁ and m₂]
+FBD-1 ↑T ↓m₁g
+FBD-2 ↑T₂ ↓m₂g
+In m₁ = T - m₁g / a = same
+In m₂ = m₂g - T / accⁿ = same
+T - m₁g - ① and m₂g - T - ②
+Add ① & ②
+T - m₁g = m₁a
+m₂g - T = m₂a
+m₂g - m₁g = (m₁ + m₂) a
+a = (m₂g - m₁g) / (m₁ + m₂) - Ⓐ
+Ⓐ Put in ①
+T - m₁g = m₁a
+T - m₁g = m₁[(m₂g - m₁g)/(m₁+m₂)]
+T - m₁g = (m₁m₂g - m₁²g)/(m₁+m₂)
+T = (m₁m₂g - m₁²g)/(m₁+m₂) + m₁g
+T = (m₁m₂g - m₁²g + m₁g(m₁+m₂))/(m₁+m₂)
+T = (m₁m₂g - m₁²g + m₁²g + m₁m₂g)/(m₁+m₂)
+T = 2m₁m₂g / (m₁+m₂)
+Hence Proofed.
+Question 23: [diagram showing forces on an object on a curved surface]
+ΣFx = fsinθ + Ncosθ = mg
+μNsinθ + Ncosθ = mg
+N(μsinθ + cosθ) = mg - ①
+Question 24: Work-Energy Theorm: work is the net force of the body that done.
+b) [diagram of a mass m₂ moving with velocity u then v]
+Pi = m₁u
+Pf = m₂v
+ki = 1/2 mu²
+kf = 1/2 mv²
+ΔE = Pf - Pi
+= 1/2 mv² - 1/2 mu²
+ΔE = 1/2 m(v²-u²)
+v²-u²=2as
+ΔE = 1/2 m x 2as
+ΔE = m x a x s
+ΔE = F x S
+ΔE = FS Hence Proofed
+Question 25: NO ANSWER PROVIDED
+Question 26: a) [diagrams of two spheres m₁ and m₂ before and after collision]
+Before collision After collision
+Pi = m₁u₁ + m₂u₂
+Pƒ = m₁v₁ + m₂v₂
+ki = 1/2 m₁u₁² + 1/2 m₂u₂²
+kƒ = 1/2 m₁v₁² + 1/2 m₂v₂²
+If external force is 0
+[diagram of one sphere m before and after impulse]
+Pi = mu Pƒ = mv
+ΔP = Pƒ - Pi
+ΔP = mv - mu
+m(v-u)
+force: m x a
+F = m x (v-u)/t
+f t = m(v-u)
+Fext = 0 this means Pi = Pƒ
+m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂
+m₁u₁ - m₁v₁ = m₂v₂ - m₂u₂
+m₁(u₁-v₁) = m₂(v₂-u₂) - ①
+K.E is conserved Ei = Ef
+1/2 m₁u₁² + 1/2 m₂u₂² = 1/2 m₁v₁² + 1/2 m₂v₂²
+m₁u₁² + m₂u₂² = m₁v₁² + m₂v₂²
+m₁u₁² - m₁v₁² = m₂v₂² - m₂u₂²
+m₁(u₁² - v₁²) = m₂(v₂² - u₂²)
+m₁(u₁-v₁)(u₁+v₁) = m₂(v₂-u₂)(v₂+u₂) - ②
+divide ② & ①
+m₁(u₁-v₁)(u₁+v₁) / m₁(u₁-v₁) = m₂(v₂-u₂)(v₂+u₂) / m₂(v₂-u₂)
+u₁ + v₁ = v₂ + u₂
+v₁ = v₂ + u₂ - u₁ - ③
+Put ③ in ①
+m₁[u₁ - (v₂ + u₂ - u₁)] = m₂(v₂-u₂)
+m₁u₁ - m₁v₂ - m₁u₂ + m₁u₁ + m₂u₂ = m₂v₂ + m₁v₂
+2m₁u₁ + u₂(m₂-m₁) = (m₁+m₂)v₂
+v₂ = (2m₁u₁ + u₂(m₂-m₁)) / (m₁+m₂)
+
+b) [diagrams of two spheres m₁ and m₂ colliding and sticking together]
+Before collision after collision
+Pi = m₁u₁ + m₂u₂
+Pƒ = (m₁+m₂)V
+ki = 1/2 m₁u₁² + 1/2 m₂u₂²
+kƒ = 1/2 (m₁+m₂)V²
+Momentum is not conserved
+ΔE = Pi - Pƒ
+= m₁u₁ + m₂u₂ - (m₁+m₂)v²

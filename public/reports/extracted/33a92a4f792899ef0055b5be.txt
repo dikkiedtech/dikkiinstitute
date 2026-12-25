@@ -1,0 +1,36 @@
+Question 1: Inertia is depended on velocity
+Question 2: Yesh, an object has zero displace -ment if the starting point sam as the ending point example- if an object starts ex A Object starts moving on a straight line direction North after covering 1 km he come back towards South on starting point.
+Question 3: The slope of velocity-time graph repersunt accelleration. Nika-nis
+Question 4: m s⁻²
+Question 5: State of Newton's third Law of motion = action have same reaction
+Question 6: Speed
+1) it is scaler quantity because it has only magnitude not direction)
+2) it's value be never be zero, or negative
+velocity
+1) it is vector quantity Because it has both magnitude and direction
+2) it's value be zero, negative and or positive
+Question 7: Passengers tend to fall in forward direction when a moving bus applies sudden brakes because the passenger body is not ready for rest in motion his body is in motion
+-> Passenger fall back word when it accellerates from rest because the passenger's body is not ready for sudden in motion his body in rest when it sudden comes in motion his body fell back ward.
+Question 8: when ball dropped from a certain height the ball forces by gravity force that attracts to wards down its in constant accelleration Its speed is = 9.8 m/s² because gravity force objen is 9.8 m/s²
+Question 9: The man to hold a hose pipe is difficult because it suddenly eject large amount at at very high velocity when water comes out the pipe moves back ward with high pressure. because it sudden came in motion from rest
+Question 10: NO ANSWER PROVIDED
+Question 11: (a) uniform acceleration when a equal accelleration accellerated in equal interval of time is called uniform accelleration
+b) v=u+at
+final velocity = initial velocity + at
+2) when a object moves with constant velocity.
+(c) (iii) s=ut+1/2at²
+v=u+at²
+Question 12: (a) when a interval time is more than force applied less when a interval of time is less the force applied more.
+(b) when a cricketer fielder lowers his had back ward while catching a fast moving cricket ball. so the interval of time increases the chance of injury to get less
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: (i) [A graph with a y-axis labeled 'v' and an x-axis labeled 't'. A straight line with a positive slope starts from the origin and goes up and to the right.]
+(ii) [A graph with a y-axis labeled 'v' and an x-axis labeled 't'. A straight line with a negative slope starts from a positive value on the y-axis and goes down to a positive value on the x-axis.]
+(iii) [A graph with a y-axis labeled 'v' and an x-axis labeled 't'. A line starts at the origin, goes up and to the right with a positive slope, and then immediately goes down and to the right with a negative slope, forming a triangle shape.]
+(iv) the total velocty
+total time of interval

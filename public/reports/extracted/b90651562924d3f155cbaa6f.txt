@@ -1,0 +1,63 @@
+Question 1: specific value for perfectly inelastic equation
+e = (v₁-v₂) / (u₁-u₂) e = 0
+Question 2: Conditions under which work done by a force acting on a body considered to be strictly zero due -
+• When Displacement is zero = 0
+• when Force acting on a body is zero = 0
+• When Body is perpendicular to force = θ=90° Cos. 90° = 0
+Question 3: Shock absorbers in Vehicles increases time between impact which reduces impact of sudden bump principle behind this is Elastic collision
+Question 4: mamemetical relationship between the Kinetic Energy (K) and Linear, momentum (p) of a moving body is =
+P = √2 me
+Question 5: Angle of Repose for a black placed on a rough inclined plane is Known as minimum angle of inclination required for a body to slide
+Question 6: NO ANSWER PROVIDED
+Question 7: Conservative force
+• It is independent of its own path choosen
+eg & - gravitational force, spring force
+Non - Conservative force
+• It is dependent of its path Choosen
+eg - for frictional force
+Question 8: • fu friction is usefull while walking as without it we could not have walk properly we would be slipping
+• friction is harmfull in machineries and as it produces heat and causes wear and tear.
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: The work done by the net force acting on a body is equal to the Change in its Kinetic energy (W = ΔK)
+• d.W = Fdx = madx = m(dv/dt)dx = mvdv (dx/dt = v)
+W = ∫[u to v] mvdv = m[v²/2][u to v]
+Question 12: Common final velocity =
+m₁u₁ + m₂u₂ = (m₁ + m₂)V
+= V = (m₁u₁ + m₂u₂) / (m₁ + m₂)
+Loss of Kinetic Energy
+ΔK = Kᵢ - Kƒ
+Kᵢ = 1/2 m₁u₁² + 1/2 m₂u₂²
+Kƒ = 1/2 (m₁+m₂)V² = 1/2 (m₁+m₂) [(m₁u₁+m₂u₂)/(m₁+m₂)]²
+= (m₁u₁ + m₂u₂)² / 2(m₁ + m₂)
+Kᵢ - Kƒ = 1/2[m₁u₁² + m₂u₂² - (m₁u₁+m₂u₂)²/(m₁+m₂)]
+K = (m₁m₂) / (2(m₁+m₂)) [u₁ - u₂]²
+Question 13: NO ANSWER PROVIDED
+Question 14: a) Banking of road is known as practice of raising outer edge of a curved road slightly higher than the inner edge. It provides centripetal force to car by directing force towards the centre
+b • N cos θ = mg + fs sinθ -> ① eg
+N sinθ + fs cosθ = mv²/r -> ② eg
+fs = µsN
+N(cosθ - µs sinθ) = mg
+N(sinθ + µs cosθ) = mv²max / r
+Dividing ② eg by ①
+V²max / eg = (sinθ + µs cosθ) / (cosθ - µs sinθ)
+Divinding nemereter and denominater by cos θ
+c) Umax = √[rg (tanθ + µs) / (1 - µs tanθ)]
+= V₀ =
+Question 15: a) Total mechanical energy is only con Conserved if strictly conservative force is there (like gravitational force) and no non conservative force is there like (frictional force (E = K + U = constant)
+b i). Height from the ground = h
+• Velocity = 0
+• Kinectic Energy = 1/2 m(0)² = 0
+• Potential Energy = mgh
+• Total Energy = 0 + mgh = mgh
+ii Neight from ground = h-x
+Distance fallen = x
+Kinetic Energy = 1/2 m (2gx) = mgx
+Potential Energy = mg(h-x) = mgh - mgx
+Total Energy = (mgx) + (mgh - mgx) = mgh
+iii • height fron grand - 0
+• Distance fallen = h = 2gh
+• Kinetic energy = 1/2 m (2gh) = mgh
+• Potential energy = mg(0) = 0
+• Total Energy = (E) = mgh + 0 = mgh
+Question 16: b) When two equal masses undergo a 1D elastic collision they exchange their velocities

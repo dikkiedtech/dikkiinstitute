@@ -1,0 +1,101 @@
+Question 1: (b) Work and Torque
+Question 2: (b) Velocity
+Question 3: (c) zero
+Question 4: (d) Power
+Question 5: (b) Newton
+Question 6: (a) Linear momentum
+Question 7: (c) zero
+Question 8: (c) Energy
+Question 9: (c.) Temperature
+Question 10: (d) Both Conduction and convection
+Question 11: (c) Temprature
+Question 12: (b) 5
+Question 13: (a) Both A and R are true, and R is the correct explanation of A.
+Question 14: (a) Both A and R are true, and R is the correct explanation of A.
+Question 15: (b) Both A and R are true, But R is not the correct explanation of A.
+Question 16: (c) A is true but R is false
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: $v = u + at$
+$\text{Inst } acc^n = \frac{dv}{dt}$
+$a = \frac{dv}{dt}$
+$adt = dv$
+Integration Both Side
+$\int_u^v dv = \int_0^t a dt$
+$[v]_u^v = [a]_0^t$
+$u - v = at$
+
+$s = ut + \frac{1}{2}at^2$
+$\text{Ins } vel = \frac{dx}{dt} \quad dx =$
+$v = \frac{dx}{dt}$
+$dx = v dt$
+$dx = (u + at)dt$
+$dx = u dt + at dt$
+Integration on Both sides
+$\int_0^s dx = \int_0^t u dt + [\frac{a}{2}]^t$
+$\int_0^s dx = [\frac{u}{t}]_0^t + [\frac{u}{2}]_0^t$
+$s = ut + \frac{1}{2}at^2$
+
+$v^2 - u^2 = 2as$
+$\text{Int. } acc^n = \frac{dv}{dt}$
+$a = \frac{dv}{dt} \frac{dx}{dx}$
+$a = \frac{dv}{dx} v$
+$adx = v dv$
+Integration on Both sides
+$\int_0^s a dx = \int_u^v v dv$
+$s [a]_0^s = [\frac{v^2}{2}]_u^v$
+$v^2 - u^2 = 2as$
+Question 23: NO ANSWER PROVIDED
+Question 24: Law of Conservation of linear Momentum
+When no external force acts on a system then the total linear momentum of conservation is constant.
+Question 25: NO ANSWER PROVIDED
+Question 26: Effect of Height
+$F = ma$
+$F = \frac{GMm}{r} \quad ma = \frac{GMm}{r}$
+$g = \frac{GM}{r} \quad g' \Rightarrow g = \frac{GM}{(R+h)}$
+$g = \frac{GM}{(R+h)}$
+$g = \frac{GM}{R(1 + \frac{h}{R})}$
+$g = g(1 - \frac{2h}{R})$
+Question 27: NO ANSWER PROVIDED
+Question 28: Work done during Isothermal expansion
+[Diagram of a piston-cylinder apparatus]
+$dw = f dx$
+$dw = F dx$
+Integration on Both sides
+$\int dw = \int F dx$
+$W = \int F dx$
+$W = \int \frac{P dv \times dx}{dt}$
+Using $\log_e$ Method
+$W = |\log_e v_2 - \log_e v_1|$
+$W = |\frac{\log_e v_2}{\log_e v_1}|$
+$W = |\frac{\log_e v_2}{\log_e 1}|$
+$W = 2.303 \mu RT (v_2 - v_1)$
+Question 29: Case Study - 1
+Hookes law
+In it stress is directly propation is strain within its elastic limit.
+$\text{Stress} \propto \text{Strain}$
+$\text{Stress} = \varepsilon \cdot \text{Strain}$
+
+(ii) Young Modulus
+$\frac{\text{Longitudinal Stress}}{\text{Longitudinal Strain}}$
+The Ratio of the longitudinal stress with longitudinal strain
+It's S.I unit is Pascal
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: (a) Escape velocity
+It is the minimuum velocity required by the body to escape the gravitational pull of the planet.
+$T.E = K.E + P.E$
+$T.E = 0$
+$0 = \frac{1}{2}mv^2 + (-\frac{GMm}{R})$
+$\frac{GMm}{R} = \frac{1}{2}mv^2$
+$\frac{2GM}{R} = v^2$
+$\sqrt{\frac{2GM}{R}} = v$
+
+Orbital Velocity
+It is the minimuum velocity required by the body to be remain in its orbits.
+$F = \frac{GMm}{R} \quad F = m \cdot a$
+$\frac{GMm}{R^2} = ma$
+$\frac{GM}{R} = a$

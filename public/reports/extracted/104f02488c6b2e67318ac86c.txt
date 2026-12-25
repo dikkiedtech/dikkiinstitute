@@ -1,0 +1,44 @@
+Question 1: (b)
+Question 2: (a)
+Question 3: (a)
+Question 4: (c)
+Question 5: (d)
+Question 6: (c)
+Question 7: (c)
+Question 8: (b)
+Question 9: (a)
+Question 10: (a)
+Question 11: (c)
+Question 12: (a)
+Question 13: The transition elements exhibits Variable oxidation States that because ns and (n-1)d electrons of transition Metal have very little diff. in energies hence both can participates in bonding which results in Variable oxidation States. the when ns e⁻ take part in bonding, they exhibit lower Oxidation State whereas when (n-1)d e⁻ along with ns e⁻ participates.
+Question 14: NO ANSWER PROVIDED
+Question 15: Most of the complexes of transition metals are Coloured because the absorbition of radiation of visible light region to promote an electron from one of the d-orbital to another so Cu²⁺ salts Colourless.
+Question 16: In the Crystal lattice, transition element have interstitial vacant spaces into which small sized non-metal atoms such as hydrogen, boron, Carbon, Nitrogen are trapped. these compounds are known as interstitial compounds.
+Question 17: Enthalpy of autoratomisation of Zinc is the lowest in the 3d Series ->
+* Enthalpy of atomisation is due to the strong Metallic bonding.
+* depends on the Number of Valance electrons in the d-orbitals resulting in d-d electrons.
+* In case of Zn, 3d¹⁰4s², there is no valance electrons in available for d-d transition.
+Question 18: (a) This is because the High energy to transform Cu(s) -> Cu²⁺(aq) is not balanced by it's hydration enthalpy of Cu²⁺.
+(b)
+| ion | Electronic configuration |
+|---|---|
+| Cr²⁺ | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁴ |
+| Mn³⁺ | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁴ |
+Cr²⁺ can loose one electron to make Cr³⁺. Cr³⁺ has halfed half-filled t₂g level. Hence act as reducing agent. where as on the other hand Mn³⁺ can accept one electron to form Mn²⁺ resulting in half filled d⁵ configuration which has extra filled stability. Thus behaves as an oxidising agent.
+Question 19: (a) It is because the ability of oxygen to form multiple bond with the Metal and high electro negativity of O atom.
+(b) NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: As you move from left to right across the 3d series the nuclear charge increases which pulls the outer electrons closer and tends to decrease the atomic side.
+However, the extra electrons are added to the inner 3d Subshell. In the middle of the series the increased mutual shielding effect among these inner 3.d. electrons counteracts the increased nuclear pull making the net decrease in atomic radii much less pronounced.
+(ii) Copper has the higest density in the 3d transition series with a value of approximately 8.969 g/cm³. This is because density depends on the ratio of atomic mass increases while atomic volume generally decreases up to Copper.
+Question 24: (i) effect of strong Heating on solid KMnO₄
+when potassium permanganate is strongly heated it decomposes to form potassium manganate (K₂MnO₄), Manganese dioxide (MnO₂) and oxygen gas.
+Balanced Equation
+2KMnO₄(s) -> K₂MnO₄(s) + MnO₂(s) + O₂
+(ii) Dispropotions of Manganate Ions (MnO₄²⁻) undergs disproportionation to form purple -colored permanganate ions (MnO₄⁻) and dark brown manganese dioxid (MnO₂).
+* Oxidation half reaction: MnO₄²⁻ -> MnO₄⁻
+* Reduction half reaction: MnO₄²⁻ + 4H⁺ -> MnO₂ + 2H₂O
+* Balanced equation 3MnO₄²⁻ + 4H⁺ -> 2MnO₄⁻ + MnO₂ + 2H₂O
+Question 25: (a) Transition metal readily from alloys - Transition metals have very similar atomic radii. Because their sizes are nearly identical atoms of one transition metal can easily substitute for atoms of another within the crystal lattice without disrupting the overall Structure readily forming solid solutions known as alloys.

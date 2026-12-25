@@ -1,0 +1,69 @@
+Question 1: (c) Edward wilson
+Question 2: (a) 1.5 million
+Question 3: (c) Habitat loss & fragmentation
+Question 4: (c) Zoological Parks
+Question 5: (a) log S = log c + Z log A
+Question 6: (c) insects
+Question 7: (a) High endemism & high threat of extinction.
+Question 8: (b) Cichlid fish
+Question 9: (a) Both A & R are true, & R is the Correct exp of A.
+Question 10: (a) Both A&R are true, & R is the Correct exp. of A.
+Question 11: (a) Both A&R are true, & R is the correct exp. of A.
+Question 12: (d) A is false, but R is true.
+Question 13: In Situ (on-site) Conservation
+An approach where endangered or threatened species are conserved & protected within their natural habitat, protecting the entire ecosystem. Examples include National parks, wildlife Sanctuaries & Biosphere Reserves.
+Ex Situ (off site) Conservation
+An approach where threatened animals & plants are taken out of their natural habitat & placed in special settings where they can be protected & given dedicated human care. Examples include Zoological parks & Botanical gardens & wildlife Safari parks.
+Question 14: Stanford ecologist Paul Ehrlich used an analogy where an airplane represents an ecosystem & the thousands of rivets holding it together represent individual species.
+If individual passengers remove rivets to take home (causing species extinction) it may not jeopardize flight safely initially, but as more & more rivets are removed, the plane becomes dangerously weak over time.
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: Alexander Von Humboldt's observation:
+During his pioneering explorations in South American Jungles, German naturalist & geographer Alexander von Humboldt observed that within a region, species richness increased with increasing explored area but only up to a limit.
+Mathematical relation & Graphical plot:
+On a normal arithmetic scale, the relationship b/w species richness & area forms a rectangular hyperbola described by the eqⁿ [S=CA^Z]
+On a logarithmic scale, the relationship transforms into a linear straight line expressed as: [logS = logC + Z logA].
+* where [S = text(species richness)]
+* [A = text(Explored area)]
+* [Z = text(slope of the line (regression coefficient))]
+* [C = y text(-intercept)]
+(log Scale: logS = LogC + zlogA)
+(Rectangular Hyperbola - S=CA^z)
+Question 20: The ethical arguement emphasises what humans owe to the millions of plant, animal & microbial species with whom we share the biosphere.
+Philosophically and morally, it recognizes that every species possesses an intrinsic biological value regardless of whether it provides direct or measurable economic utility to human society.
+As custodians of the planet, humans have an inherent moral obligation to care for the well being of all living organisms & pass on our biological heritage intact & in good order to future generations.
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: (i) water hyacinth
+(ii) They become invasive because the new region lacks their natural predators & competitors, allowing them to multiply rapidly & dominate the ecosystem.
+(iii) The introduction of the African Catfish poses a threat by out-competing, endangering & threating the survival of indigenous catfish species present in Indian river.
+Question 24: (i) It was held in 1992 in Rio-de-Janeiro.
+(ii) * The Conservation of biological diversity.
+* The sustainable use of its benefits
+(iii) The pledge to achieve a significant reduction in the current rate of biodiversity loss at global, regional, & national levels by the year 2010.
+Question 25: (b) ① Taxonomic Limitations
+Conventional morphological & taxonomic methods are completely inadequate for delineating & identifying microbial species.
+② Non-culturable species
+The vast majority of bacterial & archeal species cannot be cultured or maintained on standard synthetic nutrient media under laboratory conditions.
+③ Biochemical & Molecular Variations
+If biochemical or molecular criteria (such as ribosomal RNA sequencing) are applied to define prokaryotic species, their estimated diversity alone might run into millions.
+Question 26: b) Co-extinction is the phenomenon where the extinction of one species obligately leads to the extinction of another plant or animal species intimately associated with it.
+Example 1 (Host parasite-relationship):
+When a host fish species becomes extinct, its unique and specific assemblage of parasites also meet the same fate.
+Example 2 (Plant-pollinator mutualism): In a co-evolved mutualism b/w a plant and its specific insect pollinator.
+Question 27: a)
+* Biodiversity hotspots are exceptional geographical regions prioritised for conservation efforts because they harbor entraordinarily high biodiversity under accelerated habitat threat.
+* Criteria for identification
+1) High degree of species richness
+2) High degree of endemism
+Hotspots covering india
+1) western ghats and sri lanka
+2) Indo-Burma
+3) Himalya
+b) Cryopreservation: Gametes of threatened and endangered species are preserved in viable and fertile condition for prolonged periods at ultra-low-tempratures.
+2) In-vitro fertilisation: Viable eggs collected from endangered animals are fertilised in vitro under controlled laboratory condition to propogate stocks.
+3) Tissue culture and seed banks: Plant species are micropropagated using tissue culture methods genetic strain of plants were stored long terms in specialized seed banks under optimal moisture and temp.
+Question 28: NO ANSWER PROVIDED
+Question 29: (d)

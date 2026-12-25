@@ -1,0 +1,106 @@
+Question 1: Hans Christian Oesterd's experiment states that the current carrying wire produces the magnetic field.
+Question 2: Total Lorentz = Total electric force + Total Magnetic Force.
+= qV̄E + q(V̄ x B̄)
+Total Lorentz Force q(Ē + (V̄ x B̄))
+Question 3: We know the formula->
+F = q(v̄ x B̄)
+Magnetic field Force experienced by a moving charge in magnetic field is Zero when. θ = 90°
+F = q(v̄ x B̄) x Cos 90°
+F = 0 N
+Question 4: F = q(v̄ x B̄)
+When the value of V=0 then magnetic field exert no work done on a moving charged particle.
+Question 5: (a) θ=90 then it form Circular Path
+(b) θ=0, 90° or 180° and acute angle it form helix
+Question 6: The direction of the magnetic force acting on a straight current-carrying Conductor placed in a uniform magnetic field is calculated by fleming left hand rule.
+Question 7: [Magnetic dipole moment]
+m = I A
+It is the multiplication Product of current (I) and area 'A'.
+Question 8: The role of a radical magnetic field in moving Coil galvanometer is used for measure the relation b/w θ and R and it also measure the Constant Torque.
+Question 9: The moving coil galvanometer is Converted into an Ammeter by using the low resistance wire known as 'Shunt'.
+Question 10: Voltmeter is usually connected into parallel and having exceptionally high resistance so that there is no flowing of current into Voltmeter so that we would get exact reading of the Voltage.
+Question 11: B.S.L
+Biot Savart Law states that magnetic field dB at a point P is directly proportional to the current element Idl, Sind and inversely proportional to the square to radius.
+dB = μ₀ Idl Sinθ / r²
+Vector form -> dB̄ = (μ₀/4π) (I dl̄ x r̂) / r³
+r̂ = r̄ / |r̄|
+Question 12: Magnetic Field -> The field is produced by Vector Quantity
+Electric field -> The field is produced by Scalar quantity
+Magnetic field = F / q v x v
+electric field -> F / qv
+Question 13: [Ampere's Circuital Law]
+It is states that the integral of magnetic field with length is equal to μ₀ x Current I enclosed.
+∮ B̄.dl̄ = μ₀ x i enclosed.
+Question 14: • Parallel wire -> In parallel wire current flow in clock wise direction so wire, and wire 2 attract each other.
+• Anti-parallel wire -> In anti parallel wire Current flow in anti clock wise direction so they repel each other.
+Question 15: [Current Sensitivity]
+Current sensitivity is equal to the deflection (Φ) per Unit Current 'I'.
+Current sensitivity = Φ/I = NAB/K
+N -> No of turns
+A -> Area
+B -> Magnetic field.
+• If We want to increase the Current sensitivity We have to increase the no of turns
+• We have to increase the area
+• We have to increase the magnetic field.
+• We should decrease the value of K.
+Question 16: Current Sensitivity | Voltage Sensitivity
+Current Sensitivity = Φ/I = NAB/K | Voltage sensitivity = Φ/V
+Φ/V = NAB/KR
+If We double the area the length increase so resistance Would also double.
+= N(2A)B / K(2R)
+V.S = Φ/V = NAB/KR
+There is no change in Voltage sensitivity.
+Question 17: [Shunt] ->
+The Shunt is a low resistence Wire • It is used when Galvanometer is converted into Ammeter.
+It is usually Connected into parallel to Convert a galvanometer into Ammeter because it peroduces a lot of heat therefore Shunt is not used.
+Question 18: BSL
+dB= (μ₀/4π) Idl Sinθ / r²
+= dB= (μ₀/4π) Idl Sinθ / r²
+θ = 90°
+∫dB = ∫(μ₀/4π) Idl Sin90 / r²
+B = (μ₀/4π) (I/r²) Sin90° ∫dl
+B = (μ₀/4π) (I/r²) x l
+B = (μ₀ I x 2πr) / (4πr²)
+B = μ₀I / 2r
+Question 19: [Ampere circutal Law]
+Amphere Circutal law ->
+∮ B.dl = μ₀.I enclosed
+∮₁ Bdl cos0 + ∮₂ Bdl cos90 + ∮₃ Bdl cos90 + ∮₄ Bdl cos90 = μ₀Ienc
+∮ Bdl = μ₀I
+B∮dl = μ₀I
+B x l = Nμ₀I
+N -> no of turns
+l -> length
+B = (N/l) x I
+B = n x I
+hence Proved
+Question 20: (One Ampere).
+I = Q/T = C/s
+One ampere is current is equal to when Coulomb charge flow in 1 second
+When one coulomb of charge flows in one second it is known as one ampere current
+Question 21: NO ANSWER PROVIDED
+Question 22: (a) [Galvanometer into Ammeter]
+* Galvanometer is converted into ammeter by using a very low resistance Wire known as Shunt.
+* Shunt is always Connected into parallel
+* It prevent the Galvanometer for burning.
+(b) [Galvanometer into Voltmeter]
+* Ammeter always connected into series
+* Ammeter having low resistance so that most of the current flow from the series combination
+V = IR
+V = (I+G)R
+Question 23: (a) Magnetic field on axial Point
+∫dB SinΦ
+∫dB = ∫(μ₀/4π) Idl sin90° / r²
+B = ∫(μ₀/4π) Idl sin90° / r² ∫dl
+B = (μ₀/4π) x Idl / (√(x²+a²))²
+B = (μ₀ I a²) / (2(x²+a²)³/²)
+Question 24: (a) Solenoid -> A Solenoid is a bundle of Wire which is twined each other around Current
+(b) Outside solenoid -> Outside the solenoid all Wire Cut of each Other so that magnetic field is very less outside the solenoid
+Inside Solenoid -> Inside the solenoid there is a parallel wire arrangement so that magnetic field is very high.
+(b) Ampere circuital Law ->
+∮B.dl = μ₀. i enclosed.
+∮₁ Bdl cos0 + ∮₂ Bdl cos90 + ∮₃ Bdl cos90 + ∮₄ Bdl cos90 = μ₀I
+∮Bdl = μ₀I
+B∮dl = μ₀I
+B x l = μ₀I
+B = (N/l) x I
+(B = n x I)

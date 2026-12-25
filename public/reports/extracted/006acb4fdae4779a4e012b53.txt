@@ -1,0 +1,113 @@
+Question 1: b) ☑
+Question 2: d) ☑
+Question 3: a) ☑
+Question 4: c) ☑
+Question 5: d) ☑
+Question 6: c) ☑
+Question 7: b) ☑
+Question 8: b) ☑
+Question 9: c) ☑
+Question 10: c) ☑
+Question 11: b) ☑
+Question 12: a) ☑
+Question 13: a) ☑
+Question 14: a) ☑
+Question 15: d) ☑
+Question 16: c) ☑
+Question 17: (II) Kolbe's reaction:
+phenol (with OH group on benzene ring) → [NaOH] → sodium phenoxide (with O⁻Na⁺ on benzene ring) → [CO₂, H⁺] → salicylic acid (benzene ring with OH and COOH groups ortho to each other)
+
+(I) Reimer-Tiemann reaction:
+phenol (with OH group on benzene ring) → [CHCl₃ + aq. NaOH] → intermediate (benzene ring with O⁻Na⁺ and CHCl₂ groups ortho to each other) → [NaOH] → intermediate (benzene ring with O⁻Na⁺ and CHO groups ortho to each other) → [HCl] → Salicylaldehyde (benzene ring with OH and CHO groups ortho to each other)
+Question 18: Butan-2-ol < Pentan-1-ol < Butan-1-ol < Propan-1-ol < Ethanol < Methanol.
+Boiling point increases with the degree of of alcohol.
+Question 19: C₂H₅OH → [H₂SO₄, 443K] → CH₂=CH₂ + H₂O
+ethanol ethene
+Mechanism:
+H H
+| |
+H-C-C-OH + H⁺ ⇌ H-C-C-O⁺H₂
+| | | |
+H H H H
+ethanol
+
+H H H H
+| | | |
+H-C-C-O⁺H₂ ⇌ H-C-C⁺ + H₂O
+| | | |
+H H H H
+
+H H H H
+| | | |
+H-C-C⁺ → C=C + H⁺
+| | | |
+H H H H
+ethene
+Question 20: We can distinguish between:
+CH₃CH₂CH₂OH and CH₃-CH(OH)-CH₃
+through lewis test, the one here showing turbility within 5-10 mins is secondary alcohol which is propan-2-ol and the one showing no turbility is primary alcohol which is Propan-1-ol.
+Question 21: The williamson synthesis cannot be used to prepare It as it tunda undergoes elimination reaction in this I case.
+CH₃-CH(CH₃)-Cl + CH₃-CH(CH₃)-ONa → CH₃-CH(CH₃)-O-CH(CH₃)-CH₃ + NaCl
+The product formed is 2,4-dimethylether
+Question 22: (I) Alcohols are easily soluble in water due to OH bond and the intermolecular hydrogen bonding but if the size increases, it becomes difficult due to increased no. of alkyl groups around so solubility decreases.
+(II) Cleavage of phenyl alkyl ethers always produces phenol and alkyl bromide, never Bromobenzene and an alkanol as 'CH₃' attracts/gettsgets attached to 'Br' only if we want Bromobenzene to formed we need to remove 'OH²' oxygen and only need only 'Br²' not 'HBr²'.
+(III) This is so because at ortho and para positions in p nitrophenol, bath the e⁻ withdrawing functional groups are present 'OH²' and due to hydrogen bonding, its acidic. here 'higher OH²' groups so more acidic than phenol.
+Question 23: (I) CH₃-CH=CH₂ + H₂O ⇌ [H⁺] ⇌ CH₃-CH(OH)-CH₃
+by acid catalysed hydration.
+(II) phenol (benzene ring with OH) + H₂O ⇌ [H⁺] ⇌ p-hydroquinone (benzene ring with two OH groups para) + H₂
+(III) phenol (benzene ring with OH) → [NaOH] → sodium phenoxide (benzene ring with O⁻Na⁺) → [CO₂, H⁺] → salicylic acid (benzene ring with OH and COOH groups ortho to each other)
+Question 24: (I) CH₃CH₂-CH=CH₂ + (BH₃)₂ → (CH₃CH₂CH₂CH₂)BH₂
+(CH₃CH₂CH₂CH₂)BH₂ → [CH₃-CH₂-CH=CH₂] → (CH₃CH₂CH₂CH₂)₂BH
+(CH₃-CH₂-CH₂-CH₂)₂BH → [CH₃-CH₂-CH=CH₂] → (CH₃-CH₂-CH₂-CH₂)₃B
+(CH₃-CH₂-CH₂-CH₂)₃B → [3H₂O₂, OH⁻/H₂O] → 3(CH₃-CH₂-CH₂-CH₂OH) + B(OH)₃
+ans.
+(II) anisole (benzene ring with OCH₃) + HI → [Δ] → phenol (benzene ring with OH) + CH₃I
+(III) phenol (benzene ring with OH) + 3Br₂ → 2,4,6-Tribromophenol (benzene ring with OH, and Br at positions 2, 4, 6) + 3HBr
+Question 25: C₂H₅OH → [H₂SO₄, 443K] → CH₂=CH₂ + H₂O
+Mechanism:
+H H H H
+| | | |
+H-C-C-OH + H⁺ ⇌ H-C-C-O⁺H₂
+| | | |
+H H H H
+ethanol
+H H H H
+| | | |
+H-C-C-O⁺H₂ ⇌ H-C-C⁺ + H₂O
+| | | |
+H H H H
+H H H H
+| | | |
+H-C-C⁺ ⇌ C=C + H⁺
+| | | |
+H H H H
+ethene
+Question 26: C₃H₈O
+H₃C-CH₂-CH₂-OH + O₂ → CH₃-CH-
+Question 27: (I) phenol (benzene ring with OH) → [dil. HNO₃] → o-nitrophenol (minor) + p-nitrophenol (major)
+(II) C₂H₅OH → [Cu, 573K] → CH₃-CH=CH₂ + H₂O
+(III) anisole (benzene ring with OCH₃) + CH₃Cl → [anhy. AlCl₃, CS₂] → p-methylanisole (benzene ring with OCH₃ at top and CH₃ at para position)
+Question 28: (I) phenol (benzene ring with OH) + Zn → Benzene (benzene ring) + ZnO
+(II) C₂H₅OH + Na → C₂H₅ONa +
+(III) CH₃OH + salicylic acid (benzene ring with OH and COOH) → [Conc. H₂SO₄] → salicylaldehyde (benzene ring with OH and CHO) + CH₃COOH
+Question 29: (I) It doesn't react with NaHCO₃ as it is bronsted acid.
+(II) p-nitrophenol because of e⁻ withdrawing group which makes it more acidic.
+(III) 2,4-dinitrophenol > p-nitrophenol > phenol
+Question 30: (I) Tert-butyl iodide ether wiethanol
+(II) NO ANSWER PROVIDED
+Question 31: a) (I) CH₃-CH₂-CH=CH₂ + (BH₃)₂ → (CH₃CH₂CH₂CH₂)BH₂
+(CH₃CH₂CH₂CH₂)BH₂ → [CH₃-CH=CH₂] → (CH₃-CH₂CH₂CH₂)₂BH
+(CH₃-CH₂CH₂CH₂)₂BH → [CH₃-CH=CH₂] → (CH₃CH₂CH₂CH₂)₃B
+(CH₃H₂CH₂CH₂)₃B → [3H₂O₂, OH⁻/H₂O] → 3(CH₃CH₂CH₂CH₂OH) + B(OH)₃
+(II) anisole (benzene ring with OCH₃) + CH₃Cl → p-methylanisole (benzene ring with OCH₃ and CH₃ para) + HCl
+b) (I) Alcohols have a higher boiling point than alkanes due to intermolecular hydrogen bonding in alcohols.
+(II) The C-O-C bond angle is greater due to repulsive interactions between two bulky groups connected to oxygen.
+(III) Phenol is highly reactive due to acidic nature, resonance and partial double bond character and oxygen being connected to sp² hybridised carbon.
+Question 32: a) cumene (benzene ring with CH(CH₃)₂) → [O₂] → cumene hydroperoxide (benzene ring with C(CH₃)₂OOH) → phenol (benzene ring with OH) + CH₃COCH₃
+b) (I) anisole (benzene ring with OCH₃) → [conc. HNO₃, conc. H₂SO₄] → o-nitroanisole + p-nitroanisole (major)
+(II) C₂H₅OH → [LiAlH₄/H⁺] → CH₃COOH
+(III) CH₃-CH(OH)-CH₃ + CHCl₃ → CH₃-C(OH)(CH₃)-CCl₃ + HCl
+b) (I) CH₃-O-CH₂-CH(CH₃)-CH₃
+2-methyl. Methyl-2-methylpropyl ether
+(II) C₆H₅-O-C₂H₅
+Ethyl phenol ether

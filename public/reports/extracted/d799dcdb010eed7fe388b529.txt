@@ -1,0 +1,33 @@
+Question 1: (d) Dimensionless.
+Question 2: (b) 2mB.
+Question 3: (c) Copper
+Question 4: (b) >ero
+Question 5: (d) Mr >> 1.
+Question 6: (a) weaker to stronger part of the field.
+Question 7: (b) M=Mo(1+x).
+Question 8: (b) Paramagnetic substances.
+Question 9: (c) Meissner effect.
+Question 10: (c) High permeability and low coercitivity.
+Question 11: (d) 1/n².
+Question 12: (b) 2B.
+Question 13: (b) Bothe are correct but R is not correct explanation A.
+Question 14: (a) Both as R are correct and R is correct explanation of A.
+Question 15: (d) A is false but R is true.
+Question 16: (c) A is true but R is false.
+Question 17: Properties of magnetic field lines :- (i) They form continous too and closed loop. (ii) Magnetic field lines don't intersect each other & to enter in closed loop bar magnet. Magnetic field lines are different from electric field lines as electric line don't enter in charged body & don't form closed loop.
+Question 18: θ = 30° τ = 0.06 Nm B = 0.2 T τ = Bm sinθ. 0.06 = 0.2 m sin30. 0.06 = 0.2 m / 2 m = (0.06x10)/(0.1x10) = 0.6. m = 0.6 Nm/T.
+Question 19: Magnetic intensity (H) It is defined as magnetic field influenced by magnetic moment of solenoid. H = Bo / Ho S.I unit :- A/m. Magnetization (M). It is defined as net magnetic moment per unit volume. M = Mnet / V. S.I unit :- A/m.
+Question 20: Paramagnetic substance show temp. dependent migration as they are weakly attracted by external magnetic field & have unpaired e-. Whereas diamagnetism is independent of temperature as don't have unpaired e-.
+Question 21: Permanent magnet are magnet which do not loose it magnetic character. Ex :- Alicon, Iodostone.
+Question 22: (a) Gauss's law in magnetism states that the net magnetic flux through any closed surface S is zero. (b) No. of field line closing crossing through particular area. ∮B.ds = Q/ε₀ (c) If a magnetic monopole were to exist, than Gauss's law in magnetism would not be zero.
+Question 23: (a) m = 1.5 J/T B = 0.22 T W = mB cosθ = (1.5 x 22 cosθ) / (10 x 100) = (330 x cos90) / 1000 = 0. (b) τ = mB sinθ. θ=90° τ = mB sin90. 1.5 x 0.22 = 0.33 Nm.
+Question 24: B = B₀ + Bm. B = μ₀H + μ₀M. { B₀ = μ₀H, Bm = μ₀M } B = μ₀ (H+M). M = χH. B = μ₀(H+χH) = μ₀H(1+χ). B = μ₀ μr H. 1+χ = μr
+Question 25: A diagram labeled "Diamagnetic" shows a rectangular material with an "axis" line through it, with external horizontal magnetic field lines bending away from and going around the material. A second diagram labeled "Paramagnetic" shows a similar rectangular material and "axis", with external horizontal magnetic field lines bending to pass through the material, showing concentration of field lines inside.
+Question 26: NO ANSWER PROVIDED
+Question 27: Diamagnetic: -Repel by external magnetic field. For ex:- Bismuth, sodium chloride, nitrogen etc. Magnetic moment zero. Ferromagnetic: Go from weak magnetic field to strong magnetic field. For ex:- Solenoid with (Iron core). Singular atoms have magnetic moment & arrange themself in dir of magnetic moment.
+Question 28: Bar magnet is equivalent to Current-carrying solenoid. When magnetic field of Bar magnet & solenoid same. B = (μ₀/4π) * (2m/r³).
+Question 29: (i) x= -1 (ii) μr = 0. (iii) Magnet levitates when placed over a superconducting material because of perfect diamagnetism.
+Question 30: (i) V = mBcosθ. (ii) (a) Maximum θ=0 V = mBcos0 = mB. (b) Minimum θ=90° U = mBcos90° = 0. (iii) U = mB(cosθ₁ - cosθ₂). θ₁=0 θ₂=180°. U = mB(cos0 - cos180°). mB(1+1) = 2mB.
+Question 31: (a) B₁ = (μ₀/4π) * (q/(r²+a²)²) B₂ = (μ₀/4π) * (q/(r²-a²)²) Bnet = (μ₀q / 4π(r²-a²)²) - (μ₀q / 4π(r²+a²)²) Bnet = (μ₀q/4π) * [((r²+a²+2ar) - (r²-a²+2ar))/(r²+a²)²] Bnet = (μ₀q/4π) * (4ar/(r²+a²)²) Bnet = (2μ₀(qa²)r / 4π(r²+a²)²) = (2μ₀mr / 4π(r²+a²)²) (b) For short dipole r>>a Bnet = (μ₀ 2mr)/(4π r⁴) = (μ₀/4π) * (2m/r³). m = 0.48 J/T r = 10cm = 10/100 m. B = (μ₀/4π) * (2m/r³). B = (10⁻⁷ x 2 x 0.48 . (10)³)/1 B = 0.96 x 10⁻⁷⁺³ = 0.96 x 10⁻⁴ T.
+Question 32: Curie's law - Magnetisation of material inc with inc in magnetic field & with dec in Temp. upto saturation point. (b) when Ferromagnetiom material is placed in external magnetic field than electron placed in specfic order making domains. When ferromagnatic substance is heated above the Curie temperature than it lose its magnetic character. (c) μr = 400. 1+x = μr. x = 400-1 = 399.
+Question 33: (a) B = (μ₀/4π) * (2m/r³) on the axis of a circular current loop at large distance. (b) n = 16 r = 10cm = 10/100 m. I = 0.75A. B = 5x10⁻² T. τ = mB. m = nIA. = 16 x 0.75 x π (10/100)². τ = 16 x 0.75π (1/100) x 5x10⁻². τ = 80 x 0.75π x 10⁻⁴ Nm. (600π x 10⁻⁴)/10 N-m. = 60π 10⁻⁴ N-m.

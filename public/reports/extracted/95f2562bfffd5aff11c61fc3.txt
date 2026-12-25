@@ -1,0 +1,54 @@
+Question 1: Minimum Energy required to emit electron from its surface
+SI unst-ev
+work function -> It is the number of the particles those escaping the Metal surface. Its SI Unit is (J) Joule.
+Question 2: [A graph is drawn with the y-axis labeled 'Photoelectric current' and the x-axis labeled 'Intensity'. A straight line with a positive slope passes through the origin.]
+The variation of Photoelectric current with the intensity radiation of a given Photosensitive material at a constant frequency.
+[A graph is drawn with 'Photoelectric current' on the y-axis and 'Intensity' on the x-axis. A straight line with a positive slope passes through the origin. An additional axis labeled 'frequency' with a curve labeled 'current' is also present.]
+Question 3: 1.5V It will remain same
+Pote Photosensitive metal = 1.5V.
+1.5X2X1.44
+Question 4: NO ANSWER PROVIDED
+Question 5: Everyday waves have very large mass compared to subatomic particles
+because it lies from lyman series and it ultraviolet.
+Question 6: mvr = nh / 2π
+Question 7: Kinetic Negative means that the energy that the electron is clescented to the positive nucles by an eltern-ative energy.
+Question 8: It is the minimum energy req. to remove an electron from an atom to the ground state
+Question 9: alpha particles scattering the relation between the impact parameter and scattering angle It has also low and high parameter which should cow parameter gives the angle of 180°. The High parameter gives the high angle.
+Question 10: NO ANSWER PROVIDED
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: [A graph is drawn with 'Frequency' on the y-axis and 'Intensity' on the x-axis. An arrow pointing left is labeled 'Current Vo'. Three curves are drawn labeled I₁, I₂, I₃. There is a label that reads '(I₃>I₂>I₁)'.]
+(I₃>I₂>I₁)
+It be attracted from the...
+(i) This suitable because-frequency of the current with collector plate and constant.
+(ii) Different frequences of incident radiation at a constant intensity.
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: Louis de Broglie suggested that a e⁻ orbiting lectures like a standing weave
+2πr = nλ
+λ = h/p = h/mv
+2πr = n(h/mv)
+mvr = nh/2π
+Question 23: a) Einstein's photoelectric equation
+Kmax = hν - Φ₀
+b) • Threshold frequency.
+hν - Φ₀ > 0 ⇒ hν > Φ₀
+⇒ ν > Φ₀/h
+Linear relationship between kmax and ν.
+The eqn hν - Φ₀ is similar to y=mx+c. Here the is slope is planck's Constant which is always positive
+Question 24: Bohr's Postulates
+(i) Transitions of lyman & Balmer series observed.
+(i) lyman series → If electron lies from 2,3,4,5,6--- orbits and to n=1 orbit then the lyman Series observed. It lies from Ultraviolet ray regions.
+(ii) Balmer Series → If electron lies from 3,4,5,6---- orbit to n=2 orbit then the balmer series observed. It lies from the visible vrays region.
+Question 25: [A graph is drawn with labels Vo, V₀', 0, and an angle labeled θ=90°.]
+nD = 1
+4πk²
+hD = eV = hD
+hDC = 4πk²
+[A second graph is drawn with labels 'I orbit' and 'II orbit'.]

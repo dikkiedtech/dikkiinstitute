@@ -1,0 +1,199 @@
+Question 1: (c) L mol⁻¹ atm.
+Question 2: (b) V.P less than that of Pure solvent.
+Question 3: (b) molality.
+Question 4: (d) osmotic pressure.
+Question 5: (b) 2.
+Question 6: (b) +ve deviation from Roult's law.
+Question 7: (d) osmotic pressure.
+Question 8: (c) equal to 1.
+Question 9: (b) large positive deviation from Raoult's law.
+Question 10: (a) Pressure greater than osmotic pressure is applied on the solⁿ side.
+Question 11: (c) 0,0.
+Question 12: (c) Temp. of the solⁿ.
+Question 13: (a) Both (A) & R are true and R is correct explanation
+Question 14: (a) Both a & R are true and R is correct explana
+Question 15: (C) A is true but R is false.
+Question 16: (a) Both A & R are true and R is correct explanation of A.
+Question 17: Henry's law.
+The partial vapour pressure of gas of liquid in vapour phase is directly proportional to mole fraction
+p ∝ x
+P= Kʜx
+Kʜ → Henry's constant.
+Application of Henry's law.
+Bends :- when scuba divers go deep in water, pressure increase and oxygen dissolve in water dec. They carry oxygen cylinder in which oxygen help in metabolism whereas nitrogen stays in well when they come out pressure dec. Therefore, nitrogen come out quickly blocking the cappilary by forming bubbles. This is very painful situation for scuba divers. This problem can be solved by mixing Helium gas in oxygen cylinder.
+Question 18: C₂H₆O₂
+molar mass = 62g mol⁻¹
+given mass = 20
+no. of moles= nC₂H₆O₂ = 20/62 = 0.32
+
+H₂O
+molar mass = 18g mol⁻¹.
+given mass= 80.
+no. of moles nH₂O = 80/18 = 4.4.
+
+xC₂H₆O₂ = 0.32 / 4.72 = 32 / 472 = 0.068 (app)
+Question 19: molality :-
+m = no. of moles of solute / mass of solvent in (Kg).
+Molality is preferred over molarity as it is temp independent whereas molarity temp dependent quantity.
+Question 20: For non-volatile solute, vapour pressure dec
+Roult's law state that when non volatile solute is added to liquid then it vapour pressure dec. total vapour pressure depend upon mole fraction of solute.
+PA = P°A xA
+PB = P°B xB
+PT = P°A xA + P°B xB
+xA + xB = 1
+PT = P°A(1-xA) + P°B xB
+PT = P°A - P°A xB + P°B xB
+PT = P°A + (P°B - P°A) xB.
+Question 21: C₆H₈O₆
+To find Given mass (M).
+Molar mass = 12x6 + 8 + 6x16.
+72 + 8 + 96 = 176.
+ΔTf = 1.5 K.
+Kf = 3.9 K Kg mol⁻¹.
+ΔTf = Kf m
+m = 1.5 / 3.9
+M/176 x 100/75 = 1.5/3.9
+M = (1.5 x 176 x 75 x 10) / (3.9 x 100 x 10)
+M = 15 x 17.5 x 25
+52.5 g.
+Question 22: Positive deviation.
+When solute-solvent interaction are weaker than that of solute-solute and solvent-solvent interaction and vapour pressure is higher.
+Ex :- Ethanol + Acetone.
+[A graph shows two downward sloping dashed lines representing ideal partial pressures and one upward-curving solid line above each, representing positive deviation. The total pressure curve is also a solid line curving above the ideal dashed line. The y-axis represents pressure (P) and the x-axis represents mole fraction. The left side is labeled xA=1, xB=0 and the right side is labeled xA=0, xB=1.]
+
+Negative deviation.
+when solute-solvent interaction are stronger than that of solute-solute and solvent-solvent interation and vapour pressure is lower.
+Ex:- water + Chloroform.
+[A graph shows two downward sloping dashed lines representing ideal partial pressures and one downward-curving solid line below each, representing negative deviation. The total pressure curve is also a solid line curving below the ideal dashed line. The y-axis represents pressure (P) and the x-axis represents mole fraction. The left side is labeled xA=1, xB=0 and the right side is labeled xB=1, xA=0.]
+Question 23: NO ANSWER PROVIDED
+Question 24: C₆H₁₂O₆
+G.M= 18g
+M.M = 180g/mol.
+no. of moles = 18/180 = 1/10 mol.
+Kb = 0.52 K kg mol⁻¹.
+m = 1 / (10x1) = 1/10 m = 0.1 m.
+ΔTb = Kbm.
+ΔTb = 0.52 x 0.1 = 0.052 K.
+T°b = 373.15 K.
+ΔTb = Tb - T°b.
+Tb = 373.15 + 0.052
+373.202 K.
+Question 25: Van't Hoff factor (i) = observed value / actual value
+C = 0.01M.
+π = 0.293 atm
+T = 25°C.
+T = 25+273.
+= 298 K.
+π = iCRT.
+i = 0.293 / (0.01 x 0.082 x 298)
+i = 1.5 (app)
+α = (i-1) / (n-1)
+= (1.5-1) / (2-1) = 0.5.
+Question 26: Azeotropes.
+Binary solution containing two
+Azeotropes.
+Binary solution which boils at constant temperature having same composition and no filteration distillation.
+Minimum boiling are azeotropes which show +ve deviation.
+Maximum boiling are azeotropes which show -ve deviation.
+Question 27: A
+P°A = 450 mmHg
+B
+P°B = 700 mmHg
+PT = 600 mmHg
+Acc to Roult's law.
+PT = P°A + (P°B - P°A) xB.
+600 = 450 + (700-450) xB
+600 - 450 = 250 xB.
+150/250 = xB.
+xB = 0.6.
+xA + xB = 1.
+xA = 1 - 0.6 = 0.4.
+Question 28: A
+C₁₂H₂₂O₁₁
+ΔTf = Kf m
+Kf = (273.15-271) / mA (i)
+
+B
+C₆H₁₂O₆
+ΔTf = Kf m
+Kf = (273.15-271) / mB (ii)
+
+From (i) & (ii).
+(273.15-271) / mA = (273.15-271) / mB.
+Question 29: (i) when non-volatile solute such as CaCl₂ is added then freezing point of solvent dec.
+Collagative property used is Depression in freezing point.
+(ii) NaCl is more effective
+It disassociate completely. It is non-volatile than CaCl₂.
+(iii) C₂H₆O₂
+G.M = 222.6g
+Molar mass.
+2x12+6+2x16.
+24+6+32,
+62g.
+H₂O
+200g = G.M.
+Molar mass = 18 g/mole.
+ΔTf = Kf * m.
+0.31 = 1.86 x (111.3 / (222.6 x 1000)) / (62 x 200)
+ΔTf = 34.4K (app.).
+Question 30: (i) Henry law.
+It state that partial vapour pressure is directly proportion to mole fraction.
+(ii) Scuba tanks are often filled with a mixture of diluted with Helium as Helium is lite gas which can't form bubbles.
+(iii) At high altitude pressure inc, solubility of O₂ gas in atmosphere is less. Hence, people living at high altitude suffer from a condition called anoxia.
+(iv) Inversely proportional.
+Question 31: (a) Osmotic pressure:- When pressure is applied through semipermeable membrane and solution travel from dilution solⁿ to concentrated solⁿ.
+(b) T= 25°C = 25+273K = 298K.
+R = 0.0821 L atm K⁻¹ mol⁻¹
+π = 0.335 torr.
+1 atm = 760 torr.
+π = 0.335 / 760
+π = C.R.T.
+0.335 / (760 x 0.0821 x 298) = C (i)
+C = G.M / (Molar mass X VS) x 1000
+C = (M x 1000) / (8.95 X 3S) - (ii)
+M = (0.335 x 35 x 8.95 mg) / (760 x 0.0821 x 298 x 1000)
+Question 32: Roult's law.
+Total vapour pressure of a two volatile liquids is directly proportional to mole fraction.
+PT = P°A + (P°B - P°A) xB.
+(b) [A graph shows two downward sloping straight lines for partial pressures P_A and P_B, and a straight line P_T = P_A + P_B connecting the pure vapor pressures. The y-axis is labeled Vapour Pressure and the x-axis is labeled Mole fraction. The left side is labeled x_A=1, x_B=0 and the right side is labeled x_B=1, x_A=0.]
+(C)
+A
+CH₃OH = 32g
+P°A = 90 mmHg
+M.M = 12+4+16
+32g
+
+B
+C₂H₅OH = 23g.
+P°B = 51 mmHg
+M.M
+12x2 + 6 + 16
+24 + 6 + 16
+46g.
+
+XB = (23/46) / (23/46 + 32/32)
+XB = 0.5 / 1.5
+XB = 0.33.
+XA = 0.70
+P'T = P°A + (P°B - P°A) XA
+PT = 90 + (51-90) x 0.3
+PT = 90 - 11.7 = 78.3 mmHg
+PA = P°A xA
+PA = 90 x 0.3
+PA = 27 mmHg
+
+PB = P°B xB
+PB = 51 x 0.7
+PB = 35.7 mmHg
+Question 33: b)
+CaCl₂. M.M = 111g/mol
+i = 2.47.
+V = 2.5L.
+π = 0.75 atm
+T = 27+273 = 300K!
+R = 0.0821 L atm K⁻¹ mol⁻¹.
+π = iCRT.
+0.75 / (2.47 x 0.0821 x 300) = n/V
+n = (0.75 x 2.5) / (2.47 x 0.0821 x 300)
+G.M / M.M = (0.75 x 2.5) / (2.47 x 0.0821 x 300)
+G.M = (0.75 x 2.5 x 111 g.) / (2.47 x 0.0821 x 300)

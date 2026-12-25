@@ -1,0 +1,53 @@
+Question 1: electromagnetic Induction =) It is the phenomenon in which the change in magnetic flux (magnetic field lines) will produce current or E.M.F.
+Question 2: Magnetic flux =) It is the no. of magnetic field lines passing through the surface. It is a scalar quantity.
+Question 3: S.I unit of Magnetic flux =). Weber or Tm² where T = Tesla, m = meter.
+Dimensional formula => [M L² T⁻² A⁻¹]
+Question 4: Faraday's law of electromagnetic induction states that induced EMF will directly proportional to the rate of change of magnetic field.
+|ε| = dϕ/dt or E = -dϕ/dt
+For n. no of turns
+|ε| = N dϕ/dt or E = -N dϕ/dt
+Question 5: Induced, EMF in a closed coil can be increased by, changing the magnetic Field lines, changing the area or changing the orientation of the surface
+Question 6: Lenz's law :-) It states that, it is the opposing agent which opposed the induced comf or current from a surface or a metal substance. It stops & oppose:
+Question 7: back e.m.f ? =) In self Induction, A metal or a mettalic surface is doing Induction on itself i.e with no one. As it is going, on, on itself so e.m.f will produce & come back, go-back. This will done continuously
+Question 8: (a) In maximum ; O = O°; which make it very high.
+(b) In minimum, O=90°; which its me; out to be being a constant.
+Question 9: S.I unit of Self Inductance =) WeA⁻¹ or H
+Henry Henry is (A/T⁻¹) Ampere per time
+Question 10: O=0, or O=90°
+Question 11: (Section-B)
+In experiment 6.1 of Faraday & Henry they took a coiled wire (1) in which galvanometer is attached for the reading purposes & a strong bar-magnetic is present near to it, they were continuously changing the magnetic-field by moving magnet outside & inside in the coil By the help of galvanometer we can say that it is producing the current
+Conclusion :-) They are moving in a relative motion.
+Question 12: In an experiment 6.3 of Faraday & Henry they took a coiled wire (1) in which galvanometer is attached for the reading purposes, with this a coiled wire (2) was there with a battery in it joined with a tap (which will control the flow of electricity or stop it). By pushing the tap often rapidely, The magnetic flux was changing & current was inducing.
+conclusion: we can say that current has his own magnetic field lines in coil wire 2 so it is rapidely changing by pushing the tap, relative physical motion is not required in EMI as we can also be able to make any structure which can perform it by own or can perform muscular motion.
+Question 13: It is very different from electrostatic field as time-varying magnetic field is conservative in nature & make closed circular loops while electrostatic field is non-conservative in nature & can't to make closed-circular loops.
+Time-varying magnetic field is said to generate an Electric field due to lenz law = E = -Dϕ/Dt or E = -N Dϕ/dt
+Question 14: The number of spokes in mettalic wheel not affect the value of induced EMF between the axle and the rim as it is parallely structured & are constant, O=0°, which make (1.). While in rotation they perform constant & parallel nature...
+Question 15: permeability = 4πx10⁻⁷, Self inductance of a long solenoid depends on geometry & permeability as, it is inducing itself which is directly proportional to geometry & permeability & nature
+Question 16: Self-Inductance is referred to as electric inertia of a circuit as current is planing invatation within it
+Question 17: E = Blv
+Question 18: Lenz, Law:-) It states that, it is the opposing agent which opposes the induced e.m.f and or a current from a surface or a metal substance. It stop & oppose.
+Question 19: (Section-C)
+[A diagram shows a uniform magnetic field directed into the page, represented by 'x' symbols.]
+=> E = -N dϕ/dt
+|ε| = N dϕ/dt
+Question 20: dw = Fdx
+or w = F.x
+w = (q v B)x
+E = w/q = (q v B)x / q
+w = (q v B)x
+=> x=cl
+w = Bel
+or w = Blv,
+=> E = Blv
+Answer
+Question 21: Mutual Inductance : =)
+=> In this induction, 2 types of coil induces theirself & make each other, with itself.
+Question 22: Working frinciple: It is the principle in which a coiled soft iron is being placed for best magnetic fields
+main components
+1.) Brushes
+2.) slip rings
+etc.
+Question 23: NO ANSWER PROVIDED
+Question 24: graph of AC
+=> [A drawing of a single-cycle sine wave is shown, labeled "AC current graph"]
+Question 25: L (self inductance or) coefficient of self induction is directly proportional to Area, & is inversely to length

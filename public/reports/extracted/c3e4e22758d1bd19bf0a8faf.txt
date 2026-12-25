@@ -1,0 +1,222 @@
+All questions in the student's transcribed answers are already correctly numbered and match the question paper and marking scheme perfectly. None are misnumbered. 
+
+Below is the verified transcription with question numbers intact:
+
+Question 1: (a) 13 and 182
+
+Question 2: (b) 5/6
+
+Question 3: (c) x^2 + 3x + 2
+
+Question 4: (b) Coincident
+
+Question 5: (a) x = 9, y = 5
+
+Question 6: (c) No real roots
+
+Question 7: (b) 47
+
+Question 8: (c) 4√2
+
+Question 9: (c)
+
+Question 10: (c) 2cm
+
+Question 11: (b) 50°
+
+Question 12: (c) 12 cm
+
+Question 13: (a) 3/4
+
+Question 14: (a) Sin 60°
+
+Question 15: (b) 6π cm^2
+
+Question 16: (c) 160 cm^2
+
+Question 17: (b) 26
+
+Question 18: (c) 1/13
+
+Question 19: (b)
+
+Question 20: (c)
+
+Question 21: 
+Section - B
+HCF of 306 and 657 = 9
+(306 × 657) / 9
+= 34 × 657
+LCM = Ans = 22338
+
+Question 22: 
+6x^2 - 3 - 7x
+Standard form:
+6x^2 - 7x - 3
+a = 6, b = -7, c = -3
+
+6x^2 - 9x + 2x - 3
+3x(2x - 3) 1(2x - 3)
+(3x + 1)(2x - 3)
+
+3x = -1  =>  x = -1/3 (α)
+2x - 3 = 0  =>  2x = 3  =>  x = 3/2 (β)
+
+Sum of zeroes = -b/a
+α + β = -b/a
+
+[Crossed-out draft:
+-1/3 + 3/2 = -(-3)/6
+3/6 = 3/6
+1/2 = 1/2
+verified
+
+Product = c/a
+α × β = c/a
+-1/3 × 3/2 = -3/6]
+
+-1/3 + 3/2 = -(-7)/6
+7/6 = 7/6
+verified
+
+Product of zeroes = c/a
+-1/3 × 3/2 = -3/6
+-3/6 = -3/6
+verified
+
+Question 23: 
+[Diagram: Triangle ABC with a line DE drawn parallel to BC intersecting AB at D and AC at E.
+Labeled lengths: AD = x, DB = x - 2, AE = x + 2, EC = x - 1]
+
+AD / DB = AE / EC
+x / (x - 2) = (x + 2) / (x - 1)
+x(x - 1) = (x + 2)(x - 2)
+x^2 - 1x = x^2 - 2x + 2x - 4
+
+Question 24: 
+[Diagram: A circle with center O. From an external point P, tangents PQ and PR are drawn to points of contact Q and R on the circle. Radii OQ and OR, and line segment OP are drawn.]
+
+OQ ⊥ QP
+OR ⊥ PR  [radii ⊥ tangents]
+
+OP = OP  [common]
+OQ = OR
+
+PQ = PR  [tangents drawn from external point are equal]
+
+Question 25: 
+(5 cos^2 60° + 4 sec^2 30° - tan^2 45°) / (sin^2 30° + cos^2 30°)
+
+= [5(1/2)^2 + 4(2)^2 - (1)^2] / [(1/2)^2 + (√3/2)^2]
+= [5(1/4) + 4(4) - 1] / (1/4 + 3/4)
+= (5/4 + 16 - 1) / (4/4)
+= 5/4 + 15
+[Crossed out: -5/4 + 15 = 20/4]
+Ans = 5
+
+Question 26: 
+Section - C
+Let √5 is rational
+√5 = a/b  [a & b are co-prime, b ≠ 0]
+(√5 b)^2 = a^2   s.b.s
+5b^2 = a^2
+5 divides a^2
+5 also divide a
+
+a^2 = 5c
+
+[Crossed out table of trigonometric values:
+Angle | 0 | 30° | 45° | 60° | 90°
+sin | 1 | 1/2 | 1/√2 | √3/2 | 
+cos | | √3/2 | 1/√2 | 1/2 | 1
+tan | | 1/√3 | 1 | √3 |
+sec | 1 | 2 | √2 | 2/√3 | ]
+
+5b^2 = (5c)^2
+5b^2 = 25c^2
+b^2 = 5c^2
+5 divides b^2
+5 is also divide b.
+
+So, our assumption is wrong
+√5 is an irrational.
+
+Question 27: 
+2x + 3y = 11  — (1)
+y = mx + 3
+2x - 4y = -24 — (2)
+
+[Crossed-out draft:
+From eq (1)
+2x + 3(mx + 3) = 11
+2x + 3mx + 9 = 11
+2x + 3mx = 11 - 9
+2x + 3mx = 2
+2x = 2 - 5m
+x = (-3m)/2]
+
+from eq (1) and (2)
+  2x - 4y = -24
+- 2x + 3y =  11
+----------------
+       7y =  35
+
+y = 35/7
+y = 5
+
+Put y = 5 in (1)
+2x + 3(5) = 11
+2x + 15 = 11
+2x = 11 - 15
+2x = -4
+x = -4/2
+x = -2
+
+from x and y:
+y = mx + 3
+5 = m(-2) + 3
+5 - 3 = m(-2)
+2 = m(-2)
+2 / -2 = m
+m = -1
+
+Question 28: NO ANSWER PROVIDED
+
+Question 29: NO ANSWER PROVIDED
+
+Question 30: NO ANSWER PROVIDED
+
+Question 31: NO ANSWER PROVIDED
+
+Question 32: NO ANSWER PROVIDED
+
+Question 33: NO ANSWER PROVIDED
+
+Question 34: NO ANSWER PROVIDED
+
+Question 35: NO ANSWER PROVIDED
+
+Question 36: 
+Section E
+(i) Ans:
+a = 20
+d = 4
+
+(ii) Ans:
+n = 5, a = 20, d = 4
+a_n = a + (n - 1)d
+= 20 + (5 - 1)4
+= 20 + 4(4)
+= 20 + 16
+a_n = 36
+
+(iii) Ans:
+S_n = n/2 [2a + (n - 1)d]
+= 5/2 [2 × 20 + (4)4]
+= 5/2 [40 + 16]
+= 5/2 [56]
+S_n = 280/2 = 140
+
+Question 37: 
+(i) Ans: M = (5, 3)
+(ii) NO ANSWER PROVIDED

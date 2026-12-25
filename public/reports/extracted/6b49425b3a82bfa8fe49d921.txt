@@ -1,0 +1,24 @@
+Question 1: Electromagnetic Induction:- It is the phenomena of produces electromotive force in a circuit. and induced electric current in it.
+Question 2: Magnetic flux :- It is defined as the no. of magnetic field lines passed through the surface. It is a scalar quantity.
+Question 3: S.I unit -> weber (wb) Dimensional Formula -> [ML²T⁻²A⁻¹]
+Question 4: Faraday's law :- It states that E is equal to the negative of rate of change of magnetic flux. Mathematical form :- E -> - dΦ/dt
+Question 5: (i) By increasing the no. of turns (N). (ii) By increasing the rate of change of magnetic flux.
+Question 6: Lenz law for determining the polarity of Induced EMF is such that it produces a change which opposes the magnetic field produced in it.
+Question 7: 'Back EMF' is a type of self Inductance. It is the
+Question 8: (a) Maximum when Θ => 0° then Φ => B.A cos(0°) Φ => BA (b) Minimum when Θ => 90° (Perpendicular)
+Question 9: 1 henry is the voltage per Ampere s⁻¹
+Question 10: NO ANSWER PROVIDED
+Question 11: Take a magnetic with sensitive galvanometer attached with Coil. When we pushed magnet towards the Coil galvanometer it shows some deflection. When we pushed away the magnet it reversed the deflection. Conclusion:- It shows that Current is induced in coil when EMF induced.
+Question 12: Take two Coils C₁ and C₂ close to each other. When the key is press and release it shows some deflections. When the key is continuously pressed and released it does not show any deflection. Conclusion :- It shows the presence of Current and EMF.
+Question 13: Changing magnetic field produces induced electric field. Difference :- Induced electric field produces by the changing magnetic field. Electrostatic field produces by the stationary Changed.
+Question 14: Spokes are connected parallel in the axle and rim. The voltage remains constant in axle and rim. That is why no. of spokes does not affect potential difference.
+Question 15: we know :- L => μ₀ n² l i This means Self inductance only depends on its geometry and permeability of the medium.
+Question 16: In mechanics, mass opposes the state of change of body, also self inductance opposes the state of current so, it is called electrical inertia of circuit.
+Question 17: Induced EMF remains constant in rectangular loop.
+Question 18: The direct induced current is such that it opposes the change in magnetic flux. It is aided the changed Energy, produces without any External work. without violating the Change Lenz law is direct consequence of conservation of energy.
+Question 19: let PQ RS are rectangle S P M R Q N Φ => BA cosΘ Θ => 180° Φ => B.lx [∵ A => l x x] E => -dΦ/dt E => -B.l dx/dt E => -Bl(-v) E => Blv
+Question 20: we know :- W => FS F => qvB W => qvBS Φ => qvBS E => W/q E => qvBS/q E => B l v
+Question 21: Now, we know, Φ₂ => B.
+Question 22: Working :- The current flows from A to B and C to D. This means during half rotation the Current flows from ABCD. And During second half rotation the current flows from DCBA. Component:- 1. Magnet 2. Brushes 3. Coils 4. Armature
+Question 23: (a) we know:- Φ => B.A cosΘ Θ => ωt E => N dΦ/dt E => -NΦBA d(cos(ωt))/dt E => -NBA(-sin(ωt)(ω)) E => NBA ω sinΘ (b) A graph of a sine wave is drawn.
+Question 24: (a) we know B => μ₀ Ni and Φ => BA Φ => μ₀ Ni (πr²)(nl) Φ => μ₀ n² l i πr² (b) we know :- V => Blv

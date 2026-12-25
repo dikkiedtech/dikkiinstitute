@@ -1,0 +1,96 @@
+Question 1: -9 is a constant term of the polynomial. Because the degree is of a constant polynomial.
+Question 2: x⁴-3x³+6x²-2x+7
+-3x³+6x²-2x+7 is a cubic polynomial. Because its Degree is 3. such polynomials are called cubic polynomials.
+Question 3: 9x³+5x²-8x-10
+-10 is a constant term of t
+9x³+5x²-8x-10
+-10 is a constant term of the polynomial. Because the degree of the polynomial
+Question 4: Find the remainder of the polynomial ...
+Question 5: P(x)=5x-3
+P(1) = 5(1)-3
+P(1) = 5-3
+P=2 Ans
+Question 6: NO ANSWER PROVIDED
+Question 7: P(x)=x³-7x²-4x+6
+P(-2)=?(-2)³-7(-2)²-4(-2)+6
+P(-2)=7(8)-12+6
+Question 8: Let the breadth of the piece = x m and length of the piece = 2x m
+ATQ
+Length = 4x = 4x60 = 240
+4x(x)/8 = (4x-4)x/8
+3y = x-11
+4x+2x = 300
+5x=300
+x=300/5
+x=60 Ans
+240m
+24cm
+Question 9: Perimeter of the rectangle = 2 x (Length + breadth)
+= 2 x (3cm + b)
+= 6cm
+Question 10: volume of a Rectangular base= Length x Breadth x Height
+4xNxLxT/8
+= 4.9 cm² Ans
+Question 11: 3y=6x-11
+y= (6x-11)/3
+(ii) 2x+5
+y=-2x+5 Ans
+Question 12: Let the present Age of salil's age = x
+" " " Mother " = 3x
+After 5 years
+Present Age of Salil = (x+5) Years
+" " Mother = (3x+5) years
+ATQ
+x+5+3x+5=70
+3x+x+10=70
+4x+10=70
+4x=70-10
+4x=60
+x=60/4
+x=15
+Question 13: Let the no. of coins = x
+The two ruppees coins = 2x
+" five " " = 5x
+ATQ
+x+2x+5x=88
+8x=88
+x=88/8
+x=11 Ans
+No of one rupee coins = x=11
+" " two " " = 2x = 2x11=22
+" " five " " = 5x = 5x11=55
+Question 14: Initial value of the mabile phone = ₹10,000
+It's value decreases by ₹800 every year
+(i) The value of the phone after 3 years = 10,000 - 800 x 7
+= 10,000 - 5600
+= 4400 Ans
+Question 15: a) 800-150 x no. of Days
+(ii) Soo The total money after 6 Days = 800-150x6
+= 800-4800
+= 4000 Ans
+Question 16: x/2=x/3+5
+x/2-x/3=5
+3x-2x/6=5
+x/6=5
+x=30
+Question 17: Let the no. = x
+x/2 + x/3 = -7/12
+5x/6 = -7/12
+5x/2 = -7-8/12 = -15/12
+x = -15/12 x 2/5 = -30/60 = -1/2 Ans
+Question 18: a) let the number = x
+b) ATQ
+10x + 15x = 800
+25x = 800
+x = 800/25
+x = 32 Ans
+(ii) Soo the total amount after 6 days
+800-120x6 = 800-720 = 80
+Question 19: (i)
+Question 20: 2x-1/3 = x+2/2 - 1
+2x-1/3 = (x+2-2)/2
+2x-1/3 = x/2
+2(2x-1) = 3x
+4x-2=3x
+4x-3x=2
+x=2

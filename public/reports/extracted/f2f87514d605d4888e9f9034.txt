@@ -1,0 +1,70 @@
+Question 1: Ambident nucleophiles: These are nucleophiles in which carbocation can attack from on both the methyl from sides. Example: AgCN and KCN
+Question 2: Chloroform is stored in closed dark-colored bottles because the gas phosgene is present in it, which is a known as poisonous gas it is dangerous for everyone, and the light reacts with it and so it is stored in a closed dark-coloured bottles. They stored in dark colored bottles because they decompose in the presence of sunlight.
+Question 3: IUPAC Name:
+[Structure 1: CH3-CH(Br)-CH2-CH=CH2]
+4-Bromopent-1-ene
+[Structure 2: CH3-CH(Br)-CH2-CH=CH2]
+2-Bromopent-4-ene
+Question 4: 1-bromobutane undergoes SN2 reaction faster because the reactivity order of SN2 mechanism is 1°>2°>3°.
+Question 5: Enantiomers: The stereoisomers which are related to each other, which non-superimposable other images called enantiomers.
+Question 6: Markownikov's Rule: The Rule in which HBr is used in the reactions in this (H+) is attached to their hydrogen bonds and (Br-) is attached where less no. of hydrogen atoms is last. For example:
+CH3-CH=CH2 + HBr -> CH3-CH(Br)-CH3
+1-Bromopropane
+Question 7: 01-chlorobutane
+Question 8: Finkelstein Reaction.
+Question 9: Haloarenes are much less reactive than haloalkanes towards nucleophillic Substitution reactions because:
+(i)
+(ii)
+Question 10: Wurtz-Fittig Reaction: [Reaction drawing of Chlorobenzene + 2Na-Cl + CH3Cl → Toluene + 2NaCl]
+Labels under reactants/product: Chlorobenzene, Methyl chloride, Toluene
+Question 11: Racemization: The reaction in which, there is a 50-50% proportion of Enantiomers having zero rotation due to equal proportion of one rotation will can surround the other rotation.
+Question 12: Increasing order of their boiling points is:
+Chloromethane < Bromoethane < Dibromomethane < Bromoform.
+Justification - for a given hydrocarbon part, the boiling point increases systematically with an increase in the number of halogen atoms and the atomic mass of the halogen.
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: Swartz Reaction:
+R-Br + AgCN -> R-NC + AgBr
+Alkyl isocyanide
+Question 16: SN2 Mechanism. This reactions is complete only in one step:
+[Reaction drawing: Nu:- + C(R1)(R2)-X -> [Transition State] -> Nu-C(R1)(R2) + X-]
+Labels: Nu:-, C-R1, R2, Nut-C-R1, R2, Substitution product
+Question 17: (i) Propene to Propan-1-ol:
+CH3-CH=CH2 --(HBr Peroxide)--> CH3-CH2-CH2-Br --(aq. KOH)--> CH3-CH2-CH2-OH
+Labels: Propene, Propanol + KBr
+(ii) Ethanol to Ethyl fluoride:
+CH3CH2OH --(HCl)--> CH3-CH2-Cl --(Hg2F2)--> CH3-CH2-F
+Labels: Ethanol, Ethyl fluoride
+(iii) [Reaction drawing: Toluene --(aq. KOH)--> Benzyl alcohol]
+Labels: Toluene, Benzyl alcohol
+Question 18: (i) Sandmeyer Reaction:
+ArN2+X- --(HCl/CuCl)--> ArCl + N2
+ArN2+X- --(HBr/CuBr)--> ArBr + N2
+ArN2+X- --(KCN/CuCN)--> ArCN + N2
+(ii) Friedel-crafts alkylation of chlorobenzene:
+[Reaction drawing: Chlorobenzene + CH3COCl --(Anhy. AlCl3)--> p-chlorotoluene]
+Label: Chlorobenzene
+Question 19: (i) chlorobenzene and Benzyl chloride:
+[A crossed-out reaction scheme is drawn with labels: Chlorobenzene, C6H5CH2OH, Benzyl]
+Question 20: NO ANSWER PROVIDED
+Question 21: (i) CH3CH2Br + AgCN -> CH3CH2NC + AgBr
+Labels: Ethyl bromide, Ethyl isocyanide
+(ii) CH3CH=CH2 + HBr -> CH3-CH(H)-CH2Br
+Labels: Propene, 1-Bromopropane
+(iii) C6H5Cl + HNO3 --(Conc. H2SO4)--> C6H5NO2
+Label: Nitrobenzene
+Question 22: NO ANSWER PROVIDED
+Question 23: (a) Alkyl halides, though polar are immiscible with water because alkyl halides has weaker hydrogen bonds than aryl halides (have stronger hydrogen bonds) so alkyl halides are immiscible with water easily because their hydrogen bonds break easily.
+(b) Grignard Reagents should be prepared under strictly anhydrous conditions because when they react with water it forms hydrocarbon, so it should prepared under strictly anhydrous conditions.
+(d) p-Dichlorobenzene has a higher melting point than its corresponding ortho and meta isomers because the p-isomer is highly symmetrical than its o-m isomers.
+(e) Thionyl chloride SOCl2 is preferred reagent for converting alcohols to alkyl chlorides.
+Question 24: (b) CH3-CH2-CH2-Br --(Alc. KOH)--> CH3-CH=CH2-OH + KBr
+[Arrow with HBr points from product to:] CH3-CH2-CH2Br + H2O
+[Arrow with aq. KOH points from that product to:] CH3-CH2-CH(OH)-CH2Br
+Question 25: (a)
+(i) [Reaction drawing: Chlorobenzene + CH3COCl --(Anhy. AlCl3)--> p-chloroanisole]
+Label: Chlorobenzene
+(ii) CH3-CH2Cl --(aq. KOH)--> CH3CH2OH
+Label: Ethyl chloride
+(iii) CH3-CH(Br)-CH2-CH2-CH3 --(alcoholic KOH)--> CH3-CH(OH)-CH=CH-CH3 + KBr
+Label: 2-Bromopentane

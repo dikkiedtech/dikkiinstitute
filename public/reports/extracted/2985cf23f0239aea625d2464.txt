@@ -1,0 +1,33 @@
+Question 1: In 1870, Hans Christian Oested's discovered a Magretic field wire that so creates current and thene The current passes from it to the compass and the the compass starts deflections fastly.
+Question 2: The Jotal cocents forere acting on a moving. Change in the presence of both celectric and Magriete field is that the q = [F = (V+ (I x B)]
+Question 3: The magnetic force cexperinced by a moving change in a magnetic field, equal to rers because it's
+Question 4: Magnetic field exert no work on a moving charged particles pecause it
+Question 5: NO ANSWER PROVIDED
+Question 6: The direction of the Magnetic. iforce acting on a straight Current-carrying conductor placed in a Uniform Magnetic field.
+Question 7: Magnetic dipole Moment of a planar current loop.
+Question 8: The role of a radial Magnetic field in a moving coil galvanometer...
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: Biod-Swart Law states that the dig field dB produce by the infindesional currentieleonent Idl at a point P at a distance 'r' is directly proportional to the current I, the length of the element dl the Sine of the angle θ b/w the element & displacement Vector & the inverly proportional to the Square of the distance r. dB = Mo/4π (Idl x r)/r³
+Question 12: NO ANSWER PROVIDED
+Question 13: Ampere Circuital Law States that the integal line of the Mg field boundary closed. Loop called amperian loop is equal to Mo times that the total not current passing through the surface of enclosed by the Loop of ∮B.dl = MoI
+Question 14: A Parallel Currents (same direction)
+⇒ wire 1 produces mg field at the position of wire 2 by using the right hand Hum rule & the force (F=IlB) the Magnetic force on wire 2 is directed towards wire 1, similarly wire 2 exerts an attractive force on wire 1 hence they attracts.
+Anti-Parallel current (opposite direction)
+⇒ Reversing the Current in one more wire reserves the direction of the cross product (I x B) causing the force to point away from each other, Hence they repel.
+Question 15: Current Sensitivity is defined as the deflection (φ) produced in the galvanometer per unit current passing through the coil current sensitivity
+⇒ φ/I = NAB/K
+where it can be increased the No of Nowrins is the Area of coil, B is the Magnetic field & K is the torsinol constant of the spring it can be increased by,
+(i) Increashsg the No. of turns (N) in coil.
+(ii) Increasing the Magnetic field by using strong permanent Magnet & soft iron Core.
+Question 16: current sensitivity φ/I = NAB. If we double the no. of turns (N→2N). To double the current sensitivity of galvanometer the Lenght of the wire were also double which doubles the resistance of the galvanometer coil (R→2R).
+Voltage Serisitivity = φ/V = NAB/KR
+when Value gets double = 2NAB/KR
+Question 17: Shunt is a very low resistance wire that is connected in paralled wire with the bralvanonnetor because. It can be used in the.
+(i) Ex It compares the majority of the Galvanometer Current through itself by protecting the sensitivity of the galvanometer coil from I kivorsing out due to high currents.
+(ii)
+Question 18: NO ANSWER PROVIDED
+Question 19: Consider an infinity clong straight wire carrying a steady Current I, we want to find the mg fictd B at a distance r.
+① Construct a circular Amperian loop of radius (r) concentrate with the wire.
+② By Symmetry the mg field B has the same Magnitude at all Points on its loop & its directed tangentially parallel to the line element dl.
+Question 20: when a Current carrying coil is placed in a mg field, it experniced a Torque which vestals. the coil.

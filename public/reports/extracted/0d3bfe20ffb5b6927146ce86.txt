@@ -1,0 +1,30 @@
+Question 1: (b)
+Question 2: (C) 2/3 x³/² + 1/2 x¹/² + C
+Question 3: (C)
+Question 4: (B) 1/8 log |x-4|/|x+4| + c
+Question 5: tan⁻¹(x) + c
+Question 6: x²/2 + 5x + 4x⁻¹
+Question 7: (log x)³/3
+Question 8: Log|1+ Log x| + C
+Question 9: sin²(2x+5)
+sin(2x+5) sin(2x-5)/2
+sin(2x+5)(2x-5)/2
+Question 10: Log | tanx √5+sec²x | + c
+Question 11: NO ANSWER PROVIDED
+Question 12: -cos2x + 12e³ˣ
+Question 13: Sin(3x+4x) Cos(3x-4x)
+Sin(7x) Cos(-x)
+Question 14: 4x² + 4x + 8x√x = Ans
+Question 15: ∫ eᵗ/t
+Question 16: cos(2x-2a) Cos(x+a)/2
+Question 17: cosx - sinx / 1+ Sin2x
+Question 18: Log|x-3(x²-6x+13)| + C
+Question 19: - Log|(x+2)(x²-2x+2)| Ans
+Question 20: Cos2x + 2sin²x / Cos²x
++2(1-cos²x)
+1+sin²x
+Question 21: Log|Sinx|/cosx + c Ans
+Question 22: x+2 Log |(2x+2)/(2x+4)| Ans
+Question 23: 5x²/2 + 3x Log|x+2|√(x²+4x+10)| + c Ans
+Question 24: Cos(8x) Ans
+Question 25: -2

@@ -1,0 +1,104 @@
+Question 1: (b)
+Question 2: (a)
+Question 3: (a)
+Question 4: (c)
+Question 5: (a)
+Question 6: (b)
+Question 7: (d)
+Question 8: (c)
+Question 9: (a)
+Question 10: (c)
+Question 11: (b)
+Question 12: (c)
+Question 13: (a)
+Question 14: (c)
+Question 15: (a)
+Question 16: (a)
+Question 17: Henry's law state that partial vapour pressure of gas in gaseous phase is directly proportional to its mole fraction.
+P = Kx
+-> Scuba or Fish feel more comfortable in cold water.
+-> Scuba drivers carry oxygen cylinder filled with Nitrogen, Oxygen & Helium.
+Question 18: Order of Rxⁿ | Molecularity of Rxⁿ.
+-> It is theortical value | -> It is experimental
+Question 19: Lanthonoids contraction.
+-> when size of radius of atom became small due to inc in e⁻ in same shell. it is known as lanthonoids contraction.
+Due to lanthonoids contraction there is great diff in size of element of both lanthonoids & element D-block
+Question 20: (a) Kolbe's electrolysis.
+[Benzene ring with OH] --NaOH--> [Benzene ring with ONa] --CO₂, H⁺--> [Benzene ring with OH and COOH at ortho position]
+saliycylic acid.
+(b) williamson ether synthesis.
+CH₃-CH₂-X + CH₃-CH₂-ONa -> CH₃-CH₂-O-CH₂-CH₃
+Ethoxyethane.
+Question 21: when two amine attach the linkage through which they attach is known as peptide linkage.
+Question 22: ΔTf = Kf m.
+m = (10 x 1000) / (122.5 x 250)
+[Box: no of moles = Given mass / Molar mass -> 10 / 122.5]
+ΔTf = (1.86 x 10 x 4 x 1) / 122.5
+ΔTf = (1.86 x 40) / 15.26 = 74.4 / 15.26 = 0.6 K
+Question 23: (a). Faraday's Ist law.
+It state that amount of chemical rxⁿ occur at any electrode is equal to amount of electric current passed through it.
+(b) Charge to convert
+1 mol of MnO₄⁻ to Mn²⁺
+x-4=-1 => x=+5
+6F x 96500
+= 579000F.
+Question 24: 99% = 90%
+Question 25: [Ni(CN)₄]²⁻ x-4=-2 -> x-2+4=+2
+Ni (Z=28).
+E-Conf -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁸
+E conf of ion -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁸
+3d orbital: [↑↓][↑↓][↑↓][↑][↑]
+CN is strong field ligand.
+3d: [↑↓][↑↓][↑↓][↑↓][ ] 4s: [ ] 4p: [ ][ ][ ]
+Hybridisation dsp²
+geometry -> square planer.
+magnetic behaviour -> Paramagnetic
+Question 26: (a) Haloarenes are less reactive than haloalkane towards nucleophilic substitution rxⁿ because.
+-> Haloarenes show resonance! while haloarenes don't.
+-> Partial double bond in Haloarenes due to which bond length is small.
+(b) Phenol is more acidic than ethanol because phenoxide ion is more stable than ethoxide ion due to resonance.
+Question 27: (a) [Benzene ring with CHO] --(CH₃CO)₂O--> [Benzene ring with a COCH₃ group attached] acetophenone.
+(b) CH₃-C(=O)-OH --Br₂/NaOH--> CH₃-NH₂ + NaCO₃ + HBr
+Question 28: (a) Amine have high boiling point than hydrocarbon because of H-bonding whereas Amine have low boiling point than alcohol because O present in alcohol is more electronegative than Nitrogen present in amine due to which H-bonding in alcohol is stronger than H-bonding in amine.
+[Reaction Diagram: Benzene sulfonyl chloride reacting with an amine, showing the product as Benzene-SO₂-NH-Benzene]
+(b) Hinsberg Test
+[Reaction Diagram: Benzene sulfonyl chloride + CH₃NH₂ -> N-methylbenzenesulfonamide] (Soluble in water).
+Question 29: (i) anode: hydrogen tank
+cathode: oxygen
+(ii) 2H₂ + O₂ -> 2H₂O
+(iii) (a) High efficiency
+(b) minimal pollution
+Question 30: (i) Aldehyde are generally more reactive than ketone toward nucleophilic addition due to steric and electronic factors.
+(ii) [Reaction: CH₃-C(=O)H Ethanal + CH₃-C(=O)H Ethanal -> CH₃-CH=CH-C(=O)H But-2-en-1-al]
+(iii) Cl₂CHCOOH > F(CH₂)COOH > CH₃COOH.
+Cl is more electronegative than fluorine Hence it is more acidic.
+Question 31: (a) Kohlrausch's law of independent migration of ion.
+It state that limiting molar conductivity is equal to sum of individual anion & cation in reaction.
+(b) M= 0.001028 mol/L
+λm = 4.95x10⁻⁵ Scm⁻¹.
+Ka = Cα² / 1-α
+α = λm / λm°
+Ka = C λm / λm° (λm° - λm)
+Ka = (0.001028)(4.95x10⁻⁵) / (390.5)(4.95x10⁻⁵-390.5)
+Ka = 1.028 x 10⁻³ x 4.95x10⁻⁵ / 390.5 = 4.95 x 10⁻⁵.
+Question 32: (a) 4KOH + 2MnO₂ -> 2K₂MnO₄ + 2H₂O.
+Pyrolusite one.
+4OH⁻ + MnO₄²⁻ -> MnO₄⁻ + MnO₂ + 2H₂O
+Permanganate.
+(b) Crystal field splitting
+[d-orbital splitting diagram showing t₂g and eg levels, with the gap labeled Δo > P]
+[Orbital filling diagram for d⁵ low spin: t₂g [↑↓][↑↓][↑] eg [ ][ ]]
+when Δo > P ... then e⁻ remain in t₂g level without going into upper level of eg.
+Question 33: (a) when Hinsberg's reagent is added in
+-> Primary amine that it make product which is soluble in water.
+-> when it is added in secondary amine that water insoluble product is formed.
+-> whereas tertiary amine doesn't react with benzenesulphonyl chloride.
+(b) [Aniline] --NaNO₃/HCl, 0-5°C--> [Benzene diazonium chloride] Diazonium salt.
+Coupling rxⁿ.
+[Benzene diazonium chloride] (diazonium) + [Phenol] -> [p-hydroxyazobenzene]
+N=N Phenylazo
+(c)
+DNA. | RNA
+-> Adenine, Gaunine, Cytosine, Thymine | -> Adenine, Gaunine, Cytosine, Uracil.
+-> Sugar component | -> sugar component.
+[Drawing of deoxyribose sugar] | [Drawing of ribose sugar]

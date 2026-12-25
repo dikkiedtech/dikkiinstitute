@@ -1,0 +1,69 @@
+Question 1: (a)
+Question 2: (a)
+Question 3: (a)
+Question 4: (c)
+Question 5: (c)
+Question 6: (a)
+Question 7: (d)
+Question 8: (b)
+Question 9: (A)
+Question 10: (A)
+Question 11: (A)
+Question 12: (A)
+Question 13: Transition metals and their compounds have multiple oxidation states and have unpaired electrons and strong metallic bonding due to which they acts as excellent catalysts.
+Question 14: M²⁺
+(z=27)
+E.C -> [Ar] 3d⁵ 4s²
+E.C of ion -> [Ar] 3d⁵ 4s⁰
+n=5
+So,
+M.M = √5(5+2) B.M
+=> √5(7) B.M
+=> √35 B.M
+=> 5.92 B.M Ans
+Question 15: (a) Because in transition elements (n-1)d subshell and ns orbit has same energy and both participate in forming an atom. Due to which they have variable oxidation states.
+(b) In transition metals there are unpaired electrons present for d-d transition and they have strong metallic bonding due to which they have high enthalpy of atomisation.
+Question 16: The gradually decrease in atomic and ionic radii of lanthanum to lutitium is a unique feature in chemistry of lanthanoids. This gradually decⁿ in atomic size with increase in atomic number is called lanthanoid contraction.
+Consequence/-
+The atomic radii of 3rd members of the 3rd series is very similar to the corresponding members of second series.
+Question 17: (a) Cu⁺ ion Undergo disproportionation.
+2Cu⁺ -> Cu²⁺ + Cu
+-> Also, they have low standard hydrogen enthalpy.
+(b) Because in its oxides and fluoride there are very large no. of unpaired electrons result in highest oxidⁿ state.
+(c) There are some empty spaces present in lattice of transition element due to which they form interstitial compounds.
+Question 18: (a) Electronic Configuration /-
+-> Electronic Configuration of Lanthanoids is [Xe] 5f¹⁻¹⁴ 6d⁰⁻¹ 7s² and Electronic configuration of Actinoids is [Rn] 5f¹⁻¹⁴ 6d⁰⁻² 7s²
+(b) Oxidation states/-
+-> Lanthanids common oxidⁿ state of +3, though in some cases they +2 and +4 oxidation state. Actinoids have +3 oxidⁿ state and also have +4, +5, +6, +7 oxidⁿ states.
+(c) Chemical reactivity/-
+-> Lanthanoids are comparatively less reactive than actinoids because of the poor shielding effect of Actinoids.
+Question 19: (a) 2MnO₄⁻ + C₂O₄²⁻ + H⁺ -> 2Mn²⁺ + H₂O + CO₂
+(b) 2MnO₄⁻ + 2Fe²⁺ + H⁺ -> 2Mn²⁺ + Fe₂O₄ + H₂O
+(c) MnO₄⁻ + 2I⁻ + H⁺ -> Mn²⁺ + I₂ + H₂O
+Question 20: (a) Because they accept one electron to form Mn³⁺/M²⁺ and become half filled and stable due to which they have highly +ve E° value.
+(b) Because Cr²⁺ lose one electron to form Cr³⁺ because Cr³⁺ have half filled t₂g level whereas, Mn³⁺ accepts one electron to form Mn²⁺ to become half filled and more stable. That's why Cr²⁺ are strong reducing agent and Mn³⁺ are oxidising agent.
+Question 21: (i) The bright orange colour of dichromate is changes depending on basic nature of medium.
+(ii)
+Question 22: (i)
+Question 23: (b) Manganate ion ;-
+[A diagram of a central Manganese (Mn) atom. It is double-bonded to an Oxygen (O) atom below it and to an Oxygen (O) atom to its left. It is single-bonded to an Oxygen atom with a negative charge (O⁻) above it and to an Oxygen atom with a negative charge (O⁻) to its right.]
+Permanganate ion ;-
+[A diagram of a central Manganese (Mn) atom. It is double-bonded to an Oxygen (O) atom above it and to an Oxygen (O) atom below it. It is single-bonded to an Oxygen atom with a negative charge (O⁻) to its left and to an Oxygen atom with a negative charge (O⁻) to its right.]
+(a)
+Prepⁿ /-
+2MnO₂ + 4KOH + O₂ -> 2K₂MnO₄ + 2H₂O
+3MnO₄²⁻ + 4H⁺ -> 2MnO₄⁻ + MnO₄ + 2H₂O
+Question 24: (a) Because Sc³⁺ has no unpaired electron So, Sc³⁺ is colourless, whereas, Ti³⁺ have unpaired electrons for d-d transitions. So, the Ti³⁺ is coloured.
+(b) Transition metals have variable oxidation states due to which they form a large no. of complexes.
+(c) Mn²⁺ -> 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s⁰
+Fe²⁺ -> 1s² 2s² 2p⁶ 3s² 2p⁶ 3d⁶
+Mn²⁺ is half filled and more stable than Fe²⁺.
+(c) Transition metals have unpaired electrons. So, they can form alloys easily.
+(d)
+Question 25: (a) Mischmetall is an alloy of lanthanoids metals. Mischmetall contains 95% lanthanoid metals and 5% iron or etc. It is used in machinery parts.
+(b) Ce³⁺ -> 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 5f¹ 6d¹⁰
+(c) (i) Cr₂O₇²⁻ + Sn²⁺ + H⁺ ->
+(ii) 2MnO₄⁻ + H₂O + HI -> 2Mn²⁺ + I₂ + H₂O
+Question 26: (a) Actinoid contraction is greater from element to element than lanthanoid contraction because of poor sheilding effect in Actinoids.
+(b) Because they cannot show the exact volumetric estimations.
+(c) Cr²⁺ is a stronger reducing agent because they close one electron to become Cr³⁺ and Cr³⁺ have half t₂g level, so, it is strong reducing agent.

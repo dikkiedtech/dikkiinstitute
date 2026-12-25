@@ -1,0 +1,81 @@
+Question 1: Products are Carbon or H₂O Water in incomplete combustion.
+CH₄ + O₂ --(Incomplete combustion)--> C + H₂O
+Question 2: CH₄ + H₂O --(Steam, Δ)--> CO + 2H₂O
+Question 3: Lindlar's Catalyst used to prepare a cis-alkene from an alkyne.
+CH₃-C≡CH + H₂ --(Lindlar Catalyst)--> cis-CH₃-CH=CH₂
+Question 4: By using Nickel or Lithium in liquid Amonia, we can prepare a trans-alkene from alkyne.
+CH≡CH + Na/Liq. Amonia/NH₃ -> trans CH₂=CH₂
+
+Cu fromed Alchol
+Mo₂O₃ formed ethanal
+(CH₃COO)₂Mn formed ethanoic acid
+CH₃-CH₃ + H₂ --(Cu/Δ)--> CH₃-CH(OH)
+Question 5: a) Markovnikov's Rule :-> Markovnikov's Rule state also means adding of HBr to an element.
+Mechanism of Markovnikov's Rule
+These has 2 steps : 2) 1) portonation 2) nuceliphillic reaction.
+1) Portonation : 2) Adding HBr (Hydrohalagen) to an molecule states that Hydrogen get attach where more hydrogen atoms attach.
+CH₃-C(CH₃)=CH₂ + H-Br -> CH₃-C⁺(CH₃)-CH₃ + Br⁻
+Hydrogen attach here
+2) huceliphillic :-> After that, Br attach to carbon who has less number of Hydrogen atoms
+CH₃-C=CH₂ + H-Br -> CH₃-C(Br)-CH₃
+Br attach here bez there is no. H₂ atom
+Question 6: (CH₃)₂-C=CH₂ + H₂O --(Nickel)--> (CH₃)₃-C-OH
+Question 7: NO ANSWER PROVIDED
+Question 8: NO ANSWER PROVIDED
+Question 9: [A drawing of a phenol molecule] + Zn -> [A drawing of a benzene molecule] + ZnO
+Reduction of Phenol to Benzene.
+Question 10: NO ANSWER PROVIDED
+Question 11: Iodination of alkanes is slow because it is so reversible and iodination is carried out by taking a strong acid like HIO₃ or NH₃ in this reaction to make it irreversible and fast.
+Question 12: Products that fromed in complete combustion of alkanes are Carbon dioxide or Warter.
+examples
+1) C₂H₆ + 13/2 O₂ --(complete combustion)--> 2CO₂ + 2H₂O
+2) 4CH₃ + 2O₂ --(complete combustion)--> 4CO₂ + 16H₂O
+Question 13: Isomerisation reaction of n-hexane : 2)
+CH₃-CH₂-CH₂-CH₂-CH₂-CH₃ (n-hexane) --(homolysis)--> CH₃-CH(CH₃)-CH₂-CH₂-CH₃ (2-methyl hexane) + CH₃-CH₂-CH(CH₃)-CH₂-CH₃ (3-methyl hexane)
+Question 14: Aromatisation reaction of n-heptane
+[A drawing of a structure labeled as n-heptane] --(Anhy. AlCl₃)--> [A drawing of a toluene molecule] Benzenei
+Question 15: CH₃-C≡CH. + H₂O -> CH₃-C(OH)=CH₂ propyne + water -> propene.
+CH≡CH + H₂O -> CH₂=CH(OH) ethyne -> ethene
+Question 16: Cyclic polymerisation : 2) Taking alkyne In Red hot tube at 873 K to change them in alkene. This is known as cyclic polymerisation.
+CH≡CH --(Red hot Tube 873K)--> [A drawing of a benzene molecule]
+Acetylene changed into Acetlene
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: Nitration reaction of Benzene : 2)
+[A drawing of a benzene molecule] + con. H₂SO₄ + con. HNO₃ -> [A drawing of an aniline molecule] + H₂O
+Question 20: Chlorination reaction of Benzene : 2)
+[A drawing of a benzene molecule] --(Anhy. AlCl₃)--> [A drawing of a chlorobenzene molecule] + AlCl₃
+Question 21: Mechanism of Anti-Markovnikov Rule : 2)
+(Peroxide effect)
+1) C₆H₅-C(=O)-O-O-C(=O)-C₆H₅ --(Break (homolysis))--> C₆H₅-C(=O)-O• + CO₂
+2) C₆H₅-C(=O)-O• + HBr -> C₆H₅-C(=O)-O• + H• + Br• --(Break)--> C₆H₅-C(=O)-OH + Br•
+3) Termination : 2)
+C₆H₅-C(=O)-OH + Br• -> C₆H₅-C(=O)-OH Br
+Question 22: Wurtz Reaction is when we add sodium metal in Alkyl halideys in dry ethereal solution this is known as Wurtz reaction.
+ex CH₃-Cl + 2Na --(dry ether)--> CH₃ + NaCl
+If we take two different alkyl halids then its gave three products means three saturated alkanes.
+ex CH₃-Cl + C₂H₅-Cl + 2Na --(dry ether)--> CH₃-C₂H₅ + CH₃ + C₂H₅ + 2NaCl
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: Resonating structures of Phenol : 2)
+[A series of five resonance structures of phenol are drawn, showing the delocalization of an oxygen lone pair into the benzene ring, with negative charges appearing at the ortho and para positions.]
+Structures of Phenol.
+Question 26: Kolbe electrolytic Method : 2) An aqueous solution of sodium or potassium salt taken or passes through the electrolysis gives the even number of carbon atoms.
+(b) Sodium salt of betanoic acid will be needed for the preparation of propane.
+CH₃-C=CH₂ (propene) --(CH₃COONa)--> CH₃-CH-CH₃ (propane)
+Question 27: (a) Free Radical Mechanism (of alkanes)
+a) Initiation :-> It means if we iniate Chlorine chlorine Bond it breakdown into chlorine free radical.
+Cl•|•Cl --(Break)--> Cl• + Cl•
+b) Propagation :-> This chlorine free radicals then futher attach to other molecules.
+CH₄ + Cl• -> •CH₃ + HCl
+If Cl free radical react with methane then they form CH₃ free radical.
+CH₃Cl is
+CH₃• + Cl-Cl -> CH₃Cl + Cl•
+Then this Cl• free radical attach to CH₃Cl.
+CH₃Cl + Cl• -> •CH₂Cl + HCl
+•CH₂Cl + Cl-Cl -> CH₂Cl₂ + Cl•
+This free radicals then attach further and further and makes more free radicals.
+c) Termination :-> Propagation then stop further like this =>
+Cl• + Cl• -> Cl-Cl
+•CH₃ + •CH₃ -> H₃C• + CH₃
+Free radicals then attach with free radicals.

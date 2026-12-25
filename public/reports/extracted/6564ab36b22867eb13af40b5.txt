@@ -1,0 +1,61 @@
+Question 1: The electron is the particle whoose relative charge is -1
+Question 2: The nuetron was discovered by James Chadwick in 1932. It has no electrical charge (It is nuetral).
+Question 3: The atomic number is defined as the number of protons in nucleus of an atom of that element
+Question 4: The maximum number of electrons accomodated in the outermost cell is 8 (eight).
+Question 5: NO ANSWER PROVIDED
+Question 6: Hydrogen is the element which doesnot contain any nuetron in the nucleus.
+Question 7: Isobars are defined as they having different atomic number, but same mass number. ave different elements
+Question 8: Canal rays are the +(positively) charged rays discovered by E. Goldstein, which travel in a dischaged tubes, this lead to the discovery of protons.
+Question 9: i) The protons & the nuetrons are embedded in it & the electrons are revolving around it.
+ii) They have only an electrically nuetral charge.
+Question 10: i) No. of Protons = No. of Atomic number = 11
+ii) No. of Nuetrons = No. of Protons = 11
+iii) No. of electrons = Mass no. - Atomic no. = 23 - 11 = 12
+Question 11: Isotopes are defined as the same elements of have same atomic number but having different mass number. Eg - carbon has 2 isotopes Carbon ¹²₆C & carbon ¹⁴₆C
+Question 12: i Cobalt (Cobalt-60) is used in treating Cancer
+ii Uranium (Uranium-235) is used in a fuel.
+Question 13: Inert gases like Helium & Neon have zero valency because the orbit is completely closed & they have combining combination & valency.
+Question 14: Electronic configuration of:-
+i Oxygen (Z=8)
+| K-shell | L-shell | M-shell | N-shell |
+| 2 | 6 | --- | --- |
+
+ii Magnesium (Z=12)
+| K-shell | L-shell | M-shell | N-shell |
+| 2 | 8 | 2 | --- |
+Question 15: Atomic Number - It is refered to as the number of protons in nucleus of an atom of that element.
+Mass Number - It is refered to as the sum of no. of protons & no. of nuetrons present in an atom.
+Question 16: Rutherford's observation for the experiment were-
+- Most of the particles went straight through the thin gold foil.
+- only a few were deflected by a small angle
+- And, one out of every 12,000 particles were reboundeed/deflected by angle of 180°
+Question 17: X
+Question 18: The postulates of Bohr's model of an atom are-
+i) The electrons of an atom are revolving around the nucleus at a fixed orbit.
+ii) So, the electrons do not loose the charge of and donot collapse into the nucleus because the nucleus has a proton & a nuetron.
+Question 19: X
+Question 20: i) Valency is refered to as the share or take the elements protons or nuetrons from other
+ii) Electronic configuration is refered to as suppose a elements has 86, 8, 9 So, three is the valency.
+iii) Eg - 2, 8, 6 if the last shell has the value more than 3 than the, no. will be subtracted from 8, 8-6=2. So, the valency will be 2.
+Question 21: x = 16.2u
+Mass = 16.2 = 16(x)/100 + 18(p)/100
+100-p/100
+Question 22: 
+| Electrons | Nuetrons | Protons |
+|---|---|---|
+| 1. Negative | Nuetral | Positive |
+| 2. Negligible | mass around one unit | mass around one unit |
+Question 23: Observations
+- Most of the particles had passed straight through the thin-gold foil
+- Only a few particle were deflected by a small angles.
+- And one out of every 12,000 were rebounced/deflected by the angle of 180°
+Question 24: i) Isotopes have the same element & same atomic number havind different mass no. whereas, Isobars are different elements having different atomic numbers but the same mass number.
+ii) & iii) Z=13
+Configuration
+| K shells | L shells | M shells | N shells |
+|---|---|---|---|
+| 2 | 8 | 3 | |
+2,8,3
+Valency is 3.
+Question 25: i) [Diagram of an atom: a central circle labeled 'Nucleus' containing arrows pointing to 'Proton' and 'Nuetrons'. This is surrounded by three concentric circles labeled 'K-shell', 'L-shell', and 'M-shell'.]
+ii) Then, the total no. of electrons will be 8-2=6. . It is Neon.

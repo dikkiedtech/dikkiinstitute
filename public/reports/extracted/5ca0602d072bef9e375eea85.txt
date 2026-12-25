@@ -1,0 +1,42 @@
+Question 1: (b) Work and Torque
+Question 2: (b) velocity
+Question 3: (c) zero
+Question 4: (a) force and inertia
+Question 5: (c) Watt (W)
+Question 6: (b) Angular momentum
+Question 7: (c) zero.
+Question 8: (b) Pressure
+Question 9: (c) Temperature
+Question 10: (d) both Conduction and convection
+Question 11: (b) Heat
+Question 12: (b) 5
+Question 13: (a) Both (A) and (R) are correct true and R is the correct explanation of A.
+Question 14: (a) Both (A) and (R) are true R is the correct explanation of A.
+Question 15: (a)
+Question 16: (a)
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: $\Delta Q = \Delta u + \Delta w$
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: Law of conservation of linear momentum states that the linear momentum is neither destroyed nor conserved it can only change its form from one to another.
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) Hooke's law - It states that the stress is directly proportional to strain.
+Stress ∝ strain
+
+(ii) Young's Modulus - It is the ratio of the longitudinal stress over longitudinal strain.
+SI Unit = $\text{N/m}^2$ or $\text{Pa}$
+Formula
+$\text{Young's Modulus} = \frac{\text{longitudinal stress}}{\text{longitudinal strain}}$
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: (a) Escape Velocity :- It is the minimum velocity required by the body to escape the gravitational pull of a planet.
+Escape Velocity $v_e = \sqrt{\frac{2GM}{R}} = \sqrt{2gR}$
+
+(b) Orbital velocity - It is the minimum velocity required by a body to remain in the orbit.
+Orbital velocity = $\sqrt{2} v_o$

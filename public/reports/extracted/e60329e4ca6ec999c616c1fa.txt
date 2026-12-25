@@ -1,0 +1,55 @@
+Question 1: (a) 0 < P(E) < 1
+Question 2: (c) 1/2
+Question 3: (c) 1/2
+Question 4: (a) 0.22
+Question 5: (c) -1.5
+Question 6: (d) 86/100
+Question 7: (b) 1/26
+Question 8: (a) 1/3
+Question 9: (a) Both (A) and(R) are true and(R) is the explanation of(A)
+Question 10: (a) Both(A) and (R) are true and (R) is the explanation of
+Question 11: (i) TT, HH, TH, HT total outcomes = 4
+(ii) 0, because the coins are two and getting Exactly one head is an impossible event
+(iii) 3/4
+Question 12: (i) 1/2
+(ii) 1/2
+Question 13: good penes=138 defective = 12 total = 138+12 = 150 probability = 138/150 = 69/75 = 23/25 Ans
+Question 14: (i) 2/6 = 1/3
+(ii) 1/6
+Question 15: (i) 6/20
+(ii) 2/20 = 1/10
+Question 16: total marbles= 6+5+9=20
+(i) Blue= 5/20 = 1/4 Ans
+(ii) Yellow = 9/20 Ans
+(iii) 5+9/20 = 14/20 = 7/10 Ans
+Question 17: (i) 12/52
+(ii) 2/52 = 1/26 Ans
+(iii) 13/52
+Question 18: (i) 6/30 = 1/5
+(ii) 24/30 = 12/15
+(iii) 1/5 + 12/15 = 1
+3+12/15
+15/15 = 1 Ans
+Question 19: (i) [text crossed out] 169/668 [crossed out] = 16/66
+(ii) 610/505
+(iii) 1305/1705
+Question 20: (i) 12
+(ii) (a) 1/2
+(b) 1/2
+(c) 1
+Question 21: (i) 88/100
+(ii) [crossed out text] 4/100
+(iii) 12/100
+(iv) 4/100
+Question 22: (i) 81/90
+(ii) 18/90
+(iii) 1
+Question 23: Total=40
+(i) 12/40 = 6/20 = 3/10
+(ii) 6/40 = 3/20
+Question 24: total bulbs=500
+(i) 210/500 [crossed out] 280/500 = 28/50 = 14/25
+(ii) 219/500 [crossed out] = 21/50
+Question 25: total = 250
+(i) 25/250 = 1/10
+(ii) 155/250 = 31/50 R

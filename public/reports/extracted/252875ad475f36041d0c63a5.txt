@@ -1,0 +1,126 @@
+Question 1: C
+Question 2: B
+Question 3: C
+Question 4: A
+Question 5: B
+Question 6: B
+Question 7: A
+Question 8: C
+Question 9: A
+Question 10: A
+Question 11: D
+Question 12: A
+Question 13: Carbon and silicon both belong to group 14 of the periodic table and have 4 valence electrons. However, Carbon is an insulator while silicon is a semiconductor. Because Both Carbon and Silicon has 4 valence electrons, According to Band theory the valence electron of carbon is near the nucleus while in silicon it is very far from the nucleus so it is easy to remove.
+Question 14: The energy band diagram of an n-type semiconductor at a temperature T>OK :-
+[A diagram with two boxes labeled 'Conduction Band' (top) and 'Valence Band' (bottom). A vertical double-headed arrow between them is labeled 'Forbidden Gap' and 'Smaller than 3ev'.]
+Question 15: Difference between Intrinsic and extrinsic semiconductors are :-
+Intrinsic
+* They are Pure.
+* No Impurity/Dopant is added to it.
+* ne = nh = ni
+* ni² = ne nh
+* They are generally tetravalent
+Extrinsic
+* They are not Pure.
+* Impurity/dopant is added to increase the Conductivity.
+* They are of two types (i) n-type (ii) p- type
+Question 16: In forward biasing the p-type semiconductor is connected to positive terminal and n-type is connected to negative terminal. The current flow is negative to positive and electrons in n-type also want to move in p-type. Both the direction of current and electrons become same due to this.
+(a) Depletion region width decreases.
+(b) And after overcoming the barrier potential the current increases.
+Question 17: ni = 5X10²⁸
+nh = 10⁶
+ne = ?
+ni² = ne nh
+ne = ni² / nh
+ne = 5x5x10²⁸x10²⁸ / 10⁶
+ne = 10⁵¹
+Question 18: The circuit diagram of a half-wave rectifier :-
+[A circuit diagram shows an AC input to a transformer. The secondary coil is connected in series with a diode (p-n) and a resistor Rl. Below the circuit, two graphs are drawn. The first, labeled Vin, shows a standard sine wave. The second, labeled Vout, shows the positive half-cycles of the sine wave.]
+* The output will not be continuous.
+* The direction of current will be +ve in forward bias and -ve in reverse bias.
+* During Reverse bias there will be very large resistance so a half-wave rectifier utilizes Only one half of the input AC cycle.
+Question 19: Difference between n-type and p-type semiconductor
+n-type
+* When a pentavalent impurity is doped into a pure silicon crystal it becomes n-type.
+* The majority charge carriers are electrons.
+* The minority charge carriers are holes.
+* Dopant used P, etc.
+p-type
+* When a trivalent impurity is doped into a pure silicon or Ge crystal it become p-type.
+* The majority Charge carriers are holes.
+* The minority Charge carriers are electrons.
+* Dopant used Al, B, etc.
+Question 20: The processes that takes place during the formation of p-n junction are :-
+(i) Diffusion :-
+when electrons move from n-type semiconductor to p-type semiconductor that is known as 'electron diffusion'.
+When holes move from p-type semiconductor to n-type semiconductor that is known as holes diffusion.
+(ii) Drift :-
+when electrons present in p-type semiconductor move towards n-type semiconductor then they are called electron drift or drift electron.
+When holes present in n-type semiconductor move towards p-type semiconductor they are known as hole drift.
+Question 21: p-n Junction diode
+[A small diagram shows a p-n junction with holes (circles) and electrons (dots) on respective sides, next to a diode symbol.]
+(1) In Forward bias :-
+[A circuit diagram of a forward-biased p-n diode connected to a battery.]
+* p-type semiconductor is connected to positive terminal and n-type is connected to negative terminal of the circuit.
+* The current and electrons both move in same direction.
+* The depletion region width decreases.
+* The minimum voltage required to move the electrons is called Knee voltage. For silicon it is 0.7V and for Germenium it is 0.3V
+(2) In Reverse Bias :-
+[A circuit diagram of a reverse-biased p-n diode connected to a battery.]
+* p-type is connected to negative terminal and n-type to positive terminal.
+* The current and electrons both move in opposite direction.
+* Depletion region width. Increases.
+Graph for forward and reverse bias:-
+[A V-I characteristic curve for a p-n junction diode. The first quadrant is labeled 'Forward Bias' and shows the current increasing sharply after the 'Knee Voltage'. The third quadrant is labeled 'Reverse Bias' and shows a small constant current until 'Breakdown Voltage', after which the current increases sharply.]
+Question 22: (a) p-type semiconductor.
+(b) ne = 1.5 X 10¹⁶
+nh = 1.5 x 10¹⁶
+ni² = ne nh
+ni² = 1.5 X 1.5 X 10¹⁶ X 10¹⁶
+ni² = 2.56 X 10³²
+new hole concentration = 4.5 X 10²²
+-> The new electron concentration will be :-
+ne = ni² / new hole concentration
+ne = (2.56x10³²)² / 4.5 X 10²²
+ne = 2.56 X 10³² x 2.56X10³² / 4.5 X 10²²
+ne = 6.5536 X 10⁶⁴ / 4.5 X 10²²
+ne = 1.57 X 10⁴² Approx.
+Question 23: [A three-column table comparing Metals, Insulators, and Semiconductors]
+Metals
+[Diagram of overlapping 'Conduction Band' and 'Valence Band']
+* They overlap each other and share Many electrons.
+Insulators
+[Diagram showing a large 'Forbidden Gap is Greater than 3eV' between 'Conduction Band' and 'Valence Band']
+* They do not share electron.
+Semiconductors
+[Diagram showing a small 'Forbidden Gap is smaller than 3eV' between 'Conduction Band' and 'Valence Band']
+* They share less electrons.
+Question 24: we cannot take one p-type semiconductor slab and one n-type semiconductor slab, and simply join them physically to form a p-n junction because to form p-n junction two processes are done :-
+(i) Diffusion and (ii) Drifting.
+By joining p-type slab and n-type slab these processes are not practically possible.
+Question 25: (i) A single p-n junction diode acts as a half wave rectifier because it conducts only during the forward-biased half cycle.
+(ii) Center-tapped transformer works as filter to remove these ripples in full-wave rectifiers. [A capacitor symbol is drawn]
+(iii) 120 Hz
+(iv) Center tapped transformer.
+Question 26: (i) Doping in a semiconductor is needed to increase the conductivity of the semiconductor.
+(ii) trivalent :- Alluminium (Al)
+pentavalent :- phosphorus (P)
+(iii) As the temperature is increased; the intrinsic carriers concentration ni increases significantly and at a very high temperature, the semiconductor behaves effectively as an intrinsic semiconductor, losing its extrinsic properties.
+Question 27: (a) Full-wave rectifier :-
+[A circuit diagram of a center-tapped full-wave rectifier is shown. It has a transformer with a center-tapped secondary coil, two diodes D1 and D2, and a load resistor Rl.]
+WORKING :-
+* Two diodes D₁ and D₂ are attached used in a full-wave rectifier.
+* A single p-n junction diode conducts only during the forward-biased half cycle.
+* Due to Diode 1 forward biasing R₁ conducts current.
+* Due to Diode 2 forward biasing R₁ again conducts current.
+* However, the output of a rectifier is not pure DC but contains AC ripples.
+* To remove these ripples, filter circuits (using capacitors or inductors) are used across the load resistor.
+(b) The input and output voltage waveforms for the full-wave rectifier :-
+[Two graphs are shown side-by-side. The 'Input' graph shows a complete sine wave. The 'Output' graph shows a full-wave rectified signal, with all half-cycles being positive.]
+Question 28: (a) Forward-biased p-n junction :-
+When both the electrons and the current flows in same direction and the p-type semiconductor is connected to positive terminal and n-type semiconductor is connected to negative terminal, that is said to be Forward-biased p-n junction.
+(b) Forward-biased p-n junction diagram:-
+[A circuit diagram of a forward-biased diode is shown, with the p-side connected to the positive terminal and the n-side to the negative terminal of a battery.]
+Reverse-biased p-n junction diagram:-
+[A circuit diagram of a reverse-biased diode is shown, with the p-side connected to the negative terminal and the n-side to the positive terminal of a battery.]
+(c) The nature of the V-I curve obtained in the reverse bias configuration before breakdown is the current is slowly increasing with the increase in voltage upto a certain point. That point is known as breakdown voltage. After that point the current increases rapidly.

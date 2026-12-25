@@ -1,0 +1,78 @@
+Question 1: (a) (n-1)d¹⁻¹⁰ ns⁰⁻²
+Question 2: (b)
+Question 3: (a) 5.92 BM.
+Question 4: (c) Manganese.
+Question 5: (c) Zr & Hf are almost identical atomic radii
+Question 6: (a) Lanthanoid metals.
+Question 7: (b) V₂O₅.
+Question 8: (b) +3.
+Question 9: (a) Both a & R are true & r is correct explanation of A.
+Question 10: (a) Both a & R are true & R is correct explanation of A.
+Question 11: (a) Both (a) & R are true & R is correct explanation of A.
+Question 12: (a) Both a & R are true and R is correct explanation of A.
+Question 13: Transition metals and their compounds are known to act as excellent catalysts because ① half filled d-orbital. They form complexes and ② due to vacant Valance orbitals they show variable oxidation state.
+Question 14: M²⁺ z=27.
+M = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁷
+Mn²⁺ = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁷
+n=3.
+B.M = √n(n+2).
+√3x5 = √15. = 3.8 B.M.
+Question 15: (a) Transition elements exhibit variable oxidation state because of small energy gap b/w (n-1)d & ns orbital.
+(b) The enthalpies of atomisation of the transition metals are high because it depend on metallic bonding and metallic bonding depend upon valance e⁻. And transition element has valance e⁻ in last sub-orbita orbital.
+Question 16: The dec. in atomic and ionic radius of element is unique and this chemistry of lanthanoids is known as lanthanoids contraction.
+Due to lanthanoids contractions. their is vary in transition element size vary. The size of some element in d-block has same size as that of f-block element.
+Question 17: (a) Cu⁺ is not stable in aqueous solution because.
+Cu (z=29)
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹⁰
+Cu⁺ 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d¹⁰.
+Cu⁺ is stable compound in aqueous solution Cu⁺ lose e⁻ and form unstable compound
+(b) The highest oxidation state of a transition metal is usually exhibited in its oxide or fluoride because transition element form complexes. Oxide also Oxygen has o.s of +2 and fluoride has o.s of +1
+(c) In Crystal lattice, transition element has small vacant space. b/w their compound and this space is filled with small atom called H, B etc. and Compound formed is called interstitial compounds.
+Question 18: (a) Electronic configuration:
+Lanthaniods: 4f¹⁻¹⁴ 5d⁰⁻¹ 6s⁰⁻²
+Actanoids: 5f¹⁻¹⁴ 6d⁰⁻¹ 7s⁰⁻²
+(b) Oxidation state:
+actanoids show variable o.s because small energy gap b/w 5f, 6d, 7s as compared of lanthanoids.
+Comman Oxidation state in lanthanoids and actanoids is +3.
+(c) Chemical reactivity:
+Actanoids are more chemically reactive as compared to lanthanoids because lanthoids has poor shielding effect as compared to lanthanoids.
+Question 19: (a) 2MnO₄⁻ + 16H⁺ →
+(a) 2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 10CO₂ + 2Mn²⁺ + 8H₂O
+(b) MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺
+(c) 10I⁻ + 2MnO₄⁻ + 16H⁺ → 8H₂O + 5I₂ + 2Mn²⁺
+Question 20: (a) E° value of Mn³⁺/Mn²⁺ Couple is highly positive as compared to Cr³⁺/Cr²⁺, because Mn³⁺ loss one e⁻ to form Mn²⁺ stable electronic configuration.
+(b) Cr²⁺ is strong reducing agent as it lose one e⁻ to complete t₂g level whereas Mn³⁺ act as strong reducing oxidising agent because it gain e⁻ to gain form stable unfilled electronic configuration. even though both have a d⁴ electronic configuration.
+Question 21: (i) when NaOH is added to Potassium dichromate it convert in to chromate of yellow colour.
+(i) 2CrO₄²⁻ + 2H⁺ ⇌ Cr₂O₇²⁻ + H₂O
+(ii) 2H⁺ + 2CrO₄²⁻ → Cr₂O₇²⁻ + H₂O
+(iii) Cr₂O₇²⁻ + 3H₂S + 14H⁺ → 2Cr³⁺ + 3S + 6H⁺ + 7H₂O
+Question 22: (i) In middle of 3d series atomic radii remain almost constant because as atomic no inc net nuclear charge inc where as e⁻ add in same d-orbital resulting dec in atomic radius.
+(ii) E°(Cu²⁺/Cu) value is exceptionally positive because in dilute acidic medium Cu displace Hydrogen atom.
+(iii) Second ionisation enthalpy of Cr & Cu are abnormally high because after 1st ionisation enthalpy Cr attain half filled stable electron configuration whereas Cu attain fully filled d-orbital configuration which make their 2nd ionisation enthalpy high.
+Question 23: (a) 2MnO₂ + 4KOH + O₂ → 2K₂MnO₄ + 2H₂O
+3MnO₄²⁻ + 4H⁺ → MnO₂ + 2MnO₄⁻ + 2H₂O
+(b) Manganate ion (MnO₄²⁻)
+Structure: O=Mn(-O⁻)-O⁻=O
+greek.
+Paramagnetic
+Permanganate ion (MnO₄⁻)
+Structure: O=Mn(-O⁻)=O=O
+Purple.
+Diagnetic
+Question 24: (a) Sc³⁺ is colourless because of fully filled d-orbital. Ti³⁺ is coloured because of unfilled d-orbital.
+(b) Because of unfilled d orbital and show variable Oxidation state due to small energy gap b/w (n-1)d & ns.
+(c) Transition metal form alloy easily because of unfilled d-orbital and form strong metallic bonding.
+(d) lowest oxide of a transition metal is basic, whereas the highest oxide is amphoteric or acidic because of Oxidation state.
+(e) Mn²⁺ compounds are more stable than Fe²⁺
+Mn²⁺ 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁵ - half filled stable.
+Fe²⁺ 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁶ - unstable
+Question 25: (a) Mischmetall is alloy form of lanthanoids elements.
+They are used to build bullet, shells
+(b) Ce³⁺ → 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰
+(c) Cr₂O₇²⁻ + 3Sn²⁺ + 14H⁺ → 7H₂O + 2Cr³⁺ + 3Sn⁴⁺
+2MnO₄⁻ + H₂O + I⁻ → MnO₂ + IO₃⁻ + 2H⁺
+Question 26: (a) Actinoids contraction is greater from element to element than lanthonoids contraction because Actinoids has very poor sheilding effect hence than that of lanthanoids.
+(b) HCl is not used to acidify a permanganate solⁿ in volumetric estimations because it use permanganate and lead to invalid outcomes.
+(c) Cr²⁺
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁴
+It gain one e⁻ to form unfilled stable conf.

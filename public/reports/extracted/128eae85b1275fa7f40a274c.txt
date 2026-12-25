@@ -1,0 +1,76 @@
+Question 1: CH3-NH-CH(CH3)-CH3
+N-methyl propan-2-amine (2° amine)
+
+Question 2: The increasing order of their basic strength in aqueous solution :-
+CH3NH2 < (CH3)2NH < (CH3)3N
+
+Question 3: The reagent used in the Hindberg's test to distinguish b/w primary, secondary, and tertiary amines is benzen sulfine Chloride
+
+Question 4: The offensive smelling compound is isocyanide. (foul fishy smell)
+
+Question 5: NO ANSWER PROVIDED
+
+Question 6: Primary amines have higher boiling point than tertiary aminds because primary amines shows hydrogen bonding while I tertiary doesn't do hydrogen to bonding.
+
+Question 7: The chemical formula of the product formed is C6H12NH2
+
+Question 8: The primary amine product has one carbon atom less than to the reactant amine.
+
+Question 9: (A) Both A and R are true and R is correct explanation
+
+Question 10: (A) Both A and R are true and R is correct explanation
+
+Question 11: (i) Carbylamine test is done to distinguish between the Methylamine and dimethylamine.
+(ii) Carbylamine test is done to distinguish between the aniline and N-methylaniline.
+
+Question 12: (i) Amines are basic in nature because there is lone pair of electrons present on them.
+(ii) Aromatic primary amines cannot be prepared by Gabriel Athalimide synthesis due to thire partially double bond character they cannot be seperated easily.
+
+Question 13: Benzene into Aniline :-
+[A diagram shows a benzene ring, with an arrow labeled "nitration" pointing to a nitrobenzene ring. From the nitrobenzene ring, an arrow labeled "reduction" points to an aniline ring (benzene with an NH2 group).]
+
+Question 14: The following compounds in increasing order of solubility in water:-
+C6H5NH2 < (C2H5)2NH < C2H5NH2
+Reason:-
+
+Question 15: (i) Carbylamine reaction:- When a primary amine is heated with Chloroform and alcoholic potassium hydroxide is forms isocyanide.
+(ii) Diazotisation :- The conversion of primary aromatic amines into diazonium salt is known as diazotisation.
+
+Question 16: (i) C6H5NH2 + CHCl3 + 3KOH --Δ--> C6H12NC + 3KCl + 3H2O
+(ii) C6H5N2+Cl- + H3PO2 + H2O -> C6H6N2 + H3O3 + HCl
+(iii) CH3CONH2 + Br2 + 4NaOH -> CH3NH2 + Na2CO3 + 2NaBr + H2O
+
+Question 17: [The following text is written and then completely scribbled out, making it largely illegible. What can be deciphered is: (C6H5)2NH ... (C2H5)2NH ...]
+
+Question 18: C6H5NO2 --Fe/HCl--> A --NaNO2/HCl, 273K--> B --H2O, Δ--> C
+A = C6H5NH2
+B = C6H5N2+Cl-
+C = C6H5OH + N2 + HCl
+
+Question 19: NO ANSWER PROVIDED
+
+Question 20: (i) (C2H5)3N > (C2H5)2NH > C2H5NH2 > NH3
+(ii) C2H5NH2 < C2H5OH < (CH3)2NH
+(iii) (C2H5)2NH < C6H5NHCH3 < C6H5NH2
+
+Question 21: NO ANSWER PROVIDED
+
+Question 22: Primary Amines :- The amines which shows attachment with only one Carbon.
+R-NH2
+Chemical eq :- CH3-NH2 (Methylamine)
+Secondary Amines :- The amines which shows attachment with two carbons.
+R-NH-R
+chemical eq:- CH3-NH-CH(CH3)-CH3
+N-methyl propan-2-amine.
+Tertiary Amines :- The amines which shows attachment with 3 carbons.
+R-N(R)-R
+Chemical eq :- CH3-N(CH3)-CH3
+
+Question 23: NO ANSWER PROVIDED
+
+Question 24: (i) Gabriel phthalimide synthesis :-
+[A series of hand-drawn diagrams illustrating a reaction. The diagrams show:
+1. A structure of phthalimide reacting with K+X- to form potassium phthalimide.
+2. The potassium phthalimide reacts with NRX- to form N-alkylphthalimide.
+3. A subsequent arrow points to a reaction involving 'NR + X-' and 'OH-' leading to an opened ring intermediate.
+4. A final arrow points to a structure of a phthalate salt plus the text '+NR2X-'.]

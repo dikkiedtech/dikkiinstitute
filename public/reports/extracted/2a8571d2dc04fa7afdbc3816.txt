@@ -1,0 +1,152 @@
+Question 1: (c)
+Question 2: (c)
+Question 3: (b)
+Question 4: (b)
+Question 5: (d)
+Question 6: (b)
+Question 7: (c)
+Question 8: (a)
+Question 9: (b)
+Question 10: (a)
+Question 11: (a)
+Question 12: (c)
+Question 13: (b)
+Question 14: (a)
+Question 15: (c)
+Question 16: (b)
+Question 17: 
+Rate of reaction
+(i) It is defined as the change in conch of any reactant or product per unit time.
+(ii) Units are mol L⁻¹ s⁻¹.
+
+Rate constant
+(i) It is a mathematical expression which determine the actual rate of the chemical eqⁿ.
+(ii) units are depend on order of a reaction.
+Question 18: Now, the reaction is second order.
+rate => k[x]²
+(i) Doubled:-
+rate => k[2x]²
+rate => 4kx²
+Rate becomes 4 times.
+(ii) halved:-
+rate => k[1/2 x]²
+=> 1/4 kx²
+rate becames one-fourth.
+Question 19: Given :- k => 60s⁻¹
+Now,
+t => (2.303/k) log a/(a-x)
+=> (2.303/60) Log 1/(1/16)
+=> (2.303/60) log 16
+=> (2.303 x 0.12)/60
+=> (2.303 x 12)/(60 x 10)
+=> 1/5 x 0.2303
+=> 0.2 x 0.2303
+=> 0.04606
+=> 4.606 x 10⁻² ans
+Question 20: 2H₂ + O₂ -> 2H₂O
+Rate => -1/2 d[H₂]/dt = -d[O₂]/dt = 1/2 d[H₂O]/dt
+Relation- -d[O₂]/dt = 1/2 d[H₂O]/dt
+Question 21: The rate of a reaction increases as surfaces area increases. Example a long branch of wood takes more time to burn as compared to small wood chirp.
+Question 22: Now,
+For zero order rⁿ :-
+Rate = k[A]⁰
+Now,
+x dx => kdt
+On Integrating
+x => kt + C
+At, x=0, t=0 the c is also zero.
+On substituting the value of c => x => kt
+Graph:-
+A plot with "Conc" on the y-axis and "time ->" on the x-axis. A horizontal line is drawn.
+Question 23: NO ANSWER PROVIDED
+Question 24: Given:- T₂ => 313K
+T₁ => 293K
+Now,
+Ea => 2.303 / (8.314 x 0.6021) [ (T₂-T₁)/(T₁T₂) ]
+=> 2.303 / (8.314 x 0.6021) [ (313-293)/(313x293) ]
+Question 25: Given t => 40 min
+Now,
+k => (2.303/t) log a/(a-x)
+=> (2.303/40) log (100/(100-30))
+=> (2.303/40) log (100/70)
+=> (2.303/40) [log 10 - log 7]
+=> (2.303/40) [1 - 0.845]
+=> (2.303 x 0.155)/40
+=> 0.08924125 x 10⁻¹
+=> 8.924125 x 10⁻³ ans
+Now,
+t₁/₂ => 0.693/k
+=> (0.693 x 10³)/8.924125
+Question 26: (i) Threshold Energy :- Threshold Energy is defined as the sum of activation energy and average kinetic energy of reactant molecules.
+(ii) Collision frequency :- The no. of collision per unit time per unit volume of reactant mixture is known as collision frequency.
+(iii) Activated Complex :- The reaction which takes through out two or more steps.
+Question 27: (i) Concentration of B is tripled :-
+Rate = k[A]¹[B]²[C]⁰
+=> k[A]¹[3B]²[C]⁰
+=> 9kAB²
+Rate becomes 9 times.
+(ii) Concⁿ of A and B are doubled
+Rate = k[A]¹[B]²[C]⁰
+=> k[2A]¹[2B]²[C]⁰
+=> 8kAB²
+Rate became 8 times.
+(iii) Volume of reacting vessel is halved then rate of reaction is doubled.
+Question 28: The reaction with molecularity 2 but order of reaction as one is called psvedo first order reaction.
+eg:-
+H₂O₂ -> H₂ + 1/2 O₂
+OR
+The reaction which depend on the concentration of only one of the reactanct is called psvedo first order eqⁿ.
+Question 29: NO ANSWER PROVIDED
+Question 30: (b) Yes.
+(a) k => 2.303/t log a/(a-x)
+t₁/₂ => 0.693/k
+Question 31: (a) R -> P
+Rate => -d[R]/dt => k[R]¹
+∫(from Ro to R) d[R]/[R] => ∫ kdt
+[Log R](from Ro to R) => k[t](from 0 to t)
+Log Rₜ - Log R₀ => kt
+log(Rₜ/R₀) => kt
+OR
+k => 2.303/t log (R₀/Rₜ)
+
+(b) Given:-
+t₁/₂ => 120 min.
+k => 0.693/120
+k => 0.00895
+Now,
+t₉₀% => 3.3 t₁/₂
+=> 3.3 x 120
+=> (120 x 33)/10
+=> 396 min
+Question 32: (a)
+Molecularity of a rⁿ
+i) It is defined as no. of ions, atoms or molecules must collide simultaneously as to result into a chemical reaction.
+ii) It can never be zero or negative.
+
+order of a rⁿ.
+i) It is the sum of the exponents of the concⁿ of reactant molecules.
+ii) It can be zero or negative.
+
+(b)
+r₂ => 7.2 x 10⁻² = k [0.3]ᵅ[0.2]ᵝ
+r₄ => 2.4 x 10⁻² = k [0.4]ᵅ[0.1]ᵝ
+r₁ => 6.0 x 10⁻³ = k [0.1]ᵅ[0.1]ᵝ
+from r₄ and r₁
+r₄/r₁ => (2.4 x 10⁻²)/(6.0 x 10⁻³) = (k[0.4]ᵅ[0.1]ᵝ)/(k[0.1]ᵅ[0.1]ᵝ)
+4 => [0.4/0.1]ᵅ
+[4]¹ => [4]ᵅ
+α => 1
+Now,
+r₃ => 2.88 x 10⁻¹ = k[0.3]ᵅ[0.4]ᵝ
+r₂ => 7.2 x 10⁻² = k[0.3]ᵅ[0.2]ᵝ
+r₃/r₂ => (2.88 x 10⁻¹)/(7.2 x 10⁻²) => ([0.4]/[0.2])ᵝ
+=> 4 = [2]ᵝ
+=> [2]² = [2]ᵝ
+β => 2
+α => 1, β => 2
+order of rⁿ is 3
+Question 33: Activation Energy :- Activation energy is the energy difference btw threshold energy and average kinetic energy of reactant molecule.
+OR Extra amount of energy in which reactant
+Svante Arrhenius proposed a quantitive relation b/w temperature and the rate constant
+k => Ae⁻ᴱᵃ/ᴿᵀ
+Acc. to this eqⁿ the reaction rate depends on the activation energy (Ea), which is the minimum extra amount of energy absorbed by the reactant molecules to form the activated complex. A Catalyst provides an alternate pathway by lowering the activation energy, thus speeding up the reaction.

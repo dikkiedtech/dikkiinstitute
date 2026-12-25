@@ -1,0 +1,58 @@
+Question 1: (a) (n-1)d¹⁻¹⁰ ns⁰⁻²
+Question 2: (c) Sc³⁺
+Question 3: (a) 5.92 BM
+Question 4: (c) Manganese (Mn)
+Question 5: (c) Zr & Hf have almost identical atomic radii.
+Question 6: (a) Lanthanoid metals
+Question 7: (b) V₂O₅
+Question 8: (b) +3
+Question 9: (a) Both A & R are true & R is the correct exp. of A.
+Question 10: (d) A is false but R is true.
+Question 11: (a) Both A & R are true & R is the correct exp. of A
+Question 12: (a) Both A & R are true & R is the correct exp. of A.
+Question 13: Transition metals have ability to adopt multiple oxidation states & form Complexes Transition metals because of their variable valencies Vacant d orbitals form unstable intermediate compounds & provide a new path with lower activation energy for the rxn.
+Eg. 2I⁻ + S₂O₈²⁻ --Fe³⁺--> I₂ + 2SO₄²⁻ Catalyst Fe³⁺
+Steps
+2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂
+2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻
+Question 14: NO ANSWER PROVIDED
+Question 15: (a) ns & (n-1)d electrons of transition metal have very little diff in energies. Hence both can participate in bonding which results in variable oxid state when ns electrons take part in bonding, they exhibit lower oxidation state whereas then (n-1)d electrons along with ns electrons participate in bonding they exhibit variable oxidation state.
+(b) The enthalpies of atomization of a transition metals are high because they have a large no. of unpaired electrons & hence have strong metallic bonding.
+Question 16: The overall decrease in atomic & ionic radii from Lanthanum to lutetium (the Lanthanoid Contraction) is a unique feature in the chemistry of the lanthanoids. This steadily decrease in atomic & ionic size with the increase in atomic no. is called Lanthanoid Contraction. This causes the radii of the members of the third transition series to be very similar to those of the corresponding members of the second series.
+It's Consequences
+(i) It causes the radii of the members of the third transition series to be very similar to those of the corresponding members of the second series. The almost identical radii of Zr (160pm) & Hf (159pm), have almost similar sizes.
+(ii) Difficulty in separation of lanthanoids.
+Question 17: (a) Copper (I) is unstable in aqueous solⁿ, hence undergo disproportionation.
+2Cu⁺ → Cu²⁺ + Cu
+The stability of Cu²⁺(aq) rather than Cu⁺(aq) is due to much more negative ΔhydH (Hydration enthalpy) of Cu²⁺(aq) than Cu⁺ which compensates more for second Ionisation enthalpy of Cu.
+(b) Transition metals show their highest oxidation states in oxides & fluorides for the following two reason.
+• Fluorine (F) is the most electronegative element in the periodic table & oxygen (O) is the second most electronegative. Because of this electronegativity they process strong oxidising power & enabling them to pull an.
+(c) In the crystal lattice, transition elements have interstitial vacant spaces into which small sized non-metal atoms such as hydrogen, carbon, or nitrogen are trapped, these compounds are known as interstitial compounds.
+Question 18: (a) Electronic Configuration
+In lanthanoids 4f-orbitals are progressively filled so their electronic config. is 4f¹⁻¹⁴ 5d⁰⁻¹ 6s² whereas in actinoids 5f-orbitals are progressively filled so their electronic config. is 5f¹⁻¹⁴ 6d⁰⁻¹ 7s².
+(b) Oxidation states
+Lanthanoid show +3 oxidation state. Some elements show +2 & +4 oxidation states also. Actinoids show +2, +4, +5, +6, +7 oxidation states. Although +3 & +4 are most common.
+(c) Chemical reactivity
+Actinoids are more reactive than lanthanoids due to bigger atomic size & lower ionization energy.
+Question 19: (i) oxidation half rxⁿ
+C₂O₄²⁻ → 2CO₂ + 2e⁻
+Question 20: (b) Electronic config.
+Cr²⁺ → 1s²2s²2p⁶3s²3p⁶4s⁰3d⁴
+(a)
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: (a) Potassium permanganate is prepared by fusion of (pyrolusite ore) MnO₂ with an alkali metal hydroxide & an oxidising agent like KNO₃.
+2MnO₂ + 4KOH + O₂ → 2K₂MnO₄ + 2H₂O
+This produces the dark green K₂MnO₄ which disproportionates in a neutral or acidic sol. to give permanganate.
+3MnO₄²⁻ + 4H⁺ → 2MnO₄⁻ + MnO₂ + 2H₂O
+(b) * Manganate Ions
+* Permanganate Ions
+Question 24: μ = √n(n+2) BM
+μ = √3(3+2)
+= √3x5
+= √15 ≈ 3.87BM
+Question 25: NO ANSWER PROVIDED
+Question 26: (a) They have lower ionization energy & less effective nuclear charge therefore more no. of valence electrons can take part in bond formatn. Also there is very less diff. b/w the energy of 5f, 6d, 7s orbitals.
+(a) (i) Shows maximum no. of valence e- from the transition metal.
+(b) Element: Cerium or Terbium
+It is a strong reducing oxidizing agents.

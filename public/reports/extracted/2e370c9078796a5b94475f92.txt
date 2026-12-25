@@ -1,0 +1,52 @@
+Question 1: (c) Edward wilson.
+Question 2: (c) 7 million.
+Question 3: (c) Habitat Jass and fragmentation
+Question 4: (c) Zoological Parks.
+Question 5: (a) log S = log C + Z log A
+Question 6: (b) Birds
+Question 7: (b) Low species richness and low endemism.
+Question 8: (b) Cichlid fish.
+Question 9: (a) Both (A) and (R) are true and (R) is the correct explanation of A.
+Question 10: (b)
+Question 11: (a)
+Question 12: (c)
+Question 13: • In-situ Conservation; The approach when threatened plants and endangered species are protected and take care with their natural habitat. for example: Biosphere reserves, National Parks, etc.
+• Ex-situ Conservation (off-site conservation); The approach when threatened plants and species are protected and placed in a special settings and humans are arranged for care of them. For example: Zoological parks, Botanical gardens, etc.
+Question 14: NO ANSWER PROVIDED
+Question 15: Endemism: Endemism is defined as the biodiversity is strictly confined to a particular region and not found anywhere else on the earth.
+• Two Biodiversity hotspots present in India is:
+(i)
+(ii)
+Question 16: The four products that humans derive directly from nature forming narrowly utilitarian arguments are;
+(i) Oxygen production of plants, (ii) food (like cereals, pulses), (iii) firewood, (iv) Industrial product and (v) Pharmaceuticals.
+Question 17: NO ANSWER PROVIDED
+Question 18: 'The Evil Quartet' represents the four major causes of biodiversity loss are:
+(i) Habitat loss and fragmentation,
+(ii) Over-exploitation,
+(iii) Alien species invasion,
+(iv) Co-extinction.
+• Alien species invasion: When alien species are introduced unintentionally or deliberately for whatever purpose, some of them turn invasive or cause the decline and extinction of indigenous species. The environmental damage caused and the threat posed to our native species by invasive weed species like carrot grass, Lantana and water hyacinth are well known. The recent illegal introduction of the African catfish for aquaculture purpose is posing a threat to the indigenous catfishes in our rivers.
+Question 19: Graph: [A graph is drawn with the y-axis labeled "Species Richness" and the x-axis labeled "Area (A) ->". It contains a curve labeled "S=CA^Z" and a straight line labeled "Log S = Log C + Zlog A". The straight line is also noted as "Log-Log Scale".]
+• On a normal scale, the relationship between species richness and Area (A) is the rectangular hyperbola and the logarithmic scale has the relationship between species richness and Area A is straight line and the equation is given:
+Log S = Log C + Z log A
+where,
+S = species richness
+C = C is the Y-intercept
+Z = Z is the slope of the line (regression coefficient).
+A = A is Area
+Question 20: Broadly utilitarian: (i) A Broadly utilitarian arguments for the conservation of biodiversity is that it Emphasises, the indirect, tangible ecosystem services that provides by the humans not derive (vital) directly from the nature.
+(ii) In this we have medicines, that formed by pharma companies and taken by nature for prepare medicines.
+(iii) It includes
+Question 21: • Tilman found that long term ecosystem experiments using plots with more species showed less year to year variation in total biomass.
+• His experiments also demonstrated that the biodiversity decreases day by day and the
+Question 22: Two regions in india where they are found:
+(i) Khansi and Jaintia Hills in Meghalaya,
+(ii) Aravali Hills in Rajasthan.
+Question 23: (i) Water hyacinth is known as the 'Terror of Bengal'.
+(ii) Alien species when introduced into a new geographical region, the extinction of indigenous species become highly invasive.
+(iii) The recent illegal introduction of the African catfish (Clarias gariepinus) for aquaculture purposes is posing a threat to the indigenous catfishes in our rivers.
+Question 24: (i) The Earth Summit was held in Rio de Janeiro in 1992.
+(ii) The two main objectives is that it called upon all nations to take appropriate policy and legal measures for the conservation of biodiversity and sustainable use of its benefits.
+(iii) In a follow up World summit on sustainable development was held in 2002 in Johannesburg, South Africa, where 190 countries pledged their commitment, that they will safe animals that extinct day by day.
+Question 25: <Genetic is crossed out> (a) Genetic Diversity: In this diversity
+Question 26: Habitat loss and fragmentation is the most important cause driving animals and plants to extinction for example: Amazon rain forest, its habitat loss takes animals and plants to extinction because this forest has many species like reptiles, mammals, fishes and other animals, so they want many geographical region to for shelter, so this is the most Important cause driving animals and plants to extinction.

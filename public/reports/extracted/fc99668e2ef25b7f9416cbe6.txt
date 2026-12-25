@@ -1,0 +1,49 @@
+Question 1: ambident nucleouphile:- ambident nucleoupihile can be defined as the nuclophile which can attack a carbon from both side.
+Question 2: Because If chloroform, sunlight falls on in reaction with sunlight it will become poisnous.
+Question 3: 4-Bromo-Pent-1-ene
+Question 4: 1-Bromo butane undergoes SN₂ reaction faster because
+Question 5: enatiomers can be defined as the steriomer atoms which are nonsuperimposable images of each other for eg: (S)-latic acid, (R)-latic acid
+Question 6: Markovnikov's rule:- In this rule hydrogen is attached to the carbon having more no. of hydrogen.
+Question 7: 2-chlorobutane
+Question 8: Finkelstien reaction.
+Question 9: haloalkanes are more reactive than haloarenes towards nucleophic substitution reactions because haloalkanes has weak bond with halogens i.e nuclophile can attack from both back and front side whereas in case of haloarenes the nuclophile can't attack because there is strong bond due to resonance.
+Question 10: Wurtz-fittig:- (Benzene ring)-Cl + 2Na + Cl-CH₃ → (Benzene ring)-CH₃ + 2NaCl
+Question 11: racemization:- The reaction in which there is 50 50 propotion of enatiomers and having zero rotation because due to equal propotion rotation of one enatiomers cancel out rotation of other this is called recamisations racemisation take place only in SN₁ mecanism because in SN₁ racemisation occurs only in case of superimposable images and in SN₁ only chairal images are formed.
+Question 12: Chloromethane < bromomethane < dibromomethane < Bromoform
+Question 13: Chlorobenzene is more reactive than benzyl chloride towards aqueous NaOH, because, chlorobenzene is more symetrical than benzyl chloride and fit more properly in crystal lattics.
+Question 14: Cl-CH₂-CH₂-CH₂-CH₂-CH₃ + NaI → I-CH₂-CH₂-CH₂-CH₂-CH₃ + NaCl
+Question 15: Swartz reaction:- R-Br + AgF → R-F + AgBr
+Question 16: R'-C(R)(R''')-X + Nu⁻ → [Nu---C(R)(R')(R''')---X] → Nu-C(R')(R'')(R''')
+CH₃-C(CH₃)(CH₃)-X + Nu → [Nu---C(CH₃)(CH₃)---X] → Nu-C(CH₃)(CH₃)CH₃
+concept of inversion
+Concept of inversion: The nucleophile attacks from the back side and weaken the bond of Halogen and this is concept of inversion.
+Question 17: (i) CH₂=CH-CH₃ + NaOH → HO-CH₂-CH₂-CH₃ + Na
+(ii) C₂H₅Br + NaF → CH₂=CHF + NaOH
+(iii) (Benzene ring)-Na + NaOH → (Phenol) + 2Na Benzylic alchol
+Question 18: Sandmeyer
+ArN₂⁺X⁻ --(HCl/CuCl)--> ArCl + N₂
+ArN₂⁺X⁻ --(HBr/CuBr)--> ArBr + N₂
+ArN₂⁺X⁻ --(KCN/CuCN)--> ArCN + N₂
+Question 19: (i) Phenol test (Phenol molecule drawn) Test
+(ii) C₂H₅Cl + KOH → C₂H₅OH + KCl
+(iii) CH₃-CH(Br)-CH₂-CH=CH₂ --(alcholic KOH)--> CH₂=CH-CH₂-CH₂-CH₃ + H-Br
+(iv) R-C(R)(R)-X + NaOH → R-C(R)(R)---X + NaOH → R-C(R)(R)⁺ → R-C(R)(R)-OH + NaX
+This is the detailed machenism of the nuclophic substution of a primary alkyl halide.
+Question 20: (a) CH₃CH₂CH₂Br --(Alc. KOH)--> CH₂=CH-CH₃ --(HBr / etherse)--> CH₃-CH(Br)-CH₃
+CH₃-CH(Br)-CH₃ --(aq KOH)--> CH₂=CH-CH₂Br
+Question 21: (i) CH₃CH₂Br + AgCN → CH₃CH₂CN + AgBr
+(ii) CH₃CH=CH₂ + HBr → CH₃-CH(Br)-CH₃
+(iii) C₆H₅Cl + HNO₃ --(Conc H₂SO₄)--> C₆H₅OH + HCl + NO₂↑
+Question 22: Retention of configuration:- Retention of configuration can be defined as the atoms which there is no change in symetry during chemical reaction.
+inversion of configratution:- In which there is change in symetry during the chemical reaction.
+Question 23: (a) Alkyl halides through polar are immiscible in water because the Alkyle halides has strong H bonding which donot break easily.
+(b) gignard reagent should prepared under Strickly anhydrous conditions because the gignard reagent is reactive to moisture it explode (brust) when come in contact with moisture.
+(c) Because of steric hidrance -NO₂ at orthro and para position -NO₂ has good good symetry and fix good in crystal lattics.
+(d) Because of steric hidrance good symmetry of p-Dichlorobenzene it fits good in crystal latics this is the reason para has high metting point than ortho and para.
+(e) because products by using Thionyl chlorides are in gaseous state and pure alkyl chloride is made only left as product.
+Question 24: 
+| SN₁ | SN₂ |
+|---|---|
+| Kinematics | Less kinematics | There is more kinematics in SN₂ reaction |
+| Sterochemistry | It has good sterochemistry i.e it goes under racimisation | It has bad steriochemistry it goes under inversion. |
+Question 25: CH₃COCl --(AlCl₃)--> CH₃COAl + Cl₄

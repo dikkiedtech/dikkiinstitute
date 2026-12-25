@@ -1,0 +1,85 @@
+Question 1: D
+Question 2: B
+Question 3: B
+Question 4: C
+Question 5: B
+Question 6: C
+Question 7: C
+Question 8: A
+Question 9: A
+Question 10: B
+Question 11: A
+Question 12: D
+Question 13: A
+Question 14: B
+Question 15: A
+Question 16: (C)
+Question 17: (D)
+Question 18: (A)
+Question 19: (i) Cell Constant :-
+(ii) Primary Batteries:-
+A primary Battery is one where the reaction occurs only once and after use over a period of time, it becomes dead.
+Question 20: m = 1.27g
+m = Zu
+Z = 63.5 X 96500 / 2
+u = m/z = 1.27x2 / 63.5x96500
+i = 2
+i = u/t
+t = u/i = 1.27x2 / 63.5x96500x2
+t = 35.3 min
+Question 21: The anode and Cathode reactions that occurs in a dry cell (Leclanche cell) :-
+Anode :- Zn -> Zn²⁺ + 2e⁻
+Cathode :- MnO₄ + NH₄²⁺ -> MnO(OH) + NH₃
+overall reaction:-
+Zn + MnO₄ + NH₄²⁺ -> Zn²⁺ + 2e⁻ + MnO(OH) + NH₃
+Question 22: Faraday's First Law of electrolysis :-
+It states that the chemical reaction which occurs between the two electrodes is directly proportional to the electric energy produced by the electrolyte.
+The charge required for the reduction of 1 mole of MnO₄⁻ to Mn²⁺ is -7e⁻.
+Question 23: The conductivity of a solution decreases with dilution whereas molar conductivity increases with dilution because the molar conductivity for strong electrolytes increases with dilution and the conductivity of strong electrolytes decreases with dilution. The variation of molar conductivity with concentration for strong and weak electrolytes is different.
+Question 24: Λm° for NaCl = 126.4 S.cm.mol⁻¹
+Λm° for HCl = 425.9 S.cm².mol⁻¹
+Λm° for CH₃COONa = 91.0 S.cm².mol⁻¹
+Λm° for CH₃COOH :-
+Question 25: The function of a Salt Bridge in a Galvanic cell is to neutralize the increased amount of charges in the electrolytes.
+In the electrolyte where +ve Charge is very high salt bridge provides it -ve Charge and balance. Same in Other electrolyte where -ve Charge is more salt bridge give +ve to it.
+The two electrolytes which are commonly used in a salt bridge are
+Question 26: Given :- E°Mg²⁺/Mg = -2.37 V, E°Cu²⁺/Cu = +0.34 V
+EMF = E cathode - E anode
+EMF = 0.34 - (-2.37)
+EMF = 2.71 V
+The Nernst equation for the cell :
+Mg(s) | Mg²⁺(0.001 M) || Cu²⁺(0.0001 M) | Cu(s)
+Ecell = E°cell - 0.059/n log₁₀ [P]/[R]
+Ecell = E°cell - 0.059/2 log₁₀ (10⁻⁴)/(10⁻³)
+Ecell = 2.71 - 0.059 X -1 / 2 log₁₀10⁻¹
+Ecell =
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: (i) for strong electrolytes, Λm increases slowly with dilution and can be represented by the equation Λm = Λm° - A√C
+(ii) For weak electrolytes, the variation is very large at lower concentration, and Λm° cannot be obtained by extrapolating the graph to zero Concentration.
+(iii) Λm = 16.5 S.cm².mol⁻¹
+Λm° = 390.5 S.cm².mol⁻¹
+Question 32: (i) Mercury cell
+(ii) Zn and MnO₄
+(iii) Zn + MnO₄ + NH₄²⁺ -> Zn²⁺ + 2e⁻ + MnO(OH) + NH₃
+Question 33: (a) Kohlrausch's Law :-
+It states that infinite dilution, each ion makes a definite contribution to equivalent conductance of an electrolyte depending on the nature of the other ion of the electrolyte
+Kohlrausch's Law of independent migration of ions helps in calculating Λm° for weak electrolytes.
+Λm = Λm° - A√C.
+Question 34: (a) SHE :-
+SHE stands for Standard Hydrogen Electron which is used to Calculate the EMF of a single cell.
+when SHE is placed at Cathode it gives the value of anode and when SHE is placed at anode it gives the value of Cathode.
+Construction :-
+[Diagram of an electrochemical cell with two beakers. A label points to the cathode setup: "SHE is placed at Cathode to get the value of anode".]
+Question 35: (a) The Nernst equation :-
+Ecell = E°cell - 0.059/n log₁₀ [P]/[R]
+Sn(s) | Sn²⁺(0.050M) || H⁺(0.020M) | H₂(g, 1bar) | Pt(s)
+Given :- E°Sn²⁺/Sn = -0.14V
+Ecell = -0.14 - 0.59/2 log₁₀ (0.020)/(0.050)
+(b) Difference between metallic conduction and electrolytic Conduction :-
+Metallic
+The flow of electrons in any metals is called metallic Conduction.
+Electrolytic
+The flow of electrons in any electrolyte is called electrolytic Conduction.

@@ -1,0 +1,171 @@
+Question 1: (b)
+Question 2: (a)
+Question 3: (b)
+Question 4: (a)
+Question 5: (b)
+Question 6: (b)
+Question 7: (a)
+Question 8: (b)
+Question 9: (b)
+Question 10: (d)
+Question 11: (b)
+Question 12: (b)
+Question 13: (b)
+Question 14: (a)
+Question 15: (d)
+Question 16: (c)
+Question 17: (d)
+Question 18: (d)
+Question 19: (a)
+Question 20: (a)
+Question 21: $\cos^{-1}\left(\frac{1}{2}\right) + 2\sin^{-1}\left(\frac{1}{2}\right)$
+$\cos^{-1}\left(\cos\frac{\pi}{3}\right) + 2\sin^{-1}\left(\sin\frac{\pi}{6}\right)$
+$\frac{\pi}{3} + 2\left(\frac{\pi}{6}\right)$
+$\frac{\pi}{3} + \frac{\pi}{3} = \frac{2\pi}{3}\text{ Ans}$
+Question 22: $V = 4\pi r^2$
+$\text{Diff w.r.t } r$
+$\frac{dv}{dr} = 4\pi \times 2r$
+$\frac{dv}{dr} = 4\pi \times 2 \times 10$
+$\frac{dv}{dr} = 80\pi\text{ cm}^3/\text{cm Ans}$
+Question 23: $\int \frac{e^{\tan^{-1} x}}{1+x^2}\,dx$
+$\text{let }\tan^{-1} x = t$
+$\frac{1}{1+x^2}\,dx = dt$
+$= \int e^t \cdot dt$
+$= e^t + c$
+$= e^{\tan^{-1} x} + c\text{ Ans}$
+Question 24: $\vec{a} = 2\hat{i} + \lambda\hat{j} + \hat{k}\ ,\ \vec{b} = \hat{i} - 2\hat{j} + 3\hat{k}$
+$\text{If }\vec{a}, \vec{b}\text{ is perpendicular to each other then }\vec{a}\cdot\vec{b} = 0$
+$\vec{a}\cdot\vec{b} = 0$
+$(2\hat{i} + \lambda\hat{j} + \hat{k})\cdot(\hat{i} - 2\hat{j} + 3\hat{k}) = 0$
+$2\times 1 - 2\lambda + 3\times 1 = 0$
+$2 - 2\lambda + 3 = 0$
+$-2\lambda + 5 = 0$
+$2\lambda = 5$
+$\left(\lambda = \frac{5}{2}\right)\text{ Ans.}$
+Question 25: $E = \{1, 3, 5\}\text{ and } F = \{2, 3\}$
+$P(E/F) = \frac{n(E\cap F)}{n(F)}$
+$P(E/F) = \frac{1}{2}$
+$P(F/E) = \frac{n(F\cap E)}{n(E)}$
+$P(F/E) = \frac{1}{3}\text{ Ans}$
+Question 26: $x = a(\theta - \sin\theta)\quad y = a(1+\cos\theta)$
+$\frac{dy}{dx} = ?$
+$x = a(\theta - \sin\theta)$
+$\text{diff w.r.t }\theta$
+$\frac{dx}{d\theta} = a \times \frac{d}{d\theta}(\theta - \sin\theta) + \theta - \sin\theta \times \frac{da}{d\theta}$
+$\frac{dx}{d\theta} = a \times (1 - \cos\theta) + \theta - \sin\theta \times \frac{da}{d\theta}$
+$\frac{dx}{d\theta} = a - a\cos\theta + \theta - \sin\theta \times \frac{da}{d\theta}$
+
+$y = a(1+\cos\theta)$
+$\text{diff w.r.t }\theta$
+$\frac{dy}{d\theta} = \frac{d}{d\theta} a(1+\cos\theta)$
+$\frac{dy}{d\theta} = a \times \frac{d}{d\theta}(1+\cos\theta) + 1+\cos\theta \times \frac{da}{d\theta}$
+$\frac{dy}{d\theta} = a(-\sin\theta) + 1+\cos\theta \times \frac{da}{d\theta}$
+$= -a\sin\theta + 1+\cos\theta \times \frac{da}{d\theta}$
+
+$\frac{dy}{dx} = \frac{a - a\cos\theta + \theta - \sin\theta \times \frac{da}{d\theta}}{-a\sin\theta + 1+\cos\theta \frac{da}{d\theta}}$
+$\frac{dy}{dx} = \frac{a(1-\cos\theta) + \theta - \sin\theta \times \frac{da}{d\theta}}{-a\sin\theta + 1+\cos\theta \frac{da}{d\theta}}$
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: $Z = 200x + 500y$
+$x + 2y \ge 10\quad 3x + 4y \le 24\quad x \ge 0,\ y \ge 0$
+$x + 2y = 10$
+| $x$ | 0 | 10 |
+|---|---|---|
+| $y$ | 5 | 0 |
+$(0,5)\ (10,0)$
+
+$3x + 4y = 24$
+| $x$ | 0 | 8 |
+|---|---|---|
+| $y$ | 6 | 0 |
+$(0,6)\ (8,0)$
+
+$x = 0\quad y = 0$
+
+[Graph plotted with axes and shaded feasible region bounded by vertices $(0,5), (0,6), (8,0), (10,0)$]
+
+$x + 2y \ge 10$
+$(0,0) \implies 0 \ge 10\text{ No}$
+
+$3x + 4y \le 24$
+$(0,0)\text{ yes} \implies 0 \le 24$
+
+$Z = 200x + 500y$
+$(8,0)$
+$200 \times 8 + 500 \times 0$
+$= 1600\text{ Minimised}$
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: $A = \begin{bmatrix} 2 & -3 & 5 \\ 3 & 2 & -4 \\ 1 & 1 & -2 \end{bmatrix}\quad\text{find }A^{-1}$
+
+$M_{11} = -4+4 = 0\qquad A_{11} = 0$
+$M_{12} = -6+4 = -2\qquad A_{12} = 2$
+$M_{13} = 3-2 = 1\qquad A_{13} = 1$
+$M_{21} = 6-5 = 1\qquad A_{21} = -1$
+$M_{22} = -4-5 = -9\qquad A_{22} = -9$
+$M_{23} = 2+3 = 5\qquad A_{23} = -5$
+$M_{31} = 12-10 = 2\qquad A_{31} = 2$
+$M_{32} = -8-15 = -23\qquad A_{32} = 23$
+$M_{33} = 4+9 = 13\qquad A_{33} = 13$
+
+$|A| = +2\begin{vmatrix} 2 & -4 \\ 1 & -2 \end{vmatrix} + 3\begin{vmatrix} 3 & -4 \\ 1 & -2 \end{vmatrix} + 5\begin{vmatrix} 3 & 2 \\ 1 & 1 \end{vmatrix}$
+$+2(-4+4) + 3(-6+4) + 5(3-2)$
+$3(-2) + 5$
+$-6+5 = (-1)$
+
+$A^{-1} = \frac{1}{|A|}\text{adj}A$
+
+$\text{adj}A = \begin{bmatrix} 0 & 2 & 1 \\ -1 & -9 & -5 \\ 2 & 23 & 13 \end{bmatrix}$
+
+$\text{adj}A = \begin{bmatrix} 0 & -1 & 2 \\ 2 & -9 & 23 \\ 1 & -5 & 13 \end{bmatrix}$
+
+$A^{-1} = \frac{1}{-1}\begin{bmatrix} 0 & -1 & 2 \\ 2 & -9 & 23 \\ 1 & -5 & 13 \end{bmatrix}\text{ Ans}$
+
+$2x - 3y + 5z = 11\ ,\ 3x + 2y - 4z = -5\ ,\ x + y - 2z = -3$
+$\begin{bmatrix} 2 & -3 & 5 \\ 3 & 2 & -4 \\ 1 & 1 & -2 \end{bmatrix}\begin{bmatrix} x \\ y \\ z \end{bmatrix} = \begin{bmatrix} 11 \\ -5 \\ -3 \end{bmatrix}$
+$A\qquad X\qquad Z$
+$\text{adjoint}$
+$A = -1\begin{bmatrix} 0 & -1 & 2 \\ 2 & -9 & 23 \\ 1 & -5 & 13 \end{bmatrix}$
+$|A| = -1$
+$\text{Inconsistent}$
+Question 34: $x^2 + y^2 = 16\ ,\ y = x$
+
+$\text{For intersection point of circle and line }y=x\text{ putting }y=x\text{ in eq}^n\ 2x^2 = 16$
+$x^2 = 8$
+$x = \pm 2\sqrt{2}$
+
+[Graph showing circle and line $y=x$, with intersection point $B(2\sqrt{2}, 2\sqrt{2})$ and points $(0,0), A(2\sqrt{2},0), C(4,0)$]
+
+$\text{Thus the required area}$
+$\int_0^{2\sqrt{2}} x\,dx = \int_{2\sqrt{2}}^4 \sqrt{16-x^2}$
+$\int_{2\sqrt{2}}^4 \sqrt{4^2-x^2} = \frac{1}{2}x\sqrt{a^2-x^2} + \frac{a^2}{2}\sin^{-1}\frac{x}{a} + c$
+$= \frac{1}{2}x\sqrt{4^2-x^2} + \frac{4^2}{2}\sin^{-1}\frac{x}{4} + c$
+$= 2\pi\text{ Ans}$
+Question 35: $\vec{r} = (\hat{i} + 2\hat{j} - 4\hat{k}) + \lambda(2\hat{i} + 3\hat{j} + 6\hat{k})$
+$\vec{r} = (3\hat{i} + 3\hat{j} - 5\hat{k}) + \mu(2\hat{i} + 3\hat{j} + 6\hat{k})$
+
+$d = \frac{(\vec{b}_1 \times \vec{b}_2)\cdot(\vec{a}_2 - \vec{a}_1)}{|\vec{b}_1 \times \vec{b}_2|}$
+
+$d = \frac{(\hat{i} + 2\hat{j} - 4\hat{k} \times 3\hat{i} + 3\hat{j} - 5\hat{k})\cdot(2\hat{i} + 3\hat{j} + 6\hat{k} - 2\hat{i} - 3\hat{j} - 6\hat{k})}{|\hat{i} + 2\hat{j} - 4\hat{k} \times 3\hat{i} + 3\hat{j} - 5\hat{k}|}$
+
+$\begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & -4 \\ 3 & 3 & -5 \end{vmatrix}$
+$+\hat{i}(-10+12) - \hat{j}(-5+12) + \hat{k}(3-6)$
+$+2\hat{i} - 7\hat{j} - 3\hat{k}$
+Question 36: (i) $V\text{ of Cylinder} = \pi r^2 h = 128\pi\text{ m}^3$
+(ii) $\text{TSA of Cylinder} = \frac{1}{3}\pi(r+h)$
+Question 37: NO ANSWER PROVIDED
+Question 38: $\vec{F}_1 = 2\hat{i} - \hat{j} + \hat{k}\ ,\ \vec{F}_2 = \hat{i} + 3\hat{j} - 2\hat{k}\ ,\ \vec{F}_3 = -2\hat{i} + \hat{j} - 3\hat{k}$
+
+(i) $\vec{F} = 2\hat{i} - \hat{j} + \hat{k} + \hat{i} + 3\hat{j} - 2\hat{k} - 2\hat{i} + \hat{j} - 3\hat{k}$
+$\vec{F} = \hat{i} + 3\hat{j} - 4\hat{k}$
+
+(ii) $\vec{d} = \vec{PQ}\qquad P(1,2,3)\quad Q(5,4,1)$
+$\vec{d} = (5-1)\hat{i} + (4-2)\hat{j} + (1-3)\hat{k}$
+$\vec{d} = 4\hat{i} + 2\hat{j} - 2\hat{k}$
+
+(iii) $\text{Unit Vector of }\hat{F}$
+$\hat{F} = \frac{\vec{F}}{|\vec{F}|}\qquad \left\{\hat{F} = \frac{\hat{i}}{\sqrt{26}} + \frac{3}{\sqrt{26}}\hat{j} - \frac{4}{\sqrt{26}}\hat{k}\right\}$
+$\hat{F} = \frac{\hat{i} + 3\hat{j} - 4\hat{k}}{\sqrt{(1)^2 + (3)^2 + (-4)^2}}$
+$\hat{F} = \frac{\hat{i} + 3\hat{j} - 4\hat{k}}{\sqrt{1+9+16}}$
+$\hat{F} = \frac{\hat{i} + 3\hat{j} - 4\hat{k}}{\sqrt{26}}$

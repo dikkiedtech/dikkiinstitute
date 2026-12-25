@@ -1,0 +1,135 @@
+Question 1: Electromagnetic inducation is ir phenoemon of genrating EMF/ electric current in the coil due to change in the magnatic field.
+Question 2: Magnetic flux can be defined as the number of magnetic field line passing through the surface perpendicullary.
+ϕ = BA
+ϕ = BA Cosθ
+Magnetic flux is a scaler Quantity.
+Question 3: SI unit of magnetic flux is weber
+Dimension formula = M¹L²T⁻²A⁻¹
+Question 4: Faraday law can be defined as the rate of change of magnetic flux per unit time.
+E = -dϕ/dt
+Faraday Law:- It can be defined as the when magnetic flux is set up in the coil than EMF and Electric current is also set up.
+E = -dϕ/dt
+Question 5: Induced EMF in close loop can be increased by
+• Increasing N (number of turns) in the coil.
+• By changing magnetic permeability of the coil it can be changed by using material such as soft iron core.
+Question 6: Lenz law states that polarity of induced EMF is such that it oppose the change which produce it, that is it change oppose the magnetic flux.
+Question 7: The self induced emf of inductance is called back emf because it oppose the change which produce it. it is always in the opposite direction of the current/voltage produced.
+Question 8: maximum: when the magnetic flux linked with a plane is parallel i.e. angle b/w area vector A and uniform magnetic field B is 0
+ϕ = B·A
+ϕ = BAcosθ (θ=0°)
+ϕ = BA
+• Minimum:- when the magnetic flux linked with a plane is perpendicular i.e. angle b/w area vector A and uniform magnetic field (B) is 90°.
+ϕ = BAcosθ (θ=90°)
+ϕ = 0
+Question 9: SI unit of self Inductance is 1 Henry.
+1 Henry can be defined as the rate of change of current (Ampere per sec) with the back emf of 1V.
+1H = 1V / 1As⁻¹
+Question 10: In AC genrator, when the induced EMF is maximum the armature coil will be parallel to the magnetic field.
+Question 11: [DIAGRAM: A bar magnet labeled N S is shown moving towards a coil connected to a galvanometer labeled G.]
+When we push North pole take of magnetic near the coil the there is some deflection in the galvanometer present in the coil. when we stop the magnet the galvanometer deflection again come to zero. this implies there is deflection in the magnetic field galvanometer only when magnet is moving. If we retared north pole away from it will show deflection but in opposite sense. In case of south pole there will be deflection but the current following in the coil will be in opposite direction.
+• Key conclusion:- It explain the concept of relative motion.
+Question 12: [DIAGRAM: Two coils are shown side-by-side. Coil A is connected to a galvanometer G. Coil B is connected to a battery and a key.]
+when the key is opened of coil B and coil B is taken near the coil A there is some deflection in galvanometer. After some time when key remains opended the galvanometer reading comes to zero. same in case of when key is closed there is deflection in galvanometer but after some time if it remains opens the reading of galvanometer falls to the key.
+Key concepts:- It explains the key concept of opening and closing of key in the loop and It don't depend on relative motion.
+Question 13: section-B
+Magnetic field is the field produced by a magnet whereies electrostatic field is field produced by a electron. magnetic field proves in circular loop wheleas there is not as such situation for electrostatic field. The time varing magnetic field is said to generate an electric field because
+Question 14: The number of spokes in magnetic field doesn't effect the value of induced EMF b/w the axle and rim when rotated in a magnetic field because the spokes are the only individual current carrying thing lies parallel to the rim and axle as we know that in parallel potential difference remain same. so there is not effect induced on EMF. EMF remain unbatched.
+Question 15: formula for self inductance of long solinoid
+Self induction of long solinoid L=μrμ₀n²Al
+μr is permeability of soft core.
+n² is number of turns.
+A is area, l is length.
+geometery:- n², A, L
+permeability of median:- μr, μ₀
+As there is no dependency of solinoid on any another thing like current according to formula it only depend on geometery and permeability of medium.
+Question 16: In mass machinism, The inertia oppose the object from stop or move and Self inductance also oppose the magnetic flux which produce and both things oppose the things this is the reason self inductance refered to electric inertia.
+Question 17: In circular loop the EMF reamin constant. let me explain it with example of axle and rim. The emf ofw rim and axle doesn't changle becau. The no. of spokes in magnetic field doesn't effect the EMF b/w the axle and rim. when rotate in a magnetic field because the one spokes are the only induvidual that's carrying curent and it lies parallel to the rim and axle as we know in parralel potential difference remain same. so there is not effect induced on EMF and EMF remain same.
+Question 18: Section-C.
+Law of Conservation of energy states that energy can neither be created nor be destroyed as lenz law oppose the thing produced it i.e. it oppose the magnetic flux. As law of Conservation of energy oppose the energy to be created or destroyed same case with Lenz law it opposed the magnetic flux.
+:: Lenz's law is a direct consequence of law of conservation of energy.
+Question 19: [DIAGRAM: A rectangular loop PQRS is entering a magnetic field pointing into the page.]
+In loop, PQRS,
+magnetic flux
+ϕ = B·A Cosθ [θ=0°]
+ϕ = B·(x)L
+In loop SPQR
+magnetic flux
+ϕ = B·A = B(x+dx)l
+= Bxl + Bdxl.
+change in magnetic Flux
+dϕ = Bxl + Bdxl - Bxl = Bdxl --(1)
+According to faraday second law
+E = dϕ/dt --(2)
+put value of (1) in (2)
+E = Bdxl/dt
+E = Bl dx/dt (dx/dt=v)
+E = Blv
+Question 20: [DIAGRAM: An electron 'e' is shown with a downward magnetic force Fm. Another diagram shows an electric field with force Fe and magnetic force Fm.]
+Fm = Fe
+q(v x B) = q(E)
+as we are talking about electron
+∴ q = e
+e(v x B sin90) = eE
+v x B = E
+V⊥B=V
+V = E x B
+Question 21: [CROSSED OUT TEXT START]
+Mutal Inductance :- Mutal Inductance can be defined as the if two coils are present and current is produced in the one coil the magnetic flux of second coil also changes.
+B₂=μ₀N₂I₂
+Area = πr₂²
+ϕ = BA Cosθ
+ϕ = B(πr₂²) = (μ₀N₂I₂)(πr₁²)
+for n turns N₁L(μ₀N₂I₂)(πr₂¹)
+E = dϕ/dt
+M = dϕ/I₂
+M = μ₀ N₂ N₁ πr₂² L / I₂
+[CROSSED OUT TEXT END]
+Expression of Mutal Inductance
+B₂ = μ₀N₂I₂
+Area = πr₂²
+ϕ = B₂A = μ₀N₂I₂πr₁²
+for n turns
+ϕ = N₁L(μ₀N₂I₂)(πr₂²)
+μ₀N₁N₂πr₂²L I₂
+Mutal Idductance = dϕ/I₂ = μ₀N₁N₂πr₁²L I₂ / I₂
+= μ₀N₁N₂πr₁²L
+Question 22: Working of AC generator
+Working:- It convert electrostatic fields to electrostatic field.
+* Magnetic lines:-
+* armature:- It is the rect. loop having no. of turns.
+* Brushes:- It is B₁ and B₂ present is the digram.
+[DIAGRAM: A rectangular coil ABCD is shown between two magnets. The coil is connected to slip rings and brushes B1 and B2.]
+Question 23: a. [DIAGRAM: A rod of length l rotating in a circular path within a magnetic field B, with an angle θ.]
+ϕ = BA Cosθ --(1)
+ε = dϕ/dt --(2)
+Area of sector = 1/2 θ l² = θl²/2 --(3)
+put value of (3) in (1)
+angular frequncy(w) = θ/t
+wt = θ
+ϕ = B θl²/2 Cos wt --(4)
+put value of (4) in (2)
+ε = d/dt Bθl²/2
+ε = dθ/dt Bl²/2 (dθ/dt=W)
+ε = W Bl²/2
+ε = 1/2 Bl²w
+b. Seperation of charges in rotating rod occurs due to the angular velocity and magnetic flux. The flow of electory is stoped by the positive charge.
+Question 24: ϕ = NBAcosθ --(2)
+angular velocity w = θ/t
+wt = θ --(1)
+put value of (1) in (2)
+ϕ = NBA Coswt
+Integration both side
+dϕ/dt = -NBAwSinwt
+ε = ε₀ Sin wt
+[GRAPH: A sinusoidal wave is drawn, starting at 0, peaking, crossing π/2, reaching a minimum, crossing the axis, peaking again, and ending with an arrow.]
+Minimum at 0, π, 2π...
+Max at π/2 i.e = 90°
+Question 25: Self inductance:- self inductance oppose is such that it oppose the change which produce it i.e. it also oppose the magnetic flux.
+[DIAGRAM: Parallel magnetic field lines B are shown with a vector at an angle θ.]
+ϕ = NBA Cosθ ϕ = μ₀ NBA Cosθ ϕ = μ₀ N₁ I₂ Cosθ
+Ψ = BA cosθ → N/L (μN₁I₂Cosθ) Cosθ=0
+N= Number of turs = μ₀N₁N₂I, t
+ϕ = NLBA cosθ
+Self Inductance
+M = μ₀N₁N₂L I₂ / I₂
+= μ₀ n A² L

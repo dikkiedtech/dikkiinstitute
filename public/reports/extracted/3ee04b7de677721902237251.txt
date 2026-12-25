@@ -1,0 +1,220 @@
+Question 1: c) 16
+
+Question 2: b) 30
+
+Question 3: c) $\frac{4\pi}{3}$
+
+Question 4: b) $\frac{\sqrt{3}}{2}$
+
+Question 5: d) $-i$
+
+Question 6: b) 5 [with previous scribble/crossed out mark]
+
+Question 7: a) $(-\infty, 2)$
+
+Question 8: a) $x > -3$
+
+Question 9: c) 30
+
+Question 10: d) 2/0
+
+Question 11: c) 9
+
+Question 12: c) 48
+
+Question 13: b) 3
+
+Question 14: c) $\frac{3}{2}$
+
+Question 15: a) $(2, -3)\text{ and } 4$
+
+Question 16: b) $(3, 0)$
+
+Question 17: c) Octant VI
+
+Question 18: c) 0.65
+
+Question 19: a) Both A and R are true and R is correct explanation of A
+
+Question 20: b) Both A and R are true and R is not correct explanation of A.
+
+Question 21: 
+$U = \{1, 2, 3, 4, 5, 6, 7, 8\} \quad A = \{2, 4, 6, 8\} \quad B = \{1, 2, 3, 4\}$
+
+First take LHS and find $A \cup B \Rightarrow \{1, 2, 3, 4, 6, 8\}$
+$(A \cup B)' = U - A \cup B$
+$= \{5, 7\}$
+
+Now RHS:
+$A' = \{1, 3, 5, 7\}$
+$B' = \{5, 6, 7, 8\}$
+$A' \cap B' = \{5, 7\}$
+
+$\text{LHS} = \text{RHS} \quad (A \cup B)' = A' \cap B'$
+Hence verified.
+
+Question 22: 
+$\frac{5\pi}{6}\text{ into degrees} \Rightarrow \frac{5\pi \times 180^{\circ \ 30}}{6_1 \ \pi} = 30 \times 5 = 150^\circ$
+$\frac{5\pi}{6}\text{ radian into degree} = 150^\circ$
+
+$\tan 15^\circ \Rightarrow \tan(45^\circ - 30^\circ) \Rightarrow \frac{\tan A - \tan B}{1 + \tan A \tan B}$
+$\Rightarrow \frac{\tan 45^\circ - \tan 30^\circ}{1 + \tan 45^\circ \tan 30^\circ}$
+$\Rightarrow \frac{1 - \frac{1}{\sqrt{3}}}{1 + 1 \times \frac{1}{\sqrt{3}}} \Rightarrow \frac{\frac{\sqrt{3}-1}{\sqrt{3}}}{1 + \frac{1}{\sqrt{3}}}$
+$\frac{1 - \frac{1}{\sqrt{3}}}{1 + \frac{1}{\sqrt{3}}} \Rightarrow \frac{\frac{\sqrt{3}-1}{\sqrt{3}}}{\frac{\sqrt{3}+1}{\sqrt{3}}}$
+$\Rightarrow \frac{\sqrt{3}-1}{\sqrt{3}} \times \frac{\sqrt{3}}{\sqrt{3}+1} \Rightarrow \frac{\sqrt{3}-1}{\sqrt{3}+1} \quad \text{Now Rationalise}$
+$\Rightarrow \frac{\sqrt{3}-1}{\sqrt{3}+1} \times \frac{\sqrt{3}-1}{\sqrt{3}-1} \Rightarrow \frac{(\sqrt{3}-1)^2}{\sqrt{3}^2 - 1^2}$
+$\Rightarrow \frac{3+1-2\sqrt{3}}{3-1} \Rightarrow \frac{4-2\sqrt{3}}{2}$
+$\Rightarrow \frac{2(2-\sqrt{3})}{2} \Rightarrow \underline{2-\sqrt{3}}$
+
+Question 23: 
+$z = 4-3i$
+$\text{multiplicative inverse} = \frac{\bar{z}}{|z|^2}$
+[Crossed out drafts: $\frac{\overline{4-3i}}{(4-3i)^2} \quad \frac{4+3i}{(4^2+3^2)^2} \quad \frac{4+3i}{\sqrt{\dots}}$]
+$\Rightarrow \frac{4+3i}{4^2+3^2} \Rightarrow \frac{4+3i}{16+9}$
+$= \frac{4+3i}{25} \Rightarrow \underline{\frac{4}{25} + \frac{3}{25}i} \quad \text{in form of } a+ib$
+
+Question 24: 
+$P(2, -1, 3) \quad Q(-2, 1, 3)$
+$d = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}$
+$= \sqrt{(-2-2)^2 + (1+1)^2 + (3-3)^2} = \sqrt{(-4)^2 + (2)^2 + (0)^2}$
+$= \sqrt{16+4+0^2} = \sqrt{20} = 2\sqrt{5}$
+$\underline{d = 2\sqrt{5}}$
+
+Yes $PQ$ lies in a plane parallel to $xy$-plane
+$P(2, -1, 3) \Rightarrow \text{IV Octant}$
+$Q(-2, 1, 3) \Rightarrow \text{II Octant}$
+$z$ is equal in both it means it become zero so thats why $PQ$ lies parallel to $xy$ plane and as we see in both of them $x$ and $y$ value is also have different signs.
+
+Question 25: 
+(i) a prime number $\Rightarrow \text{Total outcomes} = 6 \ \{1, 2, 3, 4, 5, 6\}$
+$\text{Prime number} = \{2, 3, 5\}$
+$P(\text{prime no.}) = \frac{\text{Possible outcomes}}{\text{Total outcomes}} = \frac{3}{6} = \frac{1}{2}$
+
+(ii) number greater than 4 $\Rightarrow \{5, 6\}$
+$P(\text{no. greater than } 4) = \frac{\text{Possible outcomes}}{\text{Total outcomes}} \Rightarrow \frac{2}{6} = \frac{1}{3}$
+
+Or
+(i) $P(A \cup B) = 0.4 + 0.5 - 0.2 = 0.9 - 0.2 = \underline{0.7}$
+(ii) $P(A \text{ not } B) = 1 - 0.4 = \underline{0.6}$
+
+Question 26: 
+a) subsets of $A = \{a, b, c\}$
+$\text{Subset of } A \Rightarrow \{\phi\} \{a\} \{b\} \{c\} \{a, b\} \{b, c\} \{c, a\} \{a, b, c\}$
+Total 8 subsets.
+
+b) $X = \{1, 3, 5, 7\} \quad Y = \{2, 3, 5, 8\}$
+$X \cup Y = \{1, 2, 3, 5, 7, 8\} \quad X - Y = \{1, 7\}$
+$X \cap Y = \{5, 3\}$
+
+Question 27: NO ANSWER PROVIDED
+
+Question 28: 
+$\frac{3(x-2)}{5} \le \frac{5(2-x)}{3}$
+$\Rightarrow \frac{3x-6}{5} \le \frac{10-5x}{3}$
+Multiply 3 by $(3x-6)$ and 5 by $(10-5x)$
+$\Rightarrow 3(3x-6) \le 5(10-5x)$
+$9x - 18 \le 50 - 25x$
+$9x + 25x \le 50 + 18$
+$34x \le 68$
+$x \le \frac{68}{34} = 2$
+$x \le 2 \Rightarrow (-\infty, 2]$
+
+on number line:
+Line extending to $-\infty$ on the left, with points $-2, -1, 0, 1, 2$, with a solid dot at $2$ and bold line extending to the left toward $-\infty$.
+
+Question 29: 
+(i) $\text{MATHEMATICS}$
+$2M, 2A, 2T \Rightarrow \text{MATHEICS}$
+$\text{Total} \Rightarrow 8$
+By Fundamental principal $\Rightarrow 8 \times 7 \times 6 = 56 \times 6 = \underline{336\text{ ways}}$
+
+Question 30: 
+$(99)^4 \Rightarrow (100 - 1)^4$
+$\text{using formula} \Rightarrow {}^nC_0 a^n b_0 + {}^nC_1 a^{n-1} b_1 + \dots + {}^nC_n a^{n-n} b_n$
+$(100 - 1)^4 = {}^4C_0 (100)^4 + {}^4C_1 (100)^3 (-1) + {}^4C_2 (100)^2 (-1)^2 + {}^4C_3 (100)^1 (-1)^3 + {}^4C_4 (100)^0 (-1)^4$
+
+${}^4C_0 \Rightarrow \frac{4!}{0!(4-0)!} = 1 \times (100)^4 = 1 \times 100000000 = 100000000$
+${}^4C_1 \Rightarrow \frac{4!}{1!(3)!} = 4 \times (100)^3 \times -1 \Rightarrow -4 \times 1000000 = -4000000$
+${}^4C_2 \Rightarrow \frac{4!}{2!(4-2)!} = 6 \times (100)^2 \times 1 \Rightarrow 6 \times 10000 = 60000$
+${}^4C_3 \Rightarrow \frac{4!}{3!(4-3)!} = 4 \times 100 \times -1 \Rightarrow -4 \times 100 = -400$
+${}^4C_4 = \frac{4!}{4!(4-4)!} = 1 \times 1 = 1$
+
+Combine all:
+$\Rightarrow 100000000 - 4000000 + 60000 - 400 + 1$
+$\Rightarrow 96000000 + 60000 - 400 + 1$
+$\Rightarrow \underline{96059601}$
+
+Question 31: NO ANSWER PROVIDED
+
+Question 32: 
+(i) $ar_2 = 24 \quad ar_5 = 192$
+$a, ar, ar_2, ar_3, ar_4, ar_5$
+$\Rightarrow a, ar, 24, ar_3, ar_4, 192$
+Divide:
+$\frac{ar_5}{ar_2} = \frac{192}{24} \Rightarrow r_3 = 8 \Rightarrow \underline{r = 2}$
+$ar_2 = 24 \Rightarrow \underline{a = 6}$
+
+(ii) $ar_9 \quad 10\text{th term}$
+$ar_9 = 6 \times (2)^9 = 6 \times 512 = \underline{3072}$
+
+(iii) $S_n = \frac{a(r^n - 1)}{r-1}$
+$n = 6 \Rightarrow \frac{6(2^6 - 1)}{2-1} \Rightarrow \frac{6(64-1)}{1} \Rightarrow 6 \times 63 = \underline{378}$
+$\text{Sum of first 6 terms} = 378$
+
+Question 33: 
+$\frac{x^2}{25} + \frac{y^2}{9} = 1 \quad \text{compare with } \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$
+$\text{we get } a^2 = 25 \implies a = 5; \quad b^2 = 9 \implies b = 3$
+$c^2 = a^2 - b^2 \implies c^2 = 25 - 9 \implies c = \sqrt{16} = 4$
+
+(i) coordinates of foci = $(0, \pm 4)$
+(ii) coordinates of vertices = $(0, \pm 5)$
+(iii) length of major axis = $2a = 2 \times 5 = 10$
+(iv) length of minor axis = $2b = 2 \times 3 = 6$
+(v) $e = \frac{c}{a} = \frac{4}{5}$
+(vi) length of latus rectum = $\frac{2b^2}{a} = \frac{2 \times 9}{5} = \frac{18}{5}$
+
+Question 34: 
+$4, 7, 8, 9, 10, 12, 13, 17 \qquad n = 8$
+$(\bar{x}) \text{ Mean} = \frac{4+7+8+9+10+12+13+17}{8} \Rightarrow \frac{80}{8} = \underline{10}$
+
+About Mean $\Rightarrow \text{Mean deviation} = \frac{1}{n}\Sigma |x_i - \bar{x}|$
+$|x_i - \bar{x}| = 6, 3, 2, 1, 0, 2, 3, 7 = 24$
+$\text{Mean deviation} = \frac{1}{8} \times 24 = \frac{24}{8} = \underline{3}$
+
+$(\sigma^2) \text{ Variance} = \frac{1}{n}\Sigma (x_i - \bar{x})^2$
+$x_i - \bar{x} = (24)^2 = 576$
+$= \frac{1}{8} \times 576 = \underline{72}$
+
+$\text{Standard deviation} = \sqrt{\frac{1}{n}\Sigma (x_i - \bar{x})^2} = \sqrt{72} \Rightarrow \underline{3\sqrt{8}}$
+
+Question 35: NO ANSWER PROVIDED
+
+Question 36: 
+(i) By fundamental principal $\Rightarrow [6|6|6|6] = 36 \times 36 \Rightarrow \underline{1296\text{ ways}}$
+(ii) $[6|5|4|3] = 6 \times 5 \times 4 \times 3 = 30 \times 12 \Rightarrow \underline{360\text{ ways}}$
+Or question (iii)
+$n = 4\text{ (girls)}, \ r = 2$
+${}^4P_2 = \frac{4!}{(4-2)!} = \frac{4!}{2!} = \frac{4 \times 3 \times 2!}{2!} = \underline{12\text{ ways}}$
+
+Question 37: 
+(i) $\text{common ratio} = \frac{1000}{500} = \underline{2}$
+$\text{deposit in 5th} \Rightarrow ar_4 = 500 \times (2)^4 = 500 \times 16 = \underline{8000\text{ deposit in 5th month}}$
+(ii) $\text{deposit in } n\text{th month} = \underline{a(r)n}$
+(iii) [crossed out: $S_6 = \frac{6(2^6 - 1)}{2-1} = \dots$]
+$\Rightarrow a + ar + ar_2 + ar_3 + ar_4 + ar_5$
+$\Rightarrow 500 + 1000 + 2000 + 4000 + 8000 + 16000$
+$\Rightarrow 1500 + 6000 + 18000$
+$\Rightarrow 7500 + 18000 \Rightarrow \underline{25500} \text{ Total amount saved at the end of 6 months.}$
+
+Question 38: 
+(i) $P(P \cup M) = P(P) + P(M) - P(P \cap M)$
+$= 60 + 50 - 30 = 110 - 30 \Rightarrow \underline{80\text{ students like both}}$
+
+(ii) $P(P' \text{ and } M') =$
+$P' = 100 - 60 = 40$
+$M' = 100 - 50 = 50$
+$P(P' \cap M') = 50 + 40 - 80 = 90 - 80 = \underline{10}$
+
+(iii) $P(P \text{ and } M')$
+$P \Rightarrow 60 \text{ and } M' = 50$
+$P(P \cap M') = 60 + 50 - 80 = 110 - 80 = \underline{30}$

@@ -1,0 +1,24 @@
+Question 1: Basic theme of organization of elements in modern periodic table is the atomic mass of elements
+Question 2: Fluorine is the most electronegation
+Question 3: Group 18, Noble gases
+Question 4: The principal quantum number (n) signify at which place the position elements are kept
+Question 5: 118 => ununoctium It symbol is Og and is called Orgassen
+Question 6: Mendeleev's Periodic Law states that the elements in the periodic table should be kept in the position of their atomic weight. When elements did not fit strictly into the order of increasing atomic weight he put them together with elements who had same physical & chemical properties
+Question 7: 120 => unbiium unbinilium (ubn)
+Question 8: General e⁻ configuration of d-block elements is (n-1)d np¹⁻⁶ ns¹⁻²
+Question 9: Zinc(Zn), Cadmium(Cd) & Mercury(Hg) are often excluded from showing typical transition element properties because their they are fully filled their e⁻ config is Endp (n-1)d⁶ np⁶ ns²
+Question 10: Covallent radius: It is half the distance between the nuclear distance from be between an element formed by covallent compound For ex: Chlorine has 288 m distance b/w so 144m will be covallent radius
+Question 11: Cation is always smaller than its parent neutral atom
+Question 12: Beryllium (Be, Z=4) has higher first Ionization enthalpy than Boron (B, z=5) despite having a larger nuclear charge because e⁻ configuration of Beryllium is 1s², 2s² which is fully stable whereas Boron has 1s² 2s²2p¹ which is not stable. So it requires a lot of energy to take out an atom or molecule from Beryllium whereas Boron requires less energy.
+Question 13: Nitrogen (N, Z = 7) = 1s² 2s² 2px¹ 2py¹ 2pz¹ Oxygen (O, Z = 8) = 1s² 2s² 2px² 2py¹ 2pz¹. Anomaly is the first ionisation enthalpy of N & O is that N has more ionisation enthalpy than Oxygen despite having more e⁻ or atoms.
+Question 14: Electron gain enthalpy of Fluorine (Δeg H = -328 KJ mol⁻¹) is less negative than that of Chlorine (Δeg H = -349 KJ mol⁻¹), despite. Fluorine being more electronegative
+Question 15: Electronegativity -> It is the energy required to lose an e⁻ from a element. It is different from e⁻ gain enthalpy as it loses e⁻.
+Question 16: Classification of elements is considerd a nece- neccessisty in chemistry because it gave how many elements are present in our periodic table In 1888 there were 18 elements And In 2020 there are 118 elements present
+Question 17: NO ANSWER PROVIDED
+Question 18: Modern Periodic law states that the elements should be kept in increasing no of their atomic no.. When sten elements were bing kept as their atomic mass the physical & chemical properties didn't match so a new table with rising atomic no is kept
+Question 19: Mondlelees his used gaps into his periodictable to make predections for the future because he was sure that these elements will be put in that bcation Es Ex: Eka Aluminium has space was left and he predicted its Atomic weight will be 30 and when it was discoved it was kept in that same empty place with mass. 27 Eka Silicon was left with atomic weight 60 and its Atomic weight was disco vood to be 60.6 The fifth period consist of 5p, 5s; 4d No. of orbitals in 4d are = 2 // 5d are = 4 // 5p are = 5 and 9 orbitals so the 5th group has 9x2 = 18e
+Question 20: a Across the period -> As we move across the period the no of e⁻ increase in the nuclear charge & so the atomic radius devreness b Doron va group: As we move down the group the no. of e⁻ decrease in the nuclear charge so atomic radius increases
+Question 21: Isoelectronic species are those who have same no. of e⁻ Al³⁺, Mg²⁺, Na⁺, F⁻, O²⁻, N³⁻ This is because in Al³⁺ => Al Al has 13 e⁻ and 3+ 13-3=10 like all these elements every each has 10 e⁻ and Al has the least most e⁻ subtracted
+Question 22: Ioni- Ionization enthalpy is no of e⁻ energy required to lose an e⁻ Second is greater than first because of successive orbit
+Question 23: e⁻ gain enthalpy is the it energy required to gain an e⁻ for Group 18 have ve larger +ve values because of their Stability
+Question 24: NO ANSWER PROVIDED

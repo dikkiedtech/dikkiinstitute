@@ -1,0 +1,79 @@
+Question 1: (a) atm⁻¹.
+Question 2: (b) Vapour pressure of the solution is less than that of the pure solvent.
+Question 3: (b) Molality.
+Question 4: (c) Density (d) Osmotic pressure.
+Question 5: (a) 1.
+Question 6: (c) Ideal behaviour.
+Question 7: (d) Osmotic pressure.
+Question 8: (c) Equal to 1.
+Question 9: (b) Large positive deviation from Ravolt's law.
+Question 10: (c) Pressure greater than osmotic pressure is applied on the solvent side.
+Question 11: (c) 0,0.
+Question 12: (b) Nature of the solvent.
+Question 13: (a) Both (A) and (R) are true and (R) is the correct explanation of A.
+Question 14: (a) Both (A) and (R) are true and (R) is the correct explanation of A.
+Question 15: (c) (A) is true but (R) is false.
+Question 16: (a) Both (A) and (R) are true and (R) is the correct explanation of A.
+Question 17: Henry's law states that the partial pressure (p) of the gas in vapour phase is proportional to the mole fraction of the gas.
+p = kH . x
+Application: Scuba divers must cope with high concentrations of dissolved gases while breathing air at high pressure underwater.
+Question 18: Molar Mass of C₂H₆O₂ = 62 g mol⁻¹
+Molar Mass of H₂O = 18 g mol⁻¹
+(Solute) C₂H₆O₂ = 20%, then H₂O = 80% (Solvent) = 100% (Solution)
+No. of moles of C₂H₆O₂ = Given Mass / Molar Mass = 20 / 62 = 0.32 moles
+No. of moles of H₂O = 80 / 18 = 4.44 moles
+Mole fraction of C₂H₆O₂ = nA / nA + nB
+x = 0.32 / 0.32 + 4.44
+x = 0.32 / 4.76
+x ≈ 0.8
+Question 19: Molality: Molality is defined as number of moles of solute present in the mass of solvent in kg.
+Molality = No. of moles of solute / Mass of solvent in kg
+Molality is preferred over molarity for expressing the concentration of a Solution because in Molality presence of mass of solvent in kg makes its an independent variable of temperature whereas in molarity the presence of volume of solution in litre makes it is a temperature dependent variable.
+Question 20: Raoult's law states that for a solution containing two volatile liquids, each of them containing a solute..
+Expression p ∝ x
+p = kx
+k = Pₐ⁰
+Pₐ = Pₐ⁰xₐ
+Pₑ = Pₑ⁰xₑ
+Pₜ = Pₐ + Pₑ
+Pₜ = Pₐ⁰xₐ + Pₑ⁰xₑ
+Pₜ = Pₐ⁰xₐ + Pₑ⁰xₑ
+xₐ + xₑ = 1
+Pₜ = Pₐ⁰ + (Pₑ⁰ - Pₐ⁰)xₑ
+Question 21: NO ANSWER PROVIDED
+Question 22: Non-ideal solutions show two types of deviation which are:
+(i) Positive deviation, (ii) Negative deviation,
+(i) Positive Deviation: They have do not obey raoult's law also.
+*   ∆H = 0 (No enthalpy change)
+*   ∆V = 0 (No volume change)
+*   Example: Ethanol + Acetone
+(ii) Negative Deviation: They do not obey Raoult's law.
+*   ∆H > 0
+*   ∆V > 0
+, Example: chloroform + water
+Question 23: The three distinct reasons of osmotic pressure is preferred over other colligative properties:
+(i)
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: Azeotrope: Those mixture which show ideal behaviour in positive deviation which form solute (A-A) and solvent (B-B) relatively to solute-solvent (A-B).
+*   Minimum boiling Azeotropes: These azeotropes show positive deviation from ideal solutions.
+Example: C₂H₅OH (95.57%) + Water (4.43%) by mass
+*   Maximum boiling Azeotropes: Those azeotropes show negative deviation from non-ideal solutions.
+Example: H₂O (4.43%) + HCl (27.78%) by mass
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) In Cold countries during winter the roads are covered with snow, which causes accidents, to clear the snow like salt CaCl₂ help in clearing the snow on roads.
+(ii) NaCl is more effective in clearing snow at lower temperature.
+(iii) Kf = 1.86 K kg mol⁻¹
+Question 30: (i) Henry's law states that the partial pressure of gas in the vapour phase is directly proportional to the mole fraction of the component.
+p = kH . x
+(ii) Scuba tanks are often filled with a mixture diluted with helium because it helps divers to breathe in deep sea underwater and to face the higher pressure in deep sea.
+(iii) Anoxia causes breathing problem at high altitudes.
+(iv) kH (Henry's law constant) relate to the solubility of a gas when solubility of a gas decrease with increase in kH.
+Question 31: (a) Osmotic pressure is defined as the external pressure applied to the semipermeable to solute and the concentrated one is known as osmotic pressure. and yes it is a colligative property. And this colligative property is widely used for determining the molar masses of polymers and macromolecules.
+(b) R = 0.0821 L atm K⁻¹ mol⁻¹
+T = 25°C = 25 + 273 = 298K
+π = CRT
+π = 8.95 X 0.0821 X 298
+π =
+Question 32: (a) Raoult's law states that for a solution containing containing two volatile liquids, which each of them containing a amount of solute

@@ -1,0 +1,139 @@
+Question 1: (A)
+
+Question 2: (C)
+
+Question 3: (C)
+
+Question 4: (A)
+
+Question 5: (B)
+
+Question 6: (D)
+
+Question 7: (C)
+
+Question 8: (B)
+
+Question 9: (D)
+
+Question 10: (A)
+
+Question 11: (D)
+
+Question 12: (C)
+
+Question 13: (A)
+
+Question 14: (A)
+
+Question 15: (D)
+
+Question 16: (A)
+
+Question 17: dipole moment (p) :- $4 \times 10^{-9}$
+Angle :- $30^{\circ}$
+Electric field :- $5 \times 10^{4}$
+Torque :- ?
+
+Torque $(\tau)$ :- $E \cdot P \sin \theta$
+$5 \times 4 \times 10^{-9} \times 10^{4} \times \frac{1}{2}$
+$20 \times \frac{1}{2} \times 10^{-5}$
+$\tau = 10^{-4}$
+
+Question 18: The two Kirchhoff's rules used in the analysis of electrical circuits are :-
+• Loop Rule (KLR) :-
+It states that the net work done in moving a charge around a closed loop is zero. $(I = 0)$
+• Junction Rule (KVL) :-
+It states that the net velocity is also zero when all charges meet at a point (Junction). $(V = 0)$
+
+Question 19: (a) The radius (r) of its circular path :-
+(b) The time period (T) of revolution :-
+
+Question 20: NO ANSWER PROVIDED
+
+Question 21: Difference between n-type and p-type semiconductors are :-
+| n-type | p-type |
+| :--- | :--- |
+| • n-type semiconductor consists of more electrons and less holes. | • p-type semiconductor consists of more holes and less electrons. |
+| • They are negatively charged. | • They are positively charged. |
+
+Question 22: NO ANSWER PROVIDED
+
+Question 23: $E_1 = 2\text{V}$, $r_1 = 1\,\Omega$
+$E_2 = 4\text{V}$, $r_2 = 2\,\Omega$
+external Resistance $(R) = 4\,\Omega$
+
+(a) • The equivalent e.m.f $(E_{eq})$ :-
+$E_1 + E_2 = E_{eq}$
+$2 + 4 = E_{eq}$
+$6 = E_{eq}$
+
+• equivalent internal resistance $(r_{eq})$ :-
+$\frac{1}{r_{eq}} = \frac{1}{1} + \frac{1}{2}$
+$r_{eq} = \frac{2}{3}$
+
+(b) The current flowing through $4\,\Omega$ resistor :-
+$V = IR$
+$I = \frac{V}{R}$
+$I = \frac{6}{4} \frac{3}{2}$
+$I = \frac{3}{2}$
+
+Question 24: The working principle of a moving coil galvanometer :-
+The coil is placed in between a north side of a magnet and a south side of a magnet. When we attach a circuit to the coil the direction of current is totally opposite to the direction of attractive force between those two magnets. This phenomena tends to move the coil.
+The whole structure is said moving coil galvanometer.
+
+Question 25: NO ANSWER PROVIDED
+
+Question 26: NO ANSWER PROVIDED
+
+Question 27: NO ANSWER PROVIDED
+
+Question 28: NO ANSWER PROVIDED
+
+Question 29: (i) The two essential conditions required for Total internal reflection (TIR) along the length of the fibre, even if the fibre is bent :-
+• angle of incidence $(>)$ greater than the critical angle.
+• light should enter one end of the fibre at a suitable angle.
+
+(ii) The refractive index of the core must be greater than that of the cladding because core is surrounded by cladding and light has to strike the core that's why cladding has slightly lower refractive index.
+
+(iii) The relation b/w the critical angle $(i_c)$ and the refractive index $(n)$ of a denser medium with respect to air is :-
+$i_c \propto \frac{1}{n}$
+
+(iv) One application of total internal reflection other than optical fibre is mirage.
+
+Question 30: (i) Einstein's photoelectric equation :-
+$\phi_0 = h\nu - K_{max}$
+$h\nu = \text{energy of photon}$
+$K_{max} = \text{maximum kinetic energy.}$
+$\phi_0 = \text{work function.}$
+
+(ii) When the intensity of incident light is doubled the photoelectric current remains same. It does not change.
+
+(iii) The maximum kinetic energy $(K_{max})$ of photoelectrons will also be doubled.
+
+(iv) Work function :- $(\phi_0)$
+It is defined as the energy of photons - the maximum kinetic energy.
+$\phi_0 = h\nu - K_{max}$
+
+Question 31: (a) Gauss's law :-
+It states that the total electric flux is equal to $\frac{1}{\varepsilon_0}$ times the charge enclosed.
+$\phi = \oint E \cdot dA = \frac{q_{enclosed}}{\varepsilon_0}$
+
+$\rightarrow$ The electric field due to an infinitely long straight uniformly charged wire :-
+Linear charge density :-
+$\lambda = \frac{Q}{l}$
+$Q = \lambda l$
+
+[Diagram of a cylindrical Gaussian surface around a line of charge of length $l$, radius $r$, showing $\vec{dE}$ and area vector outward]
+
+Using Gauss's law
+$\oint dE \cdot dA = \frac{Q_{inclosed}}{\varepsilon_0}$
+$E \oint A = \frac{Q_{inclosed}}{\varepsilon_0}$
+$E \times 2\pi r l = \frac{\lambda l}{\varepsilon_0}$
+$E = \frac{\lambda}{2\pi \varepsilon_0 r} \rightarrow E = \frac{\lambda \times 2}{4\pi \varepsilon_0 r}$
+
+(b) $r = 2\text{ cm} = 0.02\text{ m}$
+$\lambda = 2 \times 10^{-6}$
+$E = \frac{2\lambda}{4\pi \varepsilon_0 r}$
+$= \frac{9 \times 10^9 \times 2 \times 2 \times 10^{-6} \times 100}{2}$
+$E = 18 \times 10^5$

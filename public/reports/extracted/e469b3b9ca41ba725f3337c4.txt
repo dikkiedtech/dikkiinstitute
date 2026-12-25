@@ -1,0 +1,95 @@
+Question 1: C
+Question 2: B
+Question 3: C
+Question 4: A
+Question 5: B
+Question 6: C
+Question 7: A
+Question 8: C
+Question 9: A
+Question 10: A
+Question 11: C
+Question 12: A
+Question 13: Carbon and silicon both belong to group 14 of the periodic table and have 4 valence electrons. Therefore carbon is an insulator while silicon is a semiconductor because the forbidden gap between Conduction Band and valence Band in carbon is greater than 3eV. Whereas in silicon this forbidden gap is less than 3eV.
+Question 14: Energy Band diagram:-
+n-type Semiconductor at a Temperature T>OK.
+Conduction Band
+↓ Temperature T>OK
+Valence Band
+Question 15: Distinguish Features between Intrinsic and Extrinsic Semiconductors.
+- Intrinsic:
+Without impurity or dopants. (pure)
+Also called charge carrier Semi-conductors.
+- Extrinsic:
+With impurities or dopants.
+It contains two types of Semi-conductors. p-type and n-type Semi-conductors.
+Question 16: Depletion region width and barrier potential of p-n junction change when it is forward biased:-
+a) Depletion region width:-
+It decreases
+b) Barrier potential:-
+It increases.
+Question 17: An intrinsic Semiconductor has = 5x10²⁸ atoms/m³ Doped with 1ppm = 10⁻⁶
+(concentration of Phosphrous).
+ne = 5x10²⁸ X 10⁻⁶
+ne = 5x10²²
+Question 18: Circuit Diagram of a half-wave rectifier:-
+[Image of a circuit diagram containing a battery symbol.]
+Question 19: Three points Difference between n-type and p-type:-
+n-type:
+- n-type semiconductor is pentavalent
+- In n-type Semiconductor majority charge carrier is electrons.
+- Minority charge carriers are Holes.
+p-type:
+- p-type Semiconductor is trivalent.
+- In p-type Semiconductor majority charge carrier are Holes.
+- Minority charge carriers are Electrons
+Question 20: Diffusion and drift during the formation of p-n junction.
+- Diffusion:
+When a thin slice of n-type Semiconductor comes in close contact with p-type function over heating, the n-type conductor diffuses over the another by the process called Diffusion. When one object is diffused into another, this is called diffusion.
+- Drift:
+To form a p-n junction a process of drift is performed:-
+The electrons and protons are aligned in the opposite direction, assembling it in the way to form p-n junction. This is called drift.
+Question 21: NO ANSWER PROVIDED
+Question 22: ne = nh = 1.5 x 10¹⁶ m⁻³
+nh = 4.5 x 10²² m⁻³
+a) It is a p-type semiconductor.
+b) ne = nh/ni
+ne = 4.5 x 10²² / 1.5 x 10¹⁶
+ne = 3 x 10⁶ m⁻³
+Question 23: ENERGY BAND:-
+METALS:
+[Image of two overlapping energy bands]
+Conduction Band
+Valence Band
+In metals/conductor the conduction Band and Valence Band overlaps each other.
+- Insulators:-
+[Image of two energy bands with a large gap between them]
+Conduction Band
+↑ Forbidden gap is greater than 3eV.
+Valence Band
+In Insulators the forbidden gap between conduction Band and valence band is greater than 3eV.
+- Semiconductors:-
+[Image of two energy bands with a small gap between them]
+Conduction Band
+↓ Forbidden gap is less than 3eV.
+Valence Band
+In Semiconductors the forbidden gap is less than 3eV.
+Question 24: We cannot take one p-type Semiconductor and one n-type Semiconductor slab, and join them physically to form p-n juction:-
+As to form a p-n junction the n-type slab must be heated, that diffuses over the p-type slab, for the proper conduction and concentration.
+Question 25: Case study 1: Rectification of AC.
+i. A single p-n junction diode act as a half-wave rectifier because it conducts only during the forward-biased half cycle.
+ii. To get output for both half-cycles, two diodes are used in a full-wave rectifier configuration with a center-tapped transformer.
+iii. finp(full) = 60Hz
+fout(half) = 30Hz
+iv. Capacitor
+Question 26: Case-Study 2: Extrinsec. Semi-conductors and Temperature effect.
+i. There is a need of doping a semiconductor, as its conductivity increases manifold.
+ii. Pentavelent = PCE
+trivalent = NE
+iii. As the temperature is increased, the intrinsic Carrier Concentration increases significantly, and at a very high temperature, the Semiconductor behaves effectively as an intrinsic Semiconductor, losing its extrinsic properties.
+Question 27: In a p-n junction, electrons from n-region and holes from p-region on heating fabricates forming a depletion layer.
+This depletion layer resist the further movement and expansion of electrons and holes, that deflects as the barriers Therefore it forms a potential barrier.
+Question 28: a.) Forward-Biased p-n junction:-
+= In a forward Biased p-n junction,
+- n-type is connected to the negative terminals.
+- p-type is connected to the positive terminal.

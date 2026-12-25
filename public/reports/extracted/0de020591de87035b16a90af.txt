@@ -1,0 +1,62 @@
+Question 1: a) 0 < P(E) < 1
+Question 2: c) 1/2
+Question 3: b) 1/3
+Question 4: a) 0.22
+Question 5: a) 1/3 C) -1.5
+Question 6: d) 86/100
+Question 7: b) 1/26
+Question 8: a) 1/3
+Question 9: a) Both(A)&(R) are true (R)is the correct explaination of(A)
+Question 10: c) (A) is true, But (R) is fase
+Question 11: S=[Head, Tail]
+i) Probability of getting exactly 1 head = 2/4 = 1/2
+ii) Probability of getting atleast 1 head = 3/4
+Question 12: i) A multiple of 2 = 4/8 = 1/2
+ii) A number lying strictly between 1&5 = 2/8 = 1/2
+Question 13: Total Pens = Defected Pen + Good Pen
+= 12 + 138
+= 150
+Probability of getting good one = 138/150 = 69/75
+Question 14: i) Probability of getting a composite no. = 2/6 = 1/3
+ii) Probability of neither composite nor prime = 1/6
+Question 15: PROBABILITY
+a) Vowel - 4/11 {Probability}
+b) Consonants - 7/11
+Question 16: Total Marbles = 20
+i) Blue = 5/20 = 1/4
+ii) Yellow = 9/20
+iii) Not green = 14/20 = 7/10
+Question 17: i) red card - 13/52 = 1/4
+ii) black ten = 2/52 = 1/26
+iii) face card = 12/52 = 3/13
+Question 18: i) Probability = 6/30 = 1/5
+ii) Probability = 24/30 = 4/5
+Question 19: i) Probability of 2 head = 72+77/200
+= 149/200
+ii) Probability of exactly 2 head = 72/200
+Question 20: i) S = {1,2,3,4,5,6}
+ii) NO ANSWER PROVIDED
+Question 21: i) Probability - 88/100
+ii) Probability - 8/100
+iii) Probability - 12/100
+iv) Probability - 4/100
+Question 22: i) Probability of 50p coins = 100/190
+Total Amount = 50+50+40+50
+= 190
+i) Probability of 50p coin - 50/190
+ii) Probability of not ₹ coin - 50+50+40/190
+- 140/190
+iii) Probability of ₹1 or ₹2 coin - 50+40/190
+- 90/190
+iv) Probability of greater than ₹1 = 50/190
+Question 23: i) Blood group O - 12/40
+- 3/10
+ii) Blood group AB - 6/40
+- 3/20
+Question 24: i) Probability of at least 900 - 210/500 = 21/50
+ii) Probability of less than 900 - 185/500
+- 37/100
+Question 25: i) Probability of bycycle - 25/250
+- 1/10
+ii) Probility of except private cars - 90+25+50/250
+- 165/250

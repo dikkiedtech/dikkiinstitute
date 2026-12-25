@@ -1,0 +1,164 @@
+Question 1: (b) 180°
+
+Question 2: (c) zero
+
+Question 3: (c) Remain constant
+
+Question 4: (d) q(v + B)
+
+Question 5: (c) T m⁻¹
+
+Question 6: (b) 1/2 LI²
+
+Question 7: a leads the applied voltage by π/2
+
+Question 8: d c = √(E₀ B₀)
+
+Question 9: (a) + 50 cm
+
+Question 10: (a) (2n + 1) λ/2
+
+Question 11: (b) h/e
+
+Question 12: (d) 4 : 1
+
+Question 13: (a)
+
+Question 14: (a)
+
+Question 15: (a)
+
+Question 16: (a)
+
+Question 17: torque = dipole moment × dipole moment sin 30°
+= 4 × 10⁻⁹ × 5 × 10⁴ × sin 30°
+= 2 × 4 × 10⁻⁹ × 5 × 10⁴ × 1/2
+= 10 × 10⁻⁵
+= 10⁻⁴ N m
+
+Question 18: Kichhoff's rule
+• First Law (junction):- The electrical current at junction is zero
+• Second law:- The electrical current at a potential place is zero based on law of conservation of energy. net work done in moving charge is zero.
+
+Question 19: (a) radius r₀ × n²/Z
+(b) Time period T₀ ×
+
+Question 20: (a) gamma waves / UV rays
+(b) gamma waves
+
+Question 21: p-type:
+• trivalent impurities are doped
+• Holes are in majority
+• Electrons are in minority
+
+n-type:
+• Pentavalent impurities are doped
+• Electrons are in majority
+• holes are in minority
+
+Question 22: d = 0.28 mm
+D = 1.4 m
+β = 1.2 cm
+
+β = λD / d
+βd / D = λ
+
+(1.2 × 0.28) / 1.4 = λ
+(6 × 1.2 × 28 × 4) / (14 × 10) = 2.4 = λ
+0.024 = λ
+2.4 = λ
+0.024 m = λ
+
+Question 23: E₁ = 2V, E₂ = 4V ||al
+r₁ = 1Ω, r₂ = 2Ω, R = 4Ω
+
+(i) Req = 2 + 1 + 4 ⇒ 7Ω
+V = I × R
+V/R = I
+3/2 = 1.5 A = I
+
+Question 24: moving coil galvanometer - moving core galvanometer is used to convert galvanometer to ammeter or voltmeter.
+high resistance shunt is applied to convert galva to ammeter and low resistance is applied to convert galvanometer to voltmeter
+By applying low resistance in series to galvanometer the galvanometer of resistance G and current Ig converted into voltmeter
+[Diagram: Galvanometer connected in series with low resistance]
+
+Question 25: mutual inductance ⇒ mutual inductance can be defined as the magnetic flux inceduced by btw two coil having finite distance d
+Φ = (μ₀ I₂ L₁ sin θ) / 4π
+(μ₀ I₁ L₂ sin θ) / 4π
+(μ₀ sin θ / 4π) [I₂ L₁ + I₁ L₂]
+[Diagram showing two parallel conductors carrying currents I₁ and I₂ separated by distance d]
+
+Question 26: principle of AC generator
+phasor diagram
+[Graph showing V vs ϕ = ωt, with angle ϕ = ωt and amplitude Vm]
+
+Question 27: NO ANSWER PROVIDED
+
+Question 28: [Energy level diagram showing transitions for Lyman and Balmer series from n = 1, 2, 3, 4... ∞]
+En = -13.6 / n² eV
+
+when n = 3:
+En = -13.6 / 9
+En = -136 / (9 × 10) = -1.51 eV
+
+when n = 2:
+En = -13.6 / n² eV
+En = -13.6 / (4 × 10) eV
+En = -3.4 eV
+
+Question 29: (i) • incident angle must be greater than the critical angle
+• light must move denser to rarer medium.
+
+(ii) Because when light enters one end of the fibre at a suitable angle. It strikes the core-cladding interface at a angle greater that critical angle and undergoes repeated total internal refraction.
+
+(iii) critical angle is greater and refractive index is lower
+
+(iv) transmitting audio and video single over long distance [crossed out] used in communication and in scinbaring under water
+
+Question 30: (i) kmax = hν - ϕ₀
+
+(ii) independent of frequency [crossed out] independent of intensity
+
+(iii) no change
+
+(iv) work function:- It can be defined as the energy projected on a metal surface to eject the electron
+weber unit (ϕ)
+
+Question 31: gauss's law of electrostatic:- gauss's law can be defined as the current enclosed by the by unit area.
+[Boxed formula: gauss's law = q_enclosed / ε₀]
+
+ϕ = ∫_(circular sphere) E · ds cos θ + ∫_(curved sphere) E · ds cos θ
+θ = 90°, θ = 0°
+
+∫ E · ds cos θ   [θ = 0°]
+∫ E ds,   ds = 2πrl
+E × 2πrl
+
+ϕ = E × 2πrl = q_enclosed / ε₀,   λ = q/l
+E × 2πrl = λl / ε₀,   q = λl
+E = λl / (2πrl ε₀)
+E = λ / (2πr ε₀)
+E = 1/(2πε₀) × λ/r
+
+(b) r = 2 cm,   λ = 2 × 10⁻⁶ C/m
+E = 1/(2πε₀) × λ/r
+E = (2 × 10⁻⁶) / (2πε₀ × 2)
+E = (2 × 10⁻⁶) / (4πε₀)
+E = (2 × 10⁻⁶) / (9 × 10⁹) = 0.2 × 10⁻¹⁵
+
+Question 32: Ampere circuital law = μ₀ I
+∮ B · ds = μ₀ I
+[Diagram showing two parallel conductors carrying currents I₁ and I₂ separated by distance d]
+force per unit lenght = μ₀ I / d
+= (4π × 10⁻⁷ × 5 × 10) / (10/100)
+= 4π × 10⁻⁷ × 5 × 10²
+= 20 × 10⁻⁵
+= 2 × 10⁻⁴ T m A⁻¹
+
+Question 33: Huygens principle [Snell Law]
+[Ray diagram for refraction at a plane surface showing incident and refracted wavefronts with angles i and r]
+sin i = BC / AC = v₁t / AC  --- (1)
+sin r = AE / AC = v₂t / AC  --- (2)
+
+dividing (1) by (2):
+sin i / sin r = v₁ / v₂ = μ₂ / μ₁ = μ₂₁

@@ -1,0 +1,121 @@
+Question 1: 8.85x10⁻¹² C²N⁻¹m⁻² (b)
+Question 2: Giving some electrons to it (c)
+Question 3: F/K (a)
+Question 4: Vm (b)
+Question 5: PE (a)
+Question 6: They form closed loops
+Question 7: a / 4πεo
+Question 8: 1/r (b)
+Question 9: 6.25x10¹⁸ (a)
+Question 10: It remains the same (a)
+Question 11: Inc. four times (b)
+Question 12: [MLT⁻³A⁻¹] (a)
+Question 13: zero (b)
+Question 14: Both a Net force and torque (c)
+Question 15: -q (a)
+Question 16: It is a conservative field (a)
+Question 17: Both A and R are true and R is correct explanation of A. (a)
+Question 18: A is false but R is true (d)
+Question 19: Both A and R are true and R is correct explanation of A. (a)
+Question 20: A is true but R is false (c)
+Question 21: Quantization of charge. Electric charge is always on integral of the - basic quantum of charge e = 1.6x10⁻¹⁹ C q = ±ne Microscopic scale: Microscopic charges involves millions of elementary charges, so addition or removal individual e⁻ is negligible making charges continuous
+Question 22: r=0.90m F=0.025N
+F= (1/4πεo) (q')²/r²
+(q')² = 0.025 = 2.5x10⁻¹² C = 2.25x10⁻¹²
+q' = √2.25x10⁻¹² = 1.5x10⁻⁶C
+= 1.5 μC Answer
+Question 23: Electric dipole moment is the product of the magnitude of one charge and the use distance seperation vector b/w them (p→ = q . 2a→)
+. It is a vector quantity
+SI Unit: C.m
+Question 24: E= 9x10⁴ N/C
+r=2cm = 0.02m
+E = λ / 2πεo r = 2kλ / r
+9x10⁴ = 9x10¹¹ . λ
+λ = 9x10⁴ / 9x10¹¹ = 10⁻⁷ C/m = 0.1 μC
+Question 25: kq/x² = k(4q)/(6a-x)²
+1/x = 4/(6a-x)²
+3x = 6a
+x = 2a
+Question 26: i) Two equal +ve charges: Lines were outward from both charges crepelling each other with a central neutral potento point where E=0
+(ii) Continious curved lines & originating from +q and ending at -q
+Question 27: Gauss's law
+φ = ∮ E→ . dA→ = Qenclosed / εo
+cylindrical surface through sheet
+2EA = σA / εo → E = σ / 2εo
+cylindrical surface around wire
+E(2πrL) = λL / εo → E = λ / 2πεor
+Question 28: NO ANSWER PROVIDED
+Question 29: F→A and F→C (due to qA=qC = 2μC)
+→ F→A + F→C = 0
+F→B = F→D (due to qB=qD) = -5(μC)
+→ F→B + F→D = 0
+Net force = 0
+Question 30: E→ = 50xî
+Area = 25x10⁻⁴ m², x₁=0
+x₂ = 1
+i) φ₁ = 0
+φ₂ = E₂A = 50(1)x25x10⁻⁴ = 0.125 Nm²/c
+ii) Enclosed charge
+q = εo φnet = 8.854x10⁻¹² x 0.125 ≈ 1.1x10⁻¹²C
+Question 31: τ = force x perp. direction
+= qE x 2a sinθ = pE sinθ
+(τ→ = p→ x E→)
+Max: θ=90
+(τmax = pE)
+Minimum θ=0 or 180
+(τmin = 0)
+Question 32: d = 0.1m
+Mid point distance r = 0.1/2 = 0.05m
+E₁ = kq₁/r² = (9x10⁹) x 0.2 / (0.05)² = 1.8x10 / 0.0025
+E₂ = 9x10⁹ x 0.4 / (0.05)² = 3.6x10 / 0.0025
+Net feild
+Enet = E₂-E₁ = (14.4 - 7.2) x 10¹¹
+Question 33: Principle of superposition:- The total electro-ostatic force on a given charge due to a system of surrounding charge is the vector sum of individual force exertd on it by all other charges each force being unaffected by the presence of other charges.
+Question 34: Charges reside on the outer surface of a conductor to attain electrostatic equation E=0
+ii) zero
+iii) Electrostatic sheilding
+iv) +q
+Question 35: i) q = ±ne
+ii) Negative sign
+iii) E=GM/R
+iv) NO
+Question 36: i) V=Ṗ
+ii) E = -pE cosθ
+iii) θ = 0'
+iv) Work Done
+Question 37: a) 1) gaussian surface of radius r
+2) Electric feild at radius r E = 1/4πεo * Q/r²
+3) Total flux
+b) Given
+R=1.2m
+σ=80x10⁻⁶ C/m²
+ii) Q = σ.A = σ(4πR²) = (80x10⁻⁶)x4π(1.4)²
+iii) φ = Q/εo = 1.45x10⁻³ / 8.8x10⁻¹² ≈ 1.64x10⁸ Nm²/C
+The total electric flux through any closed surface is 1/εo times the total charge enclosed
+∮ E→ . dA→ = Q / εo
+Proof
+Consider a Point charge +q surrounded by the spherical
+Question 38: a) Continious imaginary lines or curves drawn in an electric feild such that at the tangent at any point gives the direction of the electric feild vector at that point
+Properties:
+1) Start from +ve charge and end at -ve charge, they do not form closed loops
+2) Two electric feild lines never intersect each other
+3) Feild lines are closely packed in region of strong electric feild
+b) Consider dipole charge -q and +q separated by 2a point P lie on the axis at distance r from mid point O
+Question 39: Coulomb's Law in Vector form
+The force b/w two point charges is a product of their charges and 1 / square of the dist. b/w them
+F = 1/4πεo * |q₁q₂|/r²
+Vector form F→₁₂ = 1/4πεo * q₁q₂/r³ * r→₁₂
+Significance
+Gives magnitude and direction
+Force can be added using the superposition principle
+ii) For two identical sphere suspended by the threads electrostatic repulsion
+Fc = kq²/x²
+Small angle tanθ≈θ
+The equilibrium leads to
+x = (q²l / 2πεomg)¹ᐟ³
+Feild due to +q: E+ = 1/4πεo * q/(r-a)²
+Feild due to -q: E- = 1/4πεo * q/(r+a)²
+Net feild Eaxial = E+ - E-
+Eaxial = q/4πεo [ 1/(r-a)² - 1/(r+a)² ]
+Since P=2a
+Eaxial = 1/4πεo * 2Pa/(r²-a²)²

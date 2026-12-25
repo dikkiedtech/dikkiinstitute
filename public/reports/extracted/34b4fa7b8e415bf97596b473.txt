@@ -1,0 +1,312 @@
+Question 1: 2 | 140
+2 | 70
+5 | 35
+7 | 7
+  | 1
+140 = 2x2x5x7
+
+Question 2: 2 | 156
+2 | 78
+3 | 39
+13 | 13
+   | 1
+156 = 2x2x3x13
+
+Question 3: k[x² - Sx + P]
+k[x² - 1/4 x + (-1)]
+x² - 1/4 x - 1
+
+Question 4: NO ANSWER PROVIDED
+
+Question 5: 2 | 26
+13 | 13
+   | 1
+7 | 91
+13 | 13
+   | 1
+26 = 2x13
+91 = 7x13
+H.C.F = 13
+L.C.M = 2x7x13
+= 182
+L.C.M x h.c.f = product of two numbers
+13x182 = 26x91
+2366 = 2366
+Hence, Verified
+
+Question 6: 2 | 306
+3 | 153
+3 | 51
+17 | 17
+   | 1
+3 | 657
+3 | 219
+73 | 73
+   | 1
+306 = 2x3x3x17
+657 = 3x3x73
+H.C.F = 9
+L.C.M = 2x3x17x73
+= 1241
+
+Question 7: To End the digit with 0, it should have 2 and 5 as its prime factors.
+if 6¹ = 6
+6² = (6x6)
+6³ = 6x6x6
+6 = (2x3)
+if (2x3)² = 2x2x3x3
+if (2x3)³ = 2x2x2x3x3x3
+if it does not contain 5. So it, does not end with 0.
+
+Question 8: x²-2x-8
+x²-2x+4x-8
+(x-2)(x+4)
+x-2=0
+x=2
+x+4=0
+x=-4
+α=2, β=-4
+Sum of zeros α+β = -b/a
+2+(-4) = -(-2)
+
+Question 9: x² - 2x - 8
+x² - 2x + 4x - 8
+(x+4)(x-2)
+x+4=0
+x=-4
+x-2=0
+x=2
+α=-4 | β=2
+Sum of zeros = α+β = -b/a
+-4+2 = -(-2)/1
+-2 = 2 L.H.S ≠ R.H.S
+Product of zeros = αβ = c/a
+(-4)(2) = -8/1
+-8 = -8 L.H.S ≠ R.H.S
+not verify
+
+4s² - 4s + 1
+4s² - 2s - 2s + 1
+2s(2s-1) - 1(2s-1)
+(2s-1)(2s-1)
+2s-1=0
+2s=1
+s=1/2
+2s-1=0
+2s=1
+s=1/2
+α=1/2
+β=1/2
+Sum of zeros = α+β = -b/a
+1/2 + 1/2 = -(-4)/4
+(1+1)/2 = 4/4
+2/2 = 4/4
+1=1 (L.H.S = R.H.S)
+product of zeroes = αβ = c/a
+(1/2)(1/2) = 1/4
+1/4 = 1/4 L.H.S = R.H.S
+hence verified
+
+Question 10: z²-15
+(z-√15)²
+(z+√15)(z-√15)
+t=√15 z=-√15
+α=√15 β=-√15
+Sum of product = αβ = c/a
+Sum = α+β = -b/a
+
+Question 11: k[x² - Sx + P]
+[x² - √2x + 1/3]
+
+Question 12: x+y=14
+x-y=4
+x=4+y - ①
+Put (x=4+y in x+y=14)
+x+y=14
+4+y+y=14
+4+2y=14
+2y=14-4
+2y=10
+(y=5) put in ①
+x=4+5
+x=9
+
+Question 13: 2x+3y=11
+2x-4y=-24
+2x+3y=11
+2x-4y=-24
+-  +   +
+7y=35
+y = 35/7
+y=5 - ①
+put ① in 2x+3y=11
+2x+3(5)=11
+2x+15=11
+2x=11-15
+2x=-4
+x=-4/2
+x=-2
+y=mx+3
+5=m(-2)+3
+5=(-2m)+3
+-2m=5-3
+-2m=2
+m=2/-2
+m=-1
+
+Question 14: NO ANSWER PROVIDED
+
+Question 15: let √5 is rational
+√5 = p/q [where p and q are rational and does not have any common factor, q≠0]
+Squaring both sides,
+(√5)² = (p/q)²
+5 = p²/q²
+q² = p²/5 - ①
+if 5 divides p², it also divides p
+n = p/5
+p=5n - ⑪
+put ⑪ in ①
+q² = (5n)²/5
+q² = 25n²/5
+q² = 5n²
+n = q²/5
+if 5 divides q², it also divides q.
+m = q/5
+q = 5m
+p/q = 5n/5m [here 5 is the common factor]
+Our assumption is wrong and contradiction is also wrong.
+∴ √5 is irrational
+
+Question 16: let √5 is rational
+√5 = p/q [where p and q are rational and does not have any common factor, q≠0]
+Squaring both sides,
+(√5)² = (p/q)²
+5 = p²/q²
+q² = p²/5 - ①
+if 5 divides p², it also divides p
+n = p/5
+p=5n - ⑪
+put ⑪ in ①
+q² = (5n)²/5
+q² = 25n²/5
+q² = 5n²
+n = q²/5
+if 5 divides q², it also divides q.
+m = q/5
+q = 5m
+p/q = 5n/5m [here 5 is the common factor]
+Our assumption is wrong and contradiction is also wrong.
+∴ √5 is irrational
+
+Question 17: let 3+2√5 is rational
+3+2√5 = p/q
+2√5 = p/q - 3
+2√5 = (p-3q)/q
+√5 = (p-3q)/2q
+Ir ≠ R
+∴ Our assumption is wrong
+∴ 3+2√5 is irrational
+diff b/w two number is = 26
+let first no = x
+second number = y
+x-y=26 - ①
+x=3y - ⑪
+put x=3y in eq ①
+x-y=26
+3y-y=26
+2y=26
+y=26/2
+y=13
+x=3y
+x=3(13)
+x=39
+x=39
+y=13
+
+Question 18: larger angle = x
+smaller angle = y
+x-y = 18 - ①
+x+y = 180 - ⑪
+x-y=18
+x=18+y
+x+y=180
+18+y+y=180
+2y=180-18
+2y=10
+y=10/5
+y=2
+x=18+y
+x=18+2
+x=20
+
+Question 19: NO ANSWER PROVIDED
+
+Question 20: NO ANSWER PROVIDED
+
+Question 21: Substitution
+x-y=5 => x=5+y - ①
+2x-3y=4 - ⑪
+Put ① in ⑪
+2(5+y)-3y=4
+10+2y-3y=4
+10+(-y)=4
+10-y=4
+-y=4-10
+-y=-6
+y=6
+x=5+6=11
+
+Elimination
+x+y=5 x2
+2x-3y=4
+2x+2y=10
+2x-3y=4
+-  +  -
+5y=6
+y=6/5
+2x-3(6/5)=4
+2x-18/5=4
+2x = 4/1 + 18/5
+2x = 38/5
+x = 38/5x2
+x = 19/5
+
+Question 22: let fixed charge = x
+Charge per 1 km = y
+x+10y = 105
+x=105-10y - ①
+x+15y = 155 - ⑪
+put x=105-10y in eq ⑪
+105-10y+15y = 155
+15y-10y = 155-105
+5y = 50
+y = 10
+x=105-10y
+x=105-10(10)
+x=105-100
+x=5
+x=5
+y=10
+x+25y = 5+25(10)
+= 5+250
+= 255
+
+Question 23: five year hence,
+let age of Jacob be x
+age of Jacob boy y
+After 5yrs | Before 5yrs
+x+5 = (3y+5) | x-5 = (y-5)
+x+5 = (3y+15) | x-5 = 7y-35
+x+5 = 3y+15-5 | x-7y = 5-35
+x=3y+10 - ① | x-7y = -30 - ⑪
+Put x=3y+10 - in ⑪
+x-7y=-30
+3y+10-7y = -30
+3y-7y = -30-10
+-4y = -40
+y = -40/-4
+y=10
+x = 3y+10
+x = 3(10)+10
+x = 30+10
+x = 40

@@ -1,0 +1,72 @@
+Question 1: (a) ✓
+Question 2: (c) ✓
+Question 3: (a) ✓
+Question 4: (a) ✓
+Question 5: (c) ✓
+Question 6: (a) ✓
+Question 7: (d) ✓
+Question 8: (b) +3 ✓
+Question 9: (a) ✓
+Question 10: (a) ✓
+Question 11: (a) ✓
+Question 12: (a) ✓
+Question 13: Transition elements exibits multiple Oxidation states and having unpaired electrons in 'd' orbitals and it also show metallic properties therefore transition elements act as a excellent Catalysts.
+Question 14: Z=27
+Co -> [Ar] 4s² 3d⁷
+Co²⁺ -> [Ar] 4s⁰ 3d⁷ (n=3)
+μ = √n(n+2)
+μ = √3(3+2) = √3(5) = √15 = 3.9 BM Ans
+Question 15: (a) Transition element exibits Variable Oxidation state due to the presence of unpaired electrons in 'd' orbitals and 'd-d contraction'.
+(b) The enthalpies of atomisation of transition metals are high due to the presence of unpaired electrons in d Orbitals.
+Question 16: [Lanthanoids Contraction]
+It is the process in which the elements present in 4d and 5d & having the same atomic radii due to lanthanoids Contraction.
+The main Consequence in lanthanoid Contraction is poor shielding in 'f' orbital.
+Question 17: (a) Cu⁺ ion undergo disproportionation
+2Cu⁺ -> Cu²⁺ + Cu
+Also they have low standard hydrogen enthalpy
+(b) Because in the oxide and fluro fluoride there are very large no. of Unpaired electrons result in highest Oxidation state.
+(c) Transition metal readily form interstitial Compounds because it contains unpaired electrons in Outermost shell.
+It also contains d-d Overlapping in their structure.
+Question 18: (a) Electronic Configuration
+Lanthanoids have -> [Xe] 4f¹⁻¹⁴ 5d⁰⁻² 6s²
+Actinoids have -> [Rn] 5f¹⁻¹⁴ 6d⁰⁻² 7s²
+(b) Oxidation state
+-> Lanthanoids mainly have +3 Oxidation state
+-> Actinoids mainly have Variable oxidation state.
+(c) Chemical reactivity
+-> Lanthamoids are usually non-reactive
+-> Actinoids are very reactive and take part in bond formation.
+Question 19: (a) 2MnO₄⁻ + C₂O₄²⁻ + H⁺ -> 2Mn²⁺ + H₂O + C₂O₄
+(b) 2MnO₄⁻ + 2Fe²⁺ + H⁺ -> 2Mn²⁺ + FeO₄ + H₂O
+(c) MnO₄⁻ + 2I⁻ + H⁺ -> Mn²⁺ + I₂ + H₂O
+Question 20: (a) Because they accept one e⁻ electron to form Mn³⁺/Mn²⁺ And become half filled and stable due to which they have highly +ve E⁰ value.
+(b) NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: (i) Atomic radii remain Constant in the middle of 3d series because at the middle Attractive force and repulsive force become equal. in electrons and protons.
+(ii) 2Cu⁺ -> Cu²⁺ + Cu
+They have exceptionally positive value because it contains low hydrogen standard hydrogen enthalpy
+(iii) Cr -> [Ar] 4s¹ 3d⁵, Cu -> [Ar] 4s¹ 3d¹⁰
+IE₁ of Cr -> [Ar] 4s⁰ 3d⁵, IE₁ of Cu -> [Ar] 4s⁰ 3d¹⁰
+Second ionisation enthalpies of chromium and copper are very high because it is very difficult to remove an electron from half filled and fully filled configuration.
+Question 23: [Prepration of KMnO₄]
+(a) 2MnO₂ + 4KOH + O₂ -> 2K₂MnO₄ + 2H₂O
+3MnO₄²⁻ + 4H⁺ -> 2MnO₄⁻ + MnO₂ + 2H₂O
+(b) [Structure of Magnate and Permagnate]
+A central Mn atom is bonded to four O atoms. One O at the top has a single bond and a negative charge. One O at the left is double bonded. One O at the right has a single bond and a negative charge. One O at the bottom is double bonded.
+Question 24: (a) Because Sc³⁺ -> [Ar] 4s⁰ 3d⁰
+Ti³⁺ -> [Ar] 4s⁰ 3d¹
+Sc³⁺ does not Contains the unpaired electron where as Ti³⁺ Contains 1 Unpaired electron in its outermost shell Therefore Sc³⁺ is colourless but Ti³⁺ is coloured ion.
+(b) Transition metals form a large number of complex compounds because it contains unpaired electrons in 'd' orbital.
+(c) Transition metals form alloy easily because it contains Unpaired electrons. that hence it having high melting and boiling point therefore Transition elements are good alloy.
+(d) NO ANSWER PROVIDED
+(e) Mn²⁺ -> [Ar] 4s⁰ 3d⁵
+Fe²⁺ -> [Ar] 4s⁰ 3d⁶
+Mn²⁺ is more stable than Fe²⁺ because Mn²⁺ Contains have filled configuration which is considered to be more stable.
+Question 25: (a) Mischmetall is an alloy which is present in f Orbital and carries lanthanoids in large amount.
+It contains 95% Lanthanoids and 5% iron.
+It is used in Jet machinery.
+(b) Ce -> [Xe] 4f¹
+Ce³⁺ -> [Xe] 4f¹
+Question 26: (a) Actinoid Contraction is greater from element to element because where orbitals Contains very less energy gaps and there electrons is take part in bond formation.
+(c) Cr²⁺ is a strong reducing agent because Cr²⁺ Contains half filled electronic configuration but Cr³⁺ also good therefore Cr³⁺ which is consider to be more stable.
+But in the case of Fe²⁺ it contains [Ar] 4s⁰ 3d⁶ which is not stable. Therefore Cr²⁺ is good reducing agent.

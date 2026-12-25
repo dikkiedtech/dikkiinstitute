@@ -1,0 +1,26 @@
+Question 1: The current produced, due to change in magnetic feild in a coil is known as electromagnetic induction
+Question 2: Magnetic flux linked with a surface is known as the magnetic feild lines passing through the surface perpendicularly. Φ=D.A = NA Cosθ . It is a scalar quantity
+Question 3: SI-> Wb or Tm² Dimensional -> [ML²T⁻²A⁻¹]
+Question 4: Faraday law states that the electrostatic force (E) is equal to cty of rate of change on magnetic flux. E = -dΦ/dt
+Question 5: i) By increasing no. of turns ii) By moving magnet rapially
+Question 6: It is such that it produces a charge which opposes, the magnetic flux produced by it.
+Question 7: It is a voltage in the coil which drives in opposite direction of the original voltage dividing in it.
+Question 8: Maximum -> The magnetic feild is perpendicular to the surface θ=0°. Φₙ = BA. Minimum -> The magnetic feild is parellel to the surfac θ=90°. Φₙ = 0
+Question 9: Self inductance is 1 Herry rate of charge of current is 1 A/sec, induced leach EMP is one volt. 1H = 1V / 1A/S
+Question 10: When the area vector (A) and magnetic feild (B) forms 90° angle.
+Question 11: C₁ is a is tctionary coil and magnet is faced toward it at north pole when - the and a galvanometer is attached to the coil when the magnet is moved it shows deflection. Conclusion: magnet generate a current in the coil if it passed towards or back wark.
+Question 12: C₁ and C₂ are estationary Coile. The C₁ has attached galvarmeter and C₂ has attached Ja leathery with key. when the key is pressed, it shows deflection.
+Question 13: NO ANSWER PROVIDED
+Question 14: The spokes act as individual electric source and connected pardlel to axle and rim. The net EMF induced is simply as on single spoke making total no. of spoke immaterial.
+Question 15: The self inductance (L), with long solenoid legth (l), a crossection area (A), ramleer of tuns(n) per unit length, relative permeability (ur). It is crepresenter as L=µᵣ µ₀ n² Al. Geometric l=nos ligth. A= Cross-section Area. L= self inductance. n=No of turns. Medeium. µᵣ -> relative parmaliability. µ₀ -> free space parmeability.
+Question 16: In mechanics, mass opposes the state of change of body, also self inductance opposes the state of Current. So, it is called electrical inertia of circuit.
+In nechenics, mass is inertia which resist the rest or motion of a ludy. In electrics self inductance ach sape int helps to partain the
+Question 17: • Induced EMF aemains constant in rectangular loop.
+Question 18: Lenz the direct induced current is such that it apposes the change in magnetic flux. It is aided the changed Energy produces without any external work. without violating the change Lenz law is direct consequence of conservation of energy.
+Question 19: let PQRS are auctangle. Φ => BA cosθ θ=>180°. Φ => B.lx [∵ A => l x x]. E => -dΦ/dt. E => -Bl dx/dt. E => -Bl(-V). E => Blv
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: Steady state - when the e⁻ starts moving it produces electrostatic radio interval credial electrostatic charge futich produces electric charge. eE = Fa + Fm
+Question 24: NO ANSWER PROVIDED
+Question 25: Let N no. of turns r -> radius. Now B -> µ₀ni. Φ => ∫B⋅ds. Φ = µ₀nixπr². ε = -d(nLxπr²)/dt. ε = -µ₀nπr² di/dt. Thret EMF across the ε -> -(nl)(µ₀nπr²)di/dt. ε = -µ₀n²πr²l di/dt. ε = -L di/dt. b) P=dw/dt -> |ε|i. ∫dw -> ∫εi di. w = 1/2 Li²

@@ -1,0 +1,92 @@
+Question 1: 1250
+Question 2: Strictly decreasing on R
+Question 3: 1.450 cm/s
+Question 4: (2, ∞)
+Question 5: 900 cm³/2
+Question 6: (0, 2)
+Question 7: 208
+Question 8: (0, 2π)
+Question 9: 1cm
+Question 10: (50/√2, 0)
+Question 11: Both A and R are true & R is the correct explanation of A
+Question 12: Both A and R are true and R is the correct explanation of A.
+Question 13: f(x) = 10 - 6x - 2x²
+x = -6 - 4x
+x = -3/2
+Thus x (-∞, -3/2)
+Thus func. is increasing
+Question 14: 6y = x³ + 2
+⇒ Differentiate
+6 dy/dx = 3x²
+⇒ dy/dx = x²/2
+⇒ dy/dx = 8
+x²/2 = 8 ⇒ x = ±4
+6y = x³+2
+If x = +4
+6y=(4)³+2
+6y = 64+2
+6y=66
+y=11
+If x = -4
+6y = -64+2
+6y = -62
+y = -62/6
+Question 15: f(x) = e²x
+f'(x) = 2e²x > 0 for all
+x ∈ R (Strictly increasing)
+Question 16: f'(x) = 3(x-1)² ≥ 0 for all
+x ∈ R (increasing)
+Question 17: dv/dt = 12 cm³/s
+V = 1/3 πr²h
+Given, h = r/6 ⇒ r = 6h
+V = 1/3 π (6h)² h
+= 12πh³
+dv/dt = 36πh² dh/dt
+dh/dt = 1/48π cm/s
+Question 18: length = 5m
+x² + y² = 25
+dx/dt = 2m/s
+when x = 4
+y = √25-16 = 3
+2x dx/dt + 2y dy/dt = 0
+dy/dt = -x/y dx/dt
+⇒ -4/3 (2) = -8/3
+⇒ Height is decreasing
+⇒ 8/3 m/s
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: y' = cosθ(4-cosθ) / (2+cosθ)²
+In the interval [0, π/2]
+cosθ > 0 and (4-cosθ) > 0
+Hence It is increasing function
+Question 22: f(x) = 3/10 x⁴ - 4/5 x³ - 3x² + 36/5 x + 11
+Strictly increasing ⇒ (-2, 1) U (3, ∞)
+Strictly decreasing ⇒ (-∞, -2) U (1, 3)
+Question 23: a) Given, R(x) = 10x² - 2x³
+MR = R'(x) = 20x - 6x²
+At x = 10
+MR = 20(10) - 6(10)²
+⇒ 200 - 6x100
+= 200 - 600
+MR = -400
+b) MC = C'(x) = 20
+MC = 20
+c) P(x) = RX - C(x)
+P(x) = 10x² - 2x³ - 20x - 100
+P'(x) = 20x - 6x² - 20
+⇒ 20x - 6x² - 20 = 0
+3x² - 10x + 10 = 0
+x = (5 ± √10) / 3
+therefore P(x) increasing on
+( (5-√10)/3, (5+√10)/3 )
+Question 24: a) N(t) = 10t³ - 15t² + 500
+N'(t) = 30t² - 30t
+b) If t = 2 days
+N'(t) = 30t² - 30t
+b) Rate of change at t=2 is 90 cells/day
+c) Strictly increasing: -out the domain [0, 5]
+Strictly decreasing: Never.
+Question 25: a) 6π cm²/s
+b) 48π cm³/s
+c) Radius = 100/3 cm
+t = 100/9 seconds

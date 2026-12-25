@@ -18,6 +18,7 @@ export default function MarkdownReportModal({
   improvements = [],
   mappedSkills = null,
   hasReport = true,
+  extractedTextPath = '',
   content,
   loading,
   initialTab = 'report',
@@ -25,7 +26,7 @@ export default function MarkdownReportModal({
   answerKeyType,
   onClose,
 }) {
-  const [activeTab, setActiveTab] = useState(initialTab); // performance | report | key
+  const [activeTab, setActiveTab] = useState(initialTab); // performance | report | key | extracted
   const hasPerf = Boolean(
     remarks ||
     (Array.isArray(strengths) && strengths.length > 0) ||
@@ -34,6 +35,8 @@ export default function MarkdownReportModal({
   );
   const [keyMd, setKeyMd] = useState('');
   const [loadingKey, setLoadingKey] = useState(false);
+  const [extractedText, setExtractedText] = useState('');
+  const [loadingExtracted, setLoadingExtracted] = useState(false);
 
   useEffect(() => {
     setActiveTab(initialTab || 'report');
@@ -46,7 +49,16 @@ export default function MarkdownReportModal({
         .catch(() => setKeyMd(''))
         .finally(() => setLoadingKey(false));
     }
-  }, [answerKeyPath, answerKeyType, initialTab]);
+    setExtractedText('');
+    if (extractedTextPath) {
+      setLoadingExtracted(true);
+      fetch(extractedTextPath)
+        .then((r) => (r.ok ? r.text() : ''))
+        .then((txt) => setExtractedText(txt))
+        .catch(() => setExtractedText(''))
+        .finally(() => setLoadingExtracted(false));
+    }
+  }, [answerKeyPath, answerKeyType, extractedTextPath, initialTab]);
 
   const isPipeRow = (s) => s.startsWith('|') && s.endsWith('|') && s.length > 2;
   const isAlignRow = (s) =>
@@ -334,6 +346,18 @@ export default function MarkdownReportModal({
               <FileText className="w-3.5 h-3.5" /> Question Paper &amp; Marking Scheme
             </button>
           )}
+          {extractedTextPath && (
+            <button
+              onClick={() => setActiveTab('extracted')}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                activeTab === 'extracted'
+                  ? 'bg-teal-600 text-white border-teal-600'
+                  : 'bg-teal-50 text-teal-800 border-teal-200 hover:bg-teal-100'
+              }`}
+            >
+              <FileText className="w-3.5 h-3.5" /> My Written Answers
+            </button>
+          )}
           {activeTab === 'key' && answerKeyPath && (
             <a
               href={answerKeyPath}
@@ -348,7 +372,24 @@ export default function MarkdownReportModal({
 
         {/* Body */}
         <div className="dikki-modal-body flex-1 overflow-y-auto bg-white">
-          {activeTab === 'performance' ? (
+          {activeTab === 'extracted' ? (
+            <div className="p-5 sm:p-7 space-y-2">
+              {loadingExtracted ? (
+                <div className="py-12 text-center text-sm text-slate-500">Loading your extracted written answers...</div>
+              ) : !extractedText ? (
+                <div className="py-12 text-center text-sm text-slate-500">Extracted answer text file is not available for this test.</div>
+              ) : (
+                <>
+                  <div className="rounded-xl bg-teal-50 border border-teal-200 px-3.5 py-2 text-xs text-teal-900 font-semibold">
+                    Extracted transcript of what you wrote on your answer sheet (used for AI step-wise evaluation):
+                  </div>
+                  <div className="rounded-2xl border border-slate-200 bg-slate-50/50 p-4 sm:p-5 whitespace-pre-wrap text-xs sm:text-sm text-slate-800 leading-relaxed font-sans">
+                    {extractedText}
+                  </div>
+                </>
+              )}
+            </div>
+          ) : activeTab === 'performance' ? (
             <div className="p-5 sm:p-7 space-y-4">
               {remarks && (
                 <div className="rounded-2xl bg-slate-50 border border-slate-200 p-4 space-y-1.5">

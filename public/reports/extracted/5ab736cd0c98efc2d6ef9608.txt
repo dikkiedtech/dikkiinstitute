@@ -1,0 +1,110 @@
+Question 1: P(A) = 7/13, P(B) = 9/13, P(A∩B) = 4/13
+(i) P(A|B) = P(A∩B)/P(B) = (4/13)/(9/13) = 4/13 x 13/9 = 4/9
+(ii) P(B|A) = P(A∩B)/P(A) = (4/13)/(7/13) = 4/13 x 13/7 = 4/7
+
+Question 2: S = {BB, BG, GB, GG}
+E = {GG}
+F = {BG, GB, GG}
+E∩F = {GG}
+P(E|F) = P(E∩F)/P(F) = (1/4)/(3/4) = 1/4 x 4/3 = 1/3 Ans.
+
+Question 3: S = { (1,1) (1,2) (1,3) (1,4) (1,5) (1,6)
+(2,1) (2,2) (2,3) (2,4) (2,5) (2,6)
+(3,1) (3,2) (3,3) (3,4) (3,5) (3,6)
+(4,1) (4,2) (4,3) (4,4) (4,5) (4,6)
+(5,1) (5,2) (5,3) (5,4) (5,5) (5,6)
+(6,1) (6,2) (6,3) (6,4) (6,5) (6,6) }
+E = (1,5) (2,4) (3,3) (4,2) (5,1)
+F = {(1,4) (2,4) (3,4) (4,1) (4,2) (4,3) (4,4) (4,5) (4,6)}
+E∩F = {(2,4) (4,2)}
+P(E|F) = n(E∩F)/n(F) = 2/9 Ans
+
+Question 4: NO ANSWER PROVIDED
+
+Question 5: P(A) = 0.3 , P(B) = 0.4
+(i) P(A∩B) = P(A) x P(B)
+= 0.3 x 0.4 = 0.12
+(ii) P(A∪B) = P(A) + P(B) - P(A∩B)
+= 0.3 + 0.4 - 0.12
+= 0.7 - 0.12
+= 0.58
+(iii) P(A|B) = P(A∩B)/P(B)
+= 0.12/0.4 = 0.3
+(IV) P(A'∩B') = P((A∪B)') = 1 - P(A∪B)
+= 1 - 0.58
+= 0.42 Ans
+
+Question 6: Given E and F are independent event.
+To Prove E and F' are also independent event
+
+Question 7: E = 1,3,5 F = 2,3 G = 2,3,4,5
+P((E∪F)|G)
+Let E∪F = X
+P(X|G) = P(X∩G)/P(G) or n(X∩G)/n(G)
+X = E∪F = {1,2,3,5}
+X∩G = {2,3,5}
+P(X|G) = n(X∩G)/n(G) = 3/4 Ans
+
+Question 8: NO ANSWER PROVIDED
+
+Question 9: 10 Black
+5 White
+Total ball = 15
+P(A∩B) = P(A) x P(A|B)
+= 2/15 x 1/14 = 1/105 Ans
+
+Question 10: S = (1,1) (1,2) (1,3) (1,4) (1,5) (1,6)
+(2,1) (2,2) (2,3) (2,4) (2,5) (2,6)
+(3,1) (3,2) (3,3) (3,4) (3,5) (3,6)
+(4,1) (4,2) (4,3) (4,4) (4,5) (4,6)
+(5,1) (5,2) (5,3) (5,4) (5,5) (5,6)
+(6,1) (6,2) (6,3) (6,4) (6,5) (6,6)
+E = (4,6) (5,5) (5,6) (6,4) (6,5) (6,6)
+F = (5,1) (5,2) (5,3) (5,4) (5,5) (5,6)
+E∩F = (5,5) (5,6)
+P(E|F) = n(E∩F)/n(F) = 2/6 = 1/3
+
+Question 11: NO ANSWER PROVIDED
+
+Question 12: H -> 60% = 60/100 = 6/10
+E -> 40% = 40/100 = 4/10
+HUE -> 20% = 20/100 = 2/10
+(i) P(H'∩E') = P((HUE)') = 1 - P(HUE)
+P(HUE) = P(H) + P(E) - P(H∩E)
+= 6/10 + 4/10 - 0
+= 12/10 12/10
+= 1/2 + 1/3 = (3+2)/6 = (5/6)
+
+Question 13: NO ANSWER PROVIDED
+
+Question 14: {1,2,3,4,5,6}
+1,2,3,4,5,6 -> T,T,H,H,H,H
+S = (1,H)(2,T)(3,1)(3,2)(3,3)(3,4)(3,5)(3,6)
+(4,H)(4,T)(5,H)(5,T)(6,1)(6,2)(6,3)(6,4)
+(6,5)(6,6)
+E = {(3,T), (4,T), (5,T)}
+F = {(3,1) (3,2) (3,3) (3,4) (3,5) (3,6) (6,3)}
+E∩F = ∅
+P(E|F) = n(E∩F)/n(F) = 0/7 = (0) Ans
+
+Question 15: NO ANSWER PROVIDED
+
+Question 16: NO ANSWER PROVIDED
+
+Question 17: NO ANSWER PROVIDED
+
+Question 18: P(A)=3 P(B)=2
+
+Question 19: NO ANSWER PROVIDED
+
+Question 20: NO ANSWER PROVIDED
+
+Question 21: NO ANSWER PROVIDED
+
+Question 22: NO ANSWER PROVIDED
+
+Question 23: {1,2,3,4,5,6}
+1,2,3,4 -> H,T
+5,6 -> HHH HTH THH TTH HHT HTT THT TTT
+S = (1,H)(1,T)(2,H)(2,T)(3,H)(3,T)(4,H)(4,T)
+5,H

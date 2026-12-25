@@ -1,0 +1,81 @@
+Question 1: (a) (n-1)d¹⁻¹⁰ ns⁰⁻²
+Question 2: (c) Sc³⁺
+Question 3: (a) 5.92 BM
+Question 4: (c) Manganese (Mn)
+Question 5: (c) Zr and Hf have alomost identical atomic radii.
+Question 6: (a) Lanthanoid metals.
+Question 7: (b) V₂O₅.
+Question 8: (b) +3.
+Question 9: (a) Both (A) and (R) are true and (R) is the correct explanation of (A).
+Question 10: (a) Both (A) and (R) are true and (R) is the correct explanation of A.
+Question 11: (a) Both (A) and (R) are true and (R) is the correct explanation of A.
+Question 12: (a) Both (A) and (R) are true and (R) is the correct explanation of A.
+Question 13: Transition metals have ability to adopt multiple oxidation states and to form complexes. Transition metals because of their Variable valencies Vacant in the d-orbital elements. They are behaves as an good catalysts.
+Reaction: 2I⁻ + S₂O₈²⁻ → I₂ + SO₄²⁻ Catalyst: Fe³⁺
+2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂
+2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + SO₄²⁻
+Question 14: Co = Z = 27 = 3d⁷ 4s²
+Co²⁺ = 3d⁷ 4s⁰
+no. of unpaired electrons = 3
+n=3
+μ = √n(n+2)
+μ = √4(4+2)
+μ = √4x6
+μ=3.87 BM
+μ=√24 = 4.90 BM
+Question 15: (a) Transition elements exhibit variable oxidation states because these elements show much higher values of oxidation states
+(b) The enthalpies of atomisation of the transition metals are high because enthalpies of atomisation is due to the strong metallic bonding. Metallic bonding depends on the number of valence electrons available for d-d transition. Transition metals have many number of valence electrons.
+Question 16: Lanthanoid Contraction: In this the atomic and ionic size of the
+Question 17: (a) Cu⁺ ion is not stable in aqueous solution because
+2Cu⁺ → 2Cu²⁺ + e⁻
+(b) The highest oxidation state of a transition metal is usually exhibited in its oxides or fluoride because Oxygen atom can make many bonds and has high electronegativity O atom.
+(c) Transition metals readily form interstitial compounds. non-metals like H, B, C or F in a interstitial vacant spaces is formed interstitial compounds.
+Question 18: (a) Electronic Configuration: Electronic Configuration of Actinoids is 5f¹⁻¹⁴ (n-1)d¹⁰ ns² and Lanthanoids is 5f¹⁻¹⁴ (n-1)d¹⁰ ns².
+(b) Oxidation states: Actinoids has oxidation states lower than that of Lanthanoids.
+(c) Chemical reactivity: Lanthanoids has lower chemical reactivity than that of Actinoids.
+Question 19: (a) Oxalate ions (C₂O₄²⁻): 2MnO₄⁻ + 12C₂O₄²⁻ → MnO₂ + 6CO₂
+(b) Iron (II) ions (Fe²⁺):
+2MnO₄⁻ + 6Fe²⁺ → MnO₂ + 3Fe³⁺ + 6e⁻
+(c) Iodide ions (I⁻):
+2MnO₄⁻ + 2I⁻ → MnO₂ + I₂ + 2e⁻
+Question 20: (a) E⁰ value for the Mn³⁺/Mn²⁺ couple is highly positive as compared to Cr³⁺/Cr²⁺.
+(b) Cr (Z=24) Electronic Configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁴ E.C. of Ion 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d³
+Mn (Z=26) 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶ 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁴
+Cr²⁺ can lose one electron to form Cr³⁺ whereas Mn³⁺ can accept one electron to form Mn²⁺, both of them have a d⁴ configuration but Mn³⁺ acts as an oxidising agent, whereas Cr²⁺ is a strong reducing agent.
+Question 21: (i) NO ANSWER PROVIDED
+(ii) NO ANSWER PROVIDED
+Question 22: (i) The atomic radii remain almost constant in the middle of the 3d series, because
+(ii) NO ANSWER PROVIDED
+(iii) Because second electrons are to be removed from the orbitals and stable configuration (Cr⁺³ 3d⁵) and (Cu⁺ 3d¹⁰).
+Question 23: (a) Preparation of potassium permanganate (KMnO₄) from pyrolusite ore (MnO₂):
+(b) Structures of Manganate and Permanganate ions:
+For MnO₄²⁻:
+Structure description: A central Mn atom is double-bonded to two O atoms and single-bonded to two O⁻ atoms in a tetrahedral arrangement.
+• Tetrahedral shape.
+• Green in colour!
+• The π-bonding takes place by the overlap of p-orbitals in the manganese.
+• These are paramagnetic due to the presence of one unpaired electron.
+For MnO₄⁻:
+Structure description: A central Mn atom is double-bonded to two O atoms, single-bonded to one O atom, and single-bonded to one O⁻ atom in a tetrahedral arrangement.
+• Tetrahedral shape.
+• Purple in colour.
+• The π-bonding takes place by the overlap of p-orbitals in the manganese.
+• These are diamagnetic due to the absence of unpaired electrons.
+Question 24: (a) Sc³⁺ is colourless whereas Ti³⁺ is coloured in aqueous solution because Sc³⁺ has unpaired electrons but Ti³⁺ has three electrons enter so d³ configuration occurs, it becomes stable configuration d³ so Ti³⁺ is coloured.
+(b) Transition metals form a large number of complex compands because these metals
+(c) Transition metals form alloys easily because
+(d) The lowest oxide of a transition metal is basic wherease highest oxide is amphoteric or oxide.
+(e) Mn²⁺ (Z=25) | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵ | 3d⁵ 4s⁰
+Fe²⁺ (Z=26) | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶ | 3d⁶ 4s⁰
+Mn²⁺ is half-filled so it is more stable than Fe²⁺ because Fe²⁺ is incompletely filled to +2 oxidation state.
+Question 25: Mischametall: Mischmetall is an alloy, consisting mainly of lanthanoid metals in the d and f orbital.
+• Its main composition is that
+• Its use is that
+(b) Electronic Configuration of Ce = Z=58 = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 4d¹⁰ 5s² 5p⁶
+(c) (i) Cr₂O₇²⁻ + Sn²⁺ + H⁺ → Cr₂O₇ + Sn³⁺ + H⁺
+(ii) 2MnO₄⁻ + H₂O + I⁻ → MnO₂ + IO₃⁻ + H₂O
+Question 26: (a) Actinoid contraction is greater from element to element than lanthanoid contraction because of the shielding effect (5f) electron from the orbital.
+(b) HCl is not used to acidify a permanganate solution in volumetric estimations because it is not used as an oxidising agent.
+(c) Cr²⁺ (Z=24) | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁴ | 4s⁰ 3d⁴
+Fe²⁺ (Z=26) | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶ | 4s⁰ 3d⁶
+Cr²⁺ is a stronger reducing agent it lose one electron to form Cr³⁺ and to form stable configuration d⁵ while Fe²⁺ is in completely filled orbital 3d⁶ which is less stable.

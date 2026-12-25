@@ -1,0 +1,32 @@
+Question 1: = M¹L³T⁻²
+Question 2: when acclirection of the force enertech by the object fow ard is called as accuration due to gravity.
+Question 3: escape velocity is the force where the satellites are entereted by and form the sub stavad it frosen al esape Velouts
+Question 4: Kepeur first law of pleantrary maition
+Question 5: NO ANSWER PROVIDED
+Question 6: mass
+* It is defined as the quantity
+* It is a Scalar quantity
+* It S.I unit is kg
+* It is the force where the planet to planet on the earth
+
+weight
+* It is a force enterted by a body vector
+* It is a vector quantity
+* It S.I unit is Newton
+* It is the varies from covers the planet to planet on the earth
+Question 7: Geostationary satellites. Geostationary satellites are those satellites in which there
+Question 8: NO ANSWER PROVIDED
+Question 9: Derive the expression for the orbital velocity of a satellite
+F = G = M₁xM₂ / V
+Because the centripetal force
+√GM/r
+orbital velocity = v₀ = √GM/r
+Question 10: Drive the expression for the time period of satellite
+F = G = M₁ x M₂ / V²
+= 2GMM / r
+= 2GMm / r = πTV / GM
+= 2TV / √GM/V
+= 8πV / GM
+= 4πTV / GM
+Question 11: Durice an expression for the accuration due to gravity at a height h above the surface of the Earth
+~

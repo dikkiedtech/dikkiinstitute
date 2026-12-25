@@ -1,0 +1,152 @@
+Question 1: d. 4
+Question 2: a. $\frac{3\pi}{5}$
+Question 3: b - 1
+Question 4: (a) $\frac{47}{2}\text{ sq. u}$
+Question 5: (d) 0
+Question 6: (b) $\cos x \cdot e^{\sin x}$
+Question 7: (a) $(-2, 3)$
+Question 8: (b) $\log|1+\log x| + C$
+Question 9: (c) $\pi$
+Question 10: (b) 2
+Question 11: d. $\log|\sec x|$
+Question 12: d. 2
+Question 13: NO ANSWER PROVIDED
+Question 14: a. $2, 4, 3$
+Question 15: b. $45^\circ$
+Question 16: c. 24
+Question 17: b. 0.36
+Question 18: a. 1.0
+Question 19: a
+Question 20: b
+Question 21: $\cos^{-1}\left(\frac{1}{2}\right) + 2\sin^{-1}\frac{1}{2}$
+$\cos^{-1}\cos\left(\frac{\pi}{3}\right) + 2\sin\frac{\pi}{6}$
+$\frac{\pi}{3} + \frac{\pi}{3} = \frac{2\pi}{3}$
+Question 22: To find $-\frac{dV}{dr}$
+$\text{given } r = 10\text{cm}$
+$\text{volume of sphere} = \frac{4}{3}\pi r^3$
+$\frac{dv}{dt} = \frac{4}{3}\pi\cdot 3r^2\cdot\frac{dr}{dt}$
+$\frac{dv}{dr} = 4\pi r^2$
+$\frac{dv}{dr} = 4\times\pi\times 100$
+$\frac{dv}{dr} = 400\pi\text{ cm}^3/\text{sec}$
+Question 23: $\int \frac{e^{\tan^{-1} x}}{1+x^2} dx$
+$\text{let } \tan^{-1} x = t$
+$\frac{1}{1+x^2} dx = dt$
+$\frac{e^t}{dt}$
+$e^{\tan^{-1} x} + c$
+Question 24: $\vec{a} = 2\hat{i} + \lambda\hat{j} + \hat{k} \qquad \vec{b} = \hat{i} - 2\hat{j} + 3\hat{k}$
+$\begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 2 & \lambda & 1 \\ 1 & -2 & 3 \end{vmatrix}$
+$\hat{i}[\lambda(3) - 2(1)] - \hat{j}[2(3) - 1(1)] + \hat{k}[2(-2) - \lambda(1)]$
+$\hat{i}[3\lambda - 2] - \hat{j}[6 - 1] + \hat{k}[-4 - \lambda]$
+$\hat{i}[3\lambda - 2] - \hat{j}[5] + \hat{k}[-4 - \lambda]$
+$\lambda = \frac{11}{2}$
+Question 25: $E = \{1, 3, 5\} \qquad E_1 = \frac{3}{6} = \frac{1}{2}$
+$F = \{2, 3\} \qquad F_1 = \frac{1}{3}$
+$P(E|F) = \frac{\frac{1}{2}}{\frac{1}{3}} = \frac{3}{2}$
+$P(F|E) = \frac{2}{3}$
+Question 26: $x = a(\theta - \sin\theta) \qquad y = a(1 + \cos\theta)$
+$\text{derivative both side wrt } \theta \qquad \text{derivative wrt } \theta$
+$\frac{dx}{d\theta} = a(1 - \cos\theta) \qquad \frac{dy}{d\theta} = a(1 - \sin\theta)$
+$\frac{dx}{dy} = \frac{a(1 - \cos\theta)}{a(1 - \sin\theta)}$
+$\frac{dx}{dy} = \frac{1 - \cos\theta}{1 - \sin\theta}$
+$1 - \sin\theta = t$
+$1 - \cos\theta = dt$
+$\frac{dx}{dt} = \frac{dt}{t}$
+$\frac{dy}{dt} = \log|1 - \sin\theta|$
+Question 27: $\int_0^{\pi/4} \log|1+\tan x|$
+$\int_0^{\pi/4} \log\left|1+\tan\frac{\pi}{4}\right|$
+$\log|1+1|$
+$\log|2|$
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: $Z = 200x + 500y$
+$x + 2y \ge 10$
+$3x + 4y \le 24$
+$\text{for eq } x + 2y \ge 10$
+\begin{tabular}{|c|c|c|}
+\hline
+$x$ & 0 & 10 \\
+\hline
+$y$ & 5 & 0 \\
+\hline
+\end{tabular}
+$x + 2(5) = 10 \Rightarrow x = 0$
+$10 + 2y = 10 \Rightarrow 2y = 0 \Rightarrow y = 0$
+$\text{for eq } 3x + 4y \le 24$
+\begin{tabular}{|c|c|c|}
+\hline
+$x$ & 0 & 8 \\
+\hline
+$y$ & 6 & 0 \\
+\hline
+\end{tabular}
+$3(0) + 4y = 24 \Rightarrow y = 6$
+$3x + 4(0) = 24 \Rightarrow 3x = 24 \Rightarrow x = 8$
+$x + 2y = 10 \times 2 \Rightarrow 2x + 4y = 20$
+$3x + 4y = 24$
+$-x = -4 \Rightarrow x = 4$
+$4 + 2y = 10 \Rightarrow 2y = 6 \Rightarrow y = 3$
+\begin{tabular}{|c|c|}
+\hline
+$(0, 6)$ & 3000 \\
+\hline
+$(0, 5)$ & 2500 \\
+\hline
+$(4, 3)$ & 2300 (minimize) \\
+\hline
+\end{tabular}
+$Z = 200x + 500y$
+$Z = 200(0) + 500(6) = 3000$
+$Z = 200(4) + 500(3) = 800 + 1500 = 2300$
+Question 31: $\text{problem solved by }(A) \Rightarrow P(A) = \frac{1}{2}$
+$\text{problem solved by }(B) \Rightarrow P(B) = \frac{1}{2}$
+$\text{problem solved } E_1 = 1$
+$P(E_1/A) = \frac{P(A/E_1)}{P(A)} = 1$
+$P(E_2/A) = \frac{P(A/E_2)}{P(A)}$
+Question 32: NO ANSWER PROVIDED
+Question 33: $A = \begin{pmatrix} 2 & -3 & 5 \\ 3 & 2 & -4 \\ 1 & 1 & -2 \end{pmatrix}$
+$|A| = 2[2(-2) - 1(-4)] + 3[3(-2) - 1(-4)] + 5[3(1) - 2(1)]$
+$= 3[-6 + 4] + 5[3 - 2] = 3[-2] + 5[1] = -6 + 5 = -1$
+$M_{11} = 2[2(-2) - 1(-4)] = 2[-4 + 4] = 2[0] = 0$
+$M_{12} = -3[3(-2) - 1(-4)] = +3[-6 + 4] = +3[-2] = -6$
+$M_{13} = 5$
+$M_{21} = 3 \qquad M_{22} = -4 \qquad M_{31} = 0 \qquad M_{33} =$
+$M_{23} = -20 \qquad M_{32} = -2$
+$\begin{bmatrix} 0 & 6 & 5 \\ 3 & -4 & -20 \\ 0 & -2 & -20 \end{bmatrix}$
+$2x - 3y + 5z = 11$
+$3x + 2y - 4z = -5$
+$x + y - 2z = -3$
+$A = \begin{bmatrix} 2 & -3 & 5 \\ 3 & +2 & -4 \\ 1 & 1 & 2 \end{bmatrix} \qquad B = \begin{bmatrix} 11 \\ -5 \\ 3 \end{bmatrix} \qquad X = \begin{bmatrix} x \\ y \\ z \end{bmatrix}$
+$A^{-1} = \frac{1}{|Adj A|}\begin{bmatrix} 0 & 3 & -2 \\ 6 & -4 & \\ 5 & -20 & \end{bmatrix}$
+Question 34: $x^2 + y^2 = 16$
+$x^2 = 16 - y^2$
+$x = \sqrt{16 - y^2}$
+$\text{Area of circle} = \pi x^2$
+$\text{formula used: } \int \frac{x}{2}\sqrt{a^2-x^2} + \frac{a^2}{2}\sin^{-1}\frac{x}{a}$
+$\int_0^4 \frac{4}{2}\sqrt{16-16} + \frac{16^2}{2}\sin^{-1}\frac{4}{16}$
+$= 0 + \frac{256}{2}\sin^{-1}\frac{1}{4}$
+$y = x$
+Question 35: $\vec{r} = \hat{i} + 2\hat{j} - 4\hat{k} + \lambda(2\hat{i} + 3\hat{j} + 6\hat{k})$
+$\vec{r} = (3\hat{i} + 3\hat{j} - 5\hat{k}) + \mu(2\hat{i} + 3\hat{j} + 6\hat{k})$
+$\text{formula } \left|\frac{(b_1 \times b_2)\cdot(a_2 - a_1)}{|b_1 \times b_2|}\right|$
+$b_1 \times b_2 = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & -4 \\ 2 & 3 & 6 \end{vmatrix}$
+$= \hat{i}[2(6) - 3(-4)] - \hat{j}[6(1) - 2(-4)] + \hat{k}[3(1) - 2(-2)]$
+$= \hat{i}[12 + 12] - \hat{j}[6 + 8] + \hat{k}[3 + 4]$
+$= 24\hat{i} - 14\hat{j} + 7\hat{k}$
+$a_2 - a_1 = (3\hat{i} + 3\hat{j} - 5\hat{k}) - (\hat{i} + 2\hat{j} - 4\hat{k}) = 2\hat{i} + 1\hat{j} - \hat{k}$
+$\frac{(24\hat{i} - 14\hat{j} + 7\hat{k})\cdot(2\hat{i} + 1\hat{j} - \hat{k})}{\sqrt{24^2 - 14^2 + 7^2}} = \frac{48\hat{i} - 14\hat{j} - 7\hat{k}}{576 - 196 + 49} = \frac{7(8\hat{i} - 2\hat{j} - \hat{k})}{7\sqrt{10}} = \frac{8\hat{i} - 2\hat{j} - \hat{k}}{\sqrt{10}} = \frac{5}{\sqrt{10}}$
+Question 36: detect = 99%
+false positive = 0.5
+Question 37: $\text{Volume} = 128\pi\text{ m}^3$
+$r = \text{radius}, h = \text{height}$
+(i) find $h$ in terms of $r$
+$\text{Volume of cylinder} = \pi r^2 h$
+$\frac{128}{\pi r^2} = h$
+(ii) $\text{Total surface area} = 2\pi rh = 2\pi r \times \frac{128}{\pi r} = \frac{256}{r}$
+(iii) $\frac{256}{r} = 2\pi rh \Rightarrow \frac{128}{r^2 h} = \pi$
+Question 38: $\vec{F}_1 = 2\hat{i} - \hat{j} + \hat{k} \qquad \vec{F}_2 = \hat{i} + 3\hat{j} - 2\hat{k} \qquad F_3 = -2\hat{i} + \hat{j} - 3\hat{k}$
+(a) $\vec{F} = \vec{F}_1 + \vec{F}_2 + \vec{F}_3$
+$\vec{F} = \hat{i} + 3\hat{j} - 4\hat{k}$
+$P(-1, 2, 3) \qquad Q(5, 4, 1)$
+$P(1\hat{i} + 2\hat{j} + 3\hat{k})$
+$Q(5\hat{j} - 4\hat{k} + 1\hat{k})$
+(iii) $\text{unit vector of }\vec{F} = \frac{\hat{i} + 3\hat{j} - 4\hat{k}}{\sqrt{1^2 + 3^2 - 4^2}} = \frac{\hat{i} + 3\hat{j} - 4\hat{k}}{2}$

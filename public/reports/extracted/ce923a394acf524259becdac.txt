@@ -1,0 +1,101 @@
+Question 1: (a) cm⁻¹
+Question 2: (b) from anode to cathode, through external circuit.
+Question 3: (b) 0.0V.
+Question 4: (a) They are highly inefficient.
+Question 5: (d) increases linearly with an increase in concentration.
+Question 6: (C) Chlorine gas.
+Question 7: (a) 1F.
+Question 8: Λm = K X 1000 / M.
+Question 9: (a) 38% solution of H₂SO₄.
+Question 10: (d) Positive, Negative.
+Question 11: (b) Reduction of H⁺ to H₂ and O₂ to H₂O
+Question 12: (d) Sulfuric acid is consumed.
+Question 13: (a)
+Question 14: (a) Cu / Cu²⁺ || Zn²⁺ / Zn
+Question 15: (a)
+Question 16: (a)
+Question 17: (d)
+Question 18: (a)
+Question 19: (i) The potential difference between two electrodes of galvanic cell is called cell potential.
+(ii) Primary batteries.
+Question 20: m = Z X I X t
+t = m / ZI
+t = 63.5 x 96500 / 1.27 x 2
+t = 612.775 / 2.54
+t ≈ 36 seconds
+Question 21: Anode: Pb + SO₄²⁻ -> PbSO₄ + 2e⁻
+Cathode: PbO₂ + H₂SO₄ + 2e⁻ -> PbSO₄ + 2H₂O
+Question 22: Faraday's first law of electrolysis: The mass of any substance is deposited at any electrode in the small amount of electricity passed through the same electrolyte.
+Formula: m = Z X I X t
+(where Z is electrochemical cell, I is current and t is time).
+The charge required for the reduction of 1 mole of MnO₄⁻ to Mn²⁺ is 1F.
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: Given: Mg²⁺ + 2e⁻ -> Mg -> -2.37 V
+Cu²⁺ + 2e⁻ -> Cu -> 0.34 V
+E°cell = 0.34 - (-2.37) = 2.71 V
+E°cell = 0.0591/2 Log [Mg²⁺][Mg] / [Cu²⁺][Cu]
+E°cell = 0.0591/2 Log [Mg²⁺] / [Cu²⁺]
+= 0.0591/2 Log 0.001 / 0.0001
+E°cell = 0.0295
+Question 27: R = 5.55 X 10³ Ω
+r = 0.05
+l = 50cm = 0.5m
+Area = πr² = 3.14 x (0.05)² = 0.0785
+(i) Resistivity ρ = RA/l
+ρ = (5.55 X 10³ X 0.0785) / 0.5
+ρ ≈ 8.7135 X 10² Ωm
+(ii) Conductivity (k):
+k = 1/ρ
+k = 1 / 8.7135 X 10³
+k ≈ 0.125 X 10²
+(iii) Molar Conductivity (Λm):
+Λm = K x 1000 / C
+C = 0.05 M
+Λm = 0.125 X 1000 / 0.05
+Λm =
+Question 28: Rusting of iron is considered an electrochemical phenomenon because the rusting surface behaves as anodes and cathodes it produces carbon dioxide (H₂CO₃) and other acidic gases, produces some necessary (H⁺) ions.
+At Anodic (Oxidation): There ferrous ions loses electrons and thus form: 2Fe -> 2Fe²⁺ + 4e⁻
+At Cathodic (Reduction): ferrous ions reduces to the anodic spot of the rusting of iron and thus reaction is: O₂ + 4H⁺ + 4e⁻ -> 2H₂O
+Overall Reaction: Thus overall reaction of rusting of iron
+Overall Reaction; takes place by:
+2Fe + O₂ + 4H⁺ -> 2Fe²⁺ + 2H₂O
+ferrous atom oxidised to form ferrous ion (Fe³⁺) and thus then reaction is 2Fe + O₂ -> 1/2H₂ and formation of Fe₂O₃.xH₂O is obtained.
+Question 29: (a) The products of electrolysis of an aqueous solution of AgNO₃ with silver electrodes is:
+At Anode: Ag⁺ + e⁻ -> Ag
+At Cathode: Ag -> Ag⁺ + e⁻
+(b) Fuel cells are considered as galvanic cells they used to convert the energy of combustion of chemical fuels (Like hydrogen, methane, methanol) into electrical energy by feeding the reactants continuously.
+Overall reaction: 2H₂ + O₂ -> 2H₂O
+Question 30: Zn + Cu²⁺ -> Zn²⁺ + Cu
+Question 31: (i) [Text illegible]
+(ii) for acetic Acid: Λ°CH₃COOH = Λ°H⁺ - Λ°CH₃COO⁻
+(iii) [Text illegible]
+Question 32: (i) Mercury cell.
+(ii) H₂SO₄.
+(iii) Overall Reaction: 2PbSO₄ + 2H₂O -> Pb + PbO₂ + H₂SO₄
+Question 33: (a) Kohlrausch's Law: Kohlrausch's law states that the limiting molar conductivity of an electrolyte can be represented as the constituent contributions of all the cations and anions respectively.
+Mathematical expression: If an electrolyte dissociates to gives n⁺ cation and n⁻ anion of the limiting molar conductivity (Λm) is given by Λm = n⁺λ°₊ + n⁻λ°₋ where λ°₊ cation and λ°₋ anion respectively.
+for BaCl₂: (BaCl₂ -> Ba⁺ + 2Cl⁻)
+ΛBaCl₂ -> λ(Ba⁺) + 2λ(Cl⁻)
+(b) K = 0.00241 M
+C = 7.896 X 10⁻⁵ S cm⁻¹
+Molar Conductivity Λm = K x 1000 / C
+Λm = K x 1000 / C
+Λm = 0.00241 x 1000 / 7.896 X 10⁻⁵
+Λm =
+ka = Λm / Λ°m
+ka = [illegible] / 390.5
+ka =
+Question 34: (a) Standard Hydrogen electrode (SHE) is a reference electrode to measure the cell potential of the reaction deposited as in platinum electrode.
+Representation: Pt | H₂(g, 1bar) | H⁺(aq, 1M)
+Question 35: (b)
+Metallic Conduction
+- Charges occurs by electrons.
+- Conductivity decreases with increase in temperature.
+- There is no change in this conduction.
+
+Electrolytic Conduction
+- charges occurs by ions.
+- Conductivity increases with increase in temperature.
+- There is change in the conduction of an electrolyte.

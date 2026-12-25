@@ -1,0 +1,27 @@
+Question 1: Hans Christian Oessted discovered that current carrying wires produce magnetic field in their surroundings.
+Question 2: The total Lorentz force :- F = q(E(v x B))
+Question 3: NO ANSWER PROVIDED
+Question 4: NO ANSWER PROVIDED
+Question 5: (a) It follows circular path (b) It follows Helix path
+Question 6: NO ANSWER PROVIDED
+Question 7: Magnetic dipole moment :- It is the product of current and area. m = I X A Its unit is Am⁻¹.
+Question 8: NO ANSWER PROVIDED
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: Biot-Savart Law :- It states that magnetic field is directly propotional to current 'I', length element 'dl', sin θ and it is inversly propotional to square of radius (r²). Its expression in vector form :- dB = (μ₀ I r) / (4π r³)
+Question 12: NO ANSWER PROVIDED
+Question 13: Ampere's Circuital Law :- ∮ B→ . dl→ = μ₀ I
+Question 14: NO ANSWER PROVIDED
+Question 15: Current Sensitivity :- The deflection per unit current is called current sensitivity. C.S = Φ / I It can be increased by the Increase of deflection in the galvanometer.
+Question 16: NO ANSWER PROVIDED
+Question 17: Shunt :- It is the low resistance wire. It is connected in parallel to convert a galvanometer into a ammeter because to stop the alteration.
+Question 18: The magnetic field at the centre of a circular current-carrying loop of radius R Carrying current I. Using Bio-Savart Law:- dB = (μ₀ I dl sinθ) / (4π R²) dB = (μ₀ I dl sin90°) / (4π R²) ∫dB = (μ₀ I / 4π R²) ∫dl B = (μ₀ I / 4π R²) (2πR) B = (μ₀ I) / (2R)
+Question 19: Using Ampere's Circuital Law:- ∫B→ . dl→ = μ₀ I inclosed ∫Bdl Cosθ = μ₀ I inclosed ∫Bdl Cos0° = μ₀ I B∫dl = μ₀ I B(2πr) = μ₀ I B = (μ₀ I) / (2πr)
+Question 20: Magnetic fied on wire b due to wire a. Bₐ = (μ₀ Iₐ) / (2πr) force on b due to a. Fₐ = IᵦBl F = Iᵦ (μ₀ Iₐ l) / (2πr) F/l = (μ₀ Iₐ Iᵦ) / (2πr) Force per unit length. • One Ampere :- The current flowing in two parallel wires. Due to that current the wires attract each other and exert 2x10⁻⁷ Nm⁻¹ on each wire this is called one ampere.
+Question 21: Construction of moving coil galvanometer :- soft iron core N S pointer Spring 3 2 1 0 -1 -2 -3 Working principle :-
+Question 22: NO ANSWER PROVIDED
+Question 23: (a) Let us consider a circular loop of radius R at a distance x from its centre. We can observe that sin component will add up and cos component will cancel out. Therefore:- B = ∫dB sinα B = ∫((μ₀ I dl sinθ) / 4π r²) sinα B = ∫((μ₀ I dl sin90°) / (4π(R²+x²))) sinα B = (μ₀ I / (4π(R²+x²))) ∫dl sinα B = (μ₀ I / (4π(R²+x²))) X (R / √(R²+x²)) X 2πR B = (μ₀ I R²) / (2(R²+x²)³/²)
+(b) The magnetic field at the centre of the loop :- (x=0) B = (μ₀ I R²) / (2(R²+x²)³/²) B = (μ₀ I R²) / (2(R)³) B = (μ₀ I) / (2R) Solenoid :-
+Question 24: NO ANSWER PROVIDED
+Question 25: (a) B = ∫dB sinα B = ∫((μ₀ I dl sinθ) / (4πr²)) sinα B = ∫((μ₀ I dl sin90°) / (4π(R²+x²))) sinα B = (μ₀ I / (4π(R²+x²))) ∫dl sinα B = (μ₀ I sinα dl) / (4π(R²+x²)) B = (μ₀ I / (4π(R²+x²))) X (R / (√(R²+x²))) X 2πR B = (μ₀ I R²) / (2(R²+x²)³/²) Magnetic field at Centre of loop (x=0) B = (μ₀ I R²) / (2(R)³) = (μ₀ I) / (2R)
+(b) F→ = i dl→ B→ F = i l B F = i b B τ = r→ x F→ τ = r X F sin90° = r X F τ = a/2 x F τ = τ₁ + τ₂ τ = (a/2) x ibB + (a/2) x ibB τ = ibB [a/2 + a/2] τ = ibBa τ = i(axb)B τ = iAB n loops τ = niAB

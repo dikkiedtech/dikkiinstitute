@@ -1,0 +1,138 @@
+Question 1: The dot product of two vectors is defined as the scalar quantity equal to the magnitude of two vectors and cosine O with them is A`.B`=) ABCOSO
+Question 2: Work done is zero, in circular orbit, the gravitational force of earth is equalateral and the instantenous displacement on moon is tangential. So, the angle between them is O=90, So, Cos O = 90` and cos 90`= 0. So the Work done = FSCOSO = O f
+Question 3: Both linear momentum and K.E depends on mass and velocity of body. So, if Linear momentum is non-zero then it means velocity is non-zero. It directly implies K.E also not zero. So, body cannot have Linear momentum without possessing kinetic energy.
+Question 4: Work done is the half of the kinetic energy equals to the net work done on it by the net external force applies on it. Kf - ki = Wnet
+Question 5: Work done by kinetic frictional force always possess directly opposite to the actual displacement of sliding block. It means angle b/w force and displacement is 180°. cos 180 is equal to -1. This implies Work done is always negative in this case.
+Question 6: Power is defined as the time rate at which work is done known as Power SI unit is Watt and 1 Watt = 1 Joule per second 1 Watt = 1kgm²s⁻³
+Question 7: Total mechanical energy (K.E + P.E) of a system is conserved when both forces means conservative force or Non-conservative force are applied on an system.
+Question 8: Conservative force | Non-conservative force
+1) Work done is independe-nt of path. | 1) Work done depends on path.
+2) Mechanical energy is conserved, Potential energy is defined | 2) Mechanical energy is not conserved, Potential energy is not defined.
+3) ex:>) spring force. | ex:>) friction
+Question 9: In both cases, Potential energy increases, the formula of Potential energy of a spring is PE = 1/2 kx² where k is spring constant and x is the displacement. As we known if x is positive (stretched) or -ve (com-pressed) x² will be positive. It means potential energy increases in both cases because x² always positive.
+Question 10: Law of conservation of Energy :>) It is the law in with both K.E and P.E are conserved.
+Law of Mechanical Energy :>) It is the sum of kinetic energy and the potential energy. In this K.E and P.E are not conserved.
+Question 11: Elastic collision | inelastic collision.
+1) In this, Momentum is conserved. | 1) In this Momentum is not conserved.
+2) Kinetic energy also conserved | 2) kinetic energy is not conserved.
+3) Mechanical energy also conserved. | 3) Menchanical energy not conserved.
+Question 12: This is the inelastic collision and the stones staks each other. In this type of collisions final kinetic energy is less then initial energy. Missing kinetic energy in inelastic collisions changes into other energy like heat, sound etc.
+Question 13: MA has greater linear momentum. because :>)
+Theoretically :>) formula of linear momentum coated to kinetic energy is P = √2mK.
+If kinetic energy is same in both masses the linear momentum is proportional to the square root of mass of body. This implies :>) Pa > PA
+Question 14: "Completely inelastic collision" means both momentum and the kinetic energy is not conserved. And in the case of colliding bodies after collision bodies stack each other and moves in same direction with same velocity and speed.
+Question 15: Work energy Theorem :-> Work energy is the half of the kinetic energy equals to the net work done on it applies by the force on it.
+Work energy Theorem
+[Diagram of two spheres, m1 with velocity u, m2 at rest, then m1 and m2 with velocity v]
+Ei = 1/2 mu²
+Ef = 1/2 mv²
+external force is zero so
+↓
+ΔE = Ef - Ei : (Kinetic energy is not conserved)
+= 1/2 mv² - 1/2 mu²
+= 1/2 m(v² - mu²)
+= m(v²-u²)
+= m(v-u)
+F=mxa = m x (v-u)/T
+ft = m(v-u)
+If Fext = 0 then m(v-u)=0
+mv=mu
+Question 16: By calculas
+Workdone = FxS
+dW = Fdx
+dW = W = ∫Fdx
+W = ∫Fdx
+∫W = ∫v₁v² Fdx
+∫W = ∫v₁v² mxadx ∵ F=mxa
+W = ∫v₁v² m x dv/dt x dx ∵ dv/dt = a
+W = ∫v₁v² m x v x dv ∵ dx/dt = v
+W = m ∫v₁v² vdv
+W = m |v²/2|v₁v²
+W = m|v₂²/2| - m|v₁²/2| = ΔK
+Hence Proofed.
+Question 17: Potential Energy :>) It is the energy stored in a body possessed by its action or friction.
+W = Fd cosθ
+F = kx
+W = -kx cosθ
+F = -kx
+F(x) = -1/2 Kx²
+Question 18: NO ANSWER PROVIDED
+Question 19: Principal of conservation of Mechanical energy
+It is the sum of kinetic energy and the potential energy of the System.
+Derivation At top
+U=0
+P.E = mgh
+k.E = 1/2 mu² = 0
+Mechanical energy = P.E + K.E
+= mgh + 0
+E = mgh
+If total height is h let the distance b/w ground and top is (h-x)
+Using u² = 0 At mid-path.
+B using v² = u² + 2gs
+v² = 0 + 2g(h-x)
+v² = 2g(h-x)
+K.E = 1/2 mv²
+= 1/2 m(2g(h-x))
+= 1/2 2mg(h-x)
+= mg(h-x)
+= mgh-mgx
+P.E = mgx
+M.E = P.E + K.E
+= mgx + mgh-mgx
+ΔE = mgh
+At ground
+v=0
+P.E = mgh
+K.E = 1/2 mu² = 0
+ΔE = P.E + K.E
+= mgh + 0
+ΔE = mgh
+Question 20: Coefficient of Restitution :>) It is defined as the value of after collision seperation divided by the value of intial and before collision seperation
+e = seperation of values after collision / seperation of values before collision
+(i) Perfectly elastic :>) e=1 (this means collision is perfectly elastic)
+(ii) Inelastic :>) 0 < e > 1 (Inelastic but not perfectly)
+(iii) Completely inelastic :>) e=0 (in this collision is completely inelastic and masses stack together)
+Question 21: Some equivalent definations or properties of a Conservative force are :>)
+1) Work done are not compressed
+Question 22: E-lastic (head-on) collision :>) In this collision both kinetic energy and momentum are conserved.
+Collision in one dimension
+[Diagram showing m1 with velocity u1 and m2 with velocity u2 colliding to form m1 with velocity v1 and m2 with velocity v2]
+P_i = m₂u₂ - m₁u₁
+P_f = m₂v₂ - m₁v₁
+K.E_i = 1/2 m₁u₁² + 1/2 m₂u₂²
+K.E = 1/2 m₁v₁² + 1/2 m₂v₂²
+ΔP = P_f - P_i [∵ momentum is conserved]
+m₂u₂ - m₁u₁ - m₂v₂ - m₁v₁
+let m₁=m₂=m
+m[u₂-u₁-v₂-v₁)
+K.E conserved
+ku = kv
+1/2 m₁u₁² + 1/2 m₂u₂² = 1/2 m₁v₁² + 1/2 m₂v₂²
+Question 23: a) Completely inelastic :>) In this coefficient of Restitution iel is o and kinetic energy or momentum is not conserved.
+c) Inelastic collision
+[Diagram showing m1 and m2 with velocity u1 and u2, colliding to become m1 and m2 with combined velocity V]
+P_ix = m₁u₁ + m₂u₂
+P_fx = m₁+m₂(v)
+K_iy = 1/2 m₁u₁² + 1/2 m₂u₂²
+K_fy = 1/2 m₁V + 1/2 m₂V = 1/2 V(m₁+m₂)
+ΔP = P_ix - P_fx
+m₁u₁ + m₂u₂
+m₁u₁ + m₂u₂ - m₁m₂v
+V = (m₁u₁ + m₂u₂) / (m₁+m₂)
+ΔE = k_iy - k_fy
+= 1/2 m₁u₁² + 1/2 m₂u₂² - 1/2 V(m₁+m₂)
+Question 24: head on collision | Oblique collision
+K.E is conserved | K.E is not conserved.
+c) collision in 2 dimension.
+P_ix = m₁u₁ } in x axis } Before
+P_iy = 0 } in y axis } collision
+After P_fx = m₁v₁cosθ + m₁v₁cosφ
+collision { P_fy = m₁v₁sinθ + m₁v₂sinφ
+ΔP = P_ix - P_fy
+= m₁u₁ - m₁v₁cosθ + m₁v₁cosφ
+m₁u₁ = m₁v₁cosθ + m₂v₂cosφ
+At last
+cos(θ+φ) = cosθcosφ - sinθsinφ
+cos θ+φ = 0°
+θ+φ = cos90°
+θ+φ = 90°

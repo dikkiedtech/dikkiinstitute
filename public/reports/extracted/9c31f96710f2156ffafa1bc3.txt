@@ -1,0 +1,33 @@
+Question 1: (b) sin⁻¹(1.5/1.33)
+Question 2: (b) f
+Question 3: (a) wavelength dec.
+Question 4: (C): Total internal reflection
+Question 5: (C) Remain. unchanged.
+Question 6: (C) 50°
+Question 7: c = 30cm
+Question 8: (b) virtual, erect & magnified.
+Question 9: (C) Total internal reflection.
+Question 10: (a) closer to the surface than it is actually is.
+Question 11: c = sin⁻¹(1/√3)
+Question 12: (d) violet.
+Question 13: (d) A is false. but R is true.
+Question 14: (c) A is true but R is false.
+Question 15: (a) Both a & R are true and R is correct explain of R.
+Question 16: (a) Both a & R are true & R is correct explain of R.
+Question 17: Section-D. Two conditions for total internal reflection (i) light must travel from Denser to Rarer medium. (ii) Angle of incidence must be greater than critical angle. Critical angle. When a ray of light travel from denser to rarer medium such that Angle of incidence for which angle of reflection is 90°.
+Question 18: [Diagram of light rays from an underwater source forming a circle of illuminance on the surface] sinC = 1/μ. μ = 1.33. sinC = 100/133. C = sin⁻¹(100/133). tanC = AD/OD = AD/0.8. AD = 0.8 tan[sin⁻¹(100/133)]. 0.8 tan(sin⁻¹(7/5)). 0.8 tan(tan⁻¹(7/√51)). AD = 0.8 x 7/√51 = 0.8 x 1.1. Area = πr² = 22/7 x 0.8 x 0.8 x 1.1 x 1.1. 3.14 x 0.64 x (1.1)². 2.48m²
+Question 19: [Two diagrams of a light ray passing through a prism, showing angles i, r, r', e and prism angle A.]
+Question 20: Equivalent focal length= 1/f = 1/f₁ + 1/f₂-----. Power = P₁ + P₂ + P₃----
+Question 21: Convex lens. f = 20cm. μg = 1.5. μw = 1.33. 1/f = (μga-1)[1/R₁ - 1/R₂]. 1/20 = (1.5-1)[1/R₁ - 1/R₂]. 1/20(0.5) = [1/R₁ - 1/R₂]. μw = 1.33. 1/f = (μg/μw - 1)[1/R₁ - 1/R₂]. 1/f = (1.5/1.33 - 1)[1/20 x 1/0.5]. 1/f = ((1.5-1.33)/1.33)[1/20 x 10/5]. 1/f = (0.18/1.33) x 1/10. 18/1330. f = 1330/18 cm. f = 1330/18 cm.
+Question 22: section-C. μg = 1.5. u = -15cm. f = 10cm. ho = 5cm. 1/f = 1/v - 1/u. 1/10 + 1/(-15) = 1/v. 1/v = (3-2)/30. Position v = 30cm. Nature Real & inverted. Diminished. m = hᵢ/hₒ = +v/u = +30/-15. m = -2. m = hᵢ/hₒ = v/u. hᵢ/5 = 30/15. hᵢ = -30x5/15. hᵢ = 10cm.
+Question 23: [A graph plotting v vs u for a lens, showing a curve in the second and fourth quadrants passing through points labeled f.] [Diagram of a prism with ray tracing.] δ = ∠2+∠3. ∠2 = i-r. ∠3 = i'-r'. δ = (i-r) + (i'-r'). δ = i+i'-(r+r'). ∠A+∠1 = 180°. (i). ∠1+r+r' = 180° (ii). From eqn (i) & (ii). ∠A = r+r'. δ = i+i'-A. For min. devil deviation: i=i', r=r'. ∠A=2r, δ=2i-A. ∠A/2=r, (δ+A)/2=i. sini/sinr = μ. sin((δ+A)/2)/sin(A/2) = μ. H.P.
+Question 24: Concave mirror. Real image. m = -v/u. m = -3. +3u = v. 1/f = 1/v + 1/u. 1/f = 1/3u + 1/u. 1/f = (1+3)/3u. 1/f = 4/3u (i). Virtual image m=√3. m=-v'/u'. 3 = -v'/u'. v' = -3u'. u' = u+10. 1/f = 1/v' + 1/u'. 1/f = -1/3u' + 1/u'. 1/f = (-1+3)/3u'. 1/f = +2/3u' (ii). From: (i) & (ii). 4/3u = 2/3u'. u = 2u'. u = 2(u+10). u = 2u+20. -u = 20. u = -20cm. 1/f = -1/ (3x20/4). f = -15 cm;
+Question 25: [Diagram illustrating apparent depth]. sini/sinr = μ₁/μ₂ (i). sini = AP/OA. sinr = AP/AB. sini/sinr = AP/OA x AB/AP = AB/OA. If A lie near P then BP ≈ AB. OP ≈ OA. sini/sinr = BP/OP. sini/sinr = h/H. (ii). From (i) & (ii). sini/sinr = μ₁/μ₂ = h/H. μ = Actual depth / Apparent depth.
+Question 26: [Ray diagram for a convex lens forming a real, inverted, magnified image with the object between F and 2F.] Nature of image formed. - Real & inverted magnified.
+Question 27: [Diagram of refraction at a single spherical surface.] Rarer Denser. i = γ+α. γ = r+β. r=γ-β. sini/sinr = μ₂/μ₁. (sini ≈ i, sinr ≈ r). μ₁(γ+α) = μ₂(γ-β). μ₁γ+μ₁α = μ₂γ-μ₂β. μ₁α+μ₂β = μ₂γ-μ₁γ. μ₁tanα + μ₂tanβ = (μ₂-μ₁)tanγ. μ₁ MP/OP + μ₂ MP/PI = (μ₂-μ₁) MP/PC. μ₁/OP + μ₂/PI = (μ₂-μ₁)/PC. OP=-u PI=+v PC=R. μ₁/(-u) + μ₂/v = (μ₂-μ₁)/R.
+Question 28: Lateral shift when light travel from one medium to another it bend. than the distance b/w actual. & apparent line is called lateral shift. [Diagram of light ray passing through a parallel-sided slab]. In △ABC. cosr = t/AC. In ACD. sin(i-r) = x/AC. From (i) & (ii). t/cosr = x/sin(i-r). x = t sin(i-r)/cosr.
+Question 29: Section-D. (i) Mirage acur on hot summer day due to total internal reflection on hot. summer. day angle of incidence is greater than angle of critical angle. (ii) sin i_c = 1/μ. (iii) Core. μc = 1.52. Cladding μcd=1.48. sin i_c = μcd/μc = 1.48/1.52. sin i_c = 148/152 = 74/76 = 37/38. i_c = sin⁻¹(37/38).
+Question 30: (i) Red. (ii) Dispersion of light. (iii) No, Dispersion will not occur. μv > μR Because velocity R is greater. v ∝ 1/μ.
+Question 31: (a) Section E. u=-ve v=+ve f=+ve. (b) Lens maker's formula. [Diagram of image formation by a thick lens]. For surface 1. μ₂/v' - μ₁/u = (μ₂-μ₁)/R₁ (i). For surface 2. μ₁/v - μ₂/v' = (μ₁-μ₂)/R₂ (ii). μ₁/v - μ₁/u = (μ₂-μ₁) [1/R₁ - 1/R₂]. μ₁[1/v - 1/u] = (μ₂-μ₁)[1/R₁ - 1/R₂]. 1/f = (μ-1)[1/R₁ - 1/R₂]. (c) R = 20cm. f = +20cm. = 20/100. μL = 1.5 P=?. P = 1/f = 100/10 = 10D.
+Question 32: [Diagram of two thin lenses in contact.] 1/f₁ = 1/v' - 1/u. 1/f₂ = 1/v - 1/v'. 1/f₁ + 1/f₂ = 1/v' - 1/u + 1/v - 1/v'. 1/F = 1/v - 1/u. (b) u=-40cm. f₁=20cm f₂=-10cm. [Diagram of a convex and a concave lens in contact.] 1/f₁ = 1/v - 1/u. 1/20 = 1/v - 1/(-40). 1/20 = 1/v + 1/40. 1/20 - 1/40 = 1/v. (2-1)/40 = 1/v. v' = 40cm. 1/f₂ = 1/v - 1/v'. -1/10 = 1/v - 1/40. -1/10 + 1/40 = 1/v. (-4+1)/40 = 1/v. v = -40/3. nature. - Real.
+Question 33: [Diagram of refraction at a spherical surface.] Rarer n₁. Denser n₂. i=γ+α. r=γ+β. sini/sinr = n₂/n₁. {sini≈i, sinr≈r}. n₁(γ+α) = n₂(γ+β). n₁γ+n₁α = n₂γ-n₂β. h₁α+h₂β = n₂γ-h₁γ. n₁tanα+n₂tanβ = h₂tanγ-n₁tanγ. n₁MP/OP + n₂MP/PI = (n₂-n₁)MP/PC. n₁/OP + n₂/PI = (n₂-n₁)/PC. OP=-u PI=+v PC=R. -n₁/u + n₂/v = (n₂-n₁)/R. (b) μ_water = 4/3. Diameter = 15cm. h = H/μ. H = 15x3/4 = 45/4. h = 11.2cm.

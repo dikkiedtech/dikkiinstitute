@@ -1,0 +1,41 @@
+Question 1: CH3-NH-CH(CH3)2
+Question 2: CH3NH2, (CH3)3N, (CH3)2NH -> (CH3)2NH > CH3NH2 > (CH3)3N
+Question 3: Primary amine = get Soluble. Secondary amine = In Soluble. Tertiary amines = Does not react. [A drawing of a benzene ring attached to a sulfur atom which is double-bonded to two oxygen atoms and single-bonded to a chlorine atom is shown.]
+Question 4: Reagent used Hinsberg' Test -> Benzenesuphonyl Chloride
+Question 5: Isocyanide is formed
+Question 6: [A drawing of an aniline molecule labeled "Aniline" is shown reacting with "3 Br₂ / water" to produce a 2,4,6-tribromoaniline molecule and "3HBr".]
+Question 7: Primary amines have higher boiling points than tertiary Amines because It has 2 N-H bonds where, tertiary have(R3N) do not have intermolecular hydrogen bonding.
+Question 8: NO ANSWER PROVIDED
+Question 9: (A)
+Question 10: (A)
+Question 11: Hinsberg's test used for forms to identify primary, secondary and, tertiary amines.
+Hinsberg's reagent |-
+[A drawing of a benzenesulfonyl chloride molecule is shown.]
+Reactions |-
+(i) For Primary amines |-
+[A reaction scheme is shown where benzenesulfonyl chloride reacts with methylamine (H₂N-CH₃) to produce N-methylbenzenesulfonamide and HCl.]
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: (a) Carbylamine reaction:- In this reaction primary amines are treated with chloroform and 3KOH to form isocyanide (foul smelling compound).
+Reaction/-
+R-NH₂ + CHCl₃ + 3KOH -> R-NC + 3KCl + 3H₂O isocyanide
+(b) Diazotisation:-
+[A reaction is shown where an aniline molecule reacts with NaNO₂ to form a benzenediazonium chloride molecule.]
+Question 16: C₆H₅NH₂ + CHCl₃ + 3KOH -> C₆H₅N≡C + 3KCl + 3H₂O
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: (i) [A reaction scheme is shown where an aniline molecule reacts with NaNO₂ + HCl at 273-278K to form a benzenediazonium chloride molecule.]
+Question 20: (i) (C₆H₅)₂NH > C₂H₅NH₂ > (C₂H₅)₃N > NH₃
+(ii) C₂H₅NH₂ > C₂H₅OH > (CH₃)₂NH
+(iii) (C₂H₅)₂NH > C₆H₅NH₂ > C₆H₅NHCH₃
+Question 21: (a) (i) Gabriel thalamide synthesis
+* thalamide |-
+[A drawing of a phthalimide molecule is shown.]
+Reaction-
+[A multi-step reaction scheme is shown:
+1. Phthalimide reacts with KOH to form potassium phthalimide.
+2. Potassium phthalimide reacts with R-X to form N-alkylphthalimide.
+3. N-alkylphthalimide reacts with aq. NaOH to form sodium phthalate and a primary amine (RNH₂).]
+(i) Ethanoic acid to methanamine
+C₂H₅COOH

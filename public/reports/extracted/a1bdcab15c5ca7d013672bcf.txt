@@ -1,0 +1,107 @@
+Question 1: (c) Inductors.
+Question 2: (b) Holes and Electrons.
+Question 3: (c) Perfect insulator.
+Question 4: (a) n-type semiconductor.
+Question 5: (b) 0.7V.
+Question 6: (c) ne x nh = ni²
+Question 7: (a) Increase.
+Question 8: (c) 100 Hz
+Question 9: (a) Both a & R are true and R is correct explanation
+Question 10: (d) A is false, but R is true.
+Question 11: (c) A is true, but R is false.
+Question 12: (a) Both a & R are true and R is correct explanation.
+Question 13: Carbon is insulator as energy band is greater than 3ev whereas in case of silicon energy band is less than 3ev therefore it is behave as semiconductor
+Question 14: [A diagram of a silicon crystal lattice showing an electron moving and leaving a hole. Below this is an energy band diagram with Valence Band (VB) and Conduction Band (CB) showing an electron moving from VB to CB, with the condition hv >= Eg.]
+Question 15: Intrinsic
+(i) At temp t=0K behave as Pure insulator
+(ii) Pure semiconductor without any impurities.
+Extrinsic
+(i) Conduct electricity even at low temp.
+(ii) Pure semiconductor is doped with additional desirable dopant.
+Question 16: (a) Depletion region width decrease when it is forward biased P-n junction.
+(b) Barrier Potential decrease when it is forward biased P-n junction.
+Question 17: ne=?
+atom/m³ = 5 X 10²⁸
+1PPm= 10⁻⁶
+no of conduction electrons per m³ = 5X10²⁸x10⁻⁶
+5X10²² m⁻³.
+Question 18: Half wave rectifier
+[A diagram of a transformer with a Primary coil, Secondary coil, and a load resistor RL is shown.]
+Question 19: n-type
+(i) Pure semiconductor is doped with Pentavalent dopant.
+(ii) Majority carriers;- electron minor carriers;- holes
+(iii) Eg:- Antimony.
+P-type
+(i) Pure semiconductor is doped with trivalent dopant
+(ii) Majority carriers;- holes. Minority carriers;- electron.
+(iii) Eg:- Boron, Aluminum.
+Question 20: Diffusion
+n side is majority e⁻ carriers.
+when e⁻ shift from n -> P side
+It leaves behind +ve charge
+P side is majority holes carriers
+when e⁻ shift from P -> n side
+it leaves behind -ve charge
+This Process is known as diffusion.
+[A diagram of a P-N junction showing holes, electrons, and a depletion width.]
+Drift
+Due to electric field.
+holes move from n -> P side
+e⁻ move from P -> n side
+Drift is opposite to that of Diffusion.
+Question 21: [A V-I characteristic graph for a forward-biased diode is shown. The vertical axis is labeled 'I' and the horizontal axis is labeled 'V'. A point on the curve is marked as 'knee voltage'.]
+Question 22: ne = 1.5 x 10¹⁶ m⁻³
+nh = 4.5 x 10²² m⁻³
+nh >> ne
+(a) P-type semiconductor.
+(b) ni² = nh x ne
+ni² = 1.5 x 4.5 x 10³⁸
+ni² = 15√3 x 10¹⁹
+nI = 1.5√3 x 10²⁰
+Question 23: Metals.
+[Energy band diagram showing overlapping Conduction Band (CB) and Valence Band (VB) with the label (Eg~0).]
+Insulator
+[Energy band diagram showing a large gap between CB and VB with the label Eg > 3eV.]
+Semiconductor.
+[Energy band diagram showing a smaller gap between CB and VB with the label Eg < 3eV.]
+Question 24: p-n juction is transfer of hole from p-n side and e⁻ from n-p side.
+it can't be simply made by taking P-type semiconductor slab and n-type semiconductor slab and simply join them.
+[A diagram of a p-n junction showing holes, electrons, and a depletion width.]
+Question 25: (i) Because it conducts only during the forward biased half cycle.
+(ii) For maximum output.
+(iii) 120Hz.
+(iv) Capacitor or inductors.
+Question 26: (i) To increases its conductivity.
+(ii) Trivalent:- Aluminum.
+Pentavalent:- Antimony.
+(iii) As temp inc, the intrinsic carrier concⁿ ni inc signi., at very high temp, the semiconductor behaves effectively as an intrinsic semiconductor, losing its extrinsic properties.
+Question 27: (a) Full-wave rectifier.
+Construction:
+AC :- AC input voltage.
+Centre tap :- secondary transformer is center tapped, meaning midpoint is attached to wire.
+Transformer :- used to step up and step down AC voltage
+Road Resistor :- Voltage passed through it.
+[A diagram of a center-tapped full-wave rectifier circuit is shown.]
+Working:
+Positive half cycle
+when A behave as +ve then A is forward bias & B is reverse bias.
+A allow current and conducts.
+Whereas B doesn't allow conduction.
+Positive half cycle passes through load resistor and voltage appears.
+Negative half cycle.
+when B behaves as negative than B is forward bias whereas A is reverse bias
+B allow current and conducts.
+Whereas A doesn't allow current to pass.
+-ve half cycle appears on load resistor.
+(b) [Three waveform graphs are shown. The first two show the input AC waveforms at points A and B (180 degrees out of phase), and the third shows the pulsating DC output waveform.]
+Question 28: (a) Forward biased P-n junction.
+When voltage is applied such than P side is connected to Positive terminal and n side is connected to negative terminal of battery than it is known as forward biased P-n function.
+(b) Circuit diagram.
+Forward bias
+[A circuit diagram of a forward-biased p-n junction.]
+Reverse bias
+[A circuit diagram of a reverse-biased p-n junction.]
+(c) V-I curve
+[A V-I characteristic curve for a forward-biased diode.]
+Reverse bias
+[A V-I characteristic curve for a reverse-biased diode.]

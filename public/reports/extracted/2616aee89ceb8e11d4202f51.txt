@@ -1,0 +1,156 @@
+Question 1: Gain of e⁻ -(a)
+Question 2: +1 -(a)
+Question 3: +7 -(d)
+Question 4: +6 -(c)
+Question 5: Copper (I) Oxide - (a)
+Question 6: a substance that gains electrons -(a)
+Question 7: Cu²⁺ -(b)
+Question 8: C + O₂ -> CO₂ -(b)
+Question 9: Both Assertion and Reason are correct and Reason is the correct exp. of it -(A)
+Question 10: Both Assertion and Reason are correct and Correct exp. of it-(A)
+Question 11: Both all correct and Correct exp. of it - (A)
+Question 12: Both are Correct but Reason is not the Correct exp. of it - B
+Question 13: Oxidation and Reduction.
+a) Oxidation -> Addition of Oxygen and loss of Hydrogen.
+Reduction -> Addision of Hydrogen and loss of Oxygen.
+b) Oxidation -> Gaining of electrons is known as oxidation.
+Reduction -> Loosing of electrons is known as reduction.
+Question 14: a) K₂Cr₂O₇
+K=1
+O=-2
+(1x2) + (2xx) + (7x-2) = 0
+2 + 2x - 14 = 0
+2x - 12 = 0
+2x = 12
+x = 6
+
+b) HNO₃
+H=1
+O=-2
+1 + x + (-2x3) = 0
+1 + x - 6 = 0
+x - 5 = 0
+x = 5
+Question 15: Stock Notation...
+a) FeCl₃
+Fe 1 <-> 3 Cl
+-> Fe(III)Cl₃
+b) MnO₂
+Mn 1 <-> 2 O
+-> Mn(II)O₂
+c) FeO
+Fe 1 <-> 1 O
+-> Fe(I)O
+d) SnCl₂
+Sn 1 <-> 2 Cl
+-> Sn(II)Cl₂
+Question 16: Disporpotionation Reaction
+Disporportionation Reaction refers to the reaction in which reactants is oxidised or reduced to form a product...
+For ex
+2H₂O -> 2H₂ + O₂
+Question 17: Standard Rules for assigning Oxidat-ion Number.
+a) In it the Removal of Hydrogen and addition of Oxygen is happened
+b) Gaining of electrons.
+c) and decrease in electronegativity of Hydrogen.
+d) More electronegativity.
+Question 18: a) 2Na + Cl₂ -> 2NaCl . (Combination RXⁿ)
+With an arrow pointing from 2Na to 2NaCl labelled "Oxidation"
+b) CuO + H₂ -> Cu + H₂O
+With an arrow pointing from CuO to Cu labelled "Reduction"
+With an arrow pointing from H₂ to H₂O labelled "Oxidation"
+H₂ -> H₂O (Oxidation)
+CuO -> Cu (Reduction)
+Question 19: Cr₂O₇²⁻ + Fe²⁺ -> Cu³⁺ + Fe³⁺
+↓
+Cr₂O₇²⁻
+↓ ↓
+2x (2x7)
+2x - 14 = -2
+2x = -2 + 14
+x = 12 ; x=6
++6 Cr₂O₇²⁻ + Fe²⁺ -> Cu³⁺ + Fe³⁺
+An arrow from Cr₂O₇²⁻ to Cu³⁺ labelled "6e⁻ gain"
+An arrow from Fe²⁺ to Fe³⁺ labelled "1e⁻ loose"
+X Fely by 6
+Cr₂O₇²⁻ + 6Fe²⁺ -> 2Cr³⁺ + 6Fe³⁺
+Charge on L.H.S -> -2 + 12 -> 10
+RHS -> 6 + 18 = 24
+Final RXⁿ
+Cr₂O₇²⁻ + 6Fe²⁺ -> 2Cr³⁺ + 6Fe³⁺
+Question 20: MnO₄⁻ + Fe²⁺ -> Mn²⁺ + Fe³⁺
+Step-1 Oxidation no
+MnO₄
+x + (2x4) = 0
+x - 8 = 0
+x = 8
+MnO₄²⁻ + Fe²⁺ -> Mn²⁺ + Fe³⁺
+An arrow from MnO₄²⁻ to Mn²⁺ labelled "6 e⁻ gain"
+An arrow from Fe²⁺ to Fe³⁺ labelled "1 e⁻ loose"
+Multiply Fe by 6.
+MnO₄⁻² + 6Fe²⁺ -> Mn²⁺ + 6Fe³⁺
+Charge on LHS = 10.
+RHS = 24.
+Final RXⁿ.
+MnO₄²⁻ + 6Fe²⁺ -> Mn + 6Fe³⁺
+Question 21: i) Zn + CuSO₄ -> ZnSO₄ + Cu.
+ii) Bcz of Displacement RXⁿ as Zinc takes place of copper.
+iii) Reducing agent - Copper, Oxidising Agent - Zinc.
+Question 22: c) NO₃⁻
+O=-2
+x + (3x-2) = -1
+x - 6 = -1
+x = 5
+CO₃²⁻
+x + (3x-2) = -2
+x - 6 = -2
+x = 4
+d) H₂O₂
+H-O-O-H
+In peroxides
+-O-O- Linkage = -1.
+a) Oxidation Number in H₂O(CO₂
+x = [-2]
+Question 23: Combination Reaction - C + O₂ -> CO₂.
+Decomposition Reaction - 2H₂O -> H₂O + 2O₂.
+Displacement Reaction - Zn + CuSO₄ -> CuSO₄ + Zn.
+Disproportination Reaction - Cl₂ + 2OH⁻ -> ClO⁻
+Cl₂ + 2OH⁻ -> ClO⁻ + H₂O.
+Question 24: NO ANSWER PROVIDED
+Question 25: a) H₃PO₄
+↓
+x
+H=1
+O=-2
+(1x3) + x + (-2x4) = 0
+3 + x - 8 = 0
+x - 5 = 0
+x = 5
+b) KClO₃
+↓
+x
+K=1
+Cl=x
+O=-2
+1 + (x) + (-2x3) = 0
+1 + x - 6 = 0
+x - 5 = 0
+x=5
+c) SO₄²⁻
+O=-2
+x + (4x-2) = -2
+x - 8 = -2
+x = -2 + 8
+x = 6
+d) NH₄⁺
+↓
+x
+N=x
+H=1
+x + (4x1) = 1
+x + 4 = 1
+x = -3
+e) CO₂
+O -> -2
+x + (2x-2) = 0
+x - 4 = 0
+x=4

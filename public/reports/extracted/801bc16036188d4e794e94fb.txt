@@ -1,0 +1,76 @@
+Question 1: d
+Question 2: b
+Question 3: b
+Question 4: b
+Question 5: b
+Question 6: c
+Question 7: c
+Question 8: a
+Question 9: a
+Question 10: b
+Question 11: a
+Question 12: b
+Question 13: a
+Question 14: b
+Question 15: a
+Question 16: a
+Question 17: d
+Question 18: a
+Question 19: a. Cell Constant: The charges in the cell and energies remain constant.
+b. Primary batteries: Primary batteries are the non-rechargable batteries. The reaction occurs only once and after use over a time, it becomes dead.
+Question 20: NO ANSWER PROVIDED
+Question 21: Anode: Zn → Zn²⁺ + 2e⁻
+Cathode: Cu²⁺ + 2e⁻ → Cu
+Overall reaction → Zn + Cu²⁺ → Zn²⁺ + Cu
+Question 22: Faraday's First Law of Electrolysis :-
+Faraday's First Law states that the mass deposited or Liberated on the electrode is directly Proportional to the Electricity passed through electr-olyte.
+m ∝ Q [Q=It]
+m=ZIt
+Question 23: The conductivity of the Solution decrease with dilution, whereas molar conductivity increases, as the conductivity, a large amount of conductivity, water is added in it.
+Question 24: NO ANSWER PROVIDED
+Question 25: Salt Bridge is a inverted U-Shaped tube placed in the electrolytes Solution.
+Functions of Salt Bridge :-
+- Maintain neutrality
+- Prevent transference and diffusion
+- Prevent liquid-liquid junction.
+Electrolytes used: KCL, KNO₃, agar-agar Solution gel.
+Question 26: Nernst Equation:
+Ecell = E°cell - (2.303 x RT / nF) log Q
+Ecell = E°cell - (2.303 x 0.083 x 298 / n(96500)) log Q
+Ecell = E°cell - (0.059/n) log Q
+E°cell:- Mg(s)|Mg²⁺(0.001M)||Cu²⁺(0.0001M)|Cu(s)
+E°cell = E°cathode - E°anode
+E°cell = 0.34 - (-2.37)
+E°cell = 0.34 + 2.37
+E°cell = 2.71
+Using Nernst Equation :-
+Ecell = 2.71 - (0.059/2) Log Q
+Ecell = 2.71 - (0.06/2) log [0.001 / (0.0001)²]
+Ecell = 2.71 - 0.03 (Log 10)
+Ecell = 2.71 - 0.03 x (1)
+Ecell = 2.71 - 0.03
+Ecell = 2.68 Ans
+Question 27: NO ANSWER PROVIDED
+Question 28: It is a electrochemical Phenomenon where the metal is corrode and a layer is transformed on the Surface. In Rusting of iron the exposure of Surface in air and the reacti-on of oxygen with the iron Surface is forming a layer of Rust on the iron Surface.
+Fe + 2e⁻ → Fe²⁺ + e⁻
+Question 29: Product of electrolysis of an aqueous Solution of AgNO₃ is:-
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: KOHLRAUSCH'S LAW:-
+Kohlrausch's Law states that the masses of 'limiting molar conductivity' can be represented as the Sum of the individual contribution of ions in the Solution.
+Λ°m = v₊λ°₊ + v₋λ°₋
+Molar conductivity of BaCl₂:-
+Λm = Λm / Λ°m
+b. Ka = (C-a²) / (1-a) = Ca
+Ka = Ca
+Ka = (1.896 x 10⁻⁵)(
+Question 34: Construction and Working of a Standard Hydrogen Electrode (SHE):-
+[Drawing of a Standard Hydrogen Electrode with 'Anode' and 'cathode' labels]
+When the temperature, Pressure and the concentration of the Solution and electrode are constant with standard values.
+(b) Ecell = E°cell - (0.059/n) Log(Q)
+E°cell = E°cathode - E°anode
+E°cell = 0.00 - (-0.14)
+E°cell = 0.00 + 0.14
+E°cell = 0.14
+Ecell = 0.14 - (0.059/3) log [0.050 / (0.020)²]

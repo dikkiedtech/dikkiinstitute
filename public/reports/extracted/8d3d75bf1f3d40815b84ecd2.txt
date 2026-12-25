@@ -1,0 +1,65 @@
+Question 1: (a) V
+Question 2: (a) 5.92 BM
+Question 3: (d) Copper (Cu)
+Question 4: a
+Question 5: (c) Cu²⁺
+Question 6: (c) +7
+Question 7: (c)
+Question 8: (b)
+Question 9: (d)
+Question 10: (a)
+Question 11: a
+Question 12: a
+Question 13: ns and (n-1)d has same energy and ns has low ionization energy (n-1)d along with ns shows variable oxidation state e.g -> Mn (7+ oxidation state)
+Question 14: μ = √n(n+1)
+Z=27
+Mn -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁷
+Mn²⁺ -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁷
+No. Valance electrons: 3
+μ = √3(3+1)
+√3(4)
+√12 = 3.78 BM
+Question 15: Cu⁺ is colourless due to because of completely filled d-orbital. 4s² 3d¹⁰ but in case of Cu²⁺ d-orbital is not completely filled as in case of Cu²⁺ electronic configraution is 3d⁹. Cu²⁺ salts are courless coloured.
+Question 16: intersital compound:- In crystal lattice, there is space between the atoms and in that space electrons of C, H fits and this is called intersital compound eg:- TiC. They have higher boiling point than that of pure metal due to strong metallic bond.
+Question 17: (a). The Enthapy of atomization depends on the metallic bond. higher the metal bond higher the melting and boiling point the The Enthapy of atomization decrease as we move right to left.
+(b) The catalytic activity of transition metals and their compound is ascribed mainly to the unfilled d orbitals and ability to adopt multiple oxidation states.
+Question 18: In't case of Mn³⁺ the it can become Mn²⁺ by easily lossing one electron and the result in half filled electron electronic configration whereas in case of Cr²⁺ if it will loss one electron the electronic configraution become d³. this is the reason behid Cr²⁺ is strong reducing agent and Mn³⁺ is strong oxidising agent.
+Question 19: (c) because they are different
+Question 20: (a) Oxalate ions CrO₄²⁻
+(a) KMnO₄ + CrO₄²⁻ + 14H⁺ -> 2k₂ + 14H₂O
+(b) KMnO₄ + Fe²⁺ + 14H₂O -> 2k₂ + 6Fe³⁺ + 14H₂O
+(c) KMnO₄ + I⁻ ->
+Question 21: FeCr₂O₄ + Na₂CO₃ + O₂ -> Na₂CrO₄ + 2H₂O
+Na₂CrO₄ + H₂SO₄ -> Na₂Cr₂O₇
+Na₂Cr₂O₇ + KOH + O₂ -> K₂Cr₂O₇ + H₂O
+Question 22: trend of atomic radii of 3 block elements from (Sc to Zu)
+• The atomic raddi of transition element decrease with increase with atomic number the atomic raddi is lowest at the zinc. and after Sc there is very small change [as the change becomes less pronounced in the middle of the series. the first ionisation enthalpies generally increase along the series. and shows unusual
+Question 23: (i) due to the less necular nuclear effect and sheilding effect. (difference in atomic no. of 14). (Cr, W)
+(ii)
+(iii) because there is difference is there atomic no of 14 atoms.
+Question 24: (i) 2MnO₂ + KOH + O₂ -> 2K₂MnO₄ + 2H₂O
+2K₂MnO₄ + Cl₂ -> 2KMnO₂ + HCl
+(ii) ⁺⁷MnO₄²⁻ + H⁺ -> Mn²⁺ + H₂O⁻
+Question 25: (a) Transition atoms radily form alloys because in crystal lattics the atoms which are able to form alloys can replace each other eg:- Brass, Mistemass.
+(b) Sc³⁺ is colourless in aquous solution because it has completly filled d-orbit and there is no unpaired electron in d-orbit.
+(b) Mn²⁺ is more stable because, according to Mn²⁺ electric configuration there is 3d⁴ and when compound is oxidised to +3 state it will become 3d⁵ which make compound stable where as in case of Fe²⁺ it's configration is 3d³ if it will oxidised to +3 state it is become 3d⁴ which is not that stable.
+(c) Because it's good oxidising agent.
+Question 26: (a) Pyrolusite ore -> Pottasium dimagent
+2MnO₂ + KOH + O₂ -> 2K₂MnO₄ + 2H₂O
+2K₂MnO₄ + Cl₂ -> 2KMnO₂ + HCl pottasium Trimagnet
+(a) magante maganate
+[Diagram of M central atom, double bonded to two O atoms, single bonded to two O⁻ atoms]
+• It's a post tetrahedral shape
+• green in colour
+• π-bonding
+• weak magnetic behaviour.
+paramagantic
+[Diagram of M central atom, double bonded to two O atoms, single bonded to one O⁻ atom]
+• It's a tetrahedral space
+• purple in colour
+• π bond
+• strong magnetic behaviour
+Question 27: (a) (i) Cr₂O₇²⁻ + H₂S + H⁺ -> 2Cr³⁺ + 2S + 14H₂O
+(ii) 2MnO₄⁻ + H₂O + I⁻ -> 6I⁻ + 8H₂O + 2Mn²⁺
+(iii) 2CrO₄²⁻ + 2H⁺ -> 2Cr³⁺ + 14H₂O
+(b) Hcl is not used to acidify a permaganate solution in voltmeter estinations because it shows disproparation reaction of the PH of Hcl and permagnet solution is acidify with MnO₂ because than it shows decomposition reacton. reaction.

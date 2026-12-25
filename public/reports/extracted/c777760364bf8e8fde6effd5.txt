@@ -1,0 +1,102 @@
+Question 1: (a) cas cm⁻¹
+Question 2: (b)
+Question 3: (b) 0.0 V
+Question 4: (C) They convert the energy of combustion of fuels, directly into chemical energy
+Question 5: (A) Increase sharply with dilution. (B)⁻
+Question 6: (C)
+Question 7: (C) 3F
+Question 8: (A) K x 1000 / M
+Question 9: 38% Solution of HCL (B)
+Question 10: (A) Positive, Positive
+Question 11: (B) Reduction H⁺ to H₂O (C) Reduction of Fe²⁺ to Fe
+Question 12: (d) Sulfuric acid is consumed.
+Question 13: (A)
+Question 14: (b) Zn | Zn²⁺ || Cu²⁺ | Cu
+Question 15: (A)
+Question 16: (A)
+Question 17: (D)
+Question 18: (A)
+Question 19: i) cell constant -> It is the ratio between the electrodes (l) & the area of cross section of electrodes. It is represented by (G*) & its S.I unit is cm⁻¹. (G* = l/A)
+ii) Primary Batteries -> These are the type of batteries which can't be charged again. These batteries convert chemical energy into electrical energy. These batteries are also called (use & throw) batteries in common language. Example:-) mercury cell, dry cell
+Question 20: w = ZIt , F = 96500 Cmol⁻¹ (faraday constant) where w = mass Z = equivalent weight which is Molar mass / Valency T= time W = 1.27g, T=?, I=2A.
+1.27 = 10.5 x 2 x t
+1.27 = 21 x t
+(1.27 x 100) / 2100
+[Calculations in a box:] Z =) 63.5/6 => 63.5/60 => 10.50
+Question 21: dry cell -> At anode Zn -> Zn²⁺ + 2e⁻
+cathode -> 2Cl⁻ -> Cl₂ + 2e⁻
+Question 22: Faraday's first law of electrolysis :-) It state that the mass deposited is directly proportional to the charge occured or flawed:
+W ∝ Q
+W ∝ I t (Q=It)
+W = Z I t
+where Z = equivalent const. weight which is also -> Molar mass / Valency
+Question 23: The conductivity of a solution is directly proportional to the concentration of a solution. In the process of dilution concentration get decreased & sometimes tends to 0. So, if concentration get decreased, conductivity will also decrease. The molar conductivity is inversely proportional to the concentration. That's why where concentration decreased with dilution molar conductivity increases.
+Question 24: NO ANSWER PROVIDED
+Question 25: Salt bridge -> It is a U-shaped bridge tube in which substances like NaNO₃ are present in jelly-like form.
+functions :-)
+1.) It is used to connect the (2) half-cells
+2.) It is used to create neutrality between the cells & prevents reaction between them.
+-> two electrolytes commonly used are Zinc(Zn) & Cl (chlorine)
+Question 26: Nearst (eq)ⁿ -> Ecell = E°cell - 0.059/n log [Mg²⁺]/[Cu²⁺]
+=> Ecell = E°cell - 0.059/n log [Mg²⁺]/[Cu²⁺]
+Ecell = 2.71 - 0.059/2 log [0.001]/[0.0001]
+Ecell = 2.71 - 0.295.
+Ecell = 2.71 - 0.295 log 10
+= 2.68 V
+=> E°cell = E°cathode - E°anode
+=) 0.34 - (-2.37)
+=> 2.71V
+=> Anode (oxide)ⁿ => Mg(s) -> Mg²⁺(aq) + 2e⁻
+cathode(reduction) => Cu²⁺ + 2e⁻ -> Cu
+Question 27: i)) => Λ = k x R / C₂
+i) => Resistivity, R = ρ . l/A -> ρ = RA/l
+ρ = 5.55 X 10³ x 785 / 50 x 1000 => 87.135 Ω cm
+ii) => conductivity (k) => k = 1/ρ = 1/87.135 => 0.01148 S cm⁻¹
+iii) molar conductivity :-) Λm = k x 1000 / c
+= 0.01148 x 1000 / 0.05
+= 229.6 S cm² mol⁻¹
+Question 28: At Anode: Iron gets oxidised to Fe²⁺
+At cathode: O₂ + 4H⁺ + 4e⁻ -> 2H₂O
+Overall rxn -> 2Fe + O₂ + 4H⁺ -> 2Fe²⁺ + 2H₂O
+E° = 1.23V
+E°cell = 1.67V
+-> Rust formation:-) Ferrous ions are further oxidized by atmospheric oxygen from hydrates
+Fe₂O₃ + x H₂O -> Fe₂O₃.x H₂O
+Question 29: At anode: Ag -> Ag⁺ + e⁻
+At cathode: Ag⁺ + e⁻ -> Ag
+Silver dissolved at cathode.
+Question 30: ΔG° = -nF E°cell.
+=> -2 x 96500 x 1.1
+=> -(2 x 96500 x 1.1) / 10
+= 2(1061500 x 2) / 10
+=> 20 - 20 => 2123000
+=> -212300
+-> equilibrium constant :-)
+=> Ecell = 0.059/n log Kc
+1.1 = 0.059/2 log Kc
+2.2 / 0.059 = log Kc
+=> 22/10 / 59/100 => 2200/590 => 3.7
+Question 31: i) [A graph with Λm on the y-axis and Concentration on the x-axis. Two downward curves are shown. The upper, less steep curve is labeled "strong electrolyte". The lower, much steeper curve is labeled "weak electrolyte".]
+Molar conductivity is inversely proportional to concentration.
+Question 32: a) mercury cell.
+Question 33: a) Kohlrausch's law of independent migration of ions states that the limiting molar conductivity of an electrolyte is can be represented as the sum of anions & cations.
+Λ°m = λ⁺ + λ⁻
+=> Nacl => λNa⁺ + λCl⁻
+b) molar conductivity :-) Conductivity / concentration
+-> k x 1000 / c
+Question 34: a) (SHE) -> Stan dard hydrogen electrode -> It is the reference electrode which is used to measure the potential of a single electrode. It is platinum wire dipped in a concentration of 1 molar (HCl) at 1 atm. (constant) (pt)
+Question 35: a) Nearst eqⁿ =) Ecell = E°cell - 0.059/n log [Sn²⁺]/[H⁺]²
+=> E°cell = E°cathode - E°anode
+=> 0 - (-ve)
+=> 0 - (-0.14V) = 0.14V
+=> Ecell => 0.14 - 0.059/2 log [50x10⁻²]/[20x10⁻²]
+=> 14/100 - 59/2000 log 2.5
+=> (28000 - 5900) / 200000 log 2.5
+=> 31/2 => 15.5 x log 2.5
+b)
+[Table]
+Feature: Flow mechanism; Electrolytic Conduction: It involved movement of ions with chemical decomposition
+Feature: Temperaturel effect; Electrolytic Conduction: conductivity increases with increase with temp due to ionic mobility
+-> Mettalic conduction :->
+1) Involved movement of free electrons without chemical change.
+2.) conductivity decreases with increase in temperature due to resistance (lattice)

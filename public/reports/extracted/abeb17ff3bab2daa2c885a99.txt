@@ -1,0 +1,67 @@
+Question 1: The electron
+Question 2: Neutron is discovered by Jameschwick in 1932. It has no electrical Charge it is nuetral
+Question 3: Atomic number - it defined as the total number of protons present in of that element
+Question 4: The maximum number of electrons that can be accommodated in the outermost shell is 8 (octet rule)
+Question 5: Mass number (A) = Number of protons + Number of neutrons
+A = 8+6=14
+The mass number is 14
+Question 6: Hydrogen (¹H)
+Question 7: Isobars are the the atom of an different element having different atomic number but same mass number
+Question 8: Conal rays is positevely Charged sphere discovered by E. goldstein in gas discharged tube. which ultimathy led to discover protons
+Question 9: 1) The positeuly charged radiation. electrons are embeded in it (like - seeds in water melon)
+2) If the negative and positive atom are equal in magnitude - it is electreally neutral
+Question 10: Atomic number = Number of protons = 11
+Number of electron = Number of protons = 11
+Number of neutrons = Mass wumber - Atomic number = 23-11 = 12
+Number of neutrons = 12
+Question 11: Isotopes = Are an atom of same element having same Atomic number but different mass number.
+example = carbon-12 (¹²₆C) carbon-14 (¹⁴₆C)
+Question 12: The following are two applications of Isotopes in the medical ar Industrial field-
+① (Cobalt-68) used in medical treatment of cancer.
+② (Uranium-235) It is used as a fuel wendear full in discharge of electricity.
+Question 13: The Helium outermost layer have maximum number of electron (it has duplet = 2 electrons) (Neon is octet rule Its Layer is full of 8 electron). So it has no tedeney to share, gain ar lase. So it has zero velency. So it is compact combining valvaly.
+Question 14: 1) The electronic configuration of oxygen (Z=8) (2,6) (K Shell = 2) (L Shell = 6)
+2) The electronic configuration of magnesiu =12 2,8,2 (K Shell =2, L Shell =8, M Shell = 2)
+Question 15: Atomic number- It is defined as the total number of protou present in nuclei of an atom. It is unique in Isobar.
+Mass number- it is defines as total number of protons and number of neutrous
+Question 16: The Key observation of Rutherfords alpha-particle scattering Expirement
+1) some of them ways was straight through don't touch Gofd foil
+2) some of them touch α particles touch by small angle
+3) ones in 12,000 α-particles deplution (deflects by 180 degree)
+Question 17: The major drawback of Rutherford 's model is the istability of stabli of an atom. According to classical electromagnetic. In the circular accelleration the atom radiates Energy continuesly because of continues loss of energy the obrit. shrink and atom into spiral. So that's why it is combining compact valency
+Question 18: X
+Question 19: According to neils Bohr's model the formuld for Ist shell electron = 2n² (n= numer of shell), 2(1)²=2x1=2 (n=1) 2(2)²=2x4=8 (n=2), 2(3)²=2x9=18 (n=3)
+Question 20: Explanation- valucy is that how many electrons needs to share, gain or lose to achieve valency to becomectet of electrons
+Determination- if electrons in shell is 4,2,3 it is same as valency (it wants to loose) if electroy in shell is 5,6,7 it is subtracting from 8 (it want to gain)
+→ Solution = 2,8,7 ( its valency = 7 So Chlorine = 8-7=1) Chlorin=1
+Question 21: let percentag of x 16.2 is p%
+let percentage of 18.2 (p-100)%
+avg. atomic mass = 16.2 x p / 100 + 18 x (p-100) / 100
+16.20 = 16p + 1800 + 18p
+1626 = 18p - 16p
+1620=2p
+p = 1620/2 810
+Question 22: Electrons
+Charge> (-relative Charge)
+mass negligible (1/2000 of protons)
+location in orbit but outside of nucleus
+
+Protons
+Positive (+relative charge)
+1 unit pertime (1u)
+Inside nucleus
+
+Neutrons
+No relative Charge (Neutral)
+1 unit pertime (1u)
+inside nucleus
+Question 23: 1) The α-particle goes straight it have many space in nucleus
+2) The same α-particles touched by gold fail by smally angel than it has very less space
+3) The same α-particles depultion by 180 degree. it has zero veleny
+Question 24: Isotopes - The atom of an same element having same Atomic number but different mass number = (carbon-12 = ¹²₆C) (carbon-14=¹⁴₆C)
+Isobar= The atom of an different elements having different atomic number but same mass number
+Question 25: [A diagram of a Bohr model atom is drawn]
+The center is a solid circle labeled "neucleus".
+The first concentric circle around it is labeled "K Shell".
+The second concentric circle is labeled "L Shell".
+The third and outermost concentric circle is labeled "M Shell".

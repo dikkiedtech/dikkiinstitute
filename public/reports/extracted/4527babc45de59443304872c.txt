@@ -1,0 +1,45 @@
+Question 1: 4 Methylpentan-2-ol
+Question 2: Butan-2-ol
+Question 3: Conc. H₂SO₄ and anhydrous ZnCl₂
+Question 4: 2-methylpropan-2-ol
+Question 5: p-bromophenol
+Question 6: K₂Cr₂O₇ in acidic medium
+Question 7: Benzene and methyl chloride
+Question 8: Phenol < p-nitrophenol < p-cresol
+Question 9: 413 K
+Question 10: Nucleophillic addition
+Question 11: Acetic acid
+Question 12: Rectified spirit (95% ethanol)
+Question 13: Both A and R are true and R is the correct explanation of A
+Question 14: A is true but R is false
+Question 15: Both A and R are true but R is not the correct explanation of A
+Question 16: Both A and R are true but R is not the correct explanation of A
+Question 17: Reimer-Tiemann rxn -> CH₃-CH(OH)-CH₃ - OH(CH₃)₂ -> CH₃Cl + HCe + H₂O -> H₂O & HCO₂ + CH₃OH
+Question 18: Methanol < Ethanol < Propan-1-ol < Butan-1-ol < Butan-2-ol < Pentan-1-ol
+Question 19: NO ANSWER PROVIDED
+Question 20: a) Alcohols are easily soluble in water but their solubility decreases as the size of alkyl group decreases.
+Question 21: a) Cleavage of phenyl alkyl ethers with HBr always produce phenol and an alkyl bromide, never bromobenzene and an alcohol.
+Question 22: a) Propene to propan-2-ol
+H  H  H
+C=C-C-H -> H-C-C-C-OH
+H         | |
+          H H
+Question 23: NO ANSWER PROVIDED
+Question 24: a) CH₃CH₂OH + H₂O
+b) C₂H₆ + H₂O + CO₂
+c) CH₃C₂OH + H₂O
+Question 25: NO ANSWER PROVIDED
+Question 26: C₃H₈O + C₆H₁₂O₆ + C₂H₅ -> CH₃CH₂OH + H₂O
+Question 27: a) Phenol-2-ol is formed
+b) Copper oxide is formed.
+c) oxide of Al₂Cl₃ is formed.
+Question 28: a) The reactions of phenol are highly influenced by OH group
+b) p-nitrophenol is more acidic due to its high acidic character.
+Question 29: a) p-cresol > p-nitrophenol > phenol > o-nitrophenol
+Question 30: a) [Illegible word]
+b) None of the above options is correct, since the cleavage occurs via an SN1 mechanism result in the formation of bromide.
+Question 31: a) CH₃CH₂OH -> H₂O + CO₂
+b) C₂H₆O₂ + H₂O + OH₂OH -> CH₃OH + H₂O + CH₃
+Question 32: C₆H₁₂O₆ + CH₃OH -> CH₃OH
+Question 33: a) By adding copper oxide
+b) Ethanol to ethanoic acid by adding Conc and K₂SO₄

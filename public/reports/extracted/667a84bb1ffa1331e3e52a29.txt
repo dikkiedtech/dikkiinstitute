@@ -1,0 +1,61 @@
+Question 1: d dimensionless
+Question 2: d zero
+Question 3: b iron
+Question 4: b zero
+Question 5: a uᵣ << 1
+Question 6: d
+Question 7: b
+Question 8: c superconductor
+Question 9: c meissner effect
+Question 10: a
+Question 11: c 1/π
+Question 12: c B/2
+Question 13: b
+Question 14: a
+Question 15: b
+Question 16: a
+Question 17: • They form closed loops.
+• They never intersect each other
+The magnetic field lines are differ from electric field lines as the magnetic fields lines can't exis individual it most form closed loop whereas electric field can exist individually.
+Question 18: τ = M x B sin θ
+0.06 x 0.2 x Sin 30
+6/100 x 2/10 x 1/2 = 6/1000 = 0.006 T Nm
+Question 19: magnetic intensity:-
+magnetization (M):-
+Question 20: NO ANSWER PROVIDED
+Question 21: magnet which can't be modify or whose magnetization and magnetic property can't be changed according to us are called permanet magnets.
+eg -> steel
+Question 22: a According to Gauss's law in magnetism the surface integral of magnetic field ∮ B. ds overa and closed Area is zero.
+b physical significane of this law is that
+c A monopole in guass law can't exist because
+Question 23: a
+b τ = MB sinθ [θ=90°]
+Question 24: magnetic susceptibility:- magnetic susceptibility is ratio of the magnetization and magnatic intensity. X = M/H
+relative permeability:- It is ratio of the permeability and space btw the permeability of free space
+The relation of magnetic permeability (μ) permeability of free space and magnetic susceptibility is!
+μ = μ₀ (1+x)
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: diamagnetic
+• It is lesser than slightly greater than 1
+• It has high rentivity and low colarity
+e.g:- Colbalt, steel
+ferromagnetic
+• more than 1
+• It has high rentivity and high colarity
+• e.g:- iron core
+Question 28: formula for magnetic field at on the axis of finite solisoid
+μ₀/4π (m l²)/r²
+Question 29: i zero
+ii 1
+iii • when a material transistions into the superconducting state, it completely expels ale magnetic field lines, from its interior. This phenomenmeon is known as the meissner effect. Because of perfect dimagnetism a magnet placed over a superconductor will levitate
+Question 30: a mB sinθ
+b max - zero (0°) min - 90°
+Question 31: a m = μ₀/4π m₁d₂/r²
+m = μ₀/4π -m₁d₂/r²
+mnet = μ₀/4π m₁d₂/r² - μ₀/4π -m₁d₂/(a²-r²)
+μ₀ m₁d₂/4π (1/r² - 1/(a²-r²))
+μ₀ m₁d₂/4π (a²-r²-r²)/((r²)(a²-r²))
+Question 32: a Curie's Law of paramagnetic substrances:- The super conductor are materials that offer exactly zero electrical resistance to the flow of direct current when cooled below a chracter stics critical temperature This is curie's law. whenThe temperature above which a magnet losses its magnetic property this is called curie's law of parabiagnetic substrances.
+b when the ferromagnetic materials are heated above the it the magnetism that a ferromagnetic substrance had is know as ferromagnetism. when ferromagnetic substrance is heated above the curie temperature it will loses it's magnetism.
+c μ = μ₀ (1+x)

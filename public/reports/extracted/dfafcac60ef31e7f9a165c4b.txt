@@ -1,0 +1,68 @@
+Question 1: (a)
+Question 2: (b)
+Question 3: (a)
+Question 4: (c)
+Question 5: (c)
+Question 6: (c)
+Question 7: (b)
+Question 8: (b)
+Question 9: (a)
+Question 10: (a)
+Question 11: (a)
+Question 12: (c)
+Question 13: Transition metals: Generally, d-block elements are known as transition metals as the lies between s-block and p-block elements. The metals like zinc (Zn), cadmium (Cd) and mercury (Hg) are not considered as transition metals because they have fully-filled d-orbitals.
+Their compounds are known as excellen catalyst because:
+• They show variable oxidation states.
+Question 14: Z=27
+Electronic configuration of Cobalt (Co): [Ar] 4s² 3d⁷
+No. of unpaired electron (n): 3
+μ = √n(n+2)
+μ = √3(3+2)
+μ = √3(5)
+μ = √15
+μ = 3.87 BM
+Question 15: (a) Transition elements exhibit variable oxidation states because unfilled d-orbital and to get stable in their ground states as well as oxidation states.
+(b) The enthalpies of atomisation of the transition metals are high because the atomic radii decreases, nuclear charge increases from moving left to right.
+Question 16: Lanthanoid Contractions: It occurs in 4f series as the lanthanoids show poor shielding effect and as the electrons the orbital, due to poor shielding effect the nucleus attracts the orbitals towards itself and holds them tightly.
+Lanthanoid contraction is responsible for the fact that Zr and Hf have almost identical atomic radii.
+Question 17: NO ANSWER PROVIDED
+Question 18: (a) Electronic Configuration:-
+actinoids show electronic configuration 5d 5f 6d 7s where as lactinoids shows electronic configuration of 4f 5d 16.
+(b) Oxidation states:-
+Actinoids generally show oxidation state from +3 to +7.
+Whereas, lactinoids shows +3 oxidation states.
+(c) Chemical reactivity:-
+Actinoids are generally radioactive. Where as lactinoids are generally less reactive.
+Question 19: (a) 5C₂O₄²⁻ + 2MnO₄ + 8H⁺ → 2Mn²⁺ + 10CO₂ + 4H₂O
+(b) 5Fe²⁺ + MnO₄ + 6H⁺ → Mn²⁺ + 5Fe³⁺ + 3H₂O
+(c) 10I⁻ + 2MnO₄ + 16H⁺ → 2Mn²⁺ + 5I₂ + 8H₂O
+Question 20: (a) E° value for the Mn³⁺/Mn²⁺ couple as compare is highly positive as compared to Cr³⁺/Cr²⁺ because Manganese has highest no. of unpaired electrons as compared to cromium.
+(b) Cu²⁺ is a strong reducing agent while Mn³⁺ acts as an oxidising agent, even though both a d⁴ configuration because MnO shows variable as well as highest oxidation states and has highest no. of unpaired electrons.
+Question 21: Potassium Dichromate -
+(i) The bright orange colour of dichromate changes from popee to purple.
+(ii)
+(iii) 3H₂S → 6H⁺ + 3S + 6e⁻
+Cr₂O₇ + 3H₂S + 14H⁺ + 6e⁻ → °Cr₂ + 6H⁺ + 3S + 7H₂O + 6e⁻
+Question 22: Trends in 3d-series-
+(i) The atomic radii remains almost constant from Mn to Cu because ionisation enthalpies generally increases.
+(ii)
+(iii) The second ionization enthalpies of chromium and copper are abnormally high because they form a highly stable compound after their first ionization enthalpy. In second ionization enthalpies it requires very high energy to remove the electrons.
+Question 23: (b) Manganate (MnO₄²⁻)
+• Tetrahedral
+• Paramagnetic
+• Purple
+Permanganate (MnO₄⁻)
+• Tetrahedral
+• Diamagnetic
+• Green
+Question 24: (a) Sc³⁺ is colourless whereas Ti³⁺ is coloured in an aqueous solution because at +3 oxidation state scandium has empty d-orbitals, whereas titanium has remaing 1 electron in the d-orbitals. That's why scart Sc³⁺ is colourless and Ti³⁺ is coloured.
+(b) Transition metals form a large no. of complex compounds because of unfilled d-orbitals and strong d-d interactions.
+(c) Transition metals forms alloys easily because strong d-d interactions.
+(e) Mn²⁺ compounds are more stable than Fe²⁺ compounds towards oxidation to their +3 state because Mn²⁺ at +3 oxidation state has stable t₂g where as Fe²⁺ at Fe³⁺ ond oxidation state does not.
+Question 25: (b) Ce³⁺ (atomic no. 58)
+Ce³⁺: [Xe]
+(c) (i) Cr₂O₇²⁺ + Sn²⁺ + 14H⁺ + 6e⁻ → Cr₂ + Sn⁴⁺ + 7H₂O + 6e⁻
+(ii) 2MnO₄ + H₂O + 2I⁻ → 2Mn + 2OH⁻ + I₂O₃
+Question 26: (b) HCl is not used to acidify a permanganate solution in volumetric estimations because permanganate is a strong oxidising agent.
+stronger
+(c) Cr²⁺ is a reducing agent because it can easily gain electrons to stable itself where as Fe²⁺ can not.

@@ -1,0 +1,56 @@
+Question 1: (a)
+Question 2: (c)
+Question 3: (a)
+Question 4: (c)
+Question 5: (c)
+Question 6: (a)
+Question 7: (b)
+Question 8: (b)
+Question 9: (a)
+Question 10: (d)
+Question 11: (b)
+Question 12: (a)
+Question 13: Transition Metal and their compounds are used as Catalyst because they can lower the activation energy of chemical strand provide
+Question 14: M = √n(n+2) BM
+M = √3(3+2) = √3x5 = √15 = 3.8 BM
+Question 15: (a) Transition elements ch exhibit variable oxidation states because ns and (n-1)d electrons of transition metal have very little difference in energies Hence both can participates in bonding which results in variable oxidation states when ns electrons take part in bonding.
+(b) It is due to the strong metallic bonding and additional covalent bonding between the atoms of the d block elements. Metallic bonding is due to their small size while covalent bonding is due to d-d overlapping.
+Question 16: The overall decrease in atomic and ionic radii from Lanthanum to lutetium is a unique feature in the chemistry of the lanthanoids. This steady decrease in atomic and ionic size with the increase in atomic number is called Lanthanoid Contraction.
+•Consequence:-
+(i) It cause the radii of the member of the third transition series to be very similar to those of the corresponding members of the second series. The almost identical radii of Zr(160Pm) and Hf(159pm) have almost similar size.
+(ii) Difficulty in seperation of Lanthanoids.
+Question 17: (a) Copper (I) is unstable aqueous solution, hence undergo disproportionation.
+2 Cu⁺ → Cu²⁺ + Cu
+The Stability Cu²⁺ has far good rather than Cu⁺
+Question 18: The Chemistry of actinoids is complicated due to:
+(i) They exhibits a wide range of oxidation states (+3 to +7) because of comparable energies of 5f, 6d, 7s orbitals
+(ii) less shielded and extend more in space compared to 4f orbitals leading to stronger bonding.
+Question 19: (i) Oxalate ions (C₂O₄²⁻): 2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O
+(ii) Iron(II) ions (Fe²⁺): MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O
+(iii) Iodide (I⁻): 2MnO₄⁻ + 10I⁻ + 16H⁺ → 2Mn²⁺ + 5I₂ + 8H₂O
+Question 20: (b)
+| Ion | Electronic config. |
+|---|---|
+| Cr²⁺ | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁴ |
+| Mn³⁺ | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁴ |
+Cr²⁺ can lose one electron so form Cr³⁺. Cr³⁺ has half filled t₂g level. Hence acts as a reducing agent where as on the other hand Mn³⁺ can accept one electrons to form Mn²⁺ resulting in half filled d⁵ configuration which has extra stability. Thus behaves as an oxidising agent.
+Question 21: (ii) 4FeCr₂O₄ + 8Na₂CO₃ + 7O₂ → 8Na₂CrO₄ + 2Fe₂O₃ + 8CO₂
+(iii) 2Na₂CrO₄ + 2H₂SO₄ → Na₂Cr₂O₇ + 2Na₂SO₄ + H₂O
+Question 22: (ii) this is because the High energy of transform Cu(s) to Cu²⁺(aq) is not balanced by its Hydration enthalpy of Cu²⁺.
+Question 23: Prepration of potassium Permanganate. Permanganate is prepared by fusion of MnO₂ with an alkali metal hydro[xide] and an oxidising agent, like KNO₃.
+2MnO₂ + 4KOH + O₂ → 2K₂MnO₄ + 2H₂O
+This produced the dark green K₂MnO₄ which disproportionates in a neutral or acidic solution to give Permanganate.
+3MnO₄²⁻ + 4H⁺ → 2MnO₄⁻ + 2H₂O
+(b) The Structure of Manganate.
+• Tetrahedral shape
+• Green in colour
+• The π-bonding takes place by overlap of P orbitals of oxygen with d orbitals of manganese.
+• The green manganate is paramagnetic because of one unpaired electron.
+Structure of Permanganate
+• Tetrahedral Shape
+• Purple in colour
+• The π-bonding takes place by overlap of P orbitals of oxygen with d-orbitals of manganese.
+• The Purple manganate is diamagnetic due to absence of unpaired electrons.
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: (a) Actinoid Contraction is greater from element to element than lanthanoid Contraction due to poor shielding by 5f-electrons in actinoid than that by 4f-electrons in the lanthanoids.

@@ -1,0 +1,216 @@
+Question 1: b) Work and Torque
+Question 2: Velocity
+Question 3: c) Zero
+Question 4: a) Force and Inertia
+Question 5: c) Watt
+Question 6: b) Angular momentum
+Question 7: c) Zero
+Question 8: b) Pressure
+Question 9: c) Temperature
+Question 10: b) Convection
+Question 11: c) Temperature
+Question 12: b) 5
+Question 13: a) Both A and R are true, and R is correct explanation of A.
+Question 14: a) Both A and R are true, and R is the correct explanation of A.
+Question 15: a) Both A and R are true, and R is correct explanation of A
+Question 16: a) Both A and R are true, and R is correct explanation of A.
+Question 17: NO ANSWER PROVIDED
+Question 18: Work - energy Theorem
+dW = Fdx
+dW = madx
+dW = m × (dv/dt) × dx
+dW = mvdv    bcz dx/dt = v
+
+Integrate both sides
+∫₀ʷ dW = ∫ᵤᵛ mvdv
+W = m ∫ᵤᵛ vdv
+W = m [(v² - u²)/2]ᵤᵛ
+W = 1/2 m (v² - u²)    So    W = K_f - K_i
+W = ΔK    Hence Proof
+Question 19: Torque (τ⃗) => It is the turning effect of force
+(τ⃗ = r⃗ × F⃗)
+and angular momentum (L⃗) it is the moment of linear momentum
+relation between them (τ⃗ = dL⃗/dt)
+Question 20: [Diagram of a submerged cylinder in a container of liquid of height h, with horizontal forces and vertical forces shown; FBD shows F₂ upward, F₁ downward, mg downward]
+F₂ = F₁ + mg
+F₂ - F₁ = mg
+F₂ - F₁ = A × h × ρ × g    ∵ m = A × h × ρ
+(F₂ - F₁)/A = hρg
+(F₂ - F₁)/A = hρg
+P = hρg    Hence proof.
+Question 21: First law of Thermodynamics => It states Heat produced is in a system is equal to the work done in a system and energy used.
+[ ΔQ = ΔU + ΔW ]
+Question 22: -> v = u + at
+As we know    a = dv⃗/dt
+a dt = dv⃗
+Integrate both sides
+∫₀ᵗ a dt = ∫ᵤᵛ dv
+a ∫₀ᵗ dt = ∫ᵤᵛ dv
+a [t - 0]₀ᵗ = [v - u]ᵤᵛ
+a × t = v - u
+at = v - u
+v = u + at    Hence Proof
+
+-> s = ut + 1/2 at²
+v = ds⃗/dt
+v dt = ds    let take v = u + at
+(u + at) dt = ds
+Integrate
+∫₀ˢ ds = ∫₀ᵗ (u + at) dt
+[s - 0]₀ˢ = u ∫₀ᵗ dt + a ∫₀ᵗ t dt
+s = u [t]₀ᵗ + a [t²/2]₀ᵗ
+s = ut + 1/2 at²    Hence Proved
+
+-> v² - u² = 2as
+a = dv/dt    multiply it by ds
+a = (dv/ds) × (ds/dt)
+a = (dv/ds) × v    Now    a = v (dv/ds)
+a ds = v dv    Integrate
+∫₀ˢ a ds = ∫ᵤᵛ v dv
+a ∫₀ˢ ds = ∫ᵤᵛ v dv
+a [s - 0]₀ˢ = [(v² - u²)/2]ᵤᵛ
+a × s = (v² - u²)/2
+2as = v² - u²
+v² - u² = 2as    Hence Proved
+Question 23: NO ANSWER PROVIDED
+Question 24: b) [Diagram of a car on a circular track, side view, and FBD showing normal force N vertically upward, weight mg downward, and friction force f directed toward the center]
+N = mg
+f ≤ μ_s N
+f ≤ μ_s mg    (∵ N = mg)
+f = mv²/r ≤ μ_s mg
+v² ≤ μ_s rg
+v ≤ √(μ_s rg)
+v_max = √(μ_s rg)
+Question 25: As we know    F = m × a — ①
+Force = τ (Torque) in SHM
+mass = I in SHM
+accⁿ = α in SHM
+F = τ    m = I    a = α    Put in ①
+F = m × a
+τ = I × α
+τ = dp⃗/dt
+τ = (I × ω)/dt    bcz P = Iω
+∫₀ᵗ τ dt = ∫_ω₀^ω I ω
+τ ∫₀ᵗ dt = I ∫_ω₀^ω dω
+τ t = I [ω - ω₀]
+τ = I [(ω - ω₀)/t]
+τ = I × α    ∵ (α = (ω - ω₀)/t)
+τ = Iα    Hence Proved.
+Question 26: [Diagram of Earth of mass M with mass m at height h above surface]
+earth with mass (m)
+R = (r + h)
+F = GMm/R²
+F = GMm/(r + h)²
+As we know => F = ma
+ma = GMm/(r + h)²    take a = g_h
+g_h = GM/(R + h)²
+g_h = GM / [R²(1 + h/R)²]    take R common    GM/R² = g
+g_h = g(1 + h/R)⁻²
+(1 + x)ⁿ = (1 + nx)  ∀ x << 0
+g_h = g(1 - 2h/R)    for h << R
+Hence Proved.
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) Hookes law : It state that expansion in a wire is directly proportional to the strain produced in it
+[ stress ∝ strain ]
+
+(ii) Young's Modulus : It is the ratio of longitudinal stress and the longitudinal strain
+Y = Stress(σ) / Strain(ε) = Fl / AΔL
+S_I unit = Pascal or N/m²
+
+(iii) Y = Fl / AΔL
+F = 200 N    l = 2    A = 2 × 10⁻⁶    ΔL = 1
+=> (200 × 2) / (2 × 10⁻⁶ × 1)
+=> 400 / (2 × 10⁻⁶) => 200 × 10⁻⁵ N/m²
+200 × 10⁻⁵ N/m²
+Question 30: (i) Stokes' law : Viscous fluid attains a costant termial velocity when immersed in a fluid the mass of fluid entering per second equals the mass leaving per second.
+Its mathematical formula = | 6πηrv |
+
+(ii) equation of continuity state that area of cross section and velocity of fluid flow is equal at all points shape doesn't matter.
+A₁V₁ = A₂V₂
+
+(iii) equation of continuity    A₁V₁ = A₂V₂
+V₁ = A₂V₂/A₁ , V₂ = A₁V₁/A₂
+Bernoulli's Theorem = P + 1/2 ρv² + ρgh = constant.
+Put v₂ value in Bernoulli's Theorem
+P₁ + 1/2 ρ (A₁/A₂)² V₁² + ρgh₁ = constant P₂ + 1/2 ρ v₂² + ρgh₂
+P₁ + 1/2 ρ (A₁/A₂)² V₁² + ρgh₁ = P₂ + 1/2 ρ (A₁/A₂)² V₂² + ρgh₂
+Question 31: a) [Diagram of banked track and FBD resolving forces]
+Σ F_y = mg + f sinθ = N cosθ
+mg + μN sinθ = N cosθ        f = μN
+mg = N cosθ - μN sinθ
+mg = N(cosθ - μ sinθ) — ①
+
+Σ F_x = N sinθ + f cosθ = mv²/r
+N sinθ + μN cosθ = mv²/r
+N(sinθ + μ cosθ) = mv²/r — ②
+
+Divide ② by ①
+N(cosθ - μ sinθ) / N(sinθ + μ cosθ) = mg / (mv²/r)
+[cosθ(1 - μ sinθ/cosθ)] / [cosθ(sinθ/cosθ + μ)] = gr / v²
+Reciprocal
+(tanθ + μ) / (1 - μ tanθ) = v² / gr
+gr ((tanθ + μ)/(1 - μ tanθ)) = v²
+v = √[ gr ((tanθ + μ)/(1 - μ tanθ)) ]    Hence Proved.
+
+b) [Diagram showing vertical path with points A at top, B at distance x from A, and C at ground, total height h]
+At point A
+K.E = 1/2 mv² (v = 0)
+K.E = 0
+P.E = mgh
+T.E = 0 + mgh = mgh
+
+At point C
+P.E = mgh = 0 at C
+v² - u² = 2as
+v² = 2gh    u = 0
+K.E = 1/2 m × 2gh
+K.E = mgh
+T.E = 0 + mgh = mgh
+
+At B
+P.E = mg(x + h) | h - x |
+v² - u² = 2gx
+v² = 2gx    u = 0
+K.E = 1/2 m × 2gx
+= mgx
+T.E = mg(x + h) + mgx
+T.E = mgx + mgh - mgx    T.E = mgh
+Total mechanical energy is same at all point for a freely falling body of mass m dropped from height h.
+Question 32: a) escape velocity (v_e) => It is the minimum velocity required to escape the body vertically upward from the earth surface means out from the earth depth.
+[Diagram of Earth of mass M, radius r, object m on surface]
+At surface
+P.E_i = -GMm/r    K.E_i = 1/2 mu²
+T.E_i = -GMm/r + 1/2 mu²
+P.E_f = 0    V at ∞
+K.E_f = 1/2 mv²    T.E = 0 + 1/2 mv²
+
+By energy conservation Δ E_i = E_f
+-GMm/r + 1/2 mu² = 0 + 1/2 mv²
+Limiting case v = 0 at ∞
+1/2 mu² = GMm/r
+u² = 2GM/r
+u = √(2GM/r)
+v_e = √(2GM/r) = √(2gR) from the surface of earth
+
+b) [Diagram of Earth and satellite in orbit of radius r]
+F = GMm/R²
+mv²/r = GMm/R²
+v² = GM/R
+v = √(GM/R) = √(gR)
+v₀ = √(gR)    Hence Proved
+
+There is a relation between escape velocity and orbital velocity
+v_e = √2 v₀
+√(2gR) = √2 × √(gR)
+√(2gR) = √(2gR)    Hence Proved
+Question 33: b) [Diagram of horizontal spring-mass system with mass m stretched by distance x]
+F = -kx
+m × a = -kx    | F = ma |
+m × (-ω²x) = -kx    a = -ω²x
+by comparing both we get
+m ω² = k
+ω² = k/m    ω = (2π/T)
+(2π/T)² = k/m    reciprocal
+T / 2π = √(m/k)
+T = 2π √(m/k)    Hence Proved

@@ -1,0 +1,113 @@
+Question 1: Spherical.
+Question 2: B' = B / μ. when whole setup is immersed in water fringe width dec as bλ dec.
+Question 3: 2nπ.
+Question 4: <A diagram of a convex lens focusing parallel rays of light. A vertical line represents the convex lens. Parallel horizontal lines with arrows pointing right enter from the left and converge at a point labeled 'F' on the right. A curved line representing a wavefront is shown approaching the lens. The diagram is labeled 'convex lens' and 'wave front'.>
+Question 5: Coherent sources:- source of light which originate from same source, and have same path difference.
+Two independent monochromatic light do cannot maintain path difference with time.
+Question 6: Huygens Principle: each point on wave front act as a fresh source of new distrubance called secondary wavelet which travel in same dir as speed of bing light.
+Question 7: a/b = 1/3
+Imax / Imin = (a+b)/(a-b) = k(a/b+1)/k(a/b-1)
+(1/3+1) / (1/3-1) = (4/3) / (-2/3) = -2:1.
+Question 8: 
+Interference.
+When two or more wavefront participate
+Young's double slit exp.
+
+Diffraction
+when many no of wave front participate'
+Young's single slit exp
+Question 9: Huygens' principle law of reflection of light.
+<A diagram illustrates the reflection of a plane wavefront from a plane surface. A horizontal line is labeled A and C. A wavefront AB is incident, and a wavefront EC is reflected. Normals are drawn, and angles i, r, 1, 2, and 3 are marked. Right angles are shown at B and E.>
+∠1 + ∠2 + ∠r = 90° -(i)
+∠i + ∠r + ∠2 = 90° -(ii)
+From (i) & (ii)
+∠1 = ∠i
+∠1 + ∠2 + ∠r = 90° -(iii)
+∠1 + ∠2 + ∠3 = 90° - (iv)
+From (iii) & (iv)
+∠3 = ∠r.
+In ΔAEC & ΔABC.
+∠AEC = ∠ABC (Each 90°).
+AC = AC. (common).
+AE = BC. (Distance travel in same medium).
+By RHS
+ΔAEC ≅ ΔABC.
+∴ ∠1 = ∠3 (By CPCT).
+Hence ∠i = ∠r (as ∠1=∠i ∠r=∠3)
+Question 10: Huygen's Principle.
+Refraction of light.
+<A diagram shows a plane wavefront AB incident on an interface, refracting to become wavefront EC. Angles of incidence i and refraction r are shown. Triangles ABC and AEC are formed.>
+In ΔABC.
+sin i = P/H = BC/AC -(i)
+In ΔAEC.
+sin r = P/H = AE/AC -(ii)
+Divide (i) by (ii).
+sin i / sin r = (BC/AC) x (AC/AE) = BC/AE.
+BC = V₁t, AE = V₂t.
+sin i / sin r = BC/AE = V₁t/V₂t. -①
+V₁ = c/μ₁, V₂ = c/μ₂
+Put Value of V₁ & V₂ in eqⁿ ①
+sin i / sin r = V₁/V₂ = (c/μ₁)/(c/μ₂) = (μ₂/μ₁) x (c/c) = μ₂/μ₁
+[sin i / sin r = V₁/V₂ = μ₂/μ₁ = μ₂₁]
+Question 11: d = 0.28mm. D = 1.4m.
+β = Dλ/d = 28x10⁻³m x = 1.2m = 1.2x10⁻²m.
+λ = xd/D = (1.52x10⁻² x 28x10⁻³) / 1.4
+2.4 x 10⁻⁵ = 2.4 x 10⁻⁷ m
+Question 12: 
+(a) when angle.
+Angular width of central maximum also dec when slit width dec.
+(b) If monochromatic source is replaced by white light than bright white interference is obtained because at centre, path phase difference of wave passing through slit is zero. all wavelength constituent combine together to form a bright white light.
+Question 13: y₁ = a sin(ωt) y₂ = b sin(ωt + φ).
+y = y₁ + y₂.
+= a sin(ωt) + b sin(ωt + φ).
+= a sinωt + b sinωt cosφ + b cosωt sinφ.
+= sinωt (a + bcosφ) + bsinφ cosωt.
+Let a + bcosφ = A = Rcosθ.
+bsinφ = B = Rsinθ.
+A² + B² = a² + b²cos²φ + 2abcosφ + b²sin²φ = R²(cos²θ+sin²θ)
+a² + b² + 2abcosφ = R² -(i)
+I = kR² I₁ = ka² I₂ = kb²
+Multiply eqⁿ (i) by k.
+ka² + kb² + 2abkcosφ = kR²
+I₁ + I₂ + 2abkcosφ = I.
+abk = √I₁I₂.
+I₁ + I₂ + 2√I₁I₂ cosφ = I.
+[I = I₁ + I₂ + 2√I₁I₂ cosφ]
+Energy is directly proportional to square of amplitude.
+ε ∝ a₁² -> ε=ka₁² (i) & ε ∝ b² -> ε=kb² (ii)
+ε ∝ R²
+ε = kR² -(iii) {k=constant}
+add (i) + (ii).
+ε = Ca² + Cb².
+ε = C(a² + b²) -(iv).
+From eqⁿ (iii) & (iv).
+kR² = a₁² + b₁²
+Question 14: 
+(a) Young's double slit experiment.
+<A diagram of Young's double slit experiment with slits A and B, a distance d apart, and a screen at a distance D. A point P is shown on the screen at a distance x from the center O.>
+AP + BP ≅ 2D.
+In Δ ACP.
+AP² = AC² + CP².
+AP² = D² + (x - d/2)² . (ii).
+In Δ BDP.
+BP² = BD² + DP².
+BP² = D² + (x + d/2)² . (i).
+(i) - (ii).
+BP² - AP² = D² - D² + (x + d/2)² - (x - d/2)².
+(BP-AP)(BP+AP) = x²+d²/4+xd - x²-d²/4+xd
+(BP-AP)D = 2xd
+BP - AP = 2xd/2D
+BP - AP = xd/D
+Phase diff. = xd/D
+(b) d' = d/2.
+D' = 2D.
+β' = nλD'/d' = (λ * 2D * 2)/d = 4λD/d.
+β' = 4β.
+fringe width become four times.
+Question 15: 
+(a) Diffraction of light:- when light of wave length λ is pass through slit of width (a) than geometric shape is obtained.
+nᵗʰ secondary minimum
+a sinθ = aθ = nλ/a.
+θ = nλ/a.
+(b) <A graph with 'Intensity' on the y-axis and 'n' on the x-axis. A straight line slopes downwards from the y-axis into the first quadrant.>
+(c) Secondary maxima less intense than the central maxima. as n inc intensity of wave decrease.

@@ -1,0 +1,70 @@
+Question 1: 1/√5 Ans
+Question 2: (64)¹/²
+(8)² Ans
+Question 3: P(x) = x² - 3x + 2
+P(x) = 5x³ - 2x² + 3x - 7
+P(x) = 5x³ - 2x² - 7x
+3x - 7x
+4x Ans
+Question 4: P(x) = 2x² - 3x + 2 at x=1
+P(1) = (1)² - 3(1) + 2
+P(1) = 2x² - 3 + 2
+2x² - 3 Ans
+Question 5: x - 3y = 4
+• (-4, 3)
+(A graph is drawn with a line passing through the second, first, and fourth quadrants, with the point (-4, 3) explicitly plotted).
+Quadrant 2
+Question 6: The coordinates of the origin
+(A graph of the x and y axes is drawn).
+Question 7: 2x = -5y
+ax + by + c = 0
+2(0) + (-5)(0)
+2 - 5
+J Ans
+Question 8: 2:3
+Question 9: (
+Question 10: 3:5:9:13
+Angles of a quadrilateral = 3:5:9:13
+The measure of the smallest angle is 3.
+Question 11: 0.6 is repeating
+6/10
+Question 12: (3+√3) (2+√2)
+(3+2) (√3+√2)
+(5)(-√5 + √5) Ans
+Question 13: (x+1) x³ + x² + x + 1
+Question 14: (2x - y + z)²
+(a+b+c)² = a² + b² + c² + 2ab + 2bc + 2ca
+(2x)² + (-y)² + (z)² + 2x2x x y + 2xyxz + 2xzx2x
+4x² + y² + z² + 4xy + 2yz + 4zx Ans
+Question 15: P(4,-5) and Q(-3,2)
+(A graph is drawn with two points plotted and labeled as (-3,2) and (-4,-5)).
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: 2 x √3
+Question 22: 1 / (7+3√3)
+1 / (7√3) Ans
+Question 23: 2007 x 208
+Question 24: (90+9)³
+(a+b)³ = (a+b)(a-b)
+(90+9)(90-9)
+(a+b)³ = (a³+b³+3ab)
+(90)³ + (9)³ + 3x90x9
+72900 + 729 + 22200
+102190 Ans
+Question 25: A(1,0), B(4,0), C(1,3)
+(A graph is drawn with points plotted and labeled (1,0), (4,0), and (3,1)).
+Question 26: X
+Question 27: (A triangle is drawn).
+Yes, it is an iso
+Question 28: X
+Question 29: X
+Question 30: X
+Question 31: x³ - 2x² - x + 2
+x³ - 2x² - x + 2 is a poynomials of degree 3. Such poynomials are called cubic poynomials.
+Question 32: X
+Question 33: X
+Question 34: X
+Question 35: X

@@ -1,0 +1,124 @@
+Question 1: @ A
+Question 2: NO ANSWER PROVIDED
+Question 3: @ (2,∞)
+Question 4: 3/25 + 4/25 i
+Question 5: @ 1
+Question 6: @ x ∈ (10,∞)
+Question 7: @ n+1Cr
+Question 8: @ 8!
+Question 9: @ 9
+Question 10: @ 162
+Question 11: NO ANSWER PROVIDED
+Question 12: @ i
+Question 13: @ 6
+Question 14: @ √3
+Question 15: NO ANSWER PROVIDED
+Question 16: @ 10
+Question 17: @ 8
+Question 18: @ 9
+Question 19: @ both A and R are true but R is not correct explanation of A
+Question 20: @ both A and R are true but and R is not correct explanation of A
+Question 21: (AUB)' = A' U B'
+U = {1, 2, 3, 4, 5, 6, 7, 8, 9}
+A = {2, 4, 6, 8}
+B = {2, 3, 5, 7}
+LHS: (AUB)'
+({2,4,6,8} U {2,3,5,7})'
+(2,3,4,5,6,7,8)'
+=> {1,9}
+RHS
+A' = {1, 3, 5, 7, 9}
+B' = {1, 4, 6, 8, 9}
+A' ∩ B' = {1,3,5,7,9} ∩ {1,4,6,8,9}
+= {1, 9}
+∴ LHS ≠ RHS
+Question 22: NO ANSWER PROVIDED
+Question 23: sinx + sin3x / cosx + cos3x = tan2x
+2 sin((3x+x)/2) cos((3x-x)/2) / 2 cos((3x+x)/2) cos((3x-x)/2)
+2 sin2x cosx / 2 cos2x cosx
+sin2x / cosx = tan2x
+Question 24: 5x ⁴Pr = 6 x ⁵Pr-1
+4x 4! / (4-r)! = 6x 5! / (5-r+1)!
+4x 4!
+Question 25: NO ANSWER PROVIDED
+Question 26: 5+√2i / 1-√2i
+= 5+√2i / 1-√2i x 1+√2i / 1+√2i
+= 5 + 5√2i + √2i + 2i² / (1)² - (√2i)²
+= 5+2i² + 6√2i / 1² - 2i²
+= 5-2+6√2i / 1+2
+= 3+6√2i / 3
+= 1+2√2i
+Ans 1+2√2i
+Question 27: 5x-3 < 3x+1
+5x-3x < 1+3
+2x < 4
+x < 2
+-2x > -6
+-x > -3
+x < 3
+Ans =
+Question 28: cos(3π/2 + x)cos(2π+x)[cot(3π-x) + cot(2π+x)] = 1
+cos(3x180/2 + x)cos(2x180+x)[cot(3x180-x)+cot(2x180+x)] = 1
+cos(270+x)cos(360+x)[cos(270-x)+cot(360+x)]=1
+sin x X cosx [tanx+cotx] = 1
+sinx(cosx[sinx/cosx + cosx/sinx]) = 1
+sinx(cosx[sin²x+cos²x / cosxsinx]) = 1
+sin²x+cos²x = 1
+1=1
+Question 29: (x² + 3/x)⁴
+⁴C₀ (x²)⁴ (3/x)⁰ + ⁴C₁ (x²)³ (3/x)¹ + ⁴C₂ (x²)² (3/x)² + ⁴C₃ (x²)¹ (3/x)³ + ⁴C₄ (x²)⁰ (3/x)⁴
+(1xx⁸x1) + (4xx⁶x3/x) + (6xx⁴x9/x²) + (4xx²x27/x³) + (1x1x81/x⁴)
+=> x⁸ + 12x⁵ + 54x² + 108/x + 81/x⁴
+Question 30: 3 Person 2M, 3W
+1 Man, 2 Women
+=> ²C₁ x ³C₂
+2 x 3x2 / 2
+= 6
+Question 31: a = 1
+ar⁴ = 256
+r⁴ = 256
+r⁴ = 4⁴
+r = 4
+∴ ar = 1x4 = 4
+ar² = 1x4² = 16
+ar³ = 1x4³ = 64
+So 3 no's b/w 1 & 256 are 4, 16, 64
+Question 32: cos²x+cos²(x+π/3)+cos²(x-π/3)
+(cos²θ = 1+cos2θ/2)
+1+cos2x/2 + 1+cos2(x+60°)/2 + 1+cos(x-60°)/2
+3 + cos2x + cos(2x+120°) + cos(2x-120°) / 2
+3 + cos2x + 2cos((2x+120°+2x-120°)/2) cos((2x+120°-2x+120°)/2) / 2
+3 + cos²x + 2cos2x * cos120° / 2
+3 + cos²x + 2xcos2x(-1/2) / 2
+3 + cosx - cos2x / 2
+= 3/2
+Question 33: NO ANSWER PROVIDED
+Question 34: 8, 88, 888, ....
+8(1+11+111+...)
+8/9 (9+99+999+....)
+8/9 [(10-1) + (100-1) + (1000-1)+.....]
+8/9 [(10+100+1000+....) - (1+1+1....+1)]
+8/9 [ (10(10ⁿ-1))/(10-1) - (1)ⁿ]
+8/9 [10(10ⁿ-1)/9 - n]
+Question 35: Total Words from AGAIN
+= 5!/2! = 120/2 = 60
+50th Word
+A_ _ _ _ => 4!/2! = 24
+G _ _ _ _ = 4!/2! = 12
+I _ _ _ _ = 4!/2! = 12
+Question 36: NO ANSWER PROVIDED
+Question 37: ① 4, 16, 64, 256.... G.P
+② 4th stage
+a=4
+r=4
+ar³ = 256
+4x4³ = 256
+③ 6th = ar⁵
+= 4x4⁵ = 4⁶
+Cost = 50 x 4096 => 204800 Paise
+Question 38: ① 70+75+x / 3 ≥ 60
+145+x / 3 ≥ 60
+x ≥ 35
+② 145+x / 3 ≥ 60
+145+x ≥ 180
+x ≥ 35

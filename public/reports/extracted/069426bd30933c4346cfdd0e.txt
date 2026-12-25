@@ -1,0 +1,108 @@
+Question 1: D
+Question 2: B
+Question 3: B
+Question 4: D
+Question 5: B
+Question 6: B
+Question 7: D
+Question 8: C
+Question 9: B
+Question 10: C
+Question 11: C
+Question 12: B
+Question 13: A
+Question 14: A
+Question 15: A
+Question 16: C
+Question 17: Henry's Law: Henry's Law state that the partial pressure of a gas is directly proportional to the mole fraction.
+PA ∝ XA
+PA = KHXA
+* Biological or medical applicants of this Law:-
+- Scuba divers cope with High concentrations of dissolved gases while breathing air at high pressure underwater. Increased pressure increases the Solubility of atmospheric gases in the blood. They are provided with cylinders filled with Helium gas that has Least Solubility.
+Question 18: Molar Mass :-
+C₂H₆O₂ = 62 g mol⁻¹
+H₂O = 18 g mol⁻¹
+Mass of C₂H₆O₂ = 20%
+Mass of H₂O = 80%
+Mole = Given Mass / Molar Mass
+C₂H₆O₂ = 20 / 62 = 3.1 g mol⁻¹
+H₂O = 80 / 18 = 4.5 app. g mol⁻¹
+Mole fraction = nsolute / (nsolute + nsolvent)
+= 3.1 / (3.1 + 4.5) = 3.1 / 7.6 g mol⁻¹
+Question 19: Molality:
+Molality is defined as the no. of moles of Solute by the no. of Solvent present in kg.
+Molality = no. of moles of Solute / no. of solvent (in kg)
+Molality is preffered over molarity for expressing the concentration of a Solution as molality is Temperature independent where as molarity is temperature dependent.
+Question 20: Raoult's Law:-
+It states that the partial pressure of a solute, liquid at constant temperature is directly proportional to the mole fraction.
+PA ∝ XA
+PA = P⁰A XA
+PA = P⁰A XA + PB = P⁰B XB
+Ptotal = PA + PB
+= P⁰A XA + P⁰B XB
+= P⁰A (1-XB) + P⁰B XB
+= P⁰A + (P⁰B - P⁰A)XB
+= P⁰A + (P⁰A + P⁰B)XB
+Question 21: NO ANSWER PROVIDED
+Question 22: Positive and Negative Deviation
+- In Positive Deviation A-B interactions are less than the A-A and B-B interaction.
+ΔHmix ≠ 0, ΔVmix ≠ 0 : H>0, V>0
+- In Negative Deviation, A-B interactions are greater than the A-A and B-B interactions.
+ΔHmix = 0, ΔVmix = 0 : H<0, V<0
+- Example Positive Deviation : Acetone + Benzene
+- Example Negative Deviation : Acetone + Water
+[A graph showing positive deviation. The y-axis is labeled "Vapour Pressure" and the x-axis is "Mole Fraction". At the origin (left), XA=1, XB=0. At the end of the axis (right), XA=0, XB=1. The total vapour pressure curve is convex (bowed upwards) above the ideal line. Partial pressure curves P1 and P2 are also shown as convex.]
+[A second graph showing negative deviation. The y-axis is labeled "Vapour Pressure" and the x-axis is "Molefraction". At the origin (left), XA=0, XB=1. At the end of the axis (right), XA=1, XB=0. The total vapour pressure curve is concave (bowed downwards) below the ideal line. Partial pressure curves PA and PB are also shown as concave.]
+Question 23: Measurements of osmotic pressure is preffered over other colligative properties for determining the molar masses of macromolecules.
+Question 24: C₆H₁₂O₆
+G.M=18g
+M.M=180g/moles
+no. of moles = 18/180 = 0.1 mol
+m= 0.1X1 = 0.1m
+ΔTb = Kbm
+ΔTb = 0.52X0.1
+ΔTb = 0.052 K
+ΔT⁰b = 373.15K
+Tb = ΔT⁰b + ΔTb
+Tb = 373.15+0.052
+Tb = 373.202 K
+Question 25: Van't Hoff Factor (i): Observed value / Actual value
+C= 0.01M R= 0.082
+π= 0.293
+T= 25°C = 298 K
+π = iCRT
+0.293 = (i) (0.01) (0.082) (298)
+i = 0.293 / ((0.01)(0.082)(298)) = 29.3 X 10⁻² / 2343.6 X 10⁻⁴ = 29.3 X 10² / 2343.6
+i = 29.3 X 10² / 23.4 X 10² = 1.5
+α = i-1 / n-1
+α = 1.5-1 / 2-1
+α = 0.5 / 1
+α = 0.5
+Question 26: Van't Hoff Factor resides the factor of association and dissociation degree.
+Question 26: Azeotrope:-
+In a binary Solution when two liquids or solutions are boiled at a Constant temperature, there is no fractional distinction and composition is same.
+: Maximum boiling azeotropes and Minimum boiling azeotropes:-
+- Maximum boiling azeotropes:
+It shows Large negative deviation from Raoult's Law.
+- Minimum boiling azeotropes:-
+It shows Large Positive deviation from Raoult's Law.
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: Read the passage given below and answer the questions that follows
+i. Spreading of CaCl₂ help in clearing Snow on roads, as it has low freezing point, that prevents the freezing of water.
+ii. Between NaCl and CaCl₂, NaCl is more effective in clearing Snow at Lower temperature.
+iii. 34.4 g
+Question 30: Read the passage given below and answer the question:-
+i. Henry's Law governs the solubility of gases in Liquids under pressure. Henry's Law states that the partial pressure of gas is directly proportional to the mole fraction. PA=KHXA
+ii. Scuba tanks are often filled with a mixture of dilute Helium as it has least solubility, that prevents bend.
+iii) People Living at high altitudes commonly suffer from a condition called anoxia. Low concentration of oxygen is the major cause of anoxia.
+iv) The value KH relates to the solubility of a gas, as it is inversely proportional to Solubility.
+KH ∝ 1/Solubility.
+Question 31: Osmotic Pressure:
+Osmotic Pressure is the Pressure exerted by the dilute Solutions on the Semipermeable membrane.
+Osmotic Pressure is a colligative Property & it is preffered over other colligative Properties for determining the molar mases of macromolecules, (like proteins and polymers).
+Question 32: Raoults Law states that the partial pressure of liquid at constant temperature is directly proportional to the mole fraction.
+b) Vapour pressure - mole fraction graph :-
+[Two graphs are drawn.
+Graph 1 (left): y-axis is "Vapour Pressure". x-axis is "Mole fraction". Bottom left: XA=1, XB=0. Bottom right: XA=0, XB=1. This graph shows positive deviation from Raoult's law, with total and partial pressure curves bowed upwards.
+Graph 2 (right): y-axis is "Vapour Pressure". x-axis is "Mole fraction". Bottom left: XA=0, XB=1. Bottom right: XA=1, XB=0. This graph shows negative deviation from Raoult's law, with total and partial pressure curves bowed downwards.]

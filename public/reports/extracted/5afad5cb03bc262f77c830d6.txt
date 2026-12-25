@@ -1,0 +1,216 @@
+Question 1: b) 2x Cos (x²+5) ☑
+Question 2: y = e^sinx
+dy/dx = e^sinx . Cosx
+b) e^sinx cosx ☑
+Question 3: 1/(1+x²) - 1/(1+x²) = 0
+b) ☑
+Question 4: x=aCost y=asint
+dx/dt = -asint dy/dt = acost
+dy/dx = -Cot t
+d) -Cott ☑
+Question 5: y=log(cosex)
+dy/dx = 1/cos e^x . -sin e^x . e^x = -e^x tan(e^x)
+a) -e^x tan(e^x) ☑
+Question 6: y = Sec(tan(√x))
+dy/dx = sec(tan(√x)).tan(tan(√x)).
+b) Sec(tan(√x)).tan(tan(√x)) ☑
+Question 7: 2x + 2y dy/dx = 0
+dy/dx = -2x/2y = -x/y
+b) -x/y ☑
+Question 8: a) a^x log a ☑
+Question 9: y=sin⁻¹(2x/(1+x²))
+dy/dx = 1/√(1-(2x/(1+x²))²) * ((1+x²)(2)-(2x)(2x))/(1+x²)²
+= 1/√(((1+x²)² - 4x²)/(1+x²)²) * (2+2x²-4x²)/(1+x²)²
+= (1+x²)/√(x⁴+1+2x²-4x²) * (2-2x²)/(1+x²)²
+= (1+x²)/√(x²-1)² * (2-2x²)/(1+x²)² = (2-2x²)/((x²-1) * (1+x²))
+= -2(x²-1)/((x²-1) * (1+x²)) = -2/(1+x²)
+b) -2/(1+x²) ☑
+Question 10: y = x³ + tanx
+dy/dx = 3x² + sec²x
+d²y/dx² = 6x + 2secx . secxtanx
+= 6x + 2sec²x tanx
+c) 6x + 2sec²x tanx ☑
+Question 11: y = x^x
+log y = log x^x = x log x
+1/y . dy/dx = logx + x/x = logx + 1
+dy/dx = x^x(logx+1)
+a) x^x(1+logx) ☑
+Question 12: y = √sinx + y
+dy/dx = 1/(2√sinx+y) (cosx + dy/dx) = cosx/(2√sinx+y) + 1/(2√sinx+y) dy/dx
+dy/dx (1 - 1/(2√sinx+y)) = cosx/(2√sinx+y)
+dy/dx = cosx/(2√sinx+y) * (2√sinx+y)/(2√sinx+y-1)
+dy/dx = cosx/(2√sinx+y-1) = cosx/(2y-1)
+a) cosx/(2y-1) ☑
+Question 13: both (b) and (c) ☑
+Question 14: y = e^3x
+log y = log e^3x = 3x . log e
+1/y dy/dx = 3x(1) + loge(3)
+dy/dx = e^3x(3x + 3 loge)
+d²y/dx² = 3e^3x + 3loge(e^3x)
+= [3(e^3x) + 3x(e^3x)3] + [3(e^3x) + e^3x(3loge)]
+= 3e^2x + 3xe^3x + 3e^3x + 3e^3x loge
+c) 9e^3x ☑
+Question 15: 2sinx cosx (crossed out)
+b) -1 ☑
+Question 16: ax + by² = Cosy
+a + 2by . dy/dx = -Siny . dy/dx
+dy/dx (2by+Siny) = -a
+dy/dx = -a/(2by+Siny)
+b) -a/(2by+Siny) ☑
+Question 17: Cos⁻¹(Sinx)
+= -1/√(1-sin²x) . Cosx = -Cosx/Cosx = -1
+b) -1 ☑
+Question 18: x=at², y=2at
+dx/dt = 2at dy/dt = 2a
+dy/dx = 2a/2at = 1/t
+d²y/dx² = -1/t²
+a) -1/t² ☑
+Question 19: b) ☑
+Question 20: a) ☑
+Question 21: Section-B:
+y = Cos⁻¹((1-x²)/(1+x²))
+dy/dx = -1/√(1-((1-x²)/(1+x²))²) * ((1+x²)(-2x)-(1-x²)(2x))/(1+x²)²
+dy/dx = -1/(√((1+x²)²-(1-x²)²)/(1+x²)) * (-2x-2x³-2x+2x³)/(1+x²)²
+dy/dx = -(1+x²)/√(1+x⁴+2x²-(1+x⁴-2x²)) * (-4x)/(1+x²)²
+dy/dx = (1+x²)/√(1+x⁴+2x²-1-x⁴+2x²) * 4x/(1+x²)²
+dy/dx = 4x/√(4x²) = 4x/2x = 2
+ans.
+Question 22: 2x+3y = Siny differentiating:
+2(1) + 3(dy/dx) = Cosy . dy/dx
+Cosy . dy/dx + 3(dy/dx) = -2
+dy/dx(Cosy+3) = -2
+dy/dx = -2/(Cosy+3) ans.
+Question 23: y = log(√x + 1/√x)
+dy/dx = 1/(√x+1/√x) * [1/(2√x) + (-1/√x . 1/2)]
+dy/dx = 1/((x+1)/√x) * [1-x / 2√x]
+dy/dx = √x/(x+1) . (1-x)/(2√x) = (1-x)/(x+1) ans.
+Question 24: y = (sinx)^cosx
+logy = log(sinx)^cosx = (cosx)(log(sinx))
+1/y dy/dx = -sinx(Log(sinx)) + Cosx(1/sinx * Cosx)
+1/y dy/dx = -sinx log(sinx) + cosx cotx
+dy/dx = (Sinx)^cosx [cosx cotx - sinx log(sinx)]
+ans.
+Question 25: y = Asinx + Bcosx
+dy/dx = Acosx - Bsinx
+d²y/dx² = -Asinx - Bcosx = -(Asinx + Bcosx)
+d²y/dx² + y = -(Asinx + Bcosx) + Asinx + Bcosx
+= Asinx - Asinx + Bcosx - Bcosx
+= 0 ans.
+Question 26: Section-C:
+Siny = x sin(a+y)
+differentiating:
+x = Siny/Sin(a+y)
+dx/dy = (sin(a+y)Cosy - Siny Cos(a+y))/sin²(a+y)
+dx/dy = Sin(a+y-y)/Sin²(a+y) = Sina/Sin²(a+y)
+dy/dx = Sin²(a+y)/Sina ans.
+Question 27: u = tan⁻¹((√(1+x²)-1)/x)
+du/dx = 1/(1+((√(1+x²)-1)/x)²) = 1/((x²+(√(1+x²)-1)²)/x²)
+= x²/(x²+(√(1+x²)²+1-2√(1+x²)))
+= x²/(2x²+2-2√(1+x²))
+v = tan⁻¹x
+dv/dx = 1/(1+x²)
+du/dv = x²/(2x²+2-2√(1+x²)) * 1+x²
+Question 28: x = a(Cost + t sint)
+y = a(sint - t cost)
+dx/dt = a(-sint + tcost + sint)
+= a Cost
+dy/dt = a(Cost - (-tsint + Cost))
+= a(Cost + tsint - Cost)
+= at Sint
+dy/dx = atsint/acost = tsint/cost = t tant
+d²y/dx² = (t)(tant) = tant + tsec²t ans.
+Question 29: y = (logx)^x + (x)^logx
+Let u = (logx)^x, v=(x)^logx
+① logu = log(logx)^x = (x)log(logx)
+1/u . du/dx = log(logx) + x(1/logx * 1/x)
+du/dx = (logx)^x [log(logx) + 1/(xlogx)]
+② v = (x)^logx
+1/v . dv/dx = (logx)(x) = 1/x * x + x logx
+= 1+logx
+dv/dx = (x)^logx(1+logx)
+now,
+dy/dx = (logx)^x[log(logx)+1/(xlogx)] + (x)^logx[1+logx]
+dy/dx = [(logx)^x + (x)^logx] [(logx)^x(log(logx)+1/(xlogx)) + (x)^logx(1+logx)]
+Question 30: y = (tan⁻¹x)²
+dy/dx = 2tan⁻¹x . 1/(1+x²) = 2tan⁻¹x/(1+x²) = y₁
+y₂ = d²y/dx² = ((1+x²)²(2/(1+x²))-(2tan⁻¹x)(2x))/(1+x²)² = (2-4xtan⁻¹x)/(1+x²)²
+(x²+1)²y₂ + 2x(x²+1)y₁ = 2
+LHS: (x²+1)²((2-4xtan⁻¹x)/(1+x²)²) + 2x(x²+1)((2tan⁻¹x)/(1+x²))
+2-4xtan⁻¹x + 4xtan⁻¹x = 2
+Hence proved
+Question 31: y = tan⁻¹((Cosx-Sinx)/(Cosx+Sinx))
+dy/dx = 1/(1+((Cosx-Sinx)/(Cosx+Sinx))²) * ((Cosx+Sinx)(-Sinx-Cosx)-(Cosx-Sinx)(-Sinx+Cosx))/(Cosx+Sinx)²
+dy/dx = ((Cosx+Sinx)²)/((Cosx+Sinx)²+(Cosx-Sinx)²) * [-(Sinx+Cosx)²-(Cosx-Sinx)²]/(Cosx+Sinx)²
+dy/dx = -(Cosx+Sinx)²/((Cosx+Sinx)²+(Cosx-Sinx)²) x (Sinx+Cosx)²+(Cosx-Sinx)²/(Cosx+Sinx)²
+dy/dx =
+Question 32: y^x + y^x = a^b differentiating both sides:
+RHS: a^b = 0
+LHS: ① let u = x^y
+log u = y log x
+1/u du/dx = y(1/x) + dy/dx . log x
+du/dx = x^y(y/x + logx.dy/dx)
+② v = y^x
+1/v . dv/dx = (x log y)'
+1/v . dv/dx = logy + x/y . dy/dx
+dv/dx = y^x(logxy + 1/y . dy/dx)
+0 = x^y(y/x + logx.dy/dx) + y^x(logy + x/y . dy/dx)
+x^y y/x + x^y logx . dy/dx = -y^x logy + y^x/y . dy/dx
+x^y y/x + y^x logy = y^x/y dy/dx - x^y logx . dy/dx
+dy/dx = (x^y(y/x) + y^x logy) / (y^x/y . - . x^y/logx)
+ans.
+Question 33: y=(sin⁻¹x)²
+y₁ = dy/dx = 2sin⁻¹x . 1/√(1-x²) = 2sin⁻¹x/√(1-x²)
+d²y/dx² = (√(1-x²)(...) - 2sin⁻¹x(1/(2√(1-x²)) * -2x)) / (√(1-x²))²
+d²y/dx² = (2 + 4xsin⁻¹x) / (2√(1-x²)) / (1-x²)
+y₂ = d²y/dx² = (2+2xsin⁻¹x)/(1-x²)^(3/2)
+(1-x²)d²y/dx² - xdy/dx - 2 = 0
+LHS: (1-x²)((2+2xsin⁻¹x)/(1-x²)^(3/2)) - x(2sin⁻¹x/√(1-x²)) - 2
+= (2+2xsin⁻¹x)/√(1-x²) - 2xsin⁻¹x/√(1-x²) - 2
+= (2+2xsin⁻¹x - 2xsin⁻¹x)/√(1-x²) - 2
+= 2/√(1-x²) - 2 = 0
+y₂ at x=0
+y₂ = (2+2xsin⁻¹x)/((1-x²)^(3/2)) = (2+2(0)(sin⁻¹0))/((1-(0)²)^(3/2)) = 2 ans
+Question 34: f(x) = sin⁻¹(2^(x+1)/(1+4^x)) (2^x=tanθ)
+f(x) = sin⁻¹(2.2^x/(1+(2^x)²))
+f(x) = sin⁻¹(2tanθ/(1+tan²θ))
+f(x) = sin⁻¹(sin2θ)
+f(x) = 2θ
+∴ 2 x tan⁻¹2x
+= 2.tan⁻¹2x
+f(x) = 2/(1+4x²) ans
+Question 35: y = (x)^sinx + (sinx)^cosx
+let u = (x)^sinx
+1/u . du/dx = sinx . x = xsinx
+= sinx + xcosx
+du/dx = x^sinx (sinx + xcosx)
+let v = (sinx)^cosx
+1/v . dv/dx = (cosx) log(sinx)
+= -sinxsinx + cosx.cosx
+= Cos²x - Sin²x
+dv/dx = (Sinx)^cosx [Cos²x-Sin²x]
+dy/dx = x^sinx(sinx+xcosx)+(sinx)^cosx[Cos²x-Sin²x]
+dy/dx = (x)^sinx + (sinx)^cosx [x^sinx(sinx+xcosx) + (sinx)^cosx(cos²x-sin²x)]
+ans.
+Question 36: x=2cost y=3sint
+(i) dx/dt = -2sint
+(ii) dy/dt = 3cost
+(iii) dy/dx = -3cost/2sint = -3/2 Cott ans.
+Question 37: (i) y^x = x^y
+x logy = y logx
+(ii) (x)(logy) = (y)(logx)
+(1)(logy) + (1/y dy/dx)(x) = y(1/x) + logx(1/y . dy/dx)
+logy + x/y dy/dx = y/x + logx/y . dy/dx
+logy - y/x = logx/y . dy/dx - x/y . dy/dx
+dy/dx = (logy - y/x) / (logx/y - x/y)
+ans.
+Question 38: s(t) = t³-6t²+9t+15
+(i) v(t) = 3t²-12t+9
+(ii) a(t) = dv/dt = 6t-12
+(iii) 0 = 3t²-12t+9
+3t²-12t+9=0
+3(t²-4t+3)=0
+3(t²-3t-t+3)=0
+3(t(t-3)-1(t-3))=0
+3(t-3)(t-1)=0
+t=1, t=3
+ans.

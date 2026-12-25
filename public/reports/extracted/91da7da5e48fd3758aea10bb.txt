@@ -1,0 +1,61 @@
+Question 1: (d)
+Question 2: (a)
+Question 3: (C)
+Question 4: (d)
+Question 5: (d)
+Question 6: (A)
+Question 7: (b)
+Question 8: (b)
+Question 9: (C)
+Question 10: (C)
+Question 11: (D)
+Question 12: (b)
+Question 13: (C)
+Question 14: (D)
+Question 15: (A)
+Question 16: (A)
+Question 17: 1. Magnetic field lines do not intersect each other.
+2. Magnetic field lines produced from north and Ends at South
+How do they differ/- Electric field lines passes in straight whereas magnetic field lines passes making loops.
+Question 18: Magnetization It is defined as the net magnetic moment per unit volume.
+mathematical form :- M = mnet/V
+S.I unit :- Am⁻¹
+Question 19: Magnetic Intensity (H) :- It is the ratio of B₀ and to μ₀
+Mathematicall form:- H = B₀ / μ₀
+Question 20: Paramagnetic substances show temperature dependent magnetism, whereas diamagnetism is essentially independent because in diamagnetic substances are weakly magnetised in opposite dirⁿ of magnetising field whereas paramagnetic substances are weakly magnetised in dirⁿ of magnetising field in which they are placed.
+Question 21: Permanent magnets are those magnets which do not lose their magnetic effect.
+strong ferromagnets used for make permanent magnets.
+Question 22: (a) Gauss's law for magnetism/-
+-> It states that the surface integral of magnetic field ∮B.d s over any closed surface is μ₀ I.
+mathimatically :- ∮B.d s -> μ₀ I
+(c) If a magnetic monopol were to exist Gauss's law is ∮B.d s -> O
+Question 23: NO ANSWER PROVIDED
+Question 24: Relation b/w magnetic susceptibility (χ) and relative permeability /-
+χ -> M / H
+μ = μ₀(1+χ)
+μr = B / B₀
+μr = μ / μ₀
+B -> μ₀H
+Question 25: NO ANSWER PROVIDED
+Question 26: M.M -> √n(n+2) B.M
+Bohr Magneton /-
+Question 27: Diamagnetic
+1. These substances which are feebly magnetised in Opposite dirⁿ of magnetising field in which they are placed.
+2. It has further no other types.
+ferromagnetic
+1. These substances which are strongly magnetised in the dirⁿ of magnetic field in which they are placed.
+2. It has further two other types.
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: (i) U -> -mB cosθ
+(ii) if θ=0
+-> Minimum
+U -> -mB
+if θ = 180
+Max.
+U -> +mB
+(iii) U -> +mB for unstable equillibrium
+θ -> 180°
+U -> -mB (cos(180))
+-> -mB (-1)
+-> +mB

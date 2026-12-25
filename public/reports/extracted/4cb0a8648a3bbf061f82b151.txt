@@ -1,0 +1,76 @@
+Question 1: (a) V
+Question 2: (b) A non-linear region & a negative resistance region
+Question 3: (c) 64 Ω
+Question 4: (c) charge
+Question 5: (a) m²V⁻¹s⁻¹
+Question 6: (b) E₀/2
+Question 7: (c) Decreases exponentially
+Question 8: (d) All of the above
+Question 9: (b) Current density
+Question 10: (c) Remain unchanged
+Question 11: (b) r = R(ε/V - 1)
+Question 12: (b) I²R
+Question 13: (a) Both A&R are true & R is the correct exp. of A.
+Question 14: (a) Both A&R are true & R is the correct exp. of A.
+Question 15: (a) Both A&R are true & R is the correct exp. of A.
+Question 16: (d) A is False & R is also False.
+Question 17: The average time interval b/w two successive collisions of free electrons in a conductor.
+Effect of temp
+As a temp increases thermal agitation increasing causing more frequent collisions. Thus, relaxation time decreases.
+Question 18: (a) Copper
+Resistivity
+temperature →
+(b) Silicon
+ρ
+Resistivity
+Semiconductor
+Temperature (K) → 300 T
+Question 19: Ratio of Electrical resistance
+(Rᴀ : Rʙ)
+Resistance R = ρl/A, for identical
+Material & length
+R ∝ 1/A
+Rᴀ/Rʙ = Aʙ/Aᴀ = 2/1 = 2:1
+Question 20: First rule (Junction rule) ΣI=0
+Based on Conservation of charge
+Second rule (loop rule)
+ΣΔV=0
+Based on conservation of Energy.
+Question 21: NO ANSWER PROVIDED
+Question 22: Relation I = neAvd
+Let a conductor have a length l, Cross-sectional area A, & electron density n,
+Total no. of electron = n x A x l
+Total charge Q = nAle
+Time taken to cross length l at drift velocity Vd
+is t = l/Vd
+Current
+I = Q/t = nAle / (l/Vd) => I = neAvd
+Question 23: Drift velocity Vd = eVτ/ml
+Substitute Vd in I = neAvd
+I = neA(eVτ/ml) = (ne²Aτ/ml)V
+V = I(ml/ne²Aτ) = IR
+when R = ml/ne²Aτ
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: Using Ohm's law (R=V/I)
+Initial state (at room temp, t₁=27°C)
+R₁ = V/I₁ = 230/3.2 = 71.875 Ω
+Final steady state (at steady temp T₂)
+R₂ = V/I₂ = 230/2.8 = 82.143 Ω
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) The S.I unit of α is K⁻¹ or °C⁻¹.
+(ii) Initial temp., T₀ = 27.5°C
+Initial resistance, R₀ = 2.1 Ω
+Final temp., T = 100°C
+Final resistance, R = 2.7 Ω
+R = R₀[1+α(T-T₀)]
+α = (R-R₀)/(R₀(T-T₀))
+α = (2.7-2.1)/(2.1 X (100-27.5))
+α = 0.6/(2.1 X 72.5)
+α = 0.6/152.25 = 3.94 X 10⁻³ °C⁻¹
+Question 30: (i) Cells should be connected in series when the external resistance R is much greater than the total internal resistance of the cells.
+(ii) Eeq = 3x2V = 6V
+Req = 3x0.5Ω = 1.5Ω
+(iii) Eeq = (E₁/r₁ + E₂/r₂)/(1/r₁ + 1/r₂)
+= (1.5/0.2 + 2.0/0.3)/(1/0.2 + 1/0.3) = (7.5+6.6)/(5+3.3) = 14.1/8.33 = 1.7V Ans

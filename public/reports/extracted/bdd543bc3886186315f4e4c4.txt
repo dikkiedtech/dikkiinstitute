@@ -1,0 +1,55 @@
+Question 1: The attractive force which holds various constituent (atom, ions, etc) together in different species is called a chemical bond. Atoms combine because every system in nature tends to be more stable, and chemical bonding in nature is a way of lowering the energy of the system to attain stability. Under normal conditions no other element exists as an independent atom in nature except the noble gases. Therefore, atoms of different elements combine with each other in various way to form group of atoms called molecule.
+Question 2: NO ANSWER PROVIDED
+Question 3: Bond order is given by the number of shared between two atoms in a molecule. For example, bond order of H₂ is 1. general correlation is useful for understanding stability is: with an increase in bond order, bond enthalpy increases. with an increase in bond order, bond length decreases.
+Question 4: Polar bond
+(i) It consist of atoms that are not same and have different electronegativity
+(ii) ClF₃, H₂O
+Non Polar Bonds
+It consist of atoms that are same and have same electronegativity
+for ex H₂, O₂
+Question 5: NO ANSWER PROVIDED
+Question 6: G.N Lewis pictured the atom in terms of positively charged 'kernel' (which comprises nucleus plus inner electron) and outer shell that could accomodate eight electrons. He assumed that these eight outer electrons occupy the corners of a cube which surrounds the 'kernel'. This octet of electrons represent a particularly stable electron arrangment. For ex, the single outer shell of sodium occufies one corner of cube, while in case of noble gas, all eight corners of the cube are occupied.
+Question 7: NO ANSWER PROVIDED
+Question 8: An expanded octet occurs in compounds of elements in and beyond the third period of perodic table. These elements have 3d orbitals available for bonding. In addition to to s-iso 2p and 3p orbitals. As a result, the central atom can accomodate more than eight valence electrons around itself. Hereve example of compound are:-
+(i) Phosphorus pentachloride (PF₅ or PCl₅)
+(ii) sulphur hexaflouride (SF₆)
+(iii) Sulphuric acid (H₂SO₄)
+Question 9: Lattice Enthalpy is the enthalpy of removing one mole of solid atom ion to its its gaseous form. It is not possible to calculate lattice enthal enthalpy directly from simple attractive and repulsive electrostatic forces of ion because it is a three-dimensional crystalline structure so it is next to impossible to to calculate it from electro static forces.
+Question 10: Hybridisation is the mixing of two.. shell shells making a one hybrid shell.
+Three salient features of hybrid orbital
+(i) hybrid orbital is same as some as the orbital undergoing hybridisation.
+(ii) It is greater than normal orbital.
+Question 11: NO ANSWER PROVIDED
+Question 12: Three assumption are:-
+(i) Real Existance :- the individual canonical resonance structures have no physical existance
+(ii) Time Dependent interconversion - The molecule does not (a) exist in one canonical form unlike for a certain fraction of time and then switch to other forms.
+(iii) Dynamic equilibrium :- There are no chemical combination between the canonical forms; unlike the equilibrium observed between keto and enol form sa tautor.
+Question 13: According to kossel, the formation of an ionic or electrovalent bond involves the transfer of electrons between highly electropositive alkali earth metals and highly electronegative halogens to attain noble gas configurat formation of CaF₂ occur as follows :-
+(i) calcium loses two electron to form a carbon cation with stable argon configuration. Ca -> Ca²⁺ + 2e⁻
+(ii) Two flourine atoms each with configuration [He]2s²2p⁵ each gain one electron to form two two fluoride anions (F⁻) achieving stable neon configuration: F + e⁻ = F⁻
+The positive and negative ions are statalori stabalised and held together to by electrostatic attraction to form the flourid fuoride (Ca²⁺F₂⁻) obtaining the ionic compound.
+Question 14: The formal charge of an atom in a polyatomic molecule is expressed as Formal charge = total number of valence electron in free atom - total number of non bonding (lone pair) electrons - 1/2 (total number of bond electrons). For O₃ molecule we represent the structure as O(3)-O(1)=O(2)
+Central Oxygen atom (1) : FC = 6-2-1/2(6) = +1
+Double bonded (2) : F.C = 6-4-1/2(4) = 0
+Single bonded Oxygen (3) = 6-6-1/2(2) = -1
+Question 15: Key thermodynamic factors that govern the ease of formation of ion nois compons are :-
+(i) ionisation enthalpy: It is the ability to shift remove more electrons out from the gaseous atom to form cation atom so easily.
+(ii) electron gain enthalpy:- It is the ability to to add negative charge to the gaseous atom to form electrons.
+(iii) lattice gain ethalfy:- it is an ability of remove solid stas to form gaseous form.
+Question 16: Covalent Radius:- It is measured approximately as the radius of an atom's core which is in contact with the core of an adjacent atom in a bonded situation. It is the half of the distance between two similiar atoms joined by a single covalent bond in a same molecule.
+Van der waals radius:- It represent the overall size of atom which includes its valence shell in non-bound situation.
+. it is half of distore between two similiar atom in separate, neighboring molecules in the solid state.
+The van der waals radius is always larger because covalent bond formation involves the partial interprenation and overlaping of atomic orbital wave function, drawing them do bonds.
+Question 17: The octet rule states that atoms can combine either by transfer of valent electron from one atom to to another or by sharing of valence electron in order to have an octet of eight electron in their valed shell. One of its major limitation is the incomplete octet of the central atom, where the number of electrons surrounding the central atom in a stable compound is less than eight. this is especially the case with elements having less than four valnce electrons such as lithium, boron. etc. Of such compound are LiCl, BeH₂, BCl₃, AlCl₃ and BF₃, where central atom have 2, 4 or 6 valence electron.
+Question 18: NO ANSWER PROVIDED
+Question 19: The partial covalent character of an ionic bond arises when a positive cation polarises a negative anion by pulling its electron cloud towards it. The rules are:-
+(i) Size of ion: the smaller size of cation and larger size of anion the greater falariation and covalent character of ionic bond.
+(ii) charge on cation: the greater the charge on cation, greater the falariation power and greater of covalent character.
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: main postulate are:-
+(i) the shape of a molecule depends upon number of valence shell electron pairs sorrounding the central atom.
+(ii) pair of electrons in a valency shell repel one another as electron clouds are negatively charged.
+(iii) these electron pairs tend to occupy position in space minimis repulsion.
+(iv) the valency shell is taken as sphere with the electron pairs localising on the spherical surface at maximum distor from one another.
+(v) where two or more resonance structures can represent a molecule the LSEPR model model is afflicable to any structure.

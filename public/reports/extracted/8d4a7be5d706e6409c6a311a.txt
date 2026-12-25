@@ -1,0 +1,88 @@
+Question 1: (B)
+Question 2: (D)
+Question 3: (B)
+Question 4: (C)
+Question 5: (D)
+Question 6: (C)
+Question 7: (B)
+Question 8: (B)
+Question 9: (C)
+Question 10: (C)
+Question 11: (B)
+Question 12: (C)
+Question 13: (A)
+Question 14: (B)
+Question 15: (D)
+Question 16: (C)
+Question 17: (i) Reimer-Tiemann reaction:-
+A diagram shows a reaction scheme: A phenol molecule reacts with CHCl₃ + NaOH to form an intermediate with an ONa group and a CHCl₂ group at the ortho position. This intermediate then reacts with NaOH to form a second intermediate with an ONa group and a CHO group at the ortho position. This second intermediate then reacts with H⁺ to form the final product, which is a phenol molecule with a CHO group at the ortho position. The final product is labeled "Salicyaldehyde".
+
+(ii) Kolbe's Reaction:-
+A diagram shows a reaction scheme: A phenol molecule reacts with NaOH to form sodium phenoxide. This then reacts with CO₂ and H⁺ to form the final product, which is a phenol molecule with a COOH group at the ortho position. The final product is labeled "Salicylic acid".
+Question 18: Methanol < Ethanol < Propan-1-ol < Butan-2-ol < Butan-1-ol < Pentan-1-ol
+Boiling points of alcohols is directly proportional to no. of carbon atoms.
+Question 19: Mechanism of the hyderation of ethene to yield ethanol in the presence of a few drop concentrated H₂SO₄.
+CH₂ = CH₂ + H⁺ → CH₃ - CH₂⁺
+CH₃ - CH₂⁺ + H₂O → CH₃ - CH₂ - OH₂⁺
+CH₃ - CH₂ - OH₂⁺ → CH₃ - CH₂ - OH + H⁺
+Question 20: 
+| Propan-2-ol | Propan-1-ol |
+| :--- | :--- |
+| • It is a secondary (2°) alcohol | • It is a primary (1°) alcohol. |
+| • It produces turbidity in 5 minutes at room temperature. | • It does not give turbidity at room temperature. |
+| • It react fast. | • It react slowly. |
+Question 21: Williamson's synthesis cannot be used to prepare di-tert-butyl-ethus because it shows SN₂ reaction.
+Question 22: (i) Solubility in water of alcohols is inversly proportional to the size of alkyl group.
+Sollibility of alcohols in water is due to Hydrogen bonding.
+Question 23: (i) Propene to Propan-2-ol :-
+CH₃ - CH = CH₂ + H₂O → CH₃ - CH(OH) - CH₂(H)
+
+(ii) Phenol to Benzoquinone:-
+A diagram shows a reaction: A phenol molecule reacts with Na₂Cr₂O₇ and H₂SO₄ to form 1,4-benzoquinone. The reactants and products are labeled "phenol" and "Benzoquinone" respectively.
+
+(iii) Phenol to Salicylic acid:-
+A diagram shows a reaction: A phenol molecule reacts with NaOH to form sodium phenoxide. This then reacts with CO₂ and H⁺ to form a phenol molecule with a COOH group at the ortho position. The reactants and products are labeled "phenol" and "Salicylic acid" respectively.
+Question 24: (i) CH₃ - CH₂ - CH = CH₂ --(H₂O, B₂H₆)--> CH₃ - CH₂ - CH(H) - CH(OH)
+(ii) C₆H₅ - O - CH₃ + HI → C₆H₅OH + CH₃I
+(iii) C₆H₅OH + Br₂(aq) → A diagram shows the product 2,4,6-tribromophenol.
+Question 25: The mechanism of acid-catalysed dehydration of ethanol to yield ethene at 443 K :-
+CH₃CH₂OH + H⁺ --(443K)--> CH₃CH₂OH₂⁺
+CH₃CH₂OH₂⁺ → CH₃CH₂⁺ + H₂O
+CH₃CH₂⁺ → CH₂ = CH₂ + H⁺
+Question 26: Compound A (C₃H₈O) :- Propan-2-ol (secondary alcohol)
+Compound B (C₃H₆O) :- Propanone
+Question 27: NO ANSWER PROVIDED
+Question 28: (i) Phenol reacts with Zinc Dust :-
+A diagram shows the reaction: a phenol molecule + Zn --(dust)--> a benzene molecule + ZnO
+
+(ii) Ethanol with sodium metal :-
+2CH₃CH₂OH + 2Na → 2CH₃CH₂ONa + H₂
+
+(iii) Methanol reacts with Salicylic acid in the pressence of conc. H₂SO₄ :-
+C₆H₄(OH)(COOH) + CH₃OH --(H₂SO₄)--> C₆H₄(OH)(COOCH₃) + H₂O
+Question 29: (i) Phenol is a weaker acid.
+(ii) p-Nitrophenol.
+(iii) 2,4-Dinitrophenol > p-nitrophenol > phenol > p-Cresol.
+Question 30: (i) SN₁ mechanism.
+(ii) O-CH₃ is weak bond.
+Question 31: (a) (i) Hydroboration Oxidation Reaction:
+CH₃ - CH = CH₂ --((BH₃)₂, H₂O₂)--> CH₃ - CH(H) - CH₂(OH)
+
+(ii) Friedel-Crafts alkylation of anisole :-
+A diagram shows the reaction: an anisole molecule + CH₃Cl → an ortho-methylanisole molecule + a para-methylanisole molecule.
+
+(b)(i) Propanol has higher boiling point than that of Butane because propanol molecules are hold together by strong intermolecular hydrogen bonding.
+
+(ii) Due to the repulsion b/w the two bulky alkyl groups attached to the oxygen atom.
+Question 32: NO ANSWER PROVIDED
+Question 33: (i) CH₃ - CH₂ - OH --(PCl₅)--> A --(KCN)--> B
+A = CH₃CH₂Cl (Chloroethane)
+B = CH₃CH₂CN
+
+(ii) Phenol --(NaOH)--> C --(CH₃I)--> D
+C = C₆H₅ONa
+D = C₆H₅OCH₃ (Anisole)
+
+(iii) CH₃ - CH = CH₂ --(H₂O/H⁺)--> E
+E = Propan-2-ol
+CH₃ - CH(OH) - CH₃

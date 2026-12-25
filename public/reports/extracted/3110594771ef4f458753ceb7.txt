@@ -1,0 +1,92 @@
+Question 1: 1/√7 = 1/√7 + 1/√3 + √9/57 = 57 Ans
+Question 2: 64^(1/2) = 8
+Question 3: degree = 3
+Question 4: p(x) = x² - 3x + 2
+p(1) = (1)² - 3(1) + 2
+3-3
+Question 5: π is lie on 2nd quadrant
+Question 6: (0,0)
+Question 7: NO ANSWER PROVIDED
+Question 8: Two Complementery angle = 2x:5x+3x
+2x+3x=90°
+5x=90
+x=90/5 = 45
+2(45)=90
+3(45)=135
+2x15 Smaller
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: Section - B
+0.6̄
+0.6666-
+Multiply By 10
+10x = 6.6666_
+10x-x=6
+9x=6
+x=6/9 = 2/3 Ans
+Question 12: (3+√3) 2+√2
+3(2)+3√2+√3(2)+√3√2
+6+3√2+2√3+3√2
+Question 13: x+1=0
+x=-1
+(-1)³+(-1)²+(-1)+1
+-1+1+1+1
+-1+3
+2 Ans
+Question 14: Next Page
+(2x-y+2z)²
+(2x)²+(-y)²+(2z)² + 2(2x)(-y) + 2(-y)(2z) + 2(2z)(2x)
+4x²+y²+9z² - 2xy - 2yz + 8xz Ans
+Question 15: P 4,-5
+absicca = 4
+ordinate = -5
+Q -3,2
+absicca = -3
+ordinate = 2
+Question 16: 2x+5y = 7
+5y = 7-2x
+y = 7-2x
+x=1
+y = 7-2(1)
+y=5
+x=2
+y = 7-2(2)
+y=7-4
+y=3
+Question 17: NO ANSWER PROVIDED
+Question 18: Section - C
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: A drawing of a semicircle on a horizontal line. A vertical line segment is drawn inside from the center of the horizontal line up to the arc of the semicircle, and this segment is labeled √3.
+Question 22: NO ANSWER PROVIDED
+Question 23: 2x²+7x+3
+2x²+6x+1x+3
+2x(x+3) 1(x+3)
+(2x+1)(x+3)
+Question 24: (99)³
+(100-1)³
+a³-B³-3a²B+3ab²-B³
+(100)³-(1)³-3(100)²(1) - 3(100)(-1)³-(1)³
+= 969101 Ans
+Question 25: A graph is drawn with an x-axis labeled -5 to 5 and a y-axis labeled -5 to 5. A triangle is plotted with vertices that appear to be at (-2, 3), (1, -1), and (4, -1). Below the graph is the text: IT IS a right angled triangle
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: Section - D
+p(x) = x³-2x²+x+2
+p(-1) = (-1)³-2(-1)²
+p(1) = (1)³-2(1)²
+2x+y=7
+y=7-2x
+x=1 y=7-2(1)
+y=7-2=5
+x=1, y=5
+y=7-2x
+x=1
+y=7-2(1)
+y=5
+x³-2x²-x+2 Ans
+(x)³-2(x)²x+2 Ans
+Question 32: 3x - 4(y) = 12

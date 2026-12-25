@@ -1,0 +1,84 @@
+Question 1: (C)
+Question 2: (C)
+Question 3: (C)
+Question 4: (C)
+Question 5: (a)
+Question 6: (C)
+Question 7: (C)
+Question 8: (a)
+Question 9: (C)
+Question 10: (C)
+Question 11: (C)
+Question 12: L mol⁻¹ s⁻¹
+Question 13: (C)
+Question 14: (a)
+Question 15: (a)
+Question 16: (a)
+Question 17: Henry's law:- It states that the partial pressure of a liquid is directly proportional to its mole fraction.
+Application:
+Divers gas cylinders are compressed gasses such as: helium, nitrogen, oxygen and carbon dioxide. So that the nitrogen will not form clots in blood.
+Question 18: NO ANSWER PROVIDED
+Question 19: Lanthanoid Contraction:- The lanthanoid contraction is shown by 4f series as they show poor shielding effect. So that nucleus strongly attracts the orbitals towards itself.
+Consequences:
+Poor shielding effect shown by 4f-series.
+Question 20: (a) Kolbe's reaction.
+[A diagram of a chemical reaction is shown]
+Reactant: Phenol (a benzene ring with an OH group)
+Arrow with "NaOH" points to
+Intermediate 1: Sodium phenoxide (a benzene ring with an O⁻Na⁺ group)
+Arrow with "400K, CO₂, 7-9atm" points to
+Intermediate 2: A benzene ring with an O⁻Na⁺ group and a COO⁻ group at the ortho position.
+Arrow with "dil. HCl" and "-NaCl" points to
+Product: Salicylic acid (a benzene ring with an OH group and a COOH group at the ortho position)
+Question 21: Peptide Bond: The bond formed between two peptide atoms.
+The type of structures of protein -
+[Two drawings depicting protein structures are shown. The first resembles an alpha-helix shape. The second is a more complex, folded, globular shape.]
+Question 22: w₂=10g
+w₁=250g
+M=122.5 g/mol
+Ka = 1.4 x 10⁻³
+Kf = 1.86 K Kg/mol⁻¹
+ΔTf = (Kf X w₂) / (M X w₁)
+= (1.86 X 10) / (122.5 X 250) = 18.6 / 30625
+ΔTf = 0.0003
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: [Ni(CN)₄]²⁻
+(a) Atomic no (Ni) = 28
+Electronic configuration: [Ar] 4s² 3d⁸
+[An orbital diagram for the 3d shell is shown with 5 boxes: ↑↓ | ↑↓ | ↑ | ↑ | ]
+As we know,
+CN is a strong field Ligand
+No. of unpaired electron: None
+hybridisation: dsp²
+geometry: square planner
+[A diagram of the square planar [Ni(CN)₄]²⁻ complex is shown, with Ni at the center and four CN ligands at the corners of a square.]
+magnetic behaviour: dimagnetic
+Question 26: (a) Haloarenes are less reactive towards nucleophilic substitution reaction than haloalkanes because R generally, haloarines have form closed ring like structure due to which resonance ac occurs.
+(b) Phenol is more acidic than alcohol because presence of OH on benzene ring and by resonance effect, it can be stablised, where as a structure of alcohol can't form resonance.
+Question 27: NO ANSWER PROVIDED
+Question 28: (a) Amines have higher boiling points than hydrocarbons of compared molar mass because of presence of steric hindrance in hydrocarbons, but lower than alcohols because alcohols do not have steric hindrance.
+Question 29: Case Study: Electrochemistry and fuel cells.-
+(i) The oxidation occurs at anode and reduction occurs at cathode.
+(ii) Overall reaction : 2H + O₂ → H₂O₂.
+(iii) The two advantages of fuel cells over conventional thermal power plants / batteries are:-
+• Fuel cells are galvanic cells designed to convert the energy of combustion of fuels like hydrogen, methane or methanol directly into electrical energy with high efficiency and minimal pollution.
+• Fuel cells can be recharged many times as compared to primary batteries.
+Question 30: Case Study: Carbonyl Compounds and carboxylic acid -
+(i) Aldehydes are more reactive than ketones towards nucleophilic addition reaction because of both steric hindrance and electronic factors.
+(iii) Arrange the following in increasing order of acidic strength:
+CH₃COOH < ClCH₂COOH < FCH₂COOH.
+Question 31: (a) Kohlrausch's law of Independent migration of Ions: The Kohlrausch law states that the ions can migrate independently from one atom to another <crossed out text>
+Question 32: (b)
+[A crystal field splitting diagram for an octahedral complex is shown. The lower energy level with two orbitals is labeled 'eg'. The higher energy level with three orbitals is labeled 't₂g'. A second, similar diagram is drawn with a larger energy gap between the eg and t₂g levels.]
+When octahedral energy decreases and increases and pairing energy decreases the octahedral shape is formed.
+Question 33: (a) Primary (1°) amines react with Hinsberg's reagent and gives a foul smell.
+The secondary (2°) and tertiary (3°) amines do not react with Hinsberg's reagent.
+(b) [A chemical reaction is drawn]
+Reactant 1: A benzene ring attached to N₂OH.
+Reactant 2: A benzene ring with an H atom explicitly drawn.
+Arrow with H₂SO₄ above it.
+Product: Two benzene rings connected by a -N=N- group.
+Label below product: Benzenediazonium
+(c) • DNA contains deoxy-ribose sugar where as RNA contains only ribose sugar.
+• DNA has thymine (T) as a pyrimidine bases, where as RNA contains uracil (U) as a pyrimidine base.

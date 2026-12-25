@@ -1,0 +1,106 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: Work function -) It is the least energy in which electron emission can be possible through photoelectric effect. S. I umit -> electron volt (eV)
+Question 3: KE (Kinetic energy) max => hν - hν₀. stopping potential for a certain photo-somsotive metal = 1.5 V hν / 1.5 = 6.63x10⁻³⁴ / 1.5 = 4.4X10⁻³⁴
+e x V₀ = K.E(max)
+1.6 x 10⁻¹⁹ x 1.5 => 2.4x10⁻¹⁹
+K.E.max of the emitted electrons will be 2.4x10⁻¹⁹ Joules
+Question 4: (A) It remains unchanged. (B) It will get doubled. answer
+Question 5: we can't observe the wave like properties such as a cricket ball or macroscoping everyday objects because wavelength depends upon or is proportional to the size if we measure them their value comes in a very tiny quantity which we can't see properly.
+Question 6: Bohrs second postulate states that in an atom, the quantisation of the orbital angular momentum of an e⁻ is done To emit electrons from the atom or a metal sheet angular velocity must be important (It is like a permission from e⁻)
+Question 7: The electron, It is a negative entity which is always negative in nature. It is inversaly α to current.
+Question 8: Ionisation energy -) The constant amount of energy in which the emission of e⁻ can be possible through photoelectric effect from the ground
+Ionisation energy -) It is when the electrons jumps from the higher to lower orbit emission of e⁻ is going on the energy from which they are performing this is known as Ionisation energy. value => 3.4 ev
+Question 9: 1 / 4πε₀ Ze coto
+Question 10: NO ANSWER PROVIDED
+Question 11: b) The saturation current will change & becomes double.
+Question 12: NO ANSWER PROVIDED
+Question 13: Electromagnetic wave theory of light fail to explain the instantaneous nature as it can't give us information about threshold frequency & in the theory it was predicted that electron emission takes few minutes or hours but it takes very few times (mini-second)
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: Distance of the closest approach ->
+It is the distance of the closest approach between the nucleus & the α particle than it goes back by 180 degree.
+mathematical equation ->:
+1 / 2mv² = Ze x a² / ri
+1 / 2mv² = (Ze²) / ri
+Question 17: NO ANSWER PROVIDED
+Question 18: (ai) with different intensities :-)
+I₃ > I₂ > I₁
+1) In this intensity is some differnt.
+2) Saturation photoelectric current is different
+3.) Frequency are same
+4.) I₃ > I₂ > I₁
+b) with different frequency :-)
+1) Frequency is different
+2.) Saturation photoelectric current is same
+3.) intensity is same
+4.) ν₃ > ν₂ > ν₁
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: When Photocurrent increases then the intensity also increased. & also the frequency increased.
+Question 22: NO ANSWER PROVIDED
+Question 23: a) Einstein's photoelectric ecuation ->
+K.E(max) = hν - hν₀
+where K.E(max) => maximum Kinetic energy.
+h = planck's constant (6.63 x 10⁻³⁴)
+ν = Frequency
+ν₀ = Threshold frequency / work function
+b) Photoelectric effect -> In this when the electromagnetic radiation (quanta/light/photon) occurs on a metal surface - The e⁻ from the mettalic surface got emitted from the metal. Threshold frequency or work function has a very high role in this
+Threshold frequency -> It is the least frequency occurs to emit the electrons through photoelectric effect.
+Question 24: Lyman Series -> undergoes in U
+n₁ = 1, n₂ = 2, 3, 4 and so on
+EM waves -> UV rays.
+In this the electrons jump from n₂=2,3,4 to n₁=1.
+Balmer series -> n₁=2, n₂=3,4,5 & so on
+EM waves -> Infarared rays
+In this the electrons jump from n₂=3,4,5 to n₁=2.
+(Rydberg constant = 1.1 x 10⁷ m⁻¹)
+Question 25: b) stoping potential -> It is the potential which stops the emission of electrons from.
+b) stoping potential :) It is also knaven as (cut potential) which is like a barrier. It stops or prevents the emission of the electrons from being a photoelectrons.
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED
+Question 34: NO ANSWER PROVIDED
+Question 35: NO ANSWER PROVIDED
+Question 36: NO ANSWER PROVIDED
+Question 37: NO ANSWER PROVIDED
+Question 38: NO ANSWER PROVIDED
+Question 39: NO ANSWER PROVIDED
+Question 40: NO ANSWER PROVIDED
+Question 41: NO ANSWER PROVIDED
+Question 42: NO ANSWER PROVIDED
+Question 43: NO ANSWER PROVIDED
+Question 44: NO ANSWER PROVIDED
+Question 45: NO ANSWER PROVIDED
+Question 46: NO ANSWER PROVIDED
+Question 47: NO ANSWER PROVIDED
+Question 48: NO ANSWER PROVIDED
+Question 49: NO ANSWER PROVIDED
+Question 50: NO ANSWER PROVIDED
+Question 51: NO ANSWER PROVIDED
+Question 52: NO ANSWER PROVIDED
+Question 53: NO ANSWER PROVIDED
+Question 54: NO ANSWER PROVIDED
+Question 55: NO ANSWER PROVIDED
+Question 56: NO ANSWER PROVIDED
+Question 57: NO ANSWER PROVIDED
+Question 58: NO ANSWER PROVIDED
+Question 59: NO ANSWER PROVIDED
+Question 60: NO ANSWER PROVIDED
+Question 61: NO ANSWER PROVIDED
+Question 62: De Broglie's matter-wave hypothesis -> It stated that light has 2 types which includes wave & particle
+1.) light in wave.
+2.) light in particle.
+Question 63: NO ANSWER PROVIDED
+Question 64: NO ANSWER PROVIDED
+Question 65: NO ANSWER PROVIDED
+Question 66: NO ANSWER PROVIDED
+Question 67: NO ANSWER PROVIDED
+Question 68: NO ANSWER PROVIDED
+Question 69: NO ANSWER PROVIDED
+Question 70: NO ANSWER PROVIDED
+Question 71: It indicates that electrons must be bound to the nucleus. It means electrons must energy must be supplied outside to remove the electron.

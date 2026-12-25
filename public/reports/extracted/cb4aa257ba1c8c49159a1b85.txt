@@ -1,0 +1,126 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: d) ✓
+Question 3: c) ✓
+Question 4: b) ✓
+Question 5: a) ✓
+Question 6: b) ✓
+Question 7: a) ✓
+Question 8: c) ✓
+Question 9: a) ✓
+Question 10: b) ✓
+Question 11: c) ✓
+Question 12: c) ✓
+Question 13: a) ✓
+Question 14: a) ✓
+Question 15: a) ✓
+Question 16: NO ANSWER PROVIDED
+Question 17: Na₂SO₄
+23x2 + 32+4x16
+46 +32 +64
+142u
+23 X100 / 142 = 2300 / 142 = 16.1%
+Sodium (Na) = 46/142 = 100/71 = 32.3%
+Sulphur (S) = 32/142 X100 = 1600/71 = 25.5%
+Oxygen = 64/142 X100 = 3200/71 = 45.07%
+Question 18: Pauli's Exclusion Principle -> It states the Orbitals (S, p, d, f) Cannot have the same properties.
+It also states that no two electrons can have more than 2 electrons, with parallel opposite signs.
+Hund's Rule of Maximum Multiplicity :- It states that the orbitals should be placed in the order of increasing energies.
+Question 19: The first ionization enthalpy (Be) is higher than that of Boron (B) because Bor Be has 1s²2s²2p² and Borron has 1s²2s²2p³ Electronic Configuration in which it is far more difficult to get p orbital because it is more stable and than Boron p orbital. It is easy to pull Boron, therefore, Be is higher than that of Boron.
+Question 20: i) K₂Cr₂O₇
+2(1)+x(2)+7(-2)=0
+2+2x-14=0
+2-14+2x=0
+-12+2x=0
+2x = 12
+x = 12/2 6
+x = +6
+Oxidation State of Cr.
+ii) KMnO₄
+1+x+4(-2)=0
+1+x-8=0
+x-7=0
+x=+7
+Oxidation State of (Mn)
+Question 21: Resonance Structure of Phenol (C₆H₅OH) (Phenol)
+[A series of five resonance structures for phenol are drawn, showing the delocalization of the lone pair from the oxygen atom into the benzene ring, creating negative charges at the ortho and para positions and a positive charge on the oxygen.]
+Question 22: 
+Carbon | 54.54% | 12 | 54.54/12 = 4.95 | 4.9/2.4 = 2
+hydrogen | 9.09% | 1 | 9.09/1 = 9.09 | 9.0/2.4 = 4
+Oxygen | 36.36% | 16 | 36.36/16 = 2.29 | 2.4/2.4 = 1
+C₂H₄O
+Empirical formula = 124/88 = 62/44 = 81/22 = 44/22 2 | 0.5
+(C₂H₄O)0.5
+-> C₂H₈O₄/₂ Ans.
+Question 23: de Broglie Wavelength λ=h/p -> mv
+λ = 6.626X10⁻³⁴ / 9.1X10⁻³¹X2.05X10⁷
+26.4 X10⁻¹⁰m
+Question 24: i) Isoelectronic species:- These are the species which have same number of electrons.
+ii) Atomic radius -> Atomic radius is the distance from the nucleus to its Centeral atom.
+iii) Electronegativity -> It shows the amount of energy that it already in the orbital that cannot be measured in numeric Values.
+Question 25: MOT of N₂
+N₀ = 7
+no. of electrons = 14e-
+1s² 2s² 2p³
+σ1s² σ*1s² σ2s² σ*2s² σ2pz² π2px²=π2py²
+Bond order = 1/2 (Nb-Na)
+= 1/2 (10-4)
+= 1/2 x 6 3
+Paramagnetic
+Triple Bond
+[A molecular orbital energy level diagram for N₂ is shown, with atomic orbitals for two nitrogen atoms on the sides and molecular orbitals in the center. The diagram shows the filling of σ1s, σ*1s, σ2s, σ*2s, π2p, and σ2p orbitals with 14 electrons.]
+Question 26: Br₂O₇²⁻(aq) + SO₃²⁻(aq) -> Cr³⁺(aq) + SO₄²⁻(aq)
+For Br₂O₇²⁻:
+(x)(2) + (-2)7 = -2
+2x-14=-2
+2x = -2+14
+2x = 12 6
+x = +6
+For SO₃⁻²:
+(x)+3(-2) = -2
+x-6=-2
+x = -2+6
+x = +4
+Question 27: Inductive effect -> Decolonization of the electron When C-H bond is attached with the negative ion.
+-I -> When the end Carbon is attached in the end of chain is GWDG is called. -I effect
++I -> When Carbon is attached in the end of the Chain is EDG is called +I effect.
+Question 28: Hyperconjugation ->
+[A drawing of a tert-butyl carbocation is shown, labeled "9 hydrocarbon Structure".]
+[A drawing of an isopropyl carbocation is shown, labeled "3 hydrocarbon Structure".]
+[A drawing of a methyl carbocation is shown, labeled "Zero hydro carbon Structure".]
+Question 29: i) Lyman Series.
+ii) = RH (1/n² + 1/n²)
+iii) RH = 109677
+= 109877 (1/2² - 1/n₂²)
+109677 (1/4 - 1/n₂²)
+109677 (1-4n₂²/4)
+438708 x 1-4n₂²
+438708 - 4n₂²
+√109677 = n
+Question 30: i) Because in H₂O hydrogen is bonded with Oxygen So, strong type of dipole-dipole interaction occur. So, melting higher boiling point will be occur. In H₂O than H₂S
+ii) Intramolecular hydrogen bonding
+iii) ice floats on liquid water because mass of ice is lesser than. And it depends fully on the density.
+Question 31: a)
+i) Atomic radius of gallium is slightly less than that aluminium because atomic radius decreases along the period and increases down the period.
+ii) The Second ionization enthalpy of Sodium is higher than first because of the repulsive force between positive and negative ion, it is difficult to take the positive ion from second than first because it is highly stable and half-filled.
+b)
+Sigma (σ)
+# It overlaps but of the hybridised orbitals.
+# It has a strong bond Strength.
+Pi (π)
+# It does not overlaps of the unhybridised. Orbitals.
+# It has a weaker bond Strength.
+Question 32: OR
+b) Reducing agent :- SO₂
+Oxidising agent: H₂O₂
+a) MnO₄⁻(aq) + Br⁻(aq) -> MnO₂(s) + BrO₃⁻(aq)
+For MnO₄⁻: x+(-2)4 = -1, x-8=-1, x=-1+8, x=+7
+For Br⁻: x=-1
+For MnO₂: x+(-2)2=0, x=4
+For BrO₃⁻: Br+(-2)3=-1, Br-6=-1, Br=-1+6, Br=+5
+Question 33: a) Molarity -> Does depen
+a) Between Molarity and Molality, Molality is better because, molarity is depends on the temperature @ but molality depends upon mass which remain Constant everytime.
+b) CH₃COONa = 82.024 g/mol
+500 X 1000 / 500000 L
+82024 ÷ 500000 / 1000
+82024 X 1 / 1000 500000
+82.024 / 500000

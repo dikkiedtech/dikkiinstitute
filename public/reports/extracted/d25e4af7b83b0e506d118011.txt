@@ -1,0 +1,149 @@
+Question 1: AUB - (c)
+Question 2: 12π/180 - (d)
+Question 3: 2, ∞ - (a)
+Question 4: 1/(3-4i) -> 1/(3-4i) x (3+4i)/(3+4i) -> (3+4i)/(3²-4i²) -> (3+4i)/(9+16) -> (3+4i)/25 -> (b) 3/25 + 4i/25
+Question 5: (1+i)/(1-i) x (1+i)/(1+i) -> (1+i)²/(1²-i²) -> (1+i²+2i)/1+1 -> (1-1+2i)/2 -> 2i/2 -> i
+Question 6: x ∈ (-∞, +∞) -(a) x ∈ (10, ∞) -(b)
+Question 7: a)
+Question 8: 8! -> (a)
+Question 9: NO ANSWER PROVIDED
+Question 10: a) -> 162
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: a) -> 8
+Question 14: √3 (a)
+Question 15: (-∞, ∞) - (C)
+Question 16: NO ANSWER PROVIDED
+Question 17: (b)
+Question 18: (c) -> 4.
+Question 19: Both Assertion & Reason are correct & correct exp of it -(B)
+Question 20: Both Ass & Reason are correct & correct exp of it. -(A)
+Question 21: U = {1,2,3,4,5,6,7,8,9} A = {2,4,6,8} B = {2,3,5,7}
+Verify that (A U B)' = A' ∩ B'
+(A U B) -> {2,4,6,8,3,5,7}
+(A ∩ B) -> {2}
+(A ∩ B)' {1,9} & A' -> {1,3,5,9} A' ∩ B' {1,4,6,8,9}
+(A ∩ B)' & A' ∩ B''
+{1,9} = {1,9}
+LHS = RHS
+Question 22: NO ANSWER PROVIDED
+Question 23: (sinx + sin3x)/(cosx + cos3x) = tan2x
+Using, formula sinA + sinB -> 2sin((A+B)/2)cos((A-B)/2)
+cosA + cosB -> 2cos((A+B)/2)cos((A-B)/2)
+(2sin((x+3x)/2)cos((x-3x)/2))/(2cos((x+3x)/2)cos((x-3x)/2))
+(2sin(4x/2)cos(-2x)/2)/(2cos(4x/2)cos(-2x)/2) -> (sin2x cosx)/(cos2x cosx)
+sin2x/cos2x -> Tan2x JHP
+Question 24: 5 x ⁴Pᵣ = 6 x ⁵Pᵣ-₁
+Using formula -> n!/(n-r)!
+5 x 4!/(4-r)! = 6 x 5!/(5-(r-1))!
+5 x 4!/(4-r)! = 6 x 5!/(5-r+1)!
+5 x 4!/(4-r)! = 6 x 5!/(6-r)!
+5 x 4!/(5! x (4-r)!) = 6/(6-r)!
+5 x 4!/(5x4! x (4-r)!) = 6/(6-r)!
+1/(4-r)! = 6/(6-r)!
+(6-r)!/(4-r)! = 6
+((6-r)(5-r)(4-r)!)/(4-r)! = 6
+(6-r)(5-r) = 6
+30 - 6r - 5r + r² = 6
+30 - 11r + r² - 6 = 0
+r² - 11r + 28 = 0
+r² - 7r - 4r + 28
+r(r-7) - 4(r-7)
+(r-4)(r-7)
+r=4, r=7 Answer!
+Question 25: (5+√2i)/(1-√2i) = a + ib
+Rationalize the den.
+(5+√2i)/(1-√2i) x (1+√2i)/(1+√2i) = (5+5√2i+√2i+2i²)/(1²-(√2i)²) i²=-1
+(5+6√2i-2)/(1-(2i²))
+(5+6√2i-2)/(1+2) -> (3+6√2i)/3
+3(1+2√2i)/3
+1+2√2i = a+ib
+a=1
+b=2√2
+Question 26: NO ANSWER PROVIDED
+Question 27: 5x-3 < 3x+1 & 2x > 4
+2x < 4 & x > 2
+x < 2 & x > 2
+Question 28: cos(3π/2 + x)cos(2π+x)[cot(3π/2 - x) + cot(2π+x)] = 1
+cos(3π/2 + x) = cosx
+cos(2π+x) = sinx
+cot(3π/2 - x) = cot
+cot(2π+x) = tan
+cos sin x (cot + tan) = 1
+cos sin x (cos/sin + sin/cos) = 1
+cos sin x ((sincos + sincos)/sincos) = 1
+(2sincos)/sincos
+cosθsinθ((sincos+sincos)/sin cosθ) -> 1 HP.
+Question 29: (x² + 3/x)⁴
+((x² + 3/x)²)²
+(x⁴ + 9/x² + 6x²/x)²
+(x⁴ + 9/x² + 6x)²
+x⁸ + 81/x⁴ + 36x² + 2*x⁴*9/x² + 2*9/x²*6x + 2*x⁴*6x
+x⁸ + 81/x⁴ + 36x² + 18x² + 108/x + 12x⁵
+x⁸ + 81/x⁴ + 54x² + 108/x + 12x⁵
+Question 30: 2 Men & 5 Women.
+Committee 3 person
+a) ⁵C₃ -> 5!/(3!(5-3)!) -> 5!/(3!(2!)) -> 10
+Now ²C₁ x ⁵C₂ -> 2 x 3 -> [6]
+Question 31: Sn -> 39/10 product = 1
+Let terms -> a/r, a, ar.
+a/r x a x ar = 1
+a³ = 1
+a=1
+Now,
+a/r + a + ar = 39/10
+1/r + 1 + r = 39/10
+(1+r+r²)/r = 39/10
+10r+10+10r² = 39r
+10r² - 29r + 10 = 0
+10r² - 25r - 4r + 10 = 0
+5r(2r-5) - 2(2r-5) = 0
+(5r-2)(2r-5)
+r=2/5, r=5/2
+Terms 5/2, 1, 2/5. Taking 5/2 as common ratio
+Question 32: cos²x + cos²(x+π/3) + cos²(x-π/3) = 3/2
+cos²θ = (1+cos2θ)/2
+(1+cos2x)/2 + (1+cos(2x+2π/3))/2 + (1+cos(2x-2π/3))/2 = 3/2
+(1+cos2x + 1+cos(2x+2π/3) + 1+cos(2x-2π/3))/2 = 3/2
+(3 + cos2x + cos(2x+2π/3) + cos(2x-2π/3))/2 = 3/2
+1/2 [3 + cos2x + cos(2x+2π/3) + cos(2x-2π/3)] = 3/2
+1/2 [3 + cos2x + cos2xcos(2π/3) - sin2xsin(2π/3) + cos2xcos(2π/3) + sin2xsin(2π/3)]
+1/2 [3 + cos2x + 2cos2xcos(2π/3)] = 3/2
+1/2 [3 + cos2x + 2cos2xcos(120)]
+1/2 [3 + cos2x - 2cos2x]
+(3 + cos2x - cos2x)/2
+3/2 + 0
+1/2 [3+0]
+3/2 Ans 1.
+Question 33: f(x) = √(9-x²)
+-x² = 9
+x² = -3, +3
+-3 > x > 3
+Domain -> -3 > x > 3
+Domain & Range and [-∞, 0]
+Question 34: 8, 88, 888, 8888 ...
+Sn -> a(rⁿ-1)/(r-1)
+a is 8.
+Question 35: 'AGAIN'
+A G I N
+A -> 3! -> 6
+G -> 3! x 2 -> 12
+I -> 2! x 1 -> 2
+= 20
+5! -> 5x4x3x2x1 -> 120
+Question 36: 100 - Apple Juice
+150 - Orange Juice.
+Both Apple and Orange -> 75
+A -> 100
+B -> 150
+U=375
+Ans
+a) Both Juices at least one of them -> 150
+a) 25 Not taking any Juice.
+c) 100 students taking apple Juice not orange.
+Question 37: a) A.P.
+b) aₙ -> a+4d. d(1).
+a+4(1)
+a₅ = a+4
+c) NO ANSWER PROVIDED
+Question 38: NO ANSWER PROVIDED

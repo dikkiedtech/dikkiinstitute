@@ -1,0 +1,112 @@
+Question 1: d) dimensionless
+Question 2: d) zero
+Question 3: c.) copper
+Question 4: b) zero
+Question 5: d) μr >> 1
+Question 6: c) it will not move
+Question 7: b) μ = μo(1+x)
+Question 8: c) superconductor
+Question 9: c) Meissner effect
+Question 10: b) low retentivity and low coercivity
+Question 11: a) n
+Question 12: c) 8/2
+Question 13: a)
+Question 14: a)
+Question 15: c)
+Question 16: a)
+Question 17: Two properties of magnetic field lines?
+1) These magnetic field lines form continuous closed loops.
+2) The magnetic field lines never inter-sect each other ever.
+They differ from the electric field lines as magnetic field lines form closed continuous loops but electric field lines don't.
+Question 18: θ = 30°
+τ = 0.6 Nm
+B = 0.2 T
+m = ?
+τ = mBsinθ
+0.6 = m x 0.2 x sin30' = m x 2/10 x 1/2
+6/10 x 10 = m
+m = 6 J/T
+ans.
+Question 19: Magnetic intensity represents the effects in a magnetic material due to external factors (like external magnetic field). This is represented by 'H' and S.I unit is A/m.
+Magnetisation is defined as the net magnetic moment per unit volume. It is represented by 'M'.
+M = Mnet / V
+It's S.I unit is also A/m.
+M = χH
+where M = magnetisation
+H = magnetic intensity
+χ = magnetic suspectibility
+Question 20: Paramagnetic substance is weakly attracted to magnet and have net permanent net magnetic moment. when cooled to a very low temperature, dipoles align them.
+Whereas, there is no benefit of cooling a diamagnetic material as it is repelled and have net magnetic moment zero. Example of permanent magnet is Alnico (alloy).
+Question 21: Permanent magnets, also known as bar magnets. Here, if we sprinkle iron fillings around that magnet, it will get arranged around it giving the shape of the magnetic field lines, around the north and south poles. If the magnet is suspended freely, it will get arranged in the directions of geographical north and south poles.
+Question 22: a) The Gauss's law for magnetism states that the magnetic flux through any closed surface is zero.
+Φ = ∮ B.ds = 0
+b) The physical significance of this law is that the no. of lines entering the closed surface balances the no. of lines leaving it. And mono-poles do not exist in nature.
+c) If there were magnetic monopoles, the magnetic flux through the closed surface would be non-zero.
+Question 23: m = 1.5 J/T B = 0.22 T
+a) θ = 90°
+W = Fs cosθ
+firstly, cos90°=0
+W = 0
+Work done = zero.
+b) τ = mBsinθ
+= 1.5 x 0.22 x sin90°
+= 15/10 x 22/100 = 0.33 Nm ans.
+Question 24: μr = 1 + χ
+where μr = relative permeability
+χ = magnetic suspectibility
+B = B₀ + Bm
+B = μ₀H + μ₀M
+B = μ₀(H+M)
+B = μ₀(H+χH)
+B = μ₀(1+χ)H
+comparing with B = μ₀μrH
+(which is analogous to dielectric constant in electrostatics)
+μr = 1+χ
+Question 25: Diamagnetic material:
+[Image of a rectangular material between S and N poles of a magnet, with magnetic field lines bending away from and going around the material.]
+repelled by the magnet.
+Paramagnetic magnetic material:
+[Image of a rectangular material between S and N poles of a magnet, with magnetic field lines slightly bending towards and passing through the material.]
+slightly attracted towards it the magnet.
+Question 26: NO ANSWER PROVIDED
+Question 27: Diamagnetic materials | Ferromagnetic materials
+→ It is weakly repelled by the magnetic field lines. | → It is strongly attracted toward magnetic field lines.
+→ it relative permeability is small and negative (μr<1) | → Its relative permeability is very large greater than 1. (μr>>1)
+→ Its magnetic susceptibility is small and negative (χ<0) | → Its magnetic susceptibility is large and positive.
+Question 28: The bar magnet is equivalent to the current carrying solenoid with n turns. when a solenoid is basically made with circulating currents, it behaves like a bar magnet. It proves the ampere's hypothesis which is based on circulating currents.
+Formula for magnetic field on axis of a finite solenoid:
+B = (μ₀/4π) * (2m/r³)
+where m is the magnetic moment and μ₀ is the permeability of free space.
+Question 29: (i) χ = -1
+(ii) μr = 0
+(iii) This is due to its perfect dia-magnetism. Here, magnetic field lines are expelled. It's reason is also the meissner effect which is that in the superconducting effect, magnetic field lines are completely expelled out of the interior.
+Question 30: (i) Um = -m.B
+Um = -mBCosθ
+(ii) a) unstable equilibrium (θ=180°) hence, antiparallel
+b) stable equilibrium (θ=0°) hence, parallel
+(iii) W = FS cosθ
+W = mBS ans
+Question 31: a) B = (μ₀/4π) * (m/r³)
+b) The magnetic field of short bar magnet on the axial line is:
+B = (μ₀/4π) * (2m/r³)
+Whereas, for equatorial line, it is:
+B = -(μ₀/4π) * (m/r³)
+In axial case, it doubles, whereas in equatorial's case, it is negative.
+Question 32: a) The curie's law for paramagnetic substances states that when they're cooled at very low temperatures, they get net magnetic moment (they've already got permanent magnetic moment).
+b) Domain theory of ferromagnetism states that when ferromagnets are heated above curie's temperature, they align themselves parallel to B₀ and makes upto the size of 1mm, it straight. If they're already aligned, their size grows.
+c) μr = 400
+μr = 1+χ
+χ = μr-1 = 400-1 = 399 ans.
+Question 33: a) B = (μ₀/4π) * (2m/r³)
+magnetic dipole is also = (μ₀/4π) * (2m/r³)
+analogous to electric dipole.
+b) n = 16
+r = 10cm = 0.1m
+I = 0.75A
+B = 5 x 10⁻² T
+τ = ?
+B = (μ₀/4π) * (m/r³)
+5 x 10⁻² = (10⁻⁷ x m) / (0.1)³
+(5x10⁻² x (0.1)³) / 10⁻⁷ = m
+m = 5 x 10⁵⁻³ = 5x10² = 500 J/T
+ans.

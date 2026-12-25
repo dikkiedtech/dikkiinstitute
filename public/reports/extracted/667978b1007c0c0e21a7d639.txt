@@ -1,0 +1,114 @@
+Question 1: A
+Question 2: C
+Question 3: A
+Question 4: C
+Question 5: B
+Question 6: C
+Question 7: A
+Question 8: C
+Question 9: C
+Question 10: A
+Question 11: B
+Question 12: C
+Question 13: D
+Question 14: B
+Question 15: A
+Question 16: (D)
+Question 17: Two conditions for total internal reflection to take place are :-
+* It occurs when the angle of incidence is greater than the critical angle for the given pair of media.
+* The phenomenon of reflection of light into the denser medium at the interface of a denser and a rarer medium.
+* Critical angle :- It is the angle made by incident ray when denser to rarer light travels.
+Question 18: NO ANSWER PROVIDED
+Question 19: The refraction of a monochromatic ray of light through a glass prism:-
+[A diagram of a light ray passing through a triangular prism is shown. The incident ray has angle 'i', it refracts with angle 'r1', then refracts again with angle 'r2', and emerges with angle 'e'.]
+Question 20: The expression for the equivalent focal length of the combination is:-
+f = f₁ + f₂
+The power of the combination is:-
+P = 1/f
+1/f = 1/f₁ + 1/f₂
+P = 1/f₁ + 1/f₂
+Question 21: NO ANSWER PROVIDED
+Question 22: SECTION-C
+μ= 1.5
+R = 20 cm
+ho = 5cm
+u = 15 cm
+1/f = (μ-1)(1/R₁ - 1/R₂)
+1/f = (1.5-1)(0/20)
+1/f = 0
+1/f = 1/v - 1/u
+0 = 1/v - 1/15
+0 + 1/15 = 1/v
+1/15 = 1/v
+v = 15 cm
+ho = 5cm
+R = ho/hi
+20 = 5/hi
+hi = 5/20 = .4 cm
+Question 23: Graph :-
+[A graph is drawn with i on the x-axis and δ on the y-axis. A curve is plotted starting high, dipping to a minimum, and rising again. The minimum δ value is marked as 40°. The corresponding i values for δ=40° are marked as 40° and 60° on the x-axis. The vertex of the curve is labeled i=e.]
+* Deducing the Relation μ = sin((A+δm)/2) / sin(A/2) is-
+[A diagram of a light ray passing through a triangular prism is shown. The prism has vertex angle A. The ray path inside the prism is labeled PQ. A normal is drawn at P and Q, meeting at N. The incident and emergent rays are extended to meet at O. Angles are labeled i, e, r1, r2, δ.]
+∠A + ∠P + ∠N + ∠Q = 360°
+∠A + ∠N + 90° + 90° = 360°
+∠A + ∠N = 180° --- ①
+In △NPQ
+r₁ + r₂ + ∠N = 180° --- ②
+from ① and ②
+∠A = r₁ + r₂
+In △OPQ
+δ = i-r₁ + e-r₂
+δ = i+e - (r₁+r₂)
+δ = i+e - (A)
+for minimum δ:-
+i=e
+δ = i+i-A
+δ = 2i-A
+i = (δ+A)/2
+r₁=r₂
+A = r₁+r₂
+A = 2r
+r = A/2
+Using Snell's Law:-
+μ = sin i / sin r
+μ = sin((δ+A)/2) / sin(A/2)
+Hence proved!
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: Lateral Shift :-
+The shift of light ray when it changes its medium from rarer to denser and denser to rarer medium.
+[A diagram shows a light ray passing through a rectangular slab. The incident ray makes an angle 'i' with the normal. The refracted ray makes an angle 'r' with the normal. The path inside the slab is labeled x. The slab has thickness 't'. Two right-angled triangles, CAB and CQB, are constructed to derive the shift.]
+t = AC = thickness of slab
+In △CAB
+x cos θ = t
+x = t/cosθ
+In △CQB
+sin(i-r) = S/x
+x sin(i-r) = S
+t sin(i-r)/cosθ = S = Lateral shift
+Question 29: SECTION-D
+(i) A mirage occur on a hot summer day because Cold air is denser than hot air and mirage occurs when reflection of light into the denser medium at the interface of a denser and a rarer medium.
+(ii) μ = 1/sinc
+Question 30: (i) Red
+(ii) Dispersion of light.
+(iii) No, dispersion will not occur. The refractive index of a medium is higher for violet light compared to Red light because Red light is very denser as compared to violet light.
+Question 31: SECTION-E
+(a) u = -
+v = +
+f = +
+(b) Len's Makers formula :-
+[A diagram shows a biconvex lens with principal axis. An object C is placed to the left. A light ray from C passes through the lens and forms an image I on the right. The lens has refractive index µglass and is in a medium µair. The radii of curvature are labeled R₁ and R₂.]
+(c) R = 20
+μ = 1.5
+1/f = (μ-1)(1/R₁ - 1/R₂)
+1/f = (1.5-1)(1-1/20)
+1/f = (0.5)(0/20)
+1/f = 0
+P = 1/f
+P = 0 Ans
+Question 32: NO ANSWER PROVIDED
+Question 33: (a)
+[A diagram shows refraction at a single convex spherical surface. An object C is in medium n₁. A ray from C refracts at the surface and forms an image I in medium n₂. Angles α, β, and γ are marked.]
+1/f = 1/v + 1/u

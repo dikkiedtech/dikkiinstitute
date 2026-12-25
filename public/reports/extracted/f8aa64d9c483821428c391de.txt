@@ -1,0 +1,124 @@
+Question 1: (a) V.
+Question 2: (b) A non-linear region and a negative resistance region.
+Question 3: (c) 64Ω.
+Question 4: (c) charge.
+Question 5: (d) m² Vs⁻¹.
+Question 6: (b) E, r.
+Question 7: (c) Decreases exponentially.
+Question 8: (d) All of the above.
+Question 9: (b) Current Density.
+Question 10: (c) Remain unchanged.
+Question 11: (a) r = R (E/V - 1)
+Question 12: (b) I²R.
+Question 13: (a) Both A and R are true and R is the correct explanation of A.
+Question 14: (c) A is true but R is false.
+Question 15: (a) Both A and R are true and R is the correct explanation of A.
+Question 16: (d) A is false and R is also false.
+Question 17: Relaxation time: Relaxation time is the average time between two successive collisions of a conduction of free electron with the lattice ions. when temperature increases, the lattice ions increases, so collisions become more frequent. So, τ decreases with increase in temperature.
+Question 18: (i) Copper (Metals); for a metals, when temperature increases the resistivity of copper also increases.
+(ii) Silicon (Semiconductor): for a semiconductors, when temperature increases, the resistivity of a free charge carriers diseases.
+Graph: (i) (Copper): [A graph with y-axis "Resistivity (ρ)" and x-axis "Temperature (K)". The y-axis is marked from 1x10⁻⁸ to 5x10⁻⁸. The x-axis is marked from 100 to 500. A line with a positive slope is drawn and labeled "In copper resistivity increases with increase in temperature".]
+(ii) Silicon (Semiconductor): [A graph with y-axis "Resistivity (ρ)" and x-axis "Temperature (K)". The y-axis has a logarithmic scale from 10⁻⁶ to 10⁶. The x-axis is marked from 100 to 500. A curve that decreases exponentially is drawn and labeled "Resistivity Decreases with increase in temperature".]
+Question 19: AA : AB = 1:2
+for same material and same length:
+R = ρ L/A
+RA : RB = 1/AA : 1/AB
+RA : RB = 1/1 : 1/2
+RA : RB = 2:1
+Question 20: (i) kirchoff's junction rule: Kirchoff's junction rule states that the when the all the currents flowing through closed loop in any electrical circuit is zero (ΣI = 0). It is based on the law of conservation of charge.
+(ii) kirchoff's loop Rule: The algebraic sum of change in potential around any closed loop in a circuits and cells is equal to zero. (ΣΔV = 0). It is based on the law of conservation of energy.
+Question 21: I = E / (R+r)
+or
+E = I(R+r)
+If internal resistance is increases then the potential difference also increases and approaches E.
+[A graph with y-axis "Resistance (R)" and x-axis "Potential difference (V)". A curve starts at the origin, rises, and then plateaus at a level marked "E".]
+Question 22: Consider the conductor of length l and inversely proportional to cross-sectional area (A). Let n be the number density of free electrons.
+Total Number of electrons N = n
+Total Volume of the conductor V = AL.
+Total number of electrons N = nAL.
+Total charge in the conductor Q = Ne = nALe
+Time taken by electrons to cross the conductor t = L/Vd, where Vd is the drift velocity.
+Electric current I = Q/t = nALe / (L/Vd) = neAVd.
+Thus, Electric current I = neAVd.
+Question 23: Drift velocity: The average velocity acquired by the free electrons charge carriers in the...
+As we know, I = neAVd
+Vd = eEτ/m
+I = neAVd
+I = neA(eEτ/m)
+I = ne²AτE/m
+E = V/l
+I = (ne²Aτ/m) x V/l
+V = (ne²Aτ/ml) x i
+R = ml / (ne²Aτ)
+because V=IR
+Question 24: Equivalent emf = E₁ + E₂ , req = r₁ + r₂
+Eeq = (E₁/r₁) + (E₂/r₂) / ((1/r₁) + (1/r₂))
+E'eq = (E₁r₂ + E₂r₁)/r₁r₂
+Eeq = (E₁r₂ + E₂r₁) / (r₁ + r₂)
+Question 25: NO ANSWER PROVIDED
+Question 26: V = 230 V
+I₁ = 3.2A
+I₂ = 2.8A
+T₀ = 27°C
+α = 1.70 X 10⁻⁴ °C⁻¹
+R₀ = 230 / 3.2 = 71.875
+R = 230 / 2.8 = 82.345
+R = R₀ (1 + α(T - T₀))
+82.345 = 71.875 (1 + 1.70 x 10⁻⁴ (T - 27°))
+82.345 / 71.875 = (1 + 1.70 x 10⁻⁴ (T - 27))
+1.148375 = (1.70 x 10⁻⁴ (T - 27))
+T - 27 ≈ 864.5
+T = 864.5°C.
+Question 27: em = 10V
+r = 3Ω
+I = 0.5A
+E = I(R+r)
+10 = (R+3)
+R = 17Ω
+Terminal voltage V = E - Ir
+V = 10 - (0.5 x 17)
+V = 10 - 8.5
+V = 7.5V
+Question 28: (a) Electrical conductivity: Electrical conductivity is a reciprocal of the resisitivity.
+σ = ρ/A
+Its SI unit is Ω⁻¹m⁻¹ or S⁻¹m⁻¹
+(b) Mobility μ = Vd/E
+If the potential difference applied across the conductor is doubled then
+RT = R₀ (1 + αT)
+RT = 2R₀ (1 + αT)
+T = 1/α
+then a = 1.70 x 10⁻⁴ °C⁻¹
+T = 1 / (1.70 x 10⁻⁴)
+T ≈ 2.95 x 10⁻³ °C⁻¹
+Question 29: Case study 1:
+(i) SI unit of temperature coefficient of resistivity is k⁻¹.
+(ii) The resisitivity of semiconductor decrease with an increase in temperature because the resisitivity of a free charge carriers decrease with increase in temperature. The conduction of free electrons so it decreases. The resistivity of semiconductor decreases exponentially/rapidly with an increase in temperature.
+(iii) RT = 2.1Ω
+R₀ = 2.7Ω
+T = 100°C, T₀ = 27.5°C
+RT = R₀ (1 + α(T - T₀))
+2.7/2.1 = 1 + α(100 - 27.5)
+2.7/2.1 = 1 + 72.5α
+a = (2.1 x 82.5) / 2.7
+d = 641.5°C
+Question 30: (i) Cells connected in series is preferred over a parallel connection because in series combination, the equivalent emf is the algebraic sum of individual emfs and the equivalent internal resistance is the sum of individual resistances.
+(iii) E₁ = 1.5V
+E₂ = 2.0V
+r₁ = 0.2Ω
+r₂ = 0.3Ω
+Eeq = (E₁r₂ + E₂r₁) / (r₁ + r₂)
+Eeq = (1.5 x 0.3 + 2.0 x 0.2) / (0.2 + 0.3)
+Eeq = (0.45 + 0.4) / 0.5
+Eeq = 0.85
+Eeq = 0.17
+Question 31: (a) Drift velocity: Drift velocity is the average velocity for a free charge carriers in the conduction of a free electrons with the lattice ions.
+f = E/q
+f = qE
+f = -eE
+mxa = -eE
+a = -eE/m
+V = u + at
+u=0, E=0
+v = 0 + (-eE/m)xt
+V = -eEt/m
+Question 32: Principle: Wheatstone bridge has condition it balanced when the no flow of current through the galvanometer. It is represented as P/Q = R/S.

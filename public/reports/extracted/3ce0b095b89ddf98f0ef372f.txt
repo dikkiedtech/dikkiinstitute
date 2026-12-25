@@ -1,0 +1,54 @@
+Section-A
+Question 1: b) 8 units
+Question 2: c) l/360 x 2πR
+Question 3: b) 60°
+Question 4: b) 4:9
+Question 5: c) πr/2 = 2r
+Section -B
+Question 6: Area of sector = πr²θ/360 = π(6)²x60/360 = 22/7 x 6 = 6π cm²
+Question 7: Radius = 7cm (minute hand) 360/12 = 30 = 30° in 5 min
+Area = πr²θ/360 = π(7)²x30/360 = 92/7 x 7 x 7 = 77/6 = 12.8
+Ans = 12.8cm² area covered in 5 mins = 12.8 cm²
+Question 8: M² + P² = B²
+BC² = 10² + 10²
+BC² = 200
+BC = √200
+BC = 10√2
+Area of Sector = πr²θ/360 = π(10)²90/360
+= 3.14 X 100 / 4 = 78.5
+= 22/7 X 100/4 = 550/7 = 78.5
+= 78.5 cm²
+Area of minor sector = 78.5cm²
+Question 9: Radius = 21cm
+θ = 60°
+length of are = πrθ/180 = (πx21x60)/180 = (22/7 x 21 x 60)/180 = 22
+length of arc = 22
+Section-C
+Question 10: θ = 90°
+Radius = 5m
+Area of sector = πr²θ/360
+= πx(5)²x90/360
+= (22/7 x 25)/4 = 19.5 approximately
+= 3.14 x 25 / 4
+= 78.50/4 = 19.62 m² approx
+Question 11: area = πr²θ/360 = (π x 25 x 23)/360 = (22/7 x 25 x 23)/72 = 25 cm² approx
+Question 12: Area of sector = πr²θ/360 = (22/7 x 14 x 14 x 60)/360 = 22 x 4.6 cm² = 101.2 cm²
+P = 3x14 = 42 cm
+S = 21 cm
+Area of Δ = √s(s-a)(s-b)(s-c) = √21(21-14)(21-14)(21-14)
+= √21 x 7 x 7 x 7
+= √3x7 x 7 x 7 x 7
+Area Δ = 49√3
+Area of segment = 101.2 - 49√3
+= 101.2 - 49√3 cm² approx
+Question 13: area of sector = πr²θ/360 = (π x 16.5 x 16.5 x 45)/360 = (22/7 x 16.5 x 16.5)/8 = 18.7 km²
+Question 14: r = 12
+θ = 120
+major θ = 240
+ii) Area of major sector = πr²θ/360 = (π(12)² x 240)/360 = 3.14 x 12 x 12 x 2 / 3 = 96
+i) Area of minor sector = (π x 12 x 12 x 120)/360 = 48π
+Question 15: 360/8 = 45°
+i) Area = πr²θ/360 = (π x 45 x 45 x 45)/360 = 22/7 x 45 x 5.6 / 8 = 792.0 cm²
+ii) total area = πr² = 22/7 x 45 x 45 = 6336.0 cm²
+360/10 = 36°
+Area of sec = πr²θ/360 = (πr²10)/360 = (π x 45 x 45)/36 = π 56 cm²

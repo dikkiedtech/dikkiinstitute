@@ -1,0 +1,39 @@
+Question 1: B
+Question 2: C
+Question 3: A
+Question 4: B
+Question 5: A
+Question 6: C
+Question 7: A
+Question 8: B
+Question 9: A
+Question 10: A
+Question 11: D
+Question 12: C
+Question 13: B
+Question 14: D
+Question 15: B D
+Question 16: C D
+Question 17: A
+Question 18: B D
+Question 19: A
+Question 20: B C
+Question 21: Quantization of charge: It is an important property of charge, where integral number of charges are transfered from one body to another. Q = ±ne n=(1, 2, 3---). We ignore the quantisation of electric charge when dealing with macroscopic charges due to the value, that is in μC.
+Question 22: Distance (r) = 0.90 m Force (F) = 0.025 N Final charge (q) = F = 1/(4πε₀) * (q₁q₂)/r² 0.025 = (9x10⁹ x q₁q₂) / (0.90)²
+Question 23: Electric dipole moment: When a Surface is separated by two equal and opposite charges at Some distance is called electric dipole. [-q₁ --a-- + --a-- +q₂] Here, a line is pointed by two equal and opposite charges (-q) and (+q), Separated by a distance of 2a. The electric dipole moment :- p⃗ = 2aq It is a vector quantity. SI unit:
+Question 24: F = 9x10⁴ N/C r = 2 cm λ = Q/l F = Kq/r² 9x10⁴ = (9x10⁹ x q) / (2x10⁻²)² (9x10⁴)/(9x10⁹) = q/(4x10⁻⁴) 10⁻⁵ = q/(4x10⁻⁴) 10⁻⁵ x 4 x 10⁻⁴ = q 4 x 10⁻¹ = q λ = Q/l λ = (4x10⁻¹)/(2x10⁻²) λ = 2 x 10¹ cm
+Question 25: charges = +q, and +4q Distance = 6a E = 1/(4πε₀) * (q₁q₂)/a² F = 9x10⁹ x q(4q) / (6a)² F = 9x10⁹ x 4a² / 36a² F = q² x 10⁹
+Question 26: i. Two equal and +ve point charge. [Diagram showing two positive point charges with outward, repelling electric field lines.] ii. An electric dipole [Diagram showing a positive and a negative charge with electric field lines originating from positive and terminating on negative.]
+Question 27: Gauss Law: Gauss Law states that the total electric flux passing through a closed Surface is equals to 1/ε₀ time the net charge enclosed by the Surface. :- Electric field due to a uniformly charged infinite plane sheet:- [Diagram of a positively charged plane sheet with a cylindrical Gaussian surface passing through it.] σ = q/A ∮E⃗⋅dA⃗ = q/ε₀ [X] :- Electric Field due to Long Straight charged wire: [Diagram of a positively charged straight wire with a cylindrical Gaussian surface enclosing a portion of it.] λ = Q/l ∮E⃗⋅dA⃗ = q/ε₀ EdAcosθ = q/ε₀ E∮dA = q/ε₀ E x 2πrl = λl/ε₀ F = 1/(2πr) * λl/ε₀ Enet = 1/(2πε₀r) * λ Enet = λ/(2πε₀r)
+Question 28: Electric Field intensity at a point on the equatorial line of an electric dipole:- [Diagram of an electric dipole with charges -q and +q separated by distance 2a. A point is shown on the equatorial line, with vectors E₁, E₂, Esinθ, Ecosθ and the resultant Enet.] E₁ = 1/(4πε₀) * q / (√(a²+r²))² E₂ = 1/(4πε₀) * q / (√(a²+r²))² Enet = 2Ecosθ Enet = 2 x 1/(4πε₀) * q/(a²+r²) x a/√(a²+r²) Enet = 2qa / (4πε₀(a²+r²)³/²) Enet = p / (4πε₀(a²+r²)³/²) Assumption :- [r >>> a] Enet = p / (4πε₀(r²+0²)³/²) E = p / (4πε₀(r²)³/²) E = p / (4πε₀r³) E = 1/(4πε₀) * p/r³
+Question 29: qA = 2μC qB = -5μC qC = 2μC qD = -5μC [Diagram of a square ABCD with charges at the corners and a 1μC charge at the center O.] AD = BC = 10√2 OA = OB = OC = OD = (10 x 10⁻²) / √2 cm. OB = 9x10⁹ x (-5x10⁻⁶)(1x10⁻⁶) / ( (10/√2) x 10⁻² )² OB = (45x10⁻³) / (10²x10⁻⁴) = 90 x 10⁻³ x 10⁻² F_BO = 9N Similarly :- F_DO = 9N F = F_BO - F_DO F_net = 0 F_AO = Kq_A q_o / r² = (9x10⁹(2x10⁻⁶)(1x10⁻⁶)) / ( (10/√2) x 10⁻² )² = (2x18x10⁻³) / (10²x10⁻⁴) = 36x10⁻³ x 10⁻² F_AO = 3.6 Similarly :- F_CO = 3.6N. F = F_AO - F_CO F_net = 0 The net force on a charge of 1μC placed at the Centre of the Square is zero.
+Question 30: NO ANSWER PROVIDED
+Question 31: Torque experienced by an electric dipole :- [Diagram of an electric dipole in an electric field E, showing the angle θ and perpendicular distance 2asinθ.] Torque = Force x Perpendicular distance τ = r x F τ⃗ = r⃗ x F⃗ τ = 2asinθ x qF τ = 2aqEsinθ τ = pEsinθ τ⃗ = p⃗ x E⃗ Torque is maximum when sinθ = Torque is minimum when sinθ =
+Question 32: NO ANSWER PROVIDED
+Question 33: Principle of Superposition :- Principle of Superposition states that the charges placed at different points on the surface is exarenting the force in directions. F = q₁ + q₂ + q₃ ... qn
+Question 34: i. The electric field inside a hallow metallic conductor is zero due to Faraday cage or Faraday shield that blocks the electromagnetic field. Charge is present inside the con. ii. q_net = 0 iii. Electrostatic shielding. iv. 0
+Question 35: Q = ±ne ii. mass = m Electric Field = E Charge = q Positive Sign iii. F = qE mg = qE mg/E = q v. Yes, a body can have a charge of 0.32 x 10⁻¹⁹ C, but the transfer of charge is quantised.
+Question 36: i. q_net = 0 ii. = E⃗ ⋅ dA⃗ iii. at an angle of 90° iv.
+Question 37: Electric flux: Electric flux is the total number of electric field lines passing through the Surface normally. SI unit of Electric flux :- Nm⁻¹ b) ELECTRIC FIELD DUE TO A UNIFORMLY CHARGED THIN SPHERICAL SHELL :- [Diagram of a spherical shell with radius R and total charge Q, and a spherical Gaussian surface of radius r outside the shell.] ∮E⃗⋅dA⃗ = Q/ε₀ ∮EdAcosθ = q/ε₀ E∮dA = q/ε₀ E x 4πr² = q/ε₀ E = 1/(4πr²) * q/ε₀ E = 1/(4πε₀) * q/r² E = K q/r² i. Outside the shell = 1/(4πε₀) * q/r² ii. Inside the shell = 0
+Question 38: Electric Field Lines: Electric Field Lines are the Imaginary Lines Drawn at the Surroundings of the charges. PROPERTIES OF ELECTRIC FIELD LINES: i. Electric field lines originate from positive and ends at negative charge. ii. Electric field lines do not intersect each other. iii. These lines forms a continous curve without any break. iv. They do not form a closed Loop. (b) ELECTRIC FIELD INTENSITY AT A POINT ON THE AXIAL LINE OF AN ELECTRIC DIPOLE:- [-q ---a--- +q ---r--- P] E_net = E₁ + E₂ E₁ = 1/(4πε₀) * q / (r-a)² E₂ = 1/(4πε₀) * (-q)/(r+a)² Enet = 1/(4πε₀) * q/(r-a)² + 1/(4πε₀) * (-q)/(r+a)² Enet = 1/(4πε₀) [ q/(r-a)² - q/(r+a)² ] E = q/(4πε₀) [ (r+a)² - (r-a)² ] / (r²-a²)² E = q/(4πε₀) [ (r²+a²+2ar - r²-a²+2ar) / (r²-a²) ] E = q/(4πε₀) * (2ar)² / (r²-a²) E = 2qa/(4πε₀) * (4ar)/(r²-a²) E = p/(4πε₀) * (2ar)/(r²-a²)² Assumption :- r >>> a E = p/(4πε₀) * (2r)/(r⁴-a⁴) E = (p x 2)/(4πε₀r³) E_axial = 2p/(4πε₀r³)
+Question 39: Coulomb's Law: It states that the Force on the Surface is directly proportional to the product of magnitude of charges and inversely proportional to the Square of distance between them. F ∝ q₁q₂ F ∝ 1/r² F = K q₁q₂/r² F = 1/(4πε₀) * q₁q₂/r² In Vector Form :- [Diagram showing vectors r₁, r₂, F₁₂, F₂₁ for two point charges.] F₂₁ = 1/(4πε₀) * (q₁q₂/r²₁₂) r̂₂₁ F₂₁ = 1/(4πε₀) * (q₁q₂/r²₁₂) r̂₂₁ Similarly :- F₁₂ = 1/(4πε₀) * (q₁q₂/r₁₂²) r̂₁₂ F₂ = 1/(4πε₀) * (q₁q₂/r¹²) r₂₁ |F₁₂| = -|F₂₁|

@@ -1,0 +1,116 @@
+Question 1: The wavefront diverging from a point source of light will be spherical wavefront.
+Question 2: The fringe width of interference change when the whole apparatus of Young's double slit experiment is completely immersed in water because the fringe width decreases.
+Question 3: The constructive interference in terms of path difference is that path difference (Δx) is equals to n X wavelength (λ)
+Δx = n X λ
+where, n= 0,1,2,3 - - -
+Question 4: The converging spherical wavefront.
+[A diagram is drawn showing parallel wavefronts entering a convex lens and emerging as converging spherical wavefronts focusing at a point F.]
+Question 5: Coherent sources:- The source from where the light falls with same wavelength, velocity, wavefront.
+Question 6: Huygen's Principle:- Each point on a wavelength act as secondary source of light which emits secondary wavelength in every direction.
+Question 7: a₁/a₂ = 1/3
+I_max = (a₁ + a₂)²
+I_min = (a₁ - a₂)²
+I_max / I_min = (1+3)² / (1-3)² = (4)² / (-2)² = 16 / 4
+I_max / I_min = 4 / 1
+Ratio = 4:1
+Question 8: Interference of Light:- When the light ray come from two seperate slits.
+The fringe formed is bright.
+Diffraction of light:- When the light rays comes from two different paths of same slit.
+The fringe formed is dark fringe.
+Question 9: Law of reflection of light:-
+[A diagram is drawn depicting reflection with labeled angles and points A, B, C, E, ∠1, ∠2, ∠3, ∠i, ∠r.]
+∠2 + ∠1 + ∠r = 90° - (1)
+∠1 + ∠2 + ∠3 = 90° - (2)
+From equ- (1) and (2)
+∠3 = ∠r
+∠2 + ∠r + ∠i = 90° - (3)
+∠1 + ∠2 + ∠r = 90° - (4)
+From equ - (3) and (4)
+∠1 = ∠i
+In ΔABC and ΔAEC
+BC = AE [Path followed by light is same in same medium]
+∠ABC = ∠AEC [90°]
+AC = AC [common]
+∴ ΔABC ≅ ΔAEC
+∴ ∠1 = ∠3 (by cpct)
+∴ i = r
+Question 10: [A diagram is drawn depicting refraction of a wavefront at an interface.]
+At time t
+sin i = v₁t / AC
+sin r = v₂t / AC
+sin i / sin r = v₁ / v₂
+v₁ = c / μ₁
+v₂ = c / μ₂
+sin i / sin r = v₁ / v₂ = μ₂ / μ₁ = ¹μ₂
+Question 11: Given, d= 0.28 mm = 0.28 X 10⁻³ m
+D = 1.4m
+β = 1.2cm = 1.2 X 10⁻² m
+β = λD / d
+1.2 X 10⁻² = (λ) X (1.4) / 0.28 X 10⁻³
+λ = (1.2 X 10⁻²) (0.28 X 10⁻³) / (1.4)
+λ = 0.336 X 10⁻⁵ / 1.4
+λ = 0.24 X 10⁻⁵
+λ = 2.4 X 10⁻⁶ m
+Question 12: (b) The interference interference pattern will be white. When the monochromatic white light is passed through it the centre will be white and the other colours will reflect a little at the boundaries.
+Question 13: y₁ = a₁ sin ωt
+y₂ = a₂ sin(ωt + ϕ)
+y₀ = y₁ + y₂
+y = a₁ sin ωt + a₂ sin(ωt + ϕ)
+y = a₁ sin ωt + a₂ sinωt cosϕ
+y = a₁ sinϕ cosωt + a₂ sinϕ + cosωt
+y = (a₁ + a₂ cos ϕ)²
+y = a₁² + a₂² + 2a₁a₂ cos²ϕ
+I ∝ a²
+I = I₁ + I₂ + 2√I₁I₂ cosϕ
+Question 14: (a)
+[A diagram of Young's double slit experiment is drawn, with labels P, E, F, A, B, O and distances d, D, x.]
+As, O is the centre b/w A and B
+AO = OB = d/2 = EC = FC
+PE = PC - EC
+PE = x - d/2
+In ΔAEP
+AP² = PE² + AE²
+AP² = (x-d/2)² + D² --- (1)
+PF = PC + CF
+PF = x + d/2
+In ΔBFP
+BP² = PF² + BF²
+BP² = (x+d/2)² + D² --- (2)
+Subtracting both equs
+BP² - AP² = [(x+d/2)²+D²] - [(x-d/2)²+D²]
+BP² - AP² = [x²+d²/2 + 2x(d/2) + D²] - [x²+d²/2 - 2x(d/2) +D²]
+BP² - AP² = x² + d²/4 + 2x(d/2) - x² - d²/4 + 2x(d/2) - D²
+BP² - AP² = 2xd
+(BP-AP)(BP+AP) = 2xd
+(BP-AP) = 2xd / (BP+AP)
+BP ≈ D
+AP ≈ D
+(BP-AP) = 2xd / 2D
+(BP-AP) = xd / D
+path difference: xd / D
+Bright Fringe
+path difference = nλ
+nλ = xd / D
+x = nλD / d
+n=0, x=0 [Maximum at Centre]
+n=1, x=λD/d [1st bright fringe]
+n=2, x=2λD/d [2nd bright fringe]
+For nth
+x = nλD / d
+For Dark Fringe
+path difference = (2n+1)λ/2
+(2n+1)λ/2 = xd/D
+x = (2n+1)λD / 2d
+DOHS
+n=1, x=λD/2d [1st dark fringe]
+n=2, x=3λD/2d [2nd dark fringe]
+x = (2n-1)λD / 2d [nth dark fringe]
+Fringe Width (β) = xn + xn-1
+= λD/d + (2-1) λD / d
+Fringe Width (β) = λD / d
+(b) β = λD / d
+d' = d/2
+D' = 2D
+β' = λ(2D) / (d/2)
+β' = 4λD / d
+DOHS

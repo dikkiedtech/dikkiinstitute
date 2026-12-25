@@ -1,0 +1,32 @@
+Question 1: (D)
+Question 2: (a)
+Question 3: (c)
+Question 4: (b)
+Question 5: (d)
+Question 6: (c)
+Question 7: (b)
+Question 8: (b)
+Question 9: (c)
+Question 10: (b)
+Question 11: (a)
+Question 12: (c)
+Question 13: (b)
+Question 14: (A)
+Question 15: (C)
+Question 16: (D)
+Question 17: Magnetic field, cline Proporties:-) -> These clines never intersect each other if they will then there will be 2 tangents showing direction which is not possible -> Magnetic field lines move from north pole to south pole from outside & south pole to north pole from inside. They are different from electric field clines as they can -> Magnetic field clines make clos loops where as electric field cline doesn't
+Question 18: θ = 30° B = 0.2T T = 0.06 T = M B Sin θ (Sin30° = 0.5) T = M B sin θ 0.06 = M X 0.2 X 0.5 M =) 0.2 X 0.5 / 0.06 =) 0.10 / 0.6 = 0.5 / 0.3 = 1.6 Am⁻¹
+Question 19: Magnetisation: =) It is the termin which magnetic moment is divided by volume. (M) =) m / v S.I unit -> A-m
+Question 20: Diamagnetism doesn't show any magnetisation or attraction towards the materials or metals, which get magnetize by a bar magnet as it repel every one.. That's why it is independent of temperature In paramagnetic substances they are weak but attraction occurs in between them thats why they are temperature dependent, as their magnetisation get increase when they got cool'
+Question 21: Permanent magnets: -> These type of magnets doesn't loose their property of attraction towards the magnetic metals like Eg (iron) they doesn't need any external source to show magnetisation' Alloy -> steel
+Question 22: (a) Gauss's law of magnetism :-) Magnetic flux thr a closed surface is always O or The surface integral of magnetic field is o ∮ B . d S = 0. (b) monopoles don't exist in the physical significance of this law. (c) Gauss law of magnetism ca will modified from 0 to M.I
+Question 23: NO ANSWER PROVIDED
+Question 24: The relation between magnetic permeability, permeability of free space & magnetic susceptibility =) M=) M₀(1+x)
+Question 25: Diamagnetism -> N S -2 Ferromagnetism -> N S
+Question 26: NO ANSWER PROVIDED
+Question 27: 3 points between diamagnetic & Ferromagnetic & diamagnetic materials. (1) Diamagnetic materials. -> They do repulsion & doesn't do attraction in any case. -> They are temperature independent. -> They are very weak in nature (2) Ferromagnetic materials -> They do attraction & doesn't do repulsion in any case -> They depends upon temperature. -> They are very strong in nature.
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: (a) Curie's claw of paramagnetic substances ' states the magnetization of paramagnetic samples increases when it is cooled in uniform magnetic field. (b.) ferromagnetic substances get weak when they get heated. (c) because soft iron loose its magnetisation power even after removal of external sources.

@@ -1,0 +1,173 @@
+Question 1: a)
+Question 2: b) 4
+Question 3: a)
+Question 4: b) -10
+Question 5: b) x²+3x+2
+Question 6: c) 3
+Question 7: a)
+Question 8: a) 1/2
+Question 9: b)
+Question 10: C) intersecting or parallel
+Question 11: b)
+Question 12: c)
+Question 13: 2 | 12
+2 | 6
+3 | 3
+  | 1
+
+3 | 15
+5 | 5
+  | 1
+
+3 | 21
+7 | 7
+  | 1
+
+12 = 2x2x3 => 2²x3
+15 = 3x5 => 3x5
+21 = 3x7 = 3x7
+H.C.F = 3
+L.C.M = 2²x3x5x7
+= 420
+Question 14: 3+2√5
+let 3+2√5 is rational
+3+2√5 = p/q (where p and q are rational q≠0)
+2√5 = p/q - 3
+2√5 = (p-3q)/q
+√5 = (p-3q)/2q
+irrational ≠ rational
+∴ our contradiction is wrong
+3+2√5 is irrational number.
+Question 15: α+β = 5+√2
+α = 5+√2
+β = 5-√2
+Question 16: x+y = 14
+x-y = 4
+x+y = 14 - ①
+x-y = 4 - ②
+x = 4+y - ③
+put ③ in ①
+(4+y)+y = 14
+4+2y = 14
+2y = 14-4
+2y = 10
+y = 10/2
+y = 5 - ④
+put ④ in ③
+x = 4+y
+x = 4+5
+x = 9
+x=9 and y=5
+Question 17: let √3 is a irrational number.
+√3 = p/q (where p and q are rational and q≠0)
+Squaring both sides
+(√3)² = (p/q)²
+3 = p²/q²
+q² = p²/3 - ①
+(if 3 divides p², then it also divides p)
+p/3 = m
+p = 3m - ②
+put ② in ①
+q² = (3m)²/3
+q² = 9m²/3
+q² = 3m²
+m² = q²/3
+(if 3 divides q², it also divides q.)
+q/3 = n
+q = 3n - ③
+∴ from eq ② and ③
+p/q = 3m/3n
+This contradicts, our contradiction is wrong.
+Hence, our assumption is wrong.
+∴ √3 is irrational number
+Question 18: 6x²-3-7x
+=> 6x²-7x-3
+2x(3x-1)+3(3x-1)
+(2x+3)(3x-1)
+α = 2x+3=0
+2x = -3
+x = -3/2
+β = 3x-1=0
+3x = 1
+x = 1/3
+α = 3/2 β = 1/3
+Sum of zeroes => α+β = -b/a
+3/2 + 1/3 = -(-7)/6
+(9+2)/6 = 7/6
+11/6 = 7/6
+product of zeroes = αβ = c/a
+(3/2)(1/3) = -3/6
+3/6 = -3/6
+Hence verified
+Question 19: let first number is x
+second number is y
+x+y=9 - ①
+9(10y+x)=2(10x+y)
+90y+9x=20x+2y
+90y-2y+9x-20x=0
+88y-11x=0
+-11x+88y=0
+x-8y=0 - ②
+x+y=9
+x-8y=0
+9y=9
+y=1
+x+y=9
+x+1=9
+x=8
+number is 18.
+Question 20: NO ANSWER PROVIDED
+Question 21: is L.C.M of 18 and 12
+2 | 18
+3 | 9
+3 | 3
+  | 1
+
+2 | 12
+2 | 6
+3 | 3
+  | 1
+
+18 = 2x3x3 => 2x3²
+12 = 2x2x3 => 2²x3
+L.C.M = 2²x3²
+= 4x9 => 36
+After 36 min
+ii) Sonia = 36/18 = 2 rounds
+Ravi = 36/12 = 3 rounds
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: x+4y=27 - ①
+x+2y=21 - ②
+x+4y=27
+x+2y=21
+2y=6
+y=3
+x+4y=27
+x=15
+Question 25: a)
+[Hand-drawn parabola opening upwards, crossing the x-axis at (-2,0) and (4,0)]
+x=-2m
+x=4m
+(-2,0) (4,0)
+ax²+bx+c
+(-1)x²+bx+c=0
+Question 26: ① H.c.f of 420, 130.
+2 | 420
+2 | 210
+3 | 105
+5 | 35
+7 | 7
+  | 1
+
+2 | 130
+5 | 65
+13 | 13
+   | 1
+
+420 = 2x2x3x5x7
+130 = 2x5x13
+H.C.F = 2x5 = 10
+We need to find the h.c.f of 420 and 130.
+ii) Kaju barfi = 420/10 = 42 stacks
+iii) badan barfi = 130/10 = 13 Stacks.

@@ -1,0 +1,126 @@
+Question 1: The principal focus is defind as a point where parell to principal co axis light rays meet at a point is called principal focus.
+Question 2: The magnification of a plane mirror is +1
+Question 3: R= 20cm
+R = 2(F)
+F= R/2 -> 20/2 -> 10cm
+Focal length = 10cm
+Question 4: Convex mirror is use as rear-view mirror in vehicies.
+Question 5: The absolute referactive index of a mirror is 1.33.
+Question 6: 3X10⁸ m/s
+Question 7: Power = -2D
+P = 1/F(in m) -> F = 1/P(in meter)
+-1/2 -> -2
+focal length = -2m
+Question 8: sin i / sin r = n₂₁
+Question 9: when light passes one medium to another ray of light bend to another medium.
+Question 10: Convex lens form virtual and errect.
+Question 11: i) The angle of incidence Li is equal to angle of reflection Lr.
+ii) The incident ray, reflected ray and Normal lie on one plain.
+Question 12: Real image | Virtual image
+i) The real image are formed spase person stands at right side so the image is formed at left side | The virtual image are show when object at right so image is formed at right side
+ii) This image is formed when object are our front and real. | This image is formed when object at beyont focus.
+Question 13: The image is formed on C
+and image is virtual & irrect
+The size of image is inlarge in size.
+Question 14: The referactive index of a daimond is 2.42. It means light move 2.42 faster than orignal speed of light.
+We use formula C/V
+C is speed of light in vacume
+v is referactive index of daimond.
+3X10⁸/2.42
+Question 15: C= 3x10⁹m/s
+V= 1.50
+using formula = C/V
+3x10⁸ / 1.50 -> 0.50x10⁸ m/s
+Question 16: F= +15cm
+V= +10cm
+u=
+m=
+using formula -> 1/F = 1/v - 1/u
+m = h'/h = v/u
+1/u = 1/F + 1/v -> 1/15 + 1/10 -> 2+3/30 = 5/30
+M -> -6cm
+m = h'/h = v/u
+m = 10/6 -> =1.6
+m= -1.6
+-ve sing prove image is real and inverted
+Question 17: (a) [image of a ray diagram showing an object beyond 2F₁, with the image forming beyond 2F₂]
+image is formed beyond 2F₂
+(b) [image of a ray diagram showing an object between 2F₁ and F₁, with the image forming between F₂ and 2F₂]
+image is formed between F₂ and 2F₂
+Question 18: h= +5.0cm
+U= -20cm
+M= +30cm
+R= F(2) -> F = R/2 = 30/2 -> +15cm
+F= +15cm
+1/F = 1/v + 1/u -> 1/v = 1/F - 1/u
+1/15 + 1/-20 -> 1/15 - 1/20
+(4-3)/60 = 1/60
+v = -60cm
+h' = -v/u x h -> -(-60)/-20 x 5
+-> -15cm
+h' = -15cm
+Nature:- real and inverted
+Size:- In lauge
+Question 19: nw = 4/3
+ng = 3/2
+ngw = nw + ng
+4/3 + 3/2 -> (2+9)/6
+Law of referaction is. Sin i / Sin r
+17²/81 = 2
+ngw = 2
+Question 20: SI unit = Diopter
+P₁= +2.0D
+P₂= -1.5D
+P = +2.0 + (-1.5)
++2.0 - 1.5
+P = 1.5D
+P = 1/F(in meter) -> F = 1/P(in meter)
+= 1/1.5 = 0.6
+F= 0.6m
+Question 21: (a) in a spherical mirror u is always -ve
+[image of a concave mirror with x and y axes]
+On X the sign is always +ve
+On x' the sing is always -ve
+On y the sing is always +ve
+On y' the sing is always -ve
+Concave mirror
+(b) h= +4.0cm
+u= -25.0cm
+F= -15.0cm
+1/F = 1/v + 1/u -> 1/v = 1/F - 1/u
+1/-15 + 1/+25 -> (-5+3)/75 = -2/75
+v = -37.5cm
+m = h'/u = -v/u
+-> -u/v x h = h'
+-(-37.5)/-25 x 4
+h' = -6cm
+Question 22: (a) [image of a ray diagram for a convex mirror]
+Convex mirror use as rear viw mirror because the wider arear of mirror capture more image than normal mirror
+(b) F= +20cm
+h= +4cm
+v = -10cm
+1/F = 1/v - 1/u -> 1/u = 1/v - 1/F
+1/-10 - 1/20 -> (-1-2)/20 = -1/20
+u = -20cm
+h' -> v/u x h -> -10/-20 x 4 -> h' = -2cm
+4-2 = 2cm
+2cm is hight of image
+Question 23: (a) The optical density is a density in which light travel slower. Mass density is depend on weight more mass density more weight.
+(b) ng = 3/2
+nw = 4/3
+v = (ng)(nw) = 3/2 x 4/3
+v= 2
+C/V = 2x10⁸/2 -> 1x10⁸ m/s
+(c) The light get refractied when travel one rarer medium to other another.
+Question 24: (a) Optical centre is middle point of lens if their light ray pass it go back to same way mean reflected on some way.
+(b) [image of a ray diagram for a convex lens with an object between F₁ and the optical center, forming a virtual image on the same side]
+virtual and errect
+(c) F= 50cm = 0.5m
+P = 1/0.5 = 10/5 = P = 2D
+Question 25: (a) u= -80cm
+v = -20cm
+i) Convex or Concave mirror
+ii) m = h'/h = -v/u = -(-80)/-20 = -4
+m= -4
+iii) -100cm.
+[image of a ray diagram for a concave mirror with an object (candle) placed between C and F, showing image formation]

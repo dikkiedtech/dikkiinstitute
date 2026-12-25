@@ -1,0 +1,199 @@
+Question 1: Work function is the minimum energy required to the photocurrent to lake place eject the metal electron from the metal surface. SI unit: Joule commanly measured in ev
+Question 2: A graph with the y-axis labeled "stoping potential" and the x-axis labeled "intensity of incident radiation". Three straight lines labeled I₁, I₂, and I₃ originate from a single point on the negative y-axis, -V₀, and extend into the first quadrant with positive slopes. Below the graph, it is written: "retarding force" with a left-pointing arrow, and "I₃ > I₂ > I₁".
+Question 3: 1.5 ev
+Question 4: a) Max kinetic energy:-- double because with increase in instens no impact becaus stopping potentiaal does'nt depend on insity of light.
+b) saturation:- no change because with increase in instensity of light there is no change in photocurrent.
+Question 5: macroscopic particles has huge masses and this means they had huge masses momentum and infinetly small wavelenght this is the main reason we don't observe wave like properties in object like cricket balls.
+Question 6: Bohr's second postulate regarding orbital angular momentum of an electron states that electron only rel revolves around the circular orbit and is stable orbit whose angular momentum (l) is constant whole number multipe of h/2π.
+mvr = nh/2π
+h=plank constant
+m=mass
+v=velocity
+Question 7: Physical significance of the negative sign of total energy of an electron is that the electron is bounded by strong positive nucleus with strong force of attraction.
+Question 8: ionization energy of hydrogen atom is defined as the maximum energy required to move electron completely ground state to the infinity.
+Value of electron in the ground state is -13.6V.
+Question 9: Impact perameter is the perpendicular distance from the taragted nucleus to the upcoming α particle. If there is small impact parameter the particle go close to the taragted nucleus and there is for high repulsion occur and if the impact parameter is small the particle will stay from the targted nucleus and less repulsion occurs.
+Question 10: U = -K = -E₀/2
+kinetic energy = -U/2 [at ground state = 13.6V]
+= -(-13.6)/2 = 13.6/2 = 136/(2x10) = 6.8 = 6.8V
+Potential er Total energy = U/2 = -13.6/2 = -6.8V
+Tratio = -1/1
+-1
+Question 11: A graph with the y-axis labeled "stopping potential" and the x-axis labeled "frequncy (v)". Two lines are shown for "Metal I" and "Metal II", starting from the negative y-axis and intersecting the x-axis at V_A and V_B respectively, with V_B > V_A.
+The slope of x interpect shows the frequency
+Question 12: potential difference = 100V
+formula = d = 1.227/√100
+d = 1.227/10
+d = 0.1227 nm
+Question 13: electromagnetic wave theory is unable to explain the instantaneous nature of photoelectric effect as according to this theory It take more than hour or a minute to eject electron but according to photoelectric effect only 10⁻⁹s required to the eject the electron from metal surface.
+Question 14: ΔE = -13.6 Z²/m² - -13.6 Z²/n²
+ΔE = -13.6 Z²/m² + 13.6 Z²/n²
+ΔE = -13.6 (1/m² - 1/n²) ev
+ΔE = -13.6 x Z²(1/n² - 1/m²) x (1.6x10⁻⁹ J)
+hc/λ = -13.6 x Z²(1/n² - 1/m²) x 1.6x10⁻¹⁹
+Question 15: wavelenght = 330nm
+work function = 4.2ev
+h = 6.63 x 10⁻³⁴ J/s
+c = 3x10⁸ m/s
+E = hc/λ
+E = 6.63 x 10⁻³⁴ J/s x 3 x 10⁸ m/s / 330 nm
+E = 6.2 x 10⁻³⁴ J/s x 10⁶ m/s / 100 nm
+E = 6.2 x 10⁻³⁴ x 10⁶
+E = 6.2 x 10⁻²⁸ ev
+As energy applied on the metal surface is more
+No photoelectric effect will not take place.
+Question 16: Distance of closet approach.
+The minimum distance b/w the charged particle and the nuclues where the kinetic energy competely changes to the electrostat potential this is the distance of c closet approach.
+K.E = 1/2 mv²
+P.E = 1/4πε₀ x Ze(2e)/r
+P.E = 1/4πε₀ x Ze x 2e/r
+1/2 mv² = 1/4πε₀ x Ze2e/r
+r = 1/4πε₀ Ze x 2e / mv²
+r = 2Zex2e / 4πε₀ x mv²
+Question 17: NO ANSWER PROVIDED
+Question 18: A graph with the y-axis labeled "stopping potential" and the x-axis labeled "Intensi Incident radiation". Three curves labeled I₁, I₂, and I₃ start from a point -V₀ on the negative y-axis and curve upwards to plateau at different saturation current levels. Below the graph, a left-pointing arrow is labeled "Metarding Force".
+* The photoelectric current increase with increase in accerlating potential
+* Fot cert some stage in certain region the electron are collected at the plate due to the posit negative potential applied
+* wit If we increase photoelectric current accerlating potential will not be increase because electron are collected at plate
+* The max photoelectric energy is saturation energy.
+* Saturation energy is correspondan to the case electron collected at the metal plate.
+* There will be rapid decrease in photocurrent until the it drops to zer at the point -V₀.
+Question 19: NO ANSWER PROVIDED
+Question 20: d = h/mv
+p=mv
+Squaring both side
+p² = m²v²
+divide m on both side
+p²/m = mv²
+divide by 2 on both side
+p²/2m = mv²/2
+1/2 mv² = k.E
+p² = 2mE
+P = √2mE
+P = √2mEV
+d = h/√2mEV
+d = 1.227/√V nm
+Question 21: energy state of hydrogen atom = -13.6 ev
+(a)
+(b)
+Question 22: Bohr second postulate state that electron only revolves around the stable orbit whose angular momentum is constant whole multiple of h/2π.
+mvr = nh/2π
+Louis de Broglie's wave condition states that mvr=nh/2π
+mvr=hλ/vλ
+mvr = hλ/2π
+E = hc/λ
+d = c/v
+mvr = nh/2π
+mvr = hλ/v2π
+r = hc/2πmv²
+mvr = hλ/2πv
+mvr = hc/v2πr
+mv = hc/v2πr
+mv = hc/2πrv
+mv = hλ/2πr
+Question 23: ① Einstein photoelectric equation.
+Einstein photoelectric equation can be defined as the Kineto maximum kinetic energy is equal to difference of the total energy applied as threshold energy.
+k_max = hv - Φ₀
+② k_max = Maximum kinectic energy
+hv = plank constant Total energy applied to eject the electron
+Φ = work function.
+ii) part ① The existence of Threshold energy
+k_max ≥ 0
+k_max hv - Φ₀ = 0
+hv ≥ Φ₀
+v ≥ Φ₀/h
+③ linear relationship between the max K.E and frequency of incident radiation
+k_max = hv - Φ₀
+y = mx - c
+④ electromagnetic wave theory is unable to explain the instantaneous nature of photoelectric effect as according to this theory It take more than hour or a minute to eject electron but according photoelectric effect experiment it only take 10⁻⁹s to eject the metal from the surface.
+C) v = 6.0 x 10¹⁴
+power = 2.0 x 10¹⁴
+① E = hv
+E = 6.63 x 10⁻³⁴ x 6.0 x 10¹⁴
+E = 39.780 x 10⁻²⁰
+E = 3.978 x 10⁻¹⁹ ev
+ii) no of photons emitted per second = P/E = 2.0 x 10¹⁴ / 3.978 x 10⁻¹⁹
+n = 3.978 x 10⁻¹⁹ / 2.0 x 10¹⁴
+n = 1.989 x 10⁻¹⁹ x 10
+n = 1.989 x 10⁻¹⁹ / 10⁶
+n = 1986 x 10⁻¹⁹⁺⁶
+n = 1986 x 10⁻²⁵
+Question 24: ① F = 1/4πε₀ Ze(-e)/r²
+F = 1/4πε₀ Ze²/mv² ... ①
+Applying Bohr's Quantisation rule for angular momentum
+L = mvr = nh/2π
+r = nh/2πmv ... ②
+equating eq ① and ②
+r = 1/4πε₀ Ze²/mv² = nh/2πmv
+v = Ze²/2ε₀nh
+v = e²/2ε₀h x Z/n
+v ∝ Z/n
+r = 1/4πε₀ Ze²/mv²
+r = 1/4πε₀ Ze²/m(Ze²/2ε₀nh)²
+r = ε₀h²n²/πmZe²
+r = ε₀h²/πme² x n²/Z
+r ∝ n²/Z²
+ii) Energy of Electron in n'th orbit
+kinetic energy = 1/2 mv²
+V = Ze²/2ε₀nh
+K.E = 1/2 mv² = 1/2 m(Ze²/2ε₀nh)²
+K.E = me⁴Z²/8ε₀²n²h²
+Potential energy
+P.E = 1/4πε₀ x Ze x -e/r
+P.E = -1/4πε₀ x Ze²/r
+As we know r = ε₀h²n²/πmZe²
+P.E = -1/4πε₀ x Ze²/(ε₀h²n²/πmZe²)
+P.E = -me⁴Z²/4ε₀²n²h²
+Total energy is equal to sum of potential energy and kinetic energy
+T.E = P.E + K.E
+T.E = -me⁴Z²/4ε₀²n²h² + me⁴Z²/8ε₀²n²h²
+T.E = -me⁴Z²/8ε₀²n²h²
+Energy in the n'th orbit E_n'th = -me⁴Z²/8ε₀²n²h²
+E_n = (-me⁴/8ε₀²h²) x Z²/n²
+E_n = -13.6 Z²/n² ev
+Ans:- Lime spectrum of Hydrogen Atom
+Total energy of hydrogen in n'th orbit
+E_n = (-me⁴/8ε₀²h²) x Z²/n²
+E_n = -13.6 Z²/n² ev
+E_n = -13.6 Z²/n² ev
+E_m = -13.6 Z²/m² ev
+ΔE = E_m - E_n
+ΔE = -13.6 Z²/m² - (-13.6 Z²/n²)
+ΔE = -13.6 Z²/m² + 13.6 Z²/n²
+ΔE = -13.6 x Z²(1/m² - 1/n²) ev
+ΔE = -13.6 x Z²(1/m² - 1/n²) x (1.6 x 10⁻¹⁹ J)
+hc/λ = -13.6 x Z²(1/m² - 1/n²) x 1.6 x 10⁻¹⁹
+1/λ = (-13.6 x Z²/hc) (1/m² - 1/n²) x 1.6 x 10⁻¹⁹
+1/λ = (-13.6 x Z² / (6.6 x 10⁻³⁴ x 3 x 10⁸)) (1/m² - 1/n²) x 1.6 x 10⁻¹⁹
+1/λ = 1.0973 x 10⁷ (1/n² - 1/m²)
+R_H = 1.0973 x 10⁷ m⁻¹
+B. Transtions
+Balmer series = visible
+Lyman series = ultravailet rays.
+Transitor
+[A diagram shows energy level transitions for "Palmer series n=2" and "Lyman series n=1". A second, cleaner diagram below shows transitions for "Balmer series n=2" and "Lyman seris n=1".]
+in Byman seris electron jumps from n = 6,5,4,3,2 to n=1
+in Balmer series electron jumps from n=6,5,4,3 to n=2
+Question 25: Photoelectric effect
+[A diagram shows a photon hitting a "Metal surface", with an electron being ejected.]
+Let hv = 3ev
+Thershsed energy Let Φ₀ = 2ev
+In this case we can eject electron because hv > Φ₀
+photoelectric effect is the minimum wavelenght magnitude of wavelengert required to eject the electron from the metal surface.
+[A diagram shows electrons moving from a "Metal plate" towards another plate.]
+The electron with high energy touches the metal plate
+b) stoping potential:- The minimum energy required to stop the photocurrent is stopping potential.
+h/λ = hc - Φ₀
+k_max = hc/λ - Φ₀
+stoping E_v₀ potential
+V₀e = hc - Φ₀
+V₀ = hc/e - Φ₀/e
+c) h₀ = 8.2 x 10¹⁴ Hz
+Φ₀ = 3.3 x 10¹⁴
+E_max = hc - Φ₀
+8.2 x 10¹⁴ - 3.3 x 10¹⁴
+4.9 x 10¹⁴
+iii) h = 6.63 x 10⁻³⁴ J/s
+e = 1.6 x 10⁻¹⁹
+V₀ = hc/e - Φ₀
+V₀ = (6.63 x 10⁻³⁴ x 3 x 10⁸ - 3.3 x 10¹⁴) / 1.6 x 10⁻¹⁹

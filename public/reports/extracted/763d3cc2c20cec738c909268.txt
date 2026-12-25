@@ -1,0 +1,129 @@
+Question 1: Chemical Bond -> The attractive force which Combines all the Constituents (atoms, ions etc) in different chemical Species is known as Chemical Bond
+Atoms Combine, because, every Atom in nature tends to be more stable. it's nature's way of lowering the energy of the System. That's why atoms combines to form molecules.
+
+Question 2: NaCl exists as a highly Stable Solid though the ionization Enthalapy is positive because the sodium ions and the chloride ions pack together and access the endothermic energy too; forming the ions.
+
+Question 3: Bond Order-> Bond order is a Method in which how many electrons can be present between two atoms. Eg - H₂ has 2, N₂ has 3.
+# Bond order increases, bond enthalapy also Increases
+# Bond Bond order increases, bond length decreases
+
+Question 4: Non-Polar Covalent Bond
+# When Covalent Bond is Shared between two Similar atoms.
+# It has equal electronegativity
+# It pushes the electron one to itself.
+
+Polar Covalent Bond
+# When Covalent Bond is Shared between different atoms.
+# It has unequal Electro-negativity.
+# It pushes harder the electron.
+
+Question 5: BeF₂ contains Polar Be-F bonds, yet its net molecular, dipole moment is zero because, it is linear geometry molecular, both are equal and opposite Molecules and they Cancel Each other out.
+
+Question 6: He pictured the atoms in the terms of positively Charged. (nucleus + inner e's). And, the outer. Shell electrons could accomodate eight electrons.
+These eight electrons could specify the surrounding of the cube. Eg:- Na has 1 electron, So, it could specify only one electron.
+
+Question 7: Octet Rule:- It States that the when the electrons revolve around the central atom is eight or less than eight is know as Octet Rule.
+One of its biggest limitation is incomplete hybridisation in which it is less than 8 electrons. cod Eg BF₃, AlCl₃ it has less than 8 electrons.
+
+Question 8: Expanded Octet:- It States that the electron has more than 8 electrons
+Eg:-
+PCl₅ :- It has 12 electrons rather than having 8 electrons.
+H₂So₄ :- it has also more than eight electrons.
+
+Question 9: Lattice Enthalapy :- When an ionic Solid ion is breaks into many gaseous ions is defined as Lattice Enthalapy.
+Because it has real crystals and three dimensional so, it's impossible to Calculate the exact values.
+
+Question 10: Bond Enthalapy:- The Energy required. to form a Compound or to break bond is known as Bond Enthalapy.
+To break C-H Bond, After breaking it depends on the chemical enviornment and rest of the things of the molecule also Changes.
+
+Question 11: Ozone molecule has same bond lengths. It States that bond Order is same but experimentally It proves that Bond pairs are Same.
+
+Question 12: Misconceptions of resonance in molecules are:-
+# It has no higher Energy.
+# Back and forth
+# Equibillium Energy
+# It has Same atoms but not same represen-tation of the electrons.
+# The Molecules do not change their structure from one resonance to another.
+
+Question 13: Using Kossel's approach, He said that the transfer of Valence Shell Can be done the either by the transfer of electrons pairs or by sharing of e's.
+# The Ca is made by losing one electron (cation)
+# The F₂ is made by gaining two electrons (anions)
+# The positive and negative ions held together to form Ca²⁺+ 2F⁻ -> CaF₂
+Kossel's Approach, & States that the Highly electro positive ions like, metal ions and Highly electronegative ions like Halogen. can be held together.
+
+Question 14: Formal Charge :- To Calculate the formal Charge of the Molecule of the atom.
+Single bonded => 6 - 6(1/2)(2) = 6-6x2/2=6-12/2
+Double bonded => 6 - 4 (1/2)(4)
+Central atom => 6-2 (1/2)(6)
+6 - 4 (1/2)(6) = 6 - 4x6/2 = 6-24/2
+6 - 2 (1/2)(4)
+6 - 6 (1/2)(2)
+
+Question 15: Theromodynamic factors that govern the ease of formation of an ionic Compound:-
+# Ionization Enthalapy:- The ease of forming positive ions to neutral gaseous ions by removing the electrons.
+# Electron Gain Enthalapy:- The ease of forming negative ions to neutral gaseous ions by adding the electrons.
+# Lattice Enthalapy:- The three dimensional of positive and negative ions, breaks into separate gaseous ions. When the Solid, ions.
+
+Question 16: Covalent Radius
+# Formed in Bonded Orbitals
+# Overlap of electrons generated
+# The shortest distance between two nuclei.
+
+Van der Waals Radius
+# Formed in Non-Bonded Orbitals.
+# Governed by weak. (No e- Sharing and Overlap).
+# The shortest greatest / longest distance between two nuclei.
+
+Question 17: Dipole Moment :- Through this, We can get know the polarizing degree of the molecule.
+It is defined as the magnitude and the product of the positive negative, central atom.
+# It is defined as Q (Coloumb) and angle of Separation (r)
+# It's S.I. unit is C-m.
+# It is expressed in Debye units (D). 1D = 6.33504 X 10⁻³⁰
+
+Question 18: The unbonded orbitals take more space than the bonded orbitals. Both orbitals have N atom.
+# NH₃ -> It generates the force in same direction, their forces adds together Creating a Strong net pull.
+# NF₃ -> It has equal and opposite forces, so, they cancel each other out.
+
+Question 19: Fajan's Rule -> The Covalent radius of the possite ionic Bond. of the positive electron distorts the cloud of
+Fajan's Rule -> The Covalent radius of the ionic bond of the positive ion distorts the negative Cloud of the electron.
+# Smaller the size of the Cations, more the size of anion.
+# More the Charge on cation, more Will be the polarizing power.
+# The electronic Configuration of the positive ions like Earth metals alkali alkaline has more polarizing power. than the noble gas Configuration
+
+Question 20: NH₃ -> It has one axial bond which push the chemical bond with greater force.
+H₂O -> It has two axial bonds which pushes the Chemical bond with more greater force
+H₂O is smaller angle than NH₃ because it has 2 bonds and it has 1.
+
+Question 21: Hybridisation! - The mixing of different orbitals to create a new individual hybrid Orbital is known as Hybridisation.
+# The number of Orbitals that undergo hybridisation will always equal to the Hybrid Orbitals.
+# The Hybrid Orbitals is for completely equalent in shape and Energy.
+# The Hybrid Orbitals is far more effective than the pure and unbonded Orbitals.
+
+Question 22: Main postulates of VSEPR Theory are:-
+# The Shapes of the molecules based on the electron pairs of the Central atom
+# Generally, the negative electrons tries to push each other away.
+# The Antibonding molecules take more space than the Chemical Bonds.
+# Orbitals tries to settle them as far as possible to find the most stable position.
+# It is not equal for all, it will be in the order:- Lone pair - Lone pair > Lone pair - Bond pair > Bond pair - Bond pair.
+# The triple and double bonds are treated li Single electron pairs.
+# The Orbitals with only antibonding have perfect shape and Energy.
+
+Question 23: # Sp³d hybridisation is formed by mixing one 3s, three 3p and one 3d.
+# Geometry -> Trigonal pyramidal.
+# It is formed by 3 Equatorial and 2 Axial bonds
+-> Axial bonds longer and weaker than the equatorial bonds because:-
+# Axial Bonds experiences the strong repulsion at the angle of 90° - the tight angle of 90° than the Equatorial Bond. (120)
+
+Question 24: The C-C bond double bond, is formed by mixing One 2s and two 2p orbitals to form hybrid Orbitals of sp². and one unhybridized 2pz Orbital. Which is perpendicular to the plane.
+# The C-C bond is formed from head-on-overlap by sp² sp² orbitals.
+# The C-H bond is formed from head-on-overlap by sp²-1s Orbital.
+π-bond -> The C-C double bond is formed Completely by the two unhybridized 2pz orbitals, which is above or below the molecular plane.
+-> 5σ bonds + 1π bond
+
+Question 25: The Oxygen has 8 electronic Configuration of and it has total 16 electrons. The Electron Configuration is:-
+σ1s² σ*1s² σ2s² σ*2s² (σ2pz)² (π2px)² = (π*2px)¹ (π*2py)¹
+# The Bond order will be:- it has total 10 Chemical Bonds and 6 antibonds
+1/2 (Nb-Na)
+= 1/2(10-6)
+1/2 x 4/2 = 2
+# These two unpaired electron- (π*2px = π*py) make these, this orbital a paramagnetic electron Orbital.

@@ -1,0 +1,123 @@
+Question 1: ⓑ 5 X 6.022 X 10²³
+Question 2: ⓓ 1g of Li
+Question 3: ⓒ 2
+Question 4: ⓓ Balmer
+Question 5: ⓒ Fluorine
+Question 6: ⓐ Atomic mass
+Question 7: ⓐ sp
+Question 8: ⓒ Bent / V shaped
+Question 9: ⓒ +6
+Question 10: ⓑ 2H₂O₂ -> 2H₂O + O₂
+Question 11: ⓒ BF₃
+Question 12: ⓐ Position isomerism
+Question 13: ⓐ Both AL ⓐ
+Question 14: ⓐ
+Question 15: ⓒ ⓐ
+Question 16: ⓑ ⓐ
+Question 17: Na₂SO₄ Na₂SO₄ Atomic mass of Na₂SO₄ = 2(23) + 32 + 4(16) = 46 + 32 + 64 = 142
+Na % = 46/142 X 100% -> 30.8%
+S % = 32/142 X 100% ≈ 44.2%
+O % = 64/142 X 100% ≈ 22.3%
+Question 18: Pauli Exclusion ->
+Hund's Rule ->
+Question 19: Be(4) -> 1s²2s²
+B(5) -> 1s²2s²2p¹
+First Ionization enthalpy of Be is greater than B because of its stability. Be is more stable than B so it requires more energy.
+Question 20: ① K₂Cr₂O₇
+2(1) + 2(x) + 7(-2) = 0
+2 + 2x - 14 = 0
+2x = 12
+x = 6
+(ii) KMnO₄
+(1) + x + 4(-2) = 0
+1 + x - 8 = 0
+x = 7
+Question 21: A series of five resonance structures for phenol is drawn, showing the delocalization of a lone pair from the oxygen into the benzene ring, with the negative charge moving from the ortho, to the para, and then to the other ortho position, before returning to the oxygen. A final resonance hybrid is also depicted.
+Question 22: 
+C 12g 54.54% 54.54/12 ≈ 4 4/2 = 2
+H 1g 9.09% 9.09/1 ≈ 9.09 9/2 = 9
+O 16g 36.36% 36.36/16 ≈ 2 2/2 = 1
+mulipy ratio by 2
+C => 2 X 2 = 4
+H => 9/2 X 2 = 9
+O => 1 X 2 = 2
+EF = C₄H₉O₂
+n = Given Mass / Molar Mass = 88 / (1+16+2) = 88/29 ≈ 3
+MF = n X EF
+= 3 X C₄H₉O₂
+= C₁₂H₂₇O₆
+Question 23: λ = h / mv
+= 6.626 X 10⁻³⁴ / (9.1 X 10⁻³¹ X 2.05 X 10⁷)
+= 6.6 X 10⁻³⁴ / (9.1 X 10⁻³¹ X 2.05 X 10⁷)
+= 66 X 10⁻³⁴⁺³¹⁺²⁻⁷ / (91 X 205)
+= 66 X 10⁻⁸ / (91 X 2.05)
+= 66 X 10⁻⁸ / (91 X 205)
+= 0.32 X 10⁻⁸ / 91
+= 32 X 10⁻⁸ / 10² * 91
+= 0.35 X 10⁻¹⁰
+Question 24: (i) Isoelectronic: These are the compounds which contain same no of e⁻.
+For ex Mg²⁺, Ne, Na⁺, F⁻
+(ii) Atomic radius -> It is the distance radius b/w 2 atom
+(iii) It Electronegativity -> It is the tendency to attract the shared pair of e⁻ towards itself.
+Question 25: N₂ e⁻ = 14
+1s² 2s² 2p²
+σ1s² σ*1s² σ2s² σ*2s² π2px² = π2py² σ2pz²
+A molecular orbital diagram for N₂ is drawn, showing the filling of σ1s, σ*1s, σ2s, σ*2s, π2p, and σ2p orbitals.
+Question 26: Cr₂O₇²⁻ + SO₃²⁻ -> Cr³⁺ + SO₄²⁻
+2x + 7(-2) = -2, 2x - 14 = -2, 2x = 12, x=6
+x + 3(-2) = -2, x - 6 = -2, x = 4
+x = 3
+x + 4(-2) = -2, x - 8 = -2, x = 6
+e⁻ gain = 3 X 2
+e⁻ loss = 2 X 3 = 6
+Cr₂O₇²⁻ + SO₃²⁻ -> Cr³⁺ + SO₄²⁻
+2Cr₂O₇²⁻ + 6SO₃²⁻ -> 2Cr³⁺ + 6SO₄²⁻
+16H⁺ + 2Cr₂O₇²⁻ + 6SO₃²⁻ -> 2Cr³⁺ + 6SO₄²⁻ + 8H₂O
+Question 27: Inductive effect -> It is the effect when one more electro-negative element attract the shared pair of e⁻.
+Hδ⁺ — Clδ⁻
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) Lyman
+(ii) v̄ = R(1/n₁² - 1/n₂²)
+(iii) v̄ = 109677 (1/1² - 1/2²) n₁=1 n₂=2
+= 109677 (1 - 1/4)
+= 109677 X -1/4
+= -27419
+Question 30: (i) Because of stronger bonds b/w Hydrogen & oxygen
+(ii) Na 1s²2s²2p⁶3s¹
+Question 31: (i) a
+(ii) This is because wt N⁻ is first period Na has e⁻ config 1s² 2s² 2p⁶ 3s¹. When in 2nd one more e⁻ is added and it becomes 1s² 2s² 2p⁶ 3s² which is more stable than the first period so high -ve electron gain enthalpy
+(iii)
+Sigma bond
+① End to End axial overlap
+② Pure or hybridized atomic orbital
+Pi bond
+① Lateral / Parallel overlap
+② unhybridized p or d orbital only
+Question 32: ⓐ MnO₄⁻ + Br⁻ -> MnO₂ + BrO₃⁻
+x+4(-2) = -1, x=7
+x = -1
+x+2(-2)=0, x=4
+x+3(-2)=-1, x=5
+e⁻ loss = 6
+e⁻ gain = 3 X 2 = 6
+2MnO₄⁻ + Br⁻ -> 2MnO₂ + BrO₃⁻
+2H + 2MnO₄⁻ + Br⁻ -> 2MnO₂ + BrO₃⁻ + H₂O
+ⓑ 2H₂S + SO₂ -> 3S + 2H₂O
+2(1)+2x=0, x=2
+2+2x=0, x=1
+3x=0, x=0
+4(1)+2x=0, x=2
+e⁻ gain = 2
+e⁻ loss = 1
+So H₂S is oxidation Reduction & SO₂ is Reduction oxidation
+Question 33: ⓐ Multiple proportion
+If two elements combine to form more than one compound. The masses of one element that combine with fixed mass of the other element are in the ratio of small whole no
+ⓑ 2H₂ + O₂ -> 2H₂O
+4 16 -> 36
+H₂
+4g of reacts with 16g of O₂
+1g 16/4
+3g 16x3/4 = 12
+∴ for 3 of H₂ we need 12g of O₂ but we ha 29g O₂
+LR = H₂
+4g of reacts with
