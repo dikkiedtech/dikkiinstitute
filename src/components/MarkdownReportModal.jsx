@@ -73,6 +73,29 @@ export default function MarkdownReportModal({
       .split('|')
       .map((c) => c.trim());
 
+  const formatExtractedTranscript = (raw) => {
+    const lines = String(raw || '').replace(/\r\n/g, '\n').split('\n');
+    const out = [];
+    for (const rawLine of lines) {
+      const trimmed = rawLine.trim();
+      // Promote "Question 1: ..." / "Q1: ..." / "Q. 1 ..." lines to clean Typora subheadings
+      const qMatch = trimmed.match(/^(?:Question|Q\.?)\s*(\d+[a-z]?)\s*[:.)]\s*(.*)$/i);
+      if (qMatch) {
+        if (out.length > 0 && out[out.length - 1] !== '') out.push('');
+        out.push(`### Question ${qMatch[1]}`);
+        if (qMatch[2]) out.push(qMatch[2]);
+        continue;
+      }
+      // Make [Diagram ...] placeholders clean italic notes
+      if (/^\[(?:Diagram|Figure|Graph|Sketch|Cross|Table)[^\]]*\]$/i.test(trimmed)) {
+        out.push(`*${trimmed}*`);
+        continue;
+      }
+      out.push(rawLine);
+    }
+    return out.join('\n');
+  };
+
   const renderMarkdown = (rawText) => {
     // Strip YAML frontmatter cleanly if present
     let cleaned = String(rawText || '').replace(/\r\n/g, '\n');
@@ -381,10 +404,10 @@ export default function MarkdownReportModal({
               ) : (
                 <>
                   <div className="rounded-xl bg-teal-50 border border-teal-200 px-3.5 py-2 text-xs text-teal-900 font-semibold">
-                    Extracted transcript of what you wrote on your answer sheet (used for AI step-wise evaluation):
+                    Extracted transcript of what you wrote on your answer sheet (rendered in Typora Markdown + KaTeX):
                   </div>
-                  <div className="rounded-2xl border border-slate-200 bg-slate-50/50 p-4 sm:p-5 whitespace-pre-wrap text-xs sm:text-sm text-slate-800 leading-relaxed font-sans">
-                    {extractedText}
+                  <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 space-y-1">
+                    {renderMarkdown(formatExtractedTranscript(extractedText))}
                   </div>
                 </>
               )}
