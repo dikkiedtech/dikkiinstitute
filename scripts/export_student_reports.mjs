@@ -503,6 +503,51 @@ for (const [skey, smap] of classSubjectTotals.entries()) {
   subjectRankByKey.set(skey, buildRankingMap(smap));
 }
 
+// Pre-load per-question skill/concept maps from _Automation/test_maps/*.map.json
+const TEST_MAPS_DIR = '/Users/gagandeepwadhawan/Library/Mobile Documents/com~apple~CloudDocs/Typora Document/_Automation/test_maps';
+const testMapsIndex = [];
+if (fs.existsSync(TEST_MAPS_DIR)) {
+  for (const f of fs.readdirSync(TEST_MAPS_DIR)) {
+    if (!f.endsWith('.map.json')) continue;
+    try {
+      const m = JSON.parse(fs.readFileSync(path.join(TEST_MAPS_DIR, f), 'utf8'));
+      const qs = Array.isArray(m.questions) ? m.questions : [];
+      if (!qs.length) continue;
+      const skillCounts = {};
+      for (const q of qs) {
+        if (q.skill) skillCounts[q.skill] = (skillCounts[q.skill] || 0) + 1;
+      }
+      testMapsIndex.push({
+        cls: `Class ${m.class}`,
+        subj: normSubj(m.subject),
+        tokens: tokenize(m.test_id || f),
+        questionCount: qs.length,
+        topSkills: Object.entries(skillCounts)
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 5)
+          .map(([skill, count]) => ({ skill, count })),
+      });
+    } catch {}
+  }
+}
+
+function findMappedSkills(cls, subj, title) {
+  const tToks = tokenize(title);
+  if (!tToks.length) return null;
+  const tSet = new Set(tToks);
+  const sNorm = normSubj(subj);
+  let best = null;
+  let bestScore = 0;
+  for (const m of testMapsIndex) {
+    if (m.cls !== cls || m.subj !== sNorm) continue;
+    let inter = 0;
+    for (const tok of m.tokens) if (tSet.has(tok)) inter++;
+    const score = inter / Math.max(1, new Set([...m.tokens, ...tToks]).size);
+    if (score > bestScore) { bestScore = score; best = m; }
+  }
+  return best && bestScore >= 0.40 ? { questionCount: best.questionCount, topSkills: best.topSkills } : null;
+}
+
 // Pre-load assigned subjective tests/worksheets from student_content_assignments
 let allAssignments = [];
 try {
@@ -605,6 +650,7 @@ for (const s of students) {
       reportDetailKey: detailKey,
       answerKeyPath,
       answerKeyType,
+      mappedSkills: tr.source === 'online_mcq' ? null : findMappedSkills(s.cls, tr.subject, tr.title),
     };
   });
 

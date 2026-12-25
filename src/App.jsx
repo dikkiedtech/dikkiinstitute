@@ -109,6 +109,7 @@ export default function App() {
   const [catalogSubject, setCatalogSubject] = useState('all');
   const [homeTab, setHomeTab] = useState('tests'); // tests | reports
   const [reportSort, setReportSort] = useState('newest'); // newest | highest | lowest | subject
+  const [statusFilter, setStatusFilter] = useState('all'); // all | attempted | skipped | pending
   const [studentReports, setStudentReports] = useState([]);
   const [loadingReports, setLoadingReports] = useState(false);
   const [hubReport, setHubReport] = useState(null);
@@ -796,6 +797,50 @@ export default function App() {
                     ))}
                   </div>
 
+                  {/* My Past Reports Status Filter Bar (All | Attempted | Skipped | Pending) */}
+                  {(() => {
+                    const onlineSubj = visibleTests;
+                    const onlineAtt = onlineSubj.filter((t) => studentReports.some((r) => r.testId === t.id)).length;
+                    const onlinePend = Math.max(0, onlineSubj.length - onlineAtt);
+                    const offSubjAll = (hubReport?.subjectiveTests || []).filter((t) => catalogSubject === 'all' || normSubj(t.subject) === catalogSubject);
+                    const offAtt = offSubjAll.filter((t) => !t.isAbsent && t.marks !== null && t.marks !== undefined).length;
+                    const offSkip = offSubjAll.filter((t) => t.isAbsent).length;
+                    const offPend = (hubReport?.assignedSubjectiveTests || []).filter(
+                      (a) => !a.completed && a.status !== 'absent' && (catalogSubject === 'all' || normSubj(a.subject) === catalogSubject)
+                    ).length;
+
+                    const counts = homeTab === 'tests'
+                      ? { all: onlineSubj.length, attempted: onlineAtt, skipped: 0, pending: onlinePend }
+                      : { all: offAtt + offSkip + offPend, attempted: offAtt, skipped: offSkip, pending: offPend };
+
+                    return (
+                      <div className="flex flex-wrap items-center gap-2 pt-1">
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mr-1">
+                          My Past Reports:
+                        </span>
+                        {[
+                          { id: 'all', label: 'All Tests', activeCls: 'bg-slate-900 text-white border-slate-900' },
+                          { id: 'attempted', label: 'Attempted', activeCls: 'bg-emerald-600 text-white border-emerald-600' },
+                          { id: 'skipped', label: 'Skipped', activeCls: 'bg-amber-600 text-white border-amber-600' },
+                          { id: 'pending', label: 'Pending', activeCls: 'bg-indigo-600 text-white border-indigo-600' },
+                        ].map((st) => (
+                          <button
+                            key={st.id}
+                            type="button"
+                            onClick={() => setStatusFilter(st.id)}
+                            className={`px-3 py-1 rounded-full text-[11px] font-bold border transition cursor-pointer ${
+                              statusFilter === st.id
+                                ? st.activeCls
+                                : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                            }`}
+                          >
+                            {st.label} ({counts[st.id]})
+                          </button>
+                        ))}
+                      </div>
+                    );
+                  })()}
+
                   {homeTab === 'tests' ? (
                     <div className="space-y-6">
                       {/* Upcoming / Available Online Tests */}
@@ -813,7 +858,15 @@ export default function App() {
                           </div>
                         ) : (
                           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            {visibleTests.map((t) => {
+                            {visibleTests
+                              .filter((t) => {
+                                const hasAttempt = studentReports.some((r) => r.testId === t.id);
+                                if (statusFilter === 'attempted') return hasAttempt;
+                                if (statusFilter === 'pending') return !hasAttempt;
+                                if (statusFilter === 'skipped') return false;
+                                return true;
+                              })
+                              .map((t) => {
                               const prevAttempt = studentReports.find((r) => r.testId === t.id);
                               return (
                                 <button
@@ -1147,9 +1200,13 @@ export default function App() {
                       })()}
 
                       {/* 4. Assigned Subjective Tests (pending + auto-updated marks once graded!) */}
-                      {hubReport?.assignedSubjectiveTests?.length > 0 && (() => {
+                      {statusFilter !== 'skipped' && hubReport?.assignedSubjectiveTests?.length > 0 && (() => {
                         const filteredAssigned = hubReport.assignedSubjectiveTests.filter(
-                          (a) => catalogSubject === 'all' || normSubj(a.subject) === catalogSubject
+                          (a) =>
+                            (catalogSubject === 'all' || normSubj(a.subject) === catalogSubject) &&
+                            (statusFilter === 'all' ||
+                              (statusFilter === 'pending' && !a.completed && a.status !== 'absent') ||
+                              (statusFilter === 'attempted' && a.completed))
                         );
                         if (filteredAssigned.length === 0) return null;
                         return (
@@ -1208,10 +1265,16 @@ export default function App() {
                         );
                       })()}
 
-                      {/* 5. Subjective Test Reports (from Coaching Hub) with Subject Filter & Sorting */}
-                      {hubReport?.subjectiveTests?.length > 0 && (() => {
+                      {/* 5. Subjective Test Reports (from Coaching Hub) with Subject Filter, Status Filter & Sorting */}
+                      {statusFilter !== 'pending' && hubReport?.subjectiveTests?.length > 0 && (() => {
                         const filteredSubj = hubReport.subjectiveTests
-                          .filter((t) => catalogSubject === 'all' || normSubj(t.subject) === catalogSubject)
+                          .filter((t) => {
+                            const subjOk = catalogSubject === 'all' || normSubj(t.subject) === catalogSubject;
+                            if (!subjOk) return false;
+                            if (statusFilter === 'attempted') return !t.isAbsent && t.marks !== null && t.marks !== undefined;
+                            if (statusFilter === 'skipped') return Boolean(t.isAbsent);
+                            return true;
+                          })
                           .slice()
                           .sort((a, b) => {
                             if (reportSort === 'highest') return (b.pct ?? -1) - (a.pct ?? -1);
@@ -1272,6 +1335,21 @@ export default function App() {
                                     <div className="flex flex-wrap gap-1.5 text-[10.5px] font-semibold">
                                       {t.wrong > 0 && <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700">Wrong: {t.wrong}</span>}
                                       {t.unattempted > 0 && <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">Skipped: {t.unattempted}</span>}
+                                    </div>
+                                  )}
+                                  {t.mappedSkills?.topSkills?.length > 0 && (
+                                    <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+                                      <span className="text-[10px] font-bold uppercase tracking-wide text-slate-400">
+                                        Skills Mapped ({t.mappedSkills.questionCount} Qs):
+                                      </span>
+                                      {t.mappedSkills.topSkills.map((sk) => (
+                                        <span
+                                          key={sk.skill}
+                                          className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-indigo-50 text-indigo-700 border border-indigo-100"
+                                        >
+                                          {sk.skill} ({sk.count})
+                                        </span>
+                                      ))}
                                     </div>
                                   )}
                                   {t.remarks && (
