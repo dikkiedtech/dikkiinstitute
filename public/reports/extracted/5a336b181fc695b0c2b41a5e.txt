@@ -1,0 +1,129 @@
+Question 1: (c) H2
+Question 2: (b) Respiration
+Question 3: (d) 10
+Question 4: (b) $\text{CaSO}_4 \cdot \frac{1}{2}\text{H}_2\text{O}$
+Question 5: (c) $\text{Al}_2\text{O}_3$
+Question 6: (c) Carboxilic acid
+Question 7: (a) 6
+Question 8: (b) Mitrochondria
+Question 9: (c) Synapse
+Question 10: (c) Cytakinin
+Question 11: (d) Pollen grains
+Question 12: (a) 1:2:1
+Question 13: (b) virtual, erect and dimished
+Question 14: (c) Dispersion
+Question 15: (b) 10%
+Question 16: (c) CFCs
+Question 17: (a) Both A and R are true, and R is correct explanation of A
+Question 18: (a)
+Question 19: (c)
+Question 20: (c)
+Question 21: $\text{CuO} + \text{H}_2 \rightarrow \text{Cu} + \text{H}_2\text{O}$
+$\cdot$ $\text{CuO}$ is reduced
+$\cdot$ $\text{H}_2$ is oxidised
+Question 22: Double circulation: It is a process in which deoxygenated blood and oxygenated blood are separated with the help of heart and lungs without double circulation a human being, birds and animals can't live, because muscles needs oxygent to work properly
+Question 23: 
+$$\begin{array}{|c|c|}
+\hline
+\text{binary fission} & \text{multiple fission} \\
+\hline
+\text{It is occurs in green plants} & \text{It occurs in non-green plants} \\
+\hline
+\text{for eg: leaves of trees} & \text{for eg: brown braches of trees} \\
+\hline
+\end{array}$$
+Question 24: Given: $u = -30\text{ cm}$
+$f = -15\text{ cm}$
+To find: $v$ (Image distance)
+$\frac{1}{f} = \frac{1}{v} + \frac{1}{u} \Rightarrow \frac{1}{v} = \frac{1}{f} - \frac{1}{u}$
+$\frac{1}{-15} + \frac{1}{30} \Rightarrow \frac{-2+1}{30} \Rightarrow \frac{-1}{30} = -30\text{ cm}$
+$V = -30\text{ cm}$ As
+Question 25: Joules law: If low amount of joules is passing so less amount of heat is produce. If high amount so amount of heat is produce is more.
+Question 26: 
+$\text{Grass} = \frac{1}{10,000} \times 100$ : Grass use 100 Joules
+$\text{grasshoper} = \frac{10}{100} \times 100$ grasshoper use 10 Joules
+$\text{Frog} = \frac{10}{100} \times 100 = \text{Frog use } 10\text{ Joules}$
+Snake has no energy
+$10\%$ law of energy rule.
+Question 27: (i) $2\text{FeSO}_4 + \text{Heat} \rightarrow \text{FeO} + \text{SO}_2 \uparrow + \text{SO}_3 \uparrow$
+(ii) $2\text{CO}_2 + \text{CaO} \rightarrow 2\text{CaCO}_3 + \text{O}_2 \uparrow$
+(iii) $\text{CaCO}_3 + \text{H}_2\text{O} \rightarrow \text{Ca(OH)}_2 + \text{CO}_2$
+Question 28: $\text{Mg} \Rightarrow 12 \Rightarrow 2,8,2$
+$\text{Mg}$ share its 2 electrons
+$\text{Cl} = 17 \Rightarrow 2,8,7$
+$\text{Cl}$ takes 1 electron
+[Diagrams of electron dot structures for $\text{MgCl}_2$ drawn as shown on the student sheet]
+$\text{Mg}\text{Cl}_2$
+Question 29: [Diagram of Kidney and Nephrons]
+$\cdot$ Human Nephrons absorb all urea from blood
+$\cdot$ Nephrons release urea into water
+$\cdot$ Urine store in urinary bladder
+Question 30: $\cdot$ In a human being 23 pairs of cromosomes are live in which two are sex organs
+Father have X Y chromosomes
+Mother have X X Chromosome
+[Punnett square diagram shown on student sheet]
+Father have $50\%$ probebility to transfer X or Y
+Question 31: Given: $h = +4\text{ cm}$
+$u = -30\text{ cm}$
+$f = -20\text{ cm}$
+To find: position ($v$), nature, hight ($h'$)
+using formula $\frac{1}{f} = \frac{1}{v} - \frac{1}{u} \Rightarrow \frac{1}{v} = \frac{1}{f} + \frac{1}{u}$
+Finding: $\frac{1}{-20} \div \frac{1}{30} \Rightarrow \frac{-3-2}{60} \Rightarrow \frac{-5}{60} \Rightarrow \frac{-1}{12}$
+$v = -12\text{ cm}$
+$m = \frac{h'}{h} = -\frac{v}{u} \Rightarrow h' = h \times \frac{-V}{u} = 4\text{ cm} \times \frac{-(-12)}{-30}$
+$4\text{ cm} \times \frac{-12^6}{30_{-15}} \Rightarrow \frac{24^8}{15_{-5}} = \frac{8}{-5} = -1.6$
+nature: $-$ve sign eassays image is real and inverted.
+image distance: $-12\text{ cm}$
+hight: $-1.6\text{ cm}$
+Question 32: (i) It indicates magnetic field lines starts from north and ends to south.
+(ii) 1. Increase current through battery
+2. Create bigger size of solenoid or create more loops
+Question 33: Left hand rule: Create three fingures of your left hand perpendicular to each.
+$\cdot$ Fore fingure says round of magnetic field
+$\cdot$ Middle fingure says flow of current
+$\cdot$ Thumb shows motion.
+* Mistakes commony done by students:
+The current flow is opposite of electron flow
+For eg: If the current flowing right side So electron flow is to left side
+Question 34: (a) 
+$$\begin{array}{|c|c|}
+\hline
+\text{Calcination} & \text{Roasting} \\
+\hline
+1. \text{ Strongly heating of sulfide ore} & \text{Strongly heating of oxide ore.} \\
+\hline
+2. \text{ It occurs in limited supply of air} & \text{It occurs in air} \\
+\hline
+\text{for ex: heating of AlS} & \text{for ex: Heating of CuO} \\
+\hline
+\end{array}$$
+(b) Thermid reaction: Braking down of soft a material into hard material.
+$\text{Al}_2(\text{SO}_4)_3 + \text{Heat} \rightarrow$
+$2\text{Fe}_2(\text{SO}_4)_3 + \text{Heat} \rightarrow 3\text{FeO} + \text{SO}_2 + \text{SO}_3$
+Question 35: (a) [Flow diagram and sketches of Amoeba nutrition with food particle, nucleus, food vacuole, old food vacuole, fresh food vacuole, and disquished waste]
+(b) Saliva: lubricants food
+$\text{HCl}$: Activate pepsin
+bile juice: Create acidic food into base to Netural.
+Question 36: (a) $R = R_1 + R_2 + R_3$
+$= 6 + 12 + 4$
+$R_{eq} = 22\ \Omega$
+(b) $22\text{ Amphs}$
+(c) $18\text{ Amphs}$
+Question 37: (i) $2\text{Na}\text{Cl}_2 + \text{H}_2\text{O} \rightarrow 2\text{Na(OH)}_2 + 2\text{Cl}_2 + \text{H}_2$
+(ii) Anode: Hydrogen ($\text{H}_2$)
+Cathode: Chlorine ($\text{Cl}_2$)
+(iii) $\text{CO}_2 + \text{Ca(OH)} = \text{CaCO}_3$ quick line
+Question 38: (i) Domaint trait is Tall ($T$) and Round ($R$)
+(ii) $TTRR \times ttrr$
+$TtRr$
+(iii) $9:3:3:1$
+$9\text{ is } TTRR$
+$3\text{ is } TTrr$
+$3\text{ is } ttRR$
+$3\text{ is } ttrr$ [Note: written as $1\text{ is } tt\text{ar}$]
+$\cdot$ Law of dominance: Dominant trait remove the role of ressive trait. If all genotype is ressive so their is function of ressive is seen.
+Question 39: (i) Most colour bends is red
+less colour bend is violet
+(ii) Because red colour has a property to bend more than others
+(iii) $\cdot$ Raindrops in Sky
+$\cdot$ bending, of light.

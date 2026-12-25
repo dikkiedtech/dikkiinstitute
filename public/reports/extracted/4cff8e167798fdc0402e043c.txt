@@ -1,0 +1,172 @@
+Question 1: c) $\text{H}_2$
+Question 2: c) Thermal decomposition of $\text{CaCO}_3$
+Question 3: d) 10
+Question 4: b) $\text{CaSO}_4 \cdot \frac{1}{2}\text{H}_2\text{O}$
+Question 5: c) $\text{Al}_2\text{O}_3$
+Question 6: b) ketone
+Question 7: b) 7
+Question 8: b) Mitochondria
+Question 9: c) synapse
+Question 10: b) Auxin
+Question 11: d) Pollen grains
+Question 12: b) 3:1
+Question 13: b) Virtual, erect and diminished
+Question 14: c) dispersion
+Question 15: b) 10%
+Question 16: c) CFCs
+Question 17: a) A is true, R is true, R is correct explanation of A.
+Question 18: a) A & R are true, R is correct explanation of A.
+Question 19: a) Both A & R are true, R is correct explanation of A.
+Question 20: c) A is true, R is false.
+Question 21: $\text{Oxidised substance} = \text{H}_2$
+$\text{Reduced substance} = \text{CuO}$
+$\text{Type of reaction} \to \text{displacement reaction}$
+Question 22: Double Circulation - It is passing of blood through heart twice during one cardiac cycle. First oxygenated blood pass through heart to body, then deoxygenated blood from body enters in heart for second time and goes to lungs to get oxygenated.
+
+Its Importance:
+- Birds and animals are warm blooded organism, this movement of blood regulates temperature of body.
+- This also lead to formation of energy & prevent mixing of oxygenated & deoxygenated blood.
+- This leads to efficient working of heart.
+Question 23: Function of Placenta
+i) It provides nourishment (glucose & food) to the baby.
+ii) It carries out excretory waste from babies body and then this waste is removed through mothers body.
+Question 24: $\text{given} := \begin{aligned} u &= -30\text{ cm} \\ f &= -15\text{ cm} \end{aligned}$
+
+$\frac{1}{f} = \frac{1}{v} + \frac{1}{u}$
+
+$\frac{1}{-15} = \frac{1}{v} - \frac{1}{30}$
+
+$\frac{1}{v} = \frac{1}{-15} + \frac{1}{30}$
+
+$\frac{1}{v} = \frac{-2 + 1}{30}$
+$\frac{1}{v} = \frac{-1}{30}$
+$\boxed{v = -30\text{ cm}}$
+
+$m = -\frac{v}{u} = \frac{-( -30 )}{+ 30}$
+$\boxed{m = -1}$
+Question 25: Joules law of heating states that heat is directly proportional to square of ammount of current flowing through conduction, directly proportional to resistance directly proportional to time.
+
+$\underline{\underline{\text{Mathematical Representation}}}$
+$H \propto I^2$
+$H \propto R$
+$H \propto t$
+
+$H \propto I^2 R t$
+$H = I^2 R T$
+
+$\text{Two devices} = \text{Heater}, \text{bulb}, \text{iron}$
+Question 26: $\text{energy in grass} = 10,000\text{ J}$
+$\text{energy transferred in grasshopper}$
+$\text{using } 10\% \text{ law}$
+$\frac{10}{100} \times 10,000 = 1000\text{ J}$
+$\text{In frog}$
+$\frac{10}{100} \times 1000 = 100\text{ J}$
+$\text{In Snake}$
+$\frac{10}{100} \times 100 = 10\text{ J energy is available for Snake}$
+$\text{law used} \to 10\% \text{ law}$
+Question 27: 
+i) $2\text{FeSO}_4 \xrightarrow{\Delta} \text{Fe}_2\text{O}_3 + \text{SO}_2 + \text{SO}_3$
+ii) $\text{Ca(OH)}_2 + \text{CO}_2 \to \text{CaCO}_3 + \text{H}_2\text{O}$
+iii) $\text{CaO} + \text{H}_2\text{O} \to \text{Ca(OH)}_2$
+Question 28: 
+[Diagram of Mg transferring electrons to two Cl atoms]
+
+$\text{Mg}^{2+} \quad {}^{\times\times}_{\times}\text{Cl}^{-}_{\times\times} \quad {}^{\times\times}_{\times}\text{Cl}^{-}_{\times\times}$
+$\text{Mg}^{2+}\{\text{Cl}^{-1}\}_2$
+$\text{Mg Cl}_2$
+
+Mg having two valence electron looses it and these electrons are shared with chlorine forming an ionic bond and forms $\text{Mg Cl}_2$
+Question 29: Three main steps in wine formation are:
+i) $\text{Glomerulous filtration} \to \text{glomeroulas}$ is formed in network of cappillaries. & here blood enters and gets filtered, leaving filterate like urea, glucose etc. Here ultra filtration take place as proteins are not filtered.
+ii) $\text{Re absorption}: 99\%$ of useful substances like water, glucose etc are reabsorbed.
+iii) $\text{Tubular secretion}:$ In the filterate surtain substance are secreted to maintain the balance of urine and body fluids and thus urin is formed and is sent to urinary bladder.
+Question 30: Sex of child is determined through the sex chromosomes acquired. mother has $\text{XX}$ chromosomes whereas father has $\text{XY}$ chromosomes.
+- If sperm carrying $\text{X}$ chromosome fertilises egg female is born.
+- If sperm carrying $\text{XY}$ chromosome fertilises egg them male is born.
+
+[Cross Diagram]
+$\text{Parents: } \text{Father (XY)} \quad \text{Child (XX)}$
+$\text{female baby} \quad \text{male baby}$
+
+either sperm carrying $\text{X}$ chromosome will fertilise egg or with $\text{Y}$ chromosome will fertilise egg & both are present in equal amount. Thats why the propaplity of boy or girl is $50\%$.
+Question 31: $\text{given} := \begin{aligned} u &= -30\text{ cm}, & h_o &= 4\text{ cm} \\ f &= +20\text{ cm} \end{aligned}$
+
+$\frac{1}{f} = \frac{1}{v} - \frac{1}{u} \implies \frac{1}{20} = \frac{1}{v} + \frac{1}{30}$
+$= \frac{1}{v} = \frac{1}{20} - \frac{1}{30}$
+$\frac{1}{v} = \frac{3-2}{60} = \frac{1}{60}$
+$v = +60\text{ cm}$
+$m = \frac{v}{u} = \frac{hi}{h_o}$
+$\frac{60}{-30} = \frac{hi}{4}$
+$-8\text{ cm} = hi$
+
+$\text{height of image is } 8\text{ cm}$
+$\left.\begin{aligned}
+\text{Position} &= \text{Beyond } 2f \\
+\text{nature} &= \text{Real \& inverted} \\
+\text{size} &= \text{enlarged}
+\end{aligned}\right\} \text{of image}$
+Question 32: i) The uniform, parallel lines of magnetic field states that the magnetic effect & strength is similar at every point inside the magnet.
+ii) a) Increase the ammount of current flowing through conductor.
+b) Insert a soft iron core inside the solenoid forming an electromagnet.
+Question 33: • Fleming's left hand rule states that an current electricity carrying conductor inside a magnetic field expering force perpendicular to it.
+
+It tells that our thumb points in the direction of force, index finger points in the direction of magnetic field and middle finger points in the direction of current. And these fingers should be of left hand and must be perpendicular to each other.
+• Common mistake students make regarding direction of current a electron flow is that in question it has given the direction of flow of electron and students take it as direction of current which it is not. direction of current is opposite to the direction of flow of electron.
+Question 34: a) $\text{ethenol} + \text{ethenoic acid} \xrightarrow{\text{H}_2\text{SO}_4} \text{ester} + \text{water}$
+$\text{CH}_3\text{CH}_2\text{OH} + \text{CH}_3\text{COOH} \xrightarrow{\text{H}_2\text{SO}_4} \text{CH}_3\text{COOCH}_2\text{CH}_3 + \text{H}_2\text{O}$
+$\text{ester} \implies \text{CH}_3\text{COOCH}_2\text{CH}_3$
+
+b) [Diagram of micelle showing Head, Tail, and dirt/oil]
+
+Soap has two parts head (hydrophylic) & tail (hydrophobic). When soap is applied on a cloth which is dirty. Tail being hydrophobic gets inserted in dirt or oil and head is towards water. This forms micelle when many soap partical gets attached to dirt. When water is thrown this micelles deattach from cloth and thus cloth is cleaned.
+Question 35: a) [Diagram of a flower showing polen grain, Petal, anther, filament, ovule, Ovary, sepat]
+- Ovary changes into fruit
+- ovule changes into seed
+- petals and sepals shed off.
+- zygote turns into embryo.
+
+b) i) It is faster and easier to grow plant in this way.
+ii) Only single parent is required.
+iii) All plants are genetically similar.
+Question 36: i) $\frac{R_{eq}}{1,2} = \frac{1}{R_1} + \frac{1}{R_2} = \frac{1}{R}$
+$= \frac{1}{6} + \frac{1}{12} = \frac{1}{R}$
+$= \frac{3}{12} = \frac{1}{R}$
+$R_{1,2} = 4\ \Omega$
+$R_{eq} = R_{1,2} + R_3 = 4 + 4 = 8\ \Omega$
+ii) $I_1 = \frac{V}{R_1} = \frac{12}{6} = 2\text{ A}$
+$I_2 = \frac{V}{R_2} = \frac{12}{12} = 1\text{ A}$
+$I_3 = \frac{V}{R_3} = \frac{12}{4} = 3\text{ A}$
+$\text{Total current} = 6\text{ A}$
+
+iii) $I_1 = 2\text{ A}$
+$I_2 = 1\text{ A}$
+$P = I^2 R T$
+$P = I^2 R$
+$P = (6)^2 \times 8$
+$P = 36 \times 8$
+$P = 288\text{ Wh}$
+Question 37: i) $2\text{NaCl} + 2\text{H}_2\text{O} \xrightarrow{\text{electricity}} 2\text{NaOH} + \text{H}_2 + \text{Cl}_2$
+ii) $\text{anode} - \text{Chlorine}$
+$\text{Cathode} - \text{Hydrogen}$
+iii) $\text{Bleach is formed}$ (Bleaching powder) (Calcium Oxychloride)
+$\text{Ca(OH)}_2 + \text{Cl}_2 \longrightarrow \text{CaOCl}_2 + \text{H}_2\text{O}$
+Question 38: i) Tall and rounds seeds are the dominant trait. As they were able to express them in $f_1$ generation.
+ii) Four gameter are formed $\text{TR}, \text{Tr}, t\text{R}, tr$
+
+iii) 
+| | TR | Tr | tR | tr |
+|---|---|---|---|---|
+| **TR** | TTRR | TTRr | TtRR | TtRr |
+| **Tr** | TTRr | TTrr | TtRr | Ttrr |
+| **tR** | TtRR | TtRr | ttRR | ttRr |
+| **tr** | TtRr | Ttrr | ttRr | ttrr |
+
+$\text{Phenotype ration} = 9:3:3:1$
+$\text{law} := \text{Law of independent assortment.}$
+Question 39: i) Red color Bends least
+Violet color bends the most
+ii) Red light having higher wavelength bends less whereas violet has less wavelength making it bend more.
+
+iii) [Diagram of two prisms showing white light dispersing and recombining]
+
+We can use a second prism (inverted) and place it aside the first prism when light gets dispersed from first prism enters in second one it will cause the dispersed light to turn back into white light.
