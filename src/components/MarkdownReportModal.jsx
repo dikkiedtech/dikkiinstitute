@@ -73,6 +73,68 @@ export default function MarkdownReportModal({
       .split('|')
       .map((c) => c.trim());
 
+  const parseQuestionSections = (raw, preferSolutions = false) => {
+    let text = String(raw || '').replace(/\r\n/g, '\n');
+    // For combined Question Paper + Marking Scheme markdown files, prefer the Marking Scheme / Solutions section
+    if (preferSolutions) {
+      const splitMatch = text.search(/^#{1,3}\s*(?:marking\s*scheme|answer\s*key|detailed\s*solutions|solutions\s*&|step[- ]wise\s*marking)/im);
+      if (splitMatch !== -1) text = text.slice(splitMatch);
+    }
+    const lines = text.split('\n');
+    const intro = [];
+    const map = new Map();
+    const order = [];
+    let currentNum = null;
+    let buf = [];
+
+    const flush = () => {
+      if (currentNum !== null) {
+        const body = buf.join('\n').trim();
+        if (body) {
+          if (!map.has(currentNum)) order.push(currentNum);
+          map.set(currentNum, map.has(currentNum) ? `${map.get(currentNum)}\n\n${body}` : body);
+        }
+      }
+      buf = [];
+    };
+
+    for (const rawLine of lines) {
+      const trimmed = rawLine.trim();
+      const plain = trimmed.replace(/^\*{1,2}/, '').replace(/\*{1,2}$/, '').replace(/^#{1,4}\s*/, '').trim();
+      // Matches: "Question 1:", "**Question 1:**", "### Q1.", "**Q1.**", "Q.1)", etc.
+      const m = plain.match(/^(?:Question|Q\.?)\s*(\d+)\s*(?:[:.)—–-]|$)(.*)$/i);
+      if (m) {
+        const qNum = String(Number(m[1]));
+        const rest = (m[2] || '').replace(/^\*{1,2}/, '').trim();
+        flush();
+        currentNum = qNum;
+        if (rest) buf.push(rest);
+        continue;
+      }
+      if (currentNum === null) {
+        intro.push(rawLine);
+      } else {
+        buf.push(rawLine);
+      }
+    }
+    flush();
+    return { intro: intro.join('\n').trim(), map, order };
+  };
+
+  const getScoreBadge = (evalBody) => {
+    const m = String(evalBody || '').match(/Marks\s*Awarded\*{0,2}\s*:\s*\*{0,2}\s*([\d.]+)\s*\/\s*([\d.]+)/i);
+    if (!m) return null;
+    const got = Number(m[1]);
+    const max = Number(m[2]);
+    let cls = 'bg-slate-100 text-slate-700 border-slate-200';
+    if (Number.isFinite(got) && Number.isFinite(max) && max > 0) {
+      if (got >= max) cls = 'bg-emerald-100 text-emerald-800 border-emerald-200';
+      else if (got > 0) cls = 'bg-amber-100 text-amber-800 border-amber-200';
+      else cls = 'bg-rose-100 text-rose-800 border-rose-200';
+    }
+    return { label: `${m[1]} / ${m[2]}`, cls };
+  };
+
   const formatExtractedTranscript = (raw) => {
     const lines = String(raw || '').replace(/\r\n/g, '\n').split('\n');
     const out = [];
@@ -459,14 +521,90 @@ export default function MarkdownReportModal({
               )}
             </div>
           ) : activeTab === 'report' ? (
-            <div className="p-5 sm:p-7 space-y-1">
+            <div className="p-5 sm:p-7 space-y-3">
               {loading ? (
                 <div className="py-12 text-center text-sm text-slate-500">Loading detailed evaluation report...</div>
               ) : !content ? (
                 <div className="py-12 text-center text-sm text-slate-500">Detailed report file is not available for this test yet.</div>
-              ) : (
-                renderMarkdown(content)
-              )}
+              ) : (() => {
+                const evalParsed = parseQuestionSections(content, false);
+                const stuParsed = extractedText ? parseQuestionSections(extractedText, false) : { map: new Map() };
+                const keyParsed = (keyMd && answerKeyType === 'md') ? parseQuestionSections(keyMd, true) : { map: new Map() };
+                const useUnified = evalParsed.order.length >= 2 && (stuParsed.map.size > 0 || keyParsed.map.size > 0 || answerKeyPath);
+                if (!useUnified) {
+                  return <div className="space-y-1">{renderMarkdown(content)}</div>;
+                }
+                return (
+                  <div className="space-y-4">
+                    <div className="rounded-xl bg-slate-50 border border-slate-200 px-3.5 py-2.5 flex flex-wrap items-center gap-2 text-[11px] font-semibold text-slate-700">
+                      <span className="text-slate-900 font-bold">Unified Question View:</span>
+                      <span className="px-2 py-0.5 rounded-full bg-white border border-slate-300 text-slate-700">1. Evaluation</span>
+                      <span className="px-2 py-0.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800">2. What You Wrote</span>
+                      <span className="px-2 py-0.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800">3. Answer Key &amp; Marking Scheme</span>
+                    </div>
+                    {evalParsed.intro && (
+                      <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-1 text-xs sm:text-sm">
+                        {renderMarkdown(evalParsed.intro)}
+                      </div>
+                    )}
+                    {evalParsed.order.map((qNum) => {
+                      const evalBody = evalParsed.map.get(qNum) || '';
+                      const stuBody = stuParsed.map.get(qNum) || '';
+                      const keyBody = keyParsed.map.get(qNum) || '';
+                      const badge = getScoreBadge(evalBody);
+                      return (
+                        <div key={`uq-${qNum}`} className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs">
+                          <div className="px-4 py-2.5 bg-slate-900 text-white flex items-center justify-between gap-2">
+                            <span className="text-sm font-extrabold tracking-tight">Question {qNum}</span>
+                            {badge && (
+                              <span className={`px-2.5 py-0.5 rounded-full text-xs font-extrabold border ${badge.cls}`}>
+                                {badge.label}
+                              </span>
+                            )}
+                          </div>
+                          <div className="divide-y divide-slate-200">
+                            <div className="p-4 space-y-1 bg-white">
+                              <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-slate-500 mb-1">
+                                Evaluation &amp; Feedback
+                              </div>
+                              {renderMarkdown(evalBody)}
+                            </div>
+                            {stuBody && (
+                              <div className="p-4 space-y-1 bg-teal-50/40">
+                                <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-teal-800 mb-1">
+                                  What You Wrote (Extracted Answer)
+                                </div>
+                                {renderMarkdown(formatExtractedTranscript(stuBody))}
+                              </div>
+                            )}
+                            {keyBody ? (
+                              <div className="p-4 space-y-1 bg-indigo-50/40">
+                                <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-indigo-800 mb-1">
+                                  Answer Key &amp; Marking Scheme
+                                </div>
+                                {renderMarkdown(keyBody)}
+                              </div>
+                            ) : answerKeyPath && answerKeyType === 'pdf' ? (
+                              <div className="px-4 py-2.5 bg-indigo-50/30 flex flex-wrap items-center justify-between gap-2">
+                                <span className="text-[11px] font-semibold text-indigo-800">
+                                  Answer Key &amp; Marking Scheme is attached as a PDF.
+                                </span>
+                                <button
+                                  type="button"
+                                  onClick={() => setActiveTab('key')}
+                                  className="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold cursor-pointer"
+                                >
+                                  Open Marking Scheme PDF
+                                </button>
+                              </div>
+                            ) : null}
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                );
+              })()}
             </div>
           ) : answerKeyType === 'pdf' ? (
             <iframe
