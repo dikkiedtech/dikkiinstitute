@@ -730,9 +730,9 @@ export default function App() {
                 </div>
               ) : (
                 <>
-                  {/* 2 Primary Sections: Online Tests | Offline Tests */}
+                  {/* 3 Clean Sections: Online Tests | Offline Tests | Performance */}
                   <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-2">
                       <button
                         onClick={() => setHomeTab('tests')}
                         className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
@@ -755,6 +755,16 @@ export default function App() {
                         {((hubReport?.assignedSubjectiveTests?.filter((a) => !a.completed).length || 0) + (hubReport?.subjectiveTests?.length || 0)) > 0
                           ? ` (${(hubReport?.assignedSubjectiveTests?.filter((a) => !a.completed).length || 0) + (hubReport?.subjectiveTests?.length || 0)})`
                           : ''}
+                      </button>
+                      <button
+                        onClick={() => setHomeTab('performance')}
+                        className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                          homeTab === 'performance'
+                            ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
+                            : 'bg-amber-50/70 text-amber-800 border-amber-200 hover:bg-amber-100'
+                        }`}
+                      >
+                        <TrendingUp className="w-3.5 h-3.5" /> Performance
                       </button>
                     </div>
                     <button
@@ -797,8 +807,8 @@ export default function App() {
                     ))}
                   </div>
 
-                  {/* My Past Reports Status Filter Bar (All | Attempted | Skipped | Pending) */}
-                  {(() => {
+                  {/* My Past Reports Status Filter Bar (All | Attempted | Skipped | Pending) — shown on Online & Offline tabs */}
+                  {homeTab !== 'performance' && (() => {
                     const onlineSubj = visibleTests;
                     const onlineAtt = onlineSubj.filter((t) => studentReports.some((r) => r.testId === t.id)).length;
                     const onlinePend = Math.max(0, onlineSubj.length - onlineAtt);
@@ -967,8 +977,10 @@ export default function App() {
                       </div>
                     </div>
                   ) : (
-                    /* OFFLINE TESTS VIEW */
+                    /* OFFLINE TESTS & PERFORMANCE VIEW (split cleanly so Offline Tests never shows long reports above it!) */
                     <div className="space-y-5">
+                      {homeTab === 'performance' && (
+                        <>
                       {/* 0. Cumulative Class Rank Card (All Tests — Privacy-Safe) */}
                       {hubReport?.classRank && (
                         <div className="rounded-2xl border border-amber-200 bg-gradient-to-r from-amber-50 via-yellow-50/60 to-orange-50/50 p-4 sm:p-5 space-y-3">
@@ -1198,7 +1210,11 @@ export default function App() {
                           </div>
                         );
                       })()}
+                        </>
+                      )}
 
+                      {homeTab === 'reports' && (
+                        <>
                       {/* 4. Assigned Subjective Tests (pending + auto-updated marks once graded!) */}
                       {statusFilter !== 'skipped' && hubReport?.assignedSubjectiveTests?.length > 0 && (() => {
                         const filteredAssigned = hubReport.assignedSubjectiveTests.filter(
@@ -1393,8 +1409,12 @@ export default function App() {
                           </div>
                         );
                       })()}
+                        </>
+                      )}
 
-                      {/* 5. Online MCQ Test Reports */}
+                      {homeTab === 'performance' && (
+                        <>
+                      {/* 5. Online MCQ Test Reports Summary (inside Performance) */}
                       <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5 pt-2">
                         <Award className="w-4 h-4 text-indigo-600" />
                         Online MCQ Test Reports
@@ -1504,6 +1524,8 @@ export default function App() {
                           </div>
                         );
                       })()}
+                        </>
+                      )}
                     </div>
                   )}
                 </>
