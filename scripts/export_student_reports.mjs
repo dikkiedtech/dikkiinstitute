@@ -330,6 +330,14 @@ function findAnswerKeyForTest(cls, subj, title, directKeyPath = '', directKeyNam
     if (directRes.answerKeyPath) return directRes;
   }
 
+  // 0c. ANTI-WRONG-KEY GUARD:
+  // If the teacher explicitly linked a specific filename (`answer_key_name`), NEVER silently fall back
+  // to a DIFFERENT paper via loose fuzzy title matching (e.g. two different "Full Syllabus" tests).
+  // Better to show no key than the wrong test's marking scheme!
+  if (directKeyName && String(directKeyName).trim()) {
+    return { answerKeyPath: '', answerKeyType: '' };
+  }
+
   const tTokens = tokenize(title);
   const tTags = extractTags(title);
   if (!tTokens.length && !tTags.isFullSyllabus && !tTags.isMidTerm) {
