@@ -552,6 +552,7 @@ export default function App() {
       accuracy: results.accuracy,
       correct: results.correct,
       wrong: results.wrong,
+      unattempted: results.unattempted,
       unanswered: results.unattempted,
       totalQuestions: testData.questions.length,
       timeTakenSeconds: elapsedSeconds,
@@ -1013,7 +1014,7 @@ export default function App() {
                       {homeTab === 'mistakes' && (() => {
                         const onlineMistakes = studentReports
                           .filter((r) => catalogSubject === 'all' || normSubj(r.subject) === catalogSubject)
-                          .filter((r) => Number(r.wrong || 0) > 0 || Number(r.unattempted || 0) > 0);
+                          .filter((r) => Number(r.wrong || 0) > 0 || Number(r.unattempted ?? r.unanswered ?? 0) > 0);
                         const offlineMistakes = (hubReport?.subjectiveTests || [])
                           .filter((t) => catalogSubject === 'all' || normSubj(t.subject) === catalogSubject)
                           .filter((t) => !t.isAbsent && (t.wrong > 0 || t.unattempted > 0 || (Array.isArray(t.improvements) && t.improvements.length > 0)));
@@ -1021,7 +1022,7 @@ export default function App() {
                           onlineMistakes.reduce((a, r) => a + Number(r.wrong || 0), 0) +
                           offlineMistakes.reduce((a, t) => a + Number(t.wrong || 0), 0);
                         const totalSkipped =
-                          onlineMistakes.reduce((a, r) => a + Number(r.unattempted || 0), 0) +
+                          onlineMistakes.reduce((a, r) => a + Number(r.unattempted ?? r.unanswered ?? 0), 0) +
                           offlineMistakes.reduce((a, t) => a + Number(t.unattempted || 0), 0);
 
                         return (
@@ -1052,7 +1053,7 @@ export default function App() {
                                       <div className="flex flex-wrap items-center gap-1.5 text-[10.5px] font-semibold">
                                         <span className="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-100">{r.subject}</span>
                                         <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700">Wrong: {r.wrong || 0}</span>
-                                        <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">Skipped: {r.unattempted || 0}</span>
+                                        <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">Skipped: {Number(r.unattempted ?? r.unanswered ?? 0)}</span>
                                       </div>
                                       <div className="text-sm font-bold text-slate-900">{r.testTitle || r.testId}</div>
                                     </div>

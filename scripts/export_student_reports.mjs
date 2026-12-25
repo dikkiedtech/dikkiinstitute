@@ -370,6 +370,41 @@ function findAnswerKeyForTest(cls, subj, title, directKeyPath = '') {
   return exportKeyFile(best.absPath);
 }
 
+// Exact mutually exclusive per-question counter from the actual evaluation report text.
+// Guarantee: correct + wrong + unattempted === totalQuestions (never double-counts prose mentions!)
+function computeExactCountsFromReport(raw) {
+  const txt = String(raw || '').replace(/\r\n/g, '\n');
+  const summaryIdx = txt.search(/\n\s*\*{0,2}(?:Key\s+)?(?:Strengths|Areas\s+for\s+Improvement|Weaknesses|Overall\s+Remarks|Conclusion|Final\s+Remarks|Recommendations|Summary\s*:)/i);
+  const qSection = summaryIdx !== -1 ? txt.slice(0, summaryIdx) : txt;
+  const qBlocks = qSection
+    .split(/(?=(?:^|\n)\s*(?:#{1,4}\s*)?\*{0,2}(?:Question|Q\.?)\s*\d+\b)/i)
+    .filter((b) => /(?:Question|Q\.?)\s*\d+/i.test(b.slice(0, 40)));
+  if (qBlocks.length < 2) return null;
+
+  let totalQuestions = 0;
+  let wrong = 0;
+  let unattempted = 0;
+  for (const block of qBlocks) {
+    const mm = block.match(/\*{0,2}(?:Marks\s*Awarded|Score|Marks)\s*:?\*{0,2}\s*:?\s*(\d+(?:\.\d+)?)\s*(?:\/|out\s+of)\s*(\d+(?:\.\d+)?)/i);
+    if (!mm) continue;
+    const got = parseFloat(mm[1]);
+    const outOf = parseFloat(mm[2]);
+    if (!Number.isFinite(got) || !Number.isFinite(outOf) || outOf <= 0 || outOf > 100) continue;
+    totalQuestions++;
+    const errTypeMatch = block.match(/\*{0,2}Error\s*Type\s*:?\*{0,2}\s*:?\s*([^\n]+)/i);
+    const errType = errTypeMatch ? errTypeMatch[1].replace(/\*/g, '').trim().toLowerCase() : '';
+    const fbMatch = block.match(/\*{0,2}Feedback\s*:?\*{0,2}\s*:?\s*([^\n]+)/i);
+    const fbLine = fbMatch ? fbMatch[1].replace(/\*/g, '').trim().toLowerCase() : '';
+    const isSkipped =
+      /\b(?:unattempted|not\s+attempted|left\s+blank|no\s+attempt|skipped|blank)\b/.test(errType) ||
+      (got === 0 && /^(?:the\s+student\s+)?(?:did\s+not\s+attempt|left\s+(?:this|it|the\s+question)\s+blank|not\s+attempted|unattempted|blank|skipped|no\s+answer|no\s+attempt)/.test(fbLine));
+    if (isSkipped) unattempted++;
+    else if (got < outOf) wrong++;
+  }
+  if (totalQuestions === 0) return null;
+  return { totalQuestions, wrong, unattempted };
+}
+
 function readOfflineReportFile(relPath) {
   if (!relPath) return null;
   for (const base of OFFLINE_REPORTS_ROOTS) {
@@ -676,9 +711,10 @@ for (const s of students) {
       ? Math.round(tr.report_pct * 10) / 10
       : (maxM > 0 && tr.marks !== null ? Math.round((tr.marks / maxM) * 1000) / 10 : null);
     let detailKey = '';
+    let mdText = '';
     let extractedTextPath = '';
     if (tr.report_file) {
-      const mdText = readOfflineReportFile(tr.report_file);
+      mdText = readOfflineReportFile(tr.report_file);
       if (mdText) {
         detailKey = sha24(`dikki_detail:${roll}:${tr.tr_id}:${tr.report_file}`);
         fs.writeFileSync(path.join(DETAIL_DIR, `${detailKey}.md`), mdText, 'utf-8');
@@ -699,6 +735,13 @@ for (const s of students) {
     const tRankMap = perTestRanks.get(tr.test_id);
     const testRank = (!tr.is_absent && tr.marks !== null && tRankMap) ? (tRankMap.get(s.id) || null) : null;
 
+    // Recompute exact Wrong / Skipped / Total Questions directly from the detailed report file
+    // so mutually-exclusive counts NEVER double-count skipped questions as wrong or count prose mentions!
+    const exactCounts = mdText ? computeExactCountsFromReport(mdText) : null;
+    const finalWrong = exactCounts ? exactCounts.wrong : (tr.wrong_count || 0);
+    const finalUnattempted = exactCounts ? exactCounts.unattempted : (tr.unattempted_count || 0);
+    const finalTotalQ = exactCounts ? exactCounts.totalQuestions : (tr.total_questions || 0);
+
     return {
       testId: tr.test_id,
       title: tr.title,
@@ -710,9 +753,9 @@ for (const s of students) {
       pct,
       testRank,
       isAbsent: Boolean(tr.is_absent),
-      wrong: tr.wrong_count || 0,
-      unattempted: tr.unattempted_count || 0,
-      totalQuestions: tr.total_questions || 0,
+      wrong: finalWrong,
+      unattempted: finalUnattempted,
+      totalQuestions: finalTotalQ,
       strengths: safeJson(tr.strengths_json, []),
       improvements: safeJson(tr.improvements_json, []),
       remarks: tr.overall_remarks || '',
