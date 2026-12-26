@@ -110,7 +110,35 @@ export default function App() {
   }); // { name, classLevel, rollNo, subjects }
   const [catalogSubject, setCatalogSubject] = useState('all');
   const [homeTab, setHomeTab] = useState('tests'); // tests | reports | mistakes | attendance | performance
-  const [attView, setAttView] = useState('weekly'); // weekly | monthly | daily
+  const [attView, setAttView] = useState('daily'); // daily | weekly | monthly
+  const [targetPct, setTargetPct] = useState(90);
+  const [revisedKeys, setRevisedKeys] = useState({});
+
+  const toggleRevised = (key) => {
+    setRevisedKeys((prev) => {
+      const next = { ...prev, [key]: !prev[key] };
+      if (!next[key]) delete next[key];
+      try {
+        if (verifiedStudent?.rollNo) {
+          localStorage.setItem(`dikki_revised_${normRoll(verifiedStudent.rollNo)}`, JSON.stringify(next));
+        }
+      } catch {}
+      return next;
+    });
+  };
+
+  useEffect(() => {
+    if (!verifiedStudent?.rollNo) {
+      setRevisedKeys({});
+      return;
+    }
+    try {
+      const saved = JSON.parse(localStorage.getItem(`dikki_revised_${normRoll(verifiedStudent.rollNo)}`) || '{}');
+      setRevisedKeys(saved && typeof saved === 'object' ? saved : {});
+    } catch {
+      setRevisedKeys({});
+    }
+  }, [verifiedStudent?.rollNo]);
   const [reportSort, setReportSort] = useState('newest'); // newest | highest | lowest | subject
   const [statusFilter, setStatusFilter] = useState('all'); // all | attempted | skipped | pending
   const [studentReports, setStudentReports] = useState([]);
@@ -1037,9 +1065,27 @@ export default function App() {
                           onlineMistakes.reduce((a, r) => a + Number(r.unattempted ?? r.unanswered ?? 0), 0) +
                           offlineMistakes.reduce((a, t) => a + Number(t.unattempted || 0), 0);
 
+                        // Zero-cost Error-Type Breakdown directly from existing improvement notes & counts
+                        let errConcept = 0, errCalc = 0, errKeyword = 0;
+                        for (const t of offlineMistakes) {
+                          const imps = Array.isArray(t.improvements) ? t.improvements : [];
+                          for (const imp of imps) {
+                            const low = String(imp).toLowerCase();
+                            if (/calc|sign|arith|formula|substitut|error\s+in\s+value|algebra/.test(low)) errCalc++;
+                            else if (/keyword|unit|state\s+symbol|condition|step|label|diagram|incomplete|present/.test(low)) errKeyword++;
+                            else errConcept++;
+                          }
+                        }
+                        const errTotal = errConcept + errCalc + errKeyword + totalSkipped;
+                        const allCards = [
+                          ...onlineMistakes.map((r) => `on:${r.testId}`),
+                          ...offlineMistakes.map((t) => `off:${t.testId || t.title}:${t.date}`),
+                        ];
+                        const revisedCount = allCards.filter((k) => Boolean(revisedKeys[k])).length;
+
                         return (
                           <div className="space-y-4">
-                            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                               <div className="rounded-2xl bg-rose-50 border border-rose-200 p-4">
                                 <div className="text-[10.5px] font-bold uppercase text-rose-700">Total Wrong Qs</div>
                                 <div className="text-2xl font-extrabold text-rose-900 mt-0.5">{totalWrong}</div>
@@ -1048,35 +1094,72 @@ export default function App() {
                                 <div className="text-[10.5px] font-bold uppercase text-amber-800">Total Skipped Qs</div>
                                 <div className="text-2xl font-extrabold text-amber-900 mt-0.5">{totalSkipped}</div>
                               </div>
-                              <div className="rounded-2xl bg-slate-50 border border-slate-200 p-4 col-span-2 sm:col-span-1">
+                              <div className="rounded-2xl bg-slate-50 border border-slate-200 p-4">
                                 <div className="text-[10.5px] font-bold uppercase text-slate-600">Tests With Mistakes</div>
-                                <div className="text-2xl font-extrabold text-slate-900 mt-0.5">{onlineMistakes.length + offlineMistakes.length}</div>
+                                <div className="text-2xl font-extrabold text-slate-900 mt-0.5">{allCards.length}</div>
+                              </div>
+                              <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-4">
+                                <div className="text-[10.5px] font-bold uppercase text-emerald-700">Revised</div>
+                                <div className="text-2xl font-extrabold text-emerald-900 mt-0.5">{revisedCount}/{allCards.length}</div>
                               </div>
                             </div>
+
+                            {errTotal > 0 && (
+                              <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2.5">
+                                <div className="text-xs font-bold uppercase tracking-wider text-slate-600">
+                                  Error-Type Breakdown (How Marks Were Lost)
+                                </div>
+                                <div className="w-full h-3 rounded-full bg-slate-100 overflow-hidden flex">
+                                  {errConcept > 0 && <div className="bg-rose-500 h-full" style={{ width: `${(errConcept / errTotal) * 100}%` }} title="Conceptual Gaps" />}
+                                  {errCalc > 0 && <div className="bg-amber-500 h-full" style={{ width: `${(errCalc / errTotal) * 100}%` }} title="Calculation / Sign Slips" />}
+                                  {errKeyword > 0 && <div className="bg-indigo-500 h-full" style={{ width: `${(errKeyword / errTotal) * 100}%` }} title="Keywords / Units / Steps" />}
+                                  {totalSkipped > 0 && <div className="bg-slate-400 h-full" style={{ width: `${(totalSkipped / errTotal) * 100}%` }} title="Skipped Questions" />}
+                                </div>
+                                <div className="flex flex-wrap gap-3 text-[11px] font-semibold text-slate-700">
+                                  <span className="inline-flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-rose-500" />Conceptual: {errConcept}</span>
+                                  <span className="inline-flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-amber-500" />Calculation/Sign: {errCalc}</span>
+                                  <span className="inline-flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-indigo-500" />Keywords/Units/Steps: {errKeyword}</span>
+                                  <span className="inline-flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-slate-400" />Skipped: {totalSkipped}</span>
+                                </div>
+                              </div>
+                            )}
 
                             {onlineMistakes.length > 0 && (
                               <div className="space-y-2.5">
                                 <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
                                   Online MCQ Mistakes ({onlineMistakes.length})
                                 </h3>
-                                {onlineMistakes.map((r, idx) => (
-                                  <div key={`mk-on-${r.testId}-${idx}`} className="rounded-2xl border border-rose-200 bg-white p-4 flex flex-wrap items-center justify-between gap-3">
+                                {onlineMistakes.map((r, idx) => {
+                                  const rKey = `on:${r.testId}`;
+                                  const isRev = Boolean(revisedKeys[rKey]);
+                                  return (
+                                  <div key={`mk-on-${r.testId}-${idx}`} className={`rounded-2xl border p-4 flex flex-wrap items-center justify-between gap-3 transition ${isRev ? 'border-emerald-200 bg-emerald-50/40' : 'border-rose-200 bg-white'}`}>
                                     <div className="min-w-0 space-y-1">
                                       <div className="flex flex-wrap items-center gap-1.5 text-[10.5px] font-semibold">
                                         <span className="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-100">{r.subject}</span>
                                         <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700">Wrong: {r.wrong || 0}</span>
                                         <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">Skipped: {Number(r.unattempted ?? r.unanswered ?? 0)}</span>
+                                        {isRev && <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">Revised</span>}
                                       </div>
-                                      <div className="text-sm font-bold text-slate-900">{r.testTitle || r.testId}</div>
+                                      <div className={`text-sm font-bold ${isRev ? 'text-slate-600 line-through decoration-emerald-500/60' : 'text-slate-900'}`}>{r.testTitle || r.testId}</div>
                                     </div>
-                                    <button
-                                      onClick={() => openPastReport(r)}
-                                      className="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold cursor-pointer"
-                                    >
-                                      Review Mistakes
-                                    </button>
+                                    <div className="flex flex-wrap items-center gap-2">
+                                      <button
+                                        onClick={() => toggleRevised(rKey)}
+                                        className={`px-2.5 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${isRev ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white text-emerald-700 border-emerald-300 hover:bg-emerald-50'}`}
+                                      >
+                                        {isRev ? 'Revised' : 'Mark Revised'}
+                                      </button>
+                                      <button
+                                        onClick={() => openPastReport(r)}
+                                        className="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold cursor-pointer"
+                                      >
+                                        Review Mistakes
+                                      </button>
+                                    </div>
                                   </div>
-                                ))}
+                                  );
+                                })}
                               </div>
                             )}
 
@@ -1085,8 +1168,11 @@ export default function App() {
                                 <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
                                   Offline Test Mistakes &amp; Revisions ({offlineMistakes.length})
                                 </h3>
-                                {offlineMistakes.map((t, idx) => (
-                                  <div key={`mk-off-${idx}`} className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2.5">
+                                {offlineMistakes.map((t, idx) => {
+                                  const rKey = `off:${t.testId || t.title}:${t.date}`;
+                                  const isRev = Boolean(revisedKeys[rKey]);
+                                  return (
+                                  <div key={`mk-off-${idx}`} className={`rounded-2xl border p-4 space-y-2.5 transition ${isRev ? 'border-emerald-200 bg-emerald-50/40' : 'border-slate-200 bg-white'}`}>
                                     <div className="flex flex-wrap items-start justify-between gap-2">
                                       <div className="min-w-0 space-y-1">
                                         <div className="flex flex-wrap items-center gap-1.5 text-[10.5px] font-semibold">
@@ -1094,8 +1180,9 @@ export default function App() {
                                           <span className="text-slate-400">{t.date}</span>
                                           {t.wrong > 0 && <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700">Wrong: {t.wrong}</span>}
                                           {t.unattempted > 0 && <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">Skipped: {t.unattempted}</span>}
+                                          {isRev && <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">Revised</span>}
                                         </div>
-                                        <div className="text-sm font-bold text-slate-900">{t.title}</div>
+                                        <div className={`text-sm font-bold ${isRev ? 'text-slate-600 line-through decoration-emerald-500/60' : 'text-slate-900'}`}>{t.title}</div>
                                       </div>
                                       <div className="text-sm font-extrabold text-slate-800">{t.marks ?? '—'} / {t.maxMarks || '—'}</div>
                                     </div>
@@ -1107,6 +1194,12 @@ export default function App() {
                                       </ul>
                                     )}
                                     <div className="flex flex-wrap gap-2">
+                                      <button
+                                        onClick={() => toggleRevised(rKey)}
+                                        className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition cursor-pointer ${isRev ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white text-emerald-700 border-emerald-300 hover:bg-emerald-50'}`}
+                                      >
+                                        {isRev ? 'Revised' : 'Mark Revised'}
+                                      </button>
                                       {t.reportDetailKey && (
                                         <button onClick={() => openOfflineReport(t, 'report')} className="px-2.5 py-1 rounded-lg bg-slate-900 text-white text-[11px] font-bold cursor-pointer">
                                           Detailed Report
@@ -1124,7 +1217,8 @@ export default function App() {
                                       )}
                                     </div>
                                   </div>
-                                ))}
+                                  );
+                                })}
                               </div>
                             )}
 
@@ -1139,46 +1233,81 @@ export default function App() {
 
                       {homeTab === 'attendance' && (() => {
                         const att = hubReport?.attendance;
-                        const overall = att?.overall || { total: 0, present: 0, late: 0, absent: 0, leftEarly: 0, attended: 0, pct: null, comments: [] };
+                        const summary = hubReport?.attendanceSummary || att?.overall || {
+                          total: 0, present: 0, absent: 0, late: 0, leftEarly: 0, pct: 0,
+                        };
+                        const rawLog = Array.isArray(hubReport?.attendanceLog) && hubReport.attendanceLog.length > 0
+                          ? hubReport.attendanceLog
+                          : (att?.records || []);
+                        const records = rawLog.slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
                         const weekly = att?.weekly || [];
                         const monthly = att?.monthly || [];
-                        const records = att?.records || [];
+
+                        const fmtDMY = (iso) => {
+                          const p = String(iso || '').slice(0, 10).split('-');
+                          return p.length === 3 ? `${p[2]}-${p[1]}-${p[0]}` : iso;
+                        };
+                        const getMonday = (d) => {
+                          const dt = new Date(d.getTime());
+                          const day = dt.getDay();
+                          const diff = day === 0 ? -6 : 1 - day;
+                          dt.setDate(dt.getDate() + diff);
+                          return dt.toISOString().slice(0, 10);
+                        };
+                        const thisWeekStart = getMonday(new Date());
+                        const latestWeekStart = weekly[0]?.weekStart || thisWeekStart;
+                        const activeWeekStart = records.some((r) => String(r.date || '') >= thisWeekStart) ? thisWeekStart : latestWeekStart;
+                        const weekRemarks = records.filter((r) => r.note && String(r.note).trim() && String(r.date || '') >= activeWeekStart);
 
                         return (
                           <div className="space-y-4">
-                            {/* Summary KPI Strip */}
+                            {/* Top KPI Strip: Present %, Total Classes, Absent, Late, Left Early */}
                             <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
                               <div className="rounded-2xl bg-teal-50 border border-teal-200 p-4">
-                                <div className="text-[10.5px] font-bold uppercase text-teal-700">Attendance %</div>
+                                <div className="text-[10.5px] font-bold uppercase text-teal-700">Present %</div>
                                 <div className="text-2xl font-extrabold text-teal-900 mt-0.5">
-                                  {overall.pct !== null ? `${overall.pct}%` : '—'}
+                                  {summary.total > 0 ? `${summary.pct ?? 0}%` : '—'}
                                 </div>
-                                <div className="text-[11px] text-teal-700 font-semibold">{overall.attended}/{overall.total} days</div>
                               </div>
-                              <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-4">
-                                <div className="text-[10.5px] font-bold uppercase text-emerald-700">Present</div>
-                                <div className="text-2xl font-extrabold text-emerald-900 mt-0.5">{overall.present}</div>
+                              <div className="rounded-2xl bg-slate-50 border border-slate-200 p-4">
+                                <div className="text-[10.5px] font-bold uppercase text-slate-600">Total Classes</div>
+                                <div className="text-2xl font-extrabold text-slate-900 mt-0.5">{summary.total || 0}</div>
                               </div>
                               <div className="rounded-2xl bg-rose-50 border border-rose-200 p-4">
                                 <div className="text-[10.5px] font-bold uppercase text-rose-700">Absent</div>
-                                <div className="text-2xl font-extrabold text-rose-900 mt-0.5">{overall.absent}</div>
+                                <div className="text-2xl font-extrabold text-rose-900 mt-0.5">{summary.absent || 0}</div>
                               </div>
                               <div className="rounded-2xl bg-amber-50 border border-amber-200 p-4">
                                 <div className="text-[10.5px] font-bold uppercase text-amber-800">Late</div>
-                                <div className="text-2xl font-extrabold text-amber-900 mt-0.5">{overall.late}</div>
+                                <div className="text-2xl font-extrabold text-amber-900 mt-0.5">{summary.late || 0}</div>
                               </div>
                               <div className="rounded-2xl bg-orange-50 border border-orange-200 p-4 col-span-2 sm:col-span-1">
                                 <div className="text-[10.5px] font-bold uppercase text-orange-800">Left Early</div>
-                                <div className="text-2xl font-extrabold text-orange-900 mt-0.5">{overall.leftEarly}</div>
+                                <div className="text-2xl font-extrabold text-orange-900 mt-0.5">{summary.leftEarly || 0}</div>
                               </div>
                             </div>
 
-                            {/* View Toggle: Weekly | Monthly | Daily Log */}
+                            {/* Compact "Teacher Remarks This Week" Callout */}
+                            {weekRemarks.length > 0 && (
+                              <div className="rounded-2xl bg-indigo-50/80 border border-indigo-200 p-4 space-y-1.5">
+                                <div className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-800 flex items-center gap-1.5">
+                                  <MessageSquare className="w-4 h-4 text-indigo-600" />
+                                  Teacher Remarks This Week ({weekRemarks.length})
+                                </div>
+                                {weekRemarks.map((c, idx) => (
+                                  <div key={idx} className="text-xs text-indigo-950 leading-relaxed">
+                                    <span className="font-bold">{fmtDMY(c.date)}:</span> {c.note}
+                                  </div>
+                                ))}
+                              </div>
+                            )}
+
+                            {/* View Toggle: Daily (DD-MM-YYYY) | Weekly | Monthly */}
                             <div className="flex flex-wrap items-center gap-2">
                               {[
+                                { id: 'daily', label: `Daily Log (${records.length})` },
                                 { id: 'weekly', label: `Weekly (${weekly.length})` },
                                 { id: 'monthly', label: `Monthly (${monthly.length})` },
-                                { id: 'daily', label: `Daily Log (${records.length})` },
                               ].map((v) => (
                                 <button
                                   key={v.id}
@@ -1194,7 +1323,7 @@ export default function App() {
                               ))}
                             </div>
 
-                            {overall.total === 0 ? (
+                            {summary.total === 0 ? (
                               <div className="py-10 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
                                 No attendance records marked yet for this student.
                               </div>
@@ -1204,7 +1333,7 @@ export default function App() {
                                   <div key={w.weekStart} className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2.5">
                                     <div className="flex flex-wrap items-center justify-between gap-2">
                                       <div>
-                                        <div className="text-sm font-bold text-slate-900">Week: {w.weekStart} → {w.weekEnd}</div>
+                                        <div className="text-sm font-bold text-slate-900">Week: {fmtDMY(w.weekStart)} → {fmtDMY(w.weekEnd)}</div>
                                         <div className="text-[11px] text-slate-500">Attended {w.attended} of {w.total} class(es)</div>
                                       </div>
                                       <span className={`px-3 py-1 rounded-full text-xs font-extrabold border ${
@@ -1226,12 +1355,9 @@ export default function App() {
                                     </div>
                                     {Array.isArray(w.comments) && w.comments.length > 0 && (
                                       <div className="rounded-xl bg-indigo-50/60 border border-indigo-200 p-3 space-y-1.5">
-                                        <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-indigo-800 flex items-center gap-1">
-                                          <MessageSquare className="w-3.5 h-3.5" /> Teacher&apos;s Daily Comments This Week
-                                        </div>
                                         {w.comments.map((c, idx) => (
                                           <div key={idx} className="text-xs text-slate-800 leading-relaxed">
-                                            <span className="font-bold text-indigo-900">{c.date}{c.subject ? ` · ${c.subject}` : ''}:</span> {c.note}
+                                            <span className="font-bold text-indigo-900">{fmtDMY(c.date)}:</span> {c.note}
                                           </div>
                                         ))}
                                       </div>
@@ -1265,58 +1391,50 @@ export default function App() {
                                       {m.late > 0 && <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">Late: {m.late}</span>}
                                       {m.leftEarly > 0 && <span className="px-2 py-0.5 rounded-full bg-orange-50 text-orange-800 border border-orange-200">Left Early: {m.leftEarly}</span>}
                                     </div>
-                                    {Array.isArray(m.comments) && m.comments.length > 0 && (
-                                      <div className="rounded-xl bg-indigo-50/60 border border-indigo-200 p-3 space-y-1.5">
-                                        <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-indigo-800 flex items-center gap-1">
-                                          <MessageSquare className="w-3.5 h-3.5" /> Teacher Comments ({m.comments.length})
-                                        </div>
-                                        {m.comments.slice(0, 10).map((c, idx) => (
-                                          <div key={idx} className="text-xs text-slate-800 leading-relaxed">
-                                            <span className="font-bold text-indigo-900">{c.date}{c.subject ? ` · ${c.subject}` : ''}:</span> {c.note}
-                                          </div>
-                                        ))}
-                                      </div>
-                                    )}
                                   </div>
                                 ))}
                               </div>
                             ) : (
                               <div className="space-y-2">
-                                {records.map((r, idx) => (
-                                  <div key={`${r.date}-${idx}`} className="rounded-2xl border border-slate-200 bg-white p-3.5 space-y-1.5">
-                                    <div className="flex flex-wrap items-center justify-between gap-2">
-                                      <div className="flex flex-wrap items-center gap-1.5">
-                                        <span className="text-xs font-extrabold text-slate-900">{r.date}</span>
-                                        {r.subject && (
-                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-700 border border-slate-200">
-                                            {r.subject}
+                                {records.map((r, idx) => {
+                                  const st = String(r.status || 'present').toLowerCase();
+                                  const isLeftEarly = r.leftEarly === true || r.leftEarly === 1;
+                                  return (
+                                    <div key={`${r.date}-${idx}`} className="rounded-2xl border border-slate-200 bg-white p-3.5 space-y-1.5">
+                                      <div className="flex flex-wrap items-center justify-between gap-2">
+                                        <div className="flex flex-wrap items-center gap-2">
+                                          <span className="text-xs sm:text-sm font-extrabold text-slate-900">{fmtDMY(r.date)}</span>
+                                          {r.subject && (
+                                            <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-700 border border-slate-200">
+                                              {r.subject}
+                                            </span>
+                                          )}
+                                          {r.topic && <span className="text-xs text-slate-500">{r.topic}</span>}
+                                        </div>
+                                        <div className="flex flex-wrap items-center gap-1.5">
+                                          <span className={`px-2.5 py-0.5 rounded-full text-[10.5px] font-bold border capitalize ${
+                                            st === 'present' ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                                              : st === 'late' ? 'bg-amber-50 text-amber-800 border-amber-200'
+                                                : 'bg-rose-50 text-rose-800 border-rose-200'
+                                          }`}>
+                                            {st === 'late' ? 'Late' : st === 'absent' ? 'Absent' : 'Present'}
                                           </span>
-                                        )}
-                                        {r.topic && <span className="text-xs text-slate-600">{r.topic}</span>}
+                                          {isLeftEarly && (
+                                            <span className="px-2.5 py-0.5 rounded-full text-[10.5px] font-bold bg-orange-50 text-orange-800 border border-orange-200">
+                                              Left Early
+                                            </span>
+                                          )}
+                                        </div>
                                       </div>
-                                      <div className="flex flex-wrap items-center gap-1.5">
-                                        <span className={`px-2.5 py-0.5 rounded-full text-[10.5px] font-bold border capitalize ${
-                                          r.status === 'present' ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
-                                            : r.status === 'late' ? 'bg-amber-50 text-amber-800 border-amber-200'
-                                              : 'bg-rose-50 text-rose-800 border-rose-200'
-                                        }`}>
-                                          {r.status}
-                                        </span>
-                                        {r.leftEarly && (
-                                          <span className="px-2.5 py-0.5 rounded-full text-[10.5px] font-bold bg-orange-50 text-orange-800 border border-orange-200">
-                                            Left Early
-                                          </span>
-                                        )}
-                                      </div>
+                                      {r.note && String(r.note).trim() && (
+                                        <div className="rounded-lg bg-indigo-50/70 border border-indigo-100 px-3 py-1.5 text-xs text-indigo-950 flex items-start gap-1.5">
+                                          <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
+                                          <span><strong>Remark:</strong> {r.note}</span>
+                                        </div>
+                                      )}
                                     </div>
-                                    {r.note && (
-                                      <div className="rounded-lg bg-indigo-50/70 border border-indigo-100 px-3 py-1.5 text-xs text-indigo-950 flex items-start gap-1.5">
-                                        <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
-                                        <span><strong>Comment:</strong> {r.note}</span>
-                                      </div>
-                                    )}
-                                  </div>
-                                ))}
+                                  );
+                                })}
                               </div>
                             )}
                           </div>
@@ -1325,6 +1443,98 @@ export default function App() {
 
                       {homeTab === 'performance' && (
                         <>
+                      {/* Phase 1: Score Trend Line Chart + Target Score Meter (Zero AI Cost) */}
+                      {(() => {
+                        const trendPts = (hubReport?.subjectiveTests || [])
+                          .filter((t) => !t.isAbsent && t.pct !== null && t.pct !== undefined && (catalogSubject === 'all' || normSubj(t.subject) === catalogSubject))
+                          .slice()
+                          .sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')))
+                          .slice(-12);
+                        const avgPct = trendPts.length > 0
+                          ? Math.round((trendPts.reduce((acc, t) => acc + Number(t.pct || 0), 0) / trendPts.length) * 10) / 10
+                          : (hubReport?.analysis?.overallAvg ?? null);
+                        if (trendPts.length === 0 && avgPct === null) return null;
+
+                        const gap = avgPct !== null ? Math.max(0, Math.round((targetPct - avgPct) * 10) / 10) : 0;
+                        const W = 560, H = 150, padX = 28, padY = 18;
+                        const plotW = W - padX * 2, plotH = H - padY * 2;
+                        const coords = trendPts.map((pt, idx) => {
+                          const x = trendPts.length === 1 ? W / 2 : padX + (idx / (trendPts.length - 1)) * plotW;
+                          const y = padY + plotH - (Math.max(0, Math.min(100, Number(pt.pct))) / 100) * plotH;
+                          return { x, y, pct: Number(pt.pct), label: String(pt.date || '').slice(5) };
+                        });
+                        const polyline = coords.map((c) => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
+                        const targetY = padY + plotH - (targetPct / 100) * plotH;
+
+                        return (
+                          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+                            {trendPts.length >= 2 && (
+                              <div className="lg:col-span-2 rounded-2xl border border-slate-200 bg-white p-4 space-y-2">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                  <div className="text-xs font-bold uppercase tracking-wider text-slate-600">
+                                    Score Trend ({catalogSubject === 'all' ? 'All Subjects' : catalogSubject})
+                                  </div>
+                                  <span className="text-[11px] font-semibold text-indigo-700">Last {trendPts.length} graded tests</span>
+                                </div>
+                                <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto block" role="img" aria-label="Score trend chart">
+                                  {[25, 50, 75, 100].map((v) => {
+                                    const gy = padY + plotH - (v / 100) * plotH;
+                                    return (
+                                      <g key={v}>
+                                        <line x1={padX} y1={gy} x2={W - padX} y2={gy} stroke="#e2e8f0" strokeWidth="1" />
+                                        <text x="4" y={gy + 3} fontSize="9.5" fill="#64748b">{v}%</text>
+                                      </g>
+                                    );
+                                  })}
+                                  <line x1={padX} y1={targetY} x2={W - padX} y2={targetY} stroke="#10b981" strokeWidth="1.2" strokeDasharray="4 4" />
+                                  <polyline points={polyline} fill="none" stroke="#4f46e5" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                                  {coords.map((c, idx) => (
+                                    <g key={idx}>
+                                      <circle cx={c.x} cy={c.y} r="3.8" fill="#ffffff" stroke="#4f46e5" strokeWidth="2.2" />
+                                      <text x={c.x} y={c.y - 7} fontSize="9" fontWeight="700" textAnchor="middle" fill="#1e293b">{Math.round(c.pct)}%</text>
+                                      <text x={c.x} y={H - 3} fontSize="8.5" textAnchor="middle" fill="#64748b">{c.label}</text>
+                                    </g>
+                                  ))}
+                                </svg>
+                              </div>
+                            )}
+                            {avgPct !== null && (
+                              <div className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50/80 to-white p-4 flex flex-col justify-between space-y-3">
+                                <div>
+                                  <div className="text-[11px] font-bold uppercase tracking-wider text-indigo-700">Target Score Meter</div>
+                                  <div className="mt-1 flex items-baseline gap-2">
+                                    <span className="text-3xl font-black text-slate-900">{avgPct}%</span>
+                                    <span className="text-xs font-semibold text-slate-500">→ {targetPct}% target</span>
+                                  </div>
+                                  <div className="w-full h-3 rounded-full bg-slate-200/80 overflow-hidden mt-2.5">
+                                    <div
+                                      className={`h-full rounded-full transition-all ${avgPct >= targetPct ? 'bg-emerald-500' : 'bg-indigo-600'}`}
+                                      style={{ width: `${Math.min(100, (avgPct / targetPct) * 100)}%` }}
+                                    />
+                                  </div>
+                                  <div className="mt-2 text-xs font-semibold text-slate-600">
+                                    {gap === 0 ? 'Goal achieved! Keep pushing!' : `${gap}% away from your ${targetPct}% target`}
+                                  </div>
+                                </div>
+                                <div className="flex flex-wrap gap-1.5">
+                                  {[80, 85, 90, 95].map((tVal) => (
+                                    <button
+                                      key={tVal}
+                                      onClick={() => setTargetPct(tVal)}
+                                      className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition cursor-pointer ${
+                                        targetPct === tVal ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                                      }`}
+                                    >
+                                      {tVal}%
+                                    </button>
+                                  ))}
+                                </div>
+                              </div>
+                            )}
+                          </div>
+                        );
+                      })()}
+
                       {/* 0. Cumulative Class Rank Card (All Tests — Privacy-Safe) */}
                       {hubReport?.classRank && (
                         <div className="rounded-2xl border border-amber-200 bg-gradient-to-r from-amber-50 via-yellow-50/60 to-orange-50/50 p-4 sm:p-5 space-y-3">
