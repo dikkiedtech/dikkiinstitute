@@ -1016,6 +1016,16 @@ export default function App() {
                               <Calendar className="w-3.5 h-3.5" /> Attendance &amp; Report
                             </button>
                             <button
+                              onClick={() => setHomeTab(isTestReportsTab ? homeTab : 'tests')}
+                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
+                                isTestReportsTab
+                                  ? 'bg-slate-900 text-white shadow-sm'
+                                  : 'text-slate-700 hover:bg-white/80 hover:text-slate-900'
+                              }`}
+                            >
+                              <BookOpen className="w-3.5 h-3.5" /> Test Reports ({onlineCount + offlineCount})
+                            </button>
+                            <button
                               onClick={() => setHomeTab('performance')}
                               className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
                                 homeTab === 'performance'
@@ -1034,16 +1044,6 @@ export default function App() {
                               }`}
                             >
                               <AlertTriangle className="w-3.5 h-3.5" /> Mistakes
-                            </button>
-                            <button
-                              onClick={() => setHomeTab(isTestReportsTab ? homeTab : 'tests')}
-                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
-                                isTestReportsTab
-                                  ? 'bg-slate-900 text-white shadow-sm'
-                                  : 'text-slate-700 hover:bg-white/80 hover:text-slate-900'
-                              }`}
-                            >
-                              <BookOpen className="w-3.5 h-3.5" /> Test Reports ({onlineCount + offlineCount})
                             </button>
                           </div>
                         </div>
