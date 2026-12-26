@@ -820,7 +820,7 @@ export default function App() {
                             : 'bg-teal-50/70 text-teal-800 border-teal-200 hover:bg-teal-100'
                         }`}
                       >
-                        <Calendar className="w-3.5 h-3.5" /> Attendance
+                        <Calendar className="w-3.5 h-3.5" /> Attendance &amp; Report
                         {hubReport?.attendance?.overall?.pct !== null && hubReport?.attendance?.overall?.pct !== undefined
                           ? ` (${hubReport.attendance.overall.pct}%)`
                           : ''}
@@ -1292,7 +1292,7 @@ export default function App() {
                               <div className="rounded-2xl bg-indigo-50/80 border border-indigo-200 p-4 space-y-1.5">
                                 <div className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-800 flex items-center gap-1.5">
                                   <MessageSquare className="w-4 h-4 text-indigo-600" />
-                                  Teacher Remarks This Week ({weekRemarks.length})
+                                  Daily Teacher Comments This Week ({weekRemarks.length})
                                 </div>
                                 {weekRemarks.map((c, idx) => (
                                   <div key={idx} className="text-xs text-indigo-950 leading-relaxed">
@@ -1426,10 +1426,14 @@ export default function App() {
                                           )}
                                         </div>
                                       </div>
-                                      {r.note && String(r.note).trim() && (
+                                      {r.note && String(r.note).trim() ? (
                                         <div className="rounded-lg bg-indigo-50/70 border border-indigo-100 px-3 py-1.5 text-xs text-indigo-950 flex items-start gap-1.5">
                                           <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
-                                          <span><strong>Remark:</strong> {r.note}</span>
+                                          <span><strong>Teacher&apos;s Daily Comment:</strong> {r.note}</span>
+                                        </div>
+                                      ) : (
+                                        <div className="text-[11px] text-slate-400 italic pl-0.5">
+                                          No teacher comment for this day.
                                         </div>
                                       )}
                                     </div>
