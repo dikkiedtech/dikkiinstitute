@@ -770,84 +770,197 @@ export default function App() {
                 </div>
               ) : (
                 <>
-                  {/* 3 Clean Sections: Online Tests | Offline Tests | Performance */}
-                  <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <button
-                        onClick={() => setHomeTab('tests')}
-                        className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                          homeTab === 'tests'
-                            ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
-                            : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
-                        }`}
-                      >
-                        <ListChecks className="w-3.5 h-3.5" /> Online Tests ({studentTests.length + studentReports.length})
-                      </button>
-                      <button
-                        onClick={() => setHomeTab('reports')}
-                        className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                          homeTab === 'reports'
-                            ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
-                            : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
-                        }`}
-                      >
-                        <BookOpen className="w-3.5 h-3.5" /> Offline Tests
-                        {((hubReport?.assignedSubjectiveTests?.filter((a) => {
-                          const st = String(a.status || '').toLowerCase();
-                          return !a.completed && !a.isAbsent && st !== 'attempted' && st !== 'graded' && st !== 'skipped' && st !== 'absent';
-                        }).length || 0) + (hubReport?.subjectiveTests?.length || 0)) > 0
-                          ? ` (${(hubReport?.assignedSubjectiveTests?.filter((a) => {
-                              const st = String(a.status || '').toLowerCase();
-                              return !a.completed && !a.isAbsent && st !== 'attempted' && st !== 'graded' && st !== 'skipped' && st !== 'absent';
-                            }).length || 0) + (hubReport?.subjectiveTests?.length || 0)})`
-                          : ''}
-                      </button>
-                      <button
-                        onClick={() => setHomeTab('mistakes')}
-                        className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                          homeTab === 'mistakes'
-                            ? 'bg-rose-600 text-white border-rose-600 shadow-sm'
-                            : 'bg-rose-50/70 text-rose-800 border-rose-200 hover:bg-rose-100'
-                        }`}
-                      >
-                        <AlertTriangle className="w-3.5 h-3.5" /> Mistakes
-                      </button>
-                      <button
-                        onClick={() => setHomeTab('attendance')}
-                        className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                          homeTab === 'attendance'
-                            ? 'bg-teal-600 text-white border-teal-600 shadow-sm'
-                            : 'bg-teal-50/70 text-teal-800 border-teal-200 hover:bg-teal-100'
-                        }`}
-                      >
-                        <Calendar className="w-3.5 h-3.5" /> Attendance &amp; Report
-                        {hubReport?.attendance?.overall?.pct !== null && hubReport?.attendance?.overall?.pct !== undefined
-                          ? ` (${hubReport.attendance.overall.pct}%)`
-                          : ''}
-                      </button>
-                      <button
-                        onClick={() => setHomeTab('performance')}
-                        className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                          homeTab === 'performance'
-                            ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
-                            : 'bg-amber-50/70 text-amber-800 border-amber-200 hover:bg-amber-100'
-                        }`}
-                      >
-                        <TrendingUp className="w-3.5 h-3.5" /> Performance
-                      </button>
-                    </div>
-                    <button
-                      onClick={() => {
-                        setVerifiedStudent(null);
-                        setVerifyError('');
-                        setHomeTab('tests');
-                        try { localStorage.removeItem('dikki_verified_student'); } catch {}
-                      }}
-                      className="text-xs font-semibold text-slate-500 hover:text-indigo-700 underline cursor-pointer"
-                    >
-                      Switch Student
-                    </button>
-                  </div>
+                  {/* Instant Opening Snapshot Strip: Attendance · Class Rank · Score Meter · Latest Teacher Comment */}
+                  {(() => {
+                    const attSum = hubReport?.attendanceSummary || hubReport?.attendance?.overall || null;
+                    const attLog = Array.isArray(hubReport?.attendanceLog) && hubReport.attendanceLog.length > 0
+                      ? hubReport.attendanceLog
+                      : (hubReport?.attendance?.records || []);
+                    const latestComment = attLog.find((r) => r.note && String(r.note).trim()) || null;
+                    const cRank = hubReport?.classRank || null;
+                    const graded = (hubReport?.subjectiveTests || []).filter((t) => !t.isAbsent && t.pct !== null && t.pct !== undefined);
+                    const avgPct = graded.length > 0
+                      ? Math.round((graded.reduce((a, t) => a + Number(t.pct || 0), 0) / graded.length) * 10) / 10
+                      : (hubReport?.analysis?.overallAvg ?? null);
+
+                    const fmtShortDate = (iso) => {
+                      const p = String(iso || '').slice(0, 10).split('-');
+                      return p.length === 3 ? `${p[2]}-${p[1]}-${p[0]}` : iso;
+                    };
+
+                    return (
+                      <div className="space-y-2.5 pb-4 border-b border-slate-100">
+                        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                          <button
+                            type="button"
+                            onClick={() => setHomeTab('attendance')}
+                            className="text-left rounded-2xl border border-teal-200 bg-teal-50/70 hover:bg-teal-50 px-3.5 py-2.5 transition cursor-pointer"
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="text-[10.5px] font-extrabold uppercase tracking-wider text-teal-700">Attendance</span>
+                              <Calendar className="w-3.5 h-3.5 text-teal-600" />
+                            </div>
+                            <div className="text-xl font-black text-teal-950 leading-tight mt-0.5">
+                              {attSum && attSum.total > 0 ? `${attSum.pct ?? 0}%` : '—'}
+                            </div>
+                            <div className="text-[10.5px] font-semibold text-teal-800 truncate">
+                              {attSum && attSum.total > 0
+                                ? `A: ${attSum.absent || 0} · Late: ${attSum.late || 0} · Early: ${attSum.leftEarly || 0}`
+                                : 'No records yet'}
+                            </div>
+                          </button>
+
+                          <button
+                            type="button"
+                            onClick={() => setHomeTab('performance')}
+                            className="text-left rounded-2xl border border-amber-200 bg-amber-50/70 hover:bg-amber-50 px-3.5 py-2.5 transition cursor-pointer"
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="text-[10.5px] font-extrabold uppercase tracking-wider text-amber-800">Class Rank</span>
+                              <Award className="w-3.5 h-3.5 text-amber-600" />
+                            </div>
+                            <div className="text-xl font-black text-slate-900 leading-tight mt-0.5">
+                              {cRank ? `Rank #${cRank.rank} / ${cRank.totalStudents}` : '—'}
+                            </div>
+                            <div className="text-[10.5px] font-semibold text-amber-900 truncate">
+                              {cRank ? `Top ${Math.max(1, 100 - cRank.percentile)}% in ${hubReport.classLevel}` : 'Across graded tests'}
+                            </div>
+                          </button>
+
+                          <button
+                            type="button"
+                            onClick={() => setHomeTab('performance')}
+                            className="text-left rounded-2xl border border-indigo-200 bg-indigo-50/70 hover:bg-indigo-50 px-3.5 py-2.5 transition cursor-pointer"
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="text-[10.5px] font-extrabold uppercase tracking-wider text-indigo-700">Score Meter</span>
+                              <Target className="w-3.5 h-3.5 text-indigo-600" />
+                            </div>
+                            <div className="flex items-baseline gap-1.5 mt-0.5">
+                              <span className="text-xl font-black text-slate-900 leading-tight">{avgPct !== null ? `${avgPct}%` : '—'}</span>
+                              <span className="text-[10.5px] font-bold text-indigo-700">/ {targetPct}% goal</span>
+                            </div>
+                            <div className="w-full h-1.5 rounded-full bg-indigo-200/70 overflow-hidden mt-1.5">
+                              <div
+                                className={`h-full rounded-full ${avgPct !== null && avgPct >= targetPct ? 'bg-emerald-500' : 'bg-indigo-600'}`}
+                                style={{ width: `${avgPct !== null ? Math.min(100, (avgPct / targetPct) * 100) : 0}%` }}
+                              />
+                            </div>
+                          </button>
+                        </div>
+
+                        {latestComment && (
+                          <button
+                            type="button"
+                            onClick={() => setHomeTab('attendance')}
+                            className="w-full text-left rounded-xl bg-indigo-50/80 border border-indigo-200 px-3.5 py-2 text-xs text-indigo-950 flex items-start gap-2 hover:bg-indigo-50 transition cursor-pointer"
+                          >
+                            <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
+                            <span className="leading-snug">
+                              <strong className="text-indigo-900">Latest Teacher Comment ({fmtShortDate(latestComment.date)}):</strong> {latestComment.note}
+                            </span>
+                          </button>
+                        )}
+                      </div>
+                    );
+                  })()}
+
+                  {/* 4 Clean Primary Tabs: Test Reports | Attendance & Report | Mistakes | Performance */}
+                  {(() => {
+                    const onlineCount = studentTests.length + studentReports.length;
+                    const offlinePendingCount = hubReport?.assignedSubjectiveTests?.filter((a) => {
+                      const st = String(a.status || '').toLowerCase();
+                      return !a.completed && !a.isAbsent && st !== 'attempted' && st !== 'graded' && st !== 'skipped' && st !== 'absent';
+                    }).length || 0;
+                    const offlineCount = offlinePendingCount + (hubReport?.subjectiveTests?.length || 0);
+                    const isTestReportsTab = homeTab === 'tests' || homeTab === 'reports';
+
+                    return (
+                      <div className="space-y-3 pb-4 border-b border-slate-100">
+                        <div className="flex flex-wrap items-center justify-between gap-3">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <button
+                              onClick={() => setHomeTab(isTestReportsTab ? homeTab : 'tests')}
+                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                                isTestReportsTab
+                                  ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
+                                  : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                              }`}
+                            >
+                              <BookOpen className="w-3.5 h-3.5" /> Test Reports ({onlineCount + offlineCount})
+                            </button>
+                            <button
+                              onClick={() => setHomeTab('attendance')}
+                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                                homeTab === 'attendance'
+                                  ? 'bg-teal-600 text-white border-teal-600 shadow-sm'
+                                  : 'bg-teal-50/70 text-teal-800 border-teal-200 hover:bg-teal-100'
+                              }`}
+                            >
+                              <Calendar className="w-3.5 h-3.5" /> Attendance &amp; Report
+                            </button>
+                            <button
+                              onClick={() => setHomeTab('mistakes')}
+                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                                homeTab === 'mistakes'
+                                  ? 'bg-rose-600 text-white border-rose-600 shadow-sm'
+                                  : 'bg-rose-50/70 text-rose-800 border-rose-200 hover:bg-rose-100'
+                              }`}
+                            >
+                              <AlertTriangle className="w-3.5 h-3.5" /> Mistakes
+                            </button>
+                            <button
+                              onClick={() => setHomeTab('performance')}
+                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                                homeTab === 'performance'
+                                  ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
+                                  : 'bg-amber-50/70 text-amber-800 border-amber-200 hover:bg-amber-100'
+                              }`}
+                            >
+                              <TrendingUp className="w-3.5 h-3.5" /> Performance
+                            </button>
+                          </div>
+                          <button
+                            onClick={() => {
+                              setVerifiedStudent(null);
+                              setVerifyError('');
+                              setHomeTab('tests');
+                              try { localStorage.removeItem('dikki_verified_student'); } catch {}
+                            }}
+                            className="text-xs font-semibold text-slate-500 hover:text-indigo-700 underline cursor-pointer"
+                          >
+                            Switch Student
+                          </button>
+                        </div>
+
+                        {/* Sub-toggle inside Test Reports: Online | Offline */}
+                        {isTestReportsTab && (
+                          <div className="inline-flex items-center gap-1.5 p-1 rounded-xl bg-slate-100 border border-slate-200">
+                            <button
+                              onClick={() => setHomeTab('tests')}
+                              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                                homeTab === 'tests'
+                                  ? 'bg-indigo-600 text-white shadow-xs'
+                                  : 'text-slate-600 hover:text-slate-900'
+                              }`}
+                            >
+                              <ListChecks className="w-3.5 h-3.5" /> Online ({onlineCount})
+                            </button>
+                            <button
+                              onClick={() => setHomeTab('reports')}
+                              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                                homeTab === 'reports'
+                                  ? 'bg-slate-900 text-white shadow-xs'
+                                  : 'text-slate-600 hover:text-slate-900'
+                              }`}
+                            >
+                              <BookOpen className="w-3.5 h-3.5" /> Offline ({offlineCount})
+                            </button>
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })()}
 
                   {/* Opted Subject Filter Pills */}
                   <div className="flex flex-wrap items-center gap-2">
