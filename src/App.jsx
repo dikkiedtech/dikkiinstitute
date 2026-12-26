@@ -788,9 +788,12 @@ export default function App() {
                       return p.length === 3 ? `${p[2]}-${p[1]}-${p[0]}` : iso;
                     };
 
+                    const fee = hubReport?.feeSummary || null;
+                    const pendingFee = fee ? Number(fee.pendingAmount || 0) : 0;
+
                     return (
                       <div className="space-y-2.5 pb-4 border-b border-slate-100">
-                        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                           <button
                             type="button"
                             onClick={() => setHomeTab('attendance')}
@@ -847,6 +850,28 @@ export default function App() {
                               />
                             </div>
                           </button>
+
+                          <div
+                            className={`text-left rounded-2xl border px-3.5 py-2.5 ${
+                              pendingFee > 0
+                                ? 'border-rose-200 bg-rose-50/70'
+                                : 'border-emerald-200 bg-emerald-50/70'
+                            }`}
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span className={`text-[10.5px] font-extrabold uppercase tracking-wider ${pendingFee > 0 ? 'text-rose-700' : 'text-emerald-700'}`}>
+                                Pending Fees
+                              </span>
+                            </div>
+                            <div className={`text-xl font-black leading-tight mt-0.5 ${pendingFee > 0 ? 'text-rose-900' : 'text-emerald-900'}`}>
+                              ₹{pendingFee.toLocaleString('en-IN')}
+                            </div>
+                            <div className={`text-[10.5px] font-semibold truncate ${pendingFee > 0 ? 'text-rose-800' : 'text-emerald-800'}`}>
+                              {pendingFee > 0
+                                ? (fee?.nextDueDate ? `Due: ${fmtShortDate(fee.nextDueDate)}` : `${fee?.pendingCount || 1} installment(s)`)
+                                : 'All fees paid'}
+                            </div>
+                          </div>
                         </div>
 
                         {latestComment && (

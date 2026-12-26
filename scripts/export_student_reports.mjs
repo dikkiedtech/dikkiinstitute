@@ -511,6 +511,14 @@ const testsStmt = db.prepare(`
   ORDER BY t.date DESC, tr.id DESC
 `);
 
+// Prepared statement for per-student Pending Fees summary (zero private payment notes, zero phone numbers)
+const feeDuesStmt = db.prepare(`
+  SELECT label, amount, paid_amount, due_date, status
+  FROM fee_dues
+  WHERE student_id = ? AND lower(coalesce(status, '')) != 'paid'
+  ORDER BY due_date ASC, id ASC
+`);
+
 // Prepared statement for per-student Attendance + lecture subject/topic + daily teacher comment (`note`) + `left_early`
 const attendanceStmt = db.prepare(`
   SELECT a.date, a.status, a.left_early, a.note,
@@ -995,6 +1003,21 @@ for (const s of students) {
     note: a.note ? String(a.note).trim() : '',
   }));
 
+  const feeRows = feeDuesStmt.all(s.id);
+  const feeItems = feeRows
+    .map((f) => ({
+      label: String(f.label || 'Fee Due').trim(),
+      balance: Math.max(0, Math.round((Number(f.amount || 0) - Number(f.paid_amount || 0)) * 100) / 100),
+      dueDate: String(f.due_date || '').slice(0, 10),
+      status: String(f.status || 'pending').toLowerCase(),
+    }))
+    .filter((f) => f.balance > 0);
+  const feeSummary = {
+    pendingAmount: Math.round(feeItems.reduce((acc, f) => acc + f.balance, 0) * 100) / 100,
+    pendingCount: feeItems.length,
+    nextDueDate: feeItems[0]?.dueDate || '',
+  };
+
   const attendance = buildAttendanceSummary(attRows);
 
   const payload = {
@@ -1002,6 +1025,7 @@ for (const s of students) {
     subjects: subjList,
     updatedAt: new Date().toISOString().slice(0, 10),
     classRank,
+    feeSummary,
     assignedSubjectiveTests,
     attendance,
     attendanceSummary,
