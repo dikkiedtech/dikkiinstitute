@@ -522,7 +522,7 @@ const feeDuesStmt = db.prepare(`
 // Prepared statement for per-student Attendance + lecture subject/topic + daily teacher comment (`note`) + `left_early`
 const attendanceStmt = db.prepare(`
   SELECT a.date, a.status, a.left_early, a.note,
-         l.subject AS lecture_subject, l.topic AS lecture_topic
+         l.subject AS lecture_subject, l.topic AS lecture_topic, l.summary AS lecture_summary
   FROM attendance a
   LEFT JOIN lectures l ON l.id = a.lecture_id
   WHERE a.student_id = ?
@@ -546,6 +546,7 @@ function buildAttendanceSummary(rows) {
     note: String(r.note || '').trim(),
     subject: r.lecture_subject ? normSubj(r.lecture_subject) : '',
     topic: String(r.lecture_topic || '').trim(),
+    summary: String(r.lecture_summary || '').trim(),
   }));
 
   const summarize = (list) => {
