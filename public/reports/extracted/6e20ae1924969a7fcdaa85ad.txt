@@ -1,0 +1,101 @@
+Question 1: b)
+Question 2: a)
+Question 3: a)
+Question 4: b)
+Question 5: b)
+Question 6: b)
+Question 7: a)
+Question 8: b)
+Question 9: c
+Question 10: a)
+Question 11: a)
+Question 12: d)
+Question 13: 2 tan² 45 + cos² 30° - sin² 60°
+2 (1)² + (√3/2)² - (√3/2)²
+2 + 3/4 - 3/4
+2 + (3-3)/4
+2 + 1/4
+(8+1)/4
+9/4
+Question 14: Tan(A+B) = √3
+Tan(A-B) = 1/√3
+Tan 60 = √3
+Tan 30 = 1/√3
+(A+B) = 60
+(A-B) = 30
+A+B = 60
+A-B = 30
+2A = 90
+A = 90/2
+A = 45
+A+B = 60
+45+B = 60
+B = 60-45
+B = 15
+(A=45, B=15) ANS
+Question 15: Sec θ = 13/12 = H/B
+H² = P² + B²
+(13)² = P² + (12)²
+P² = (13)² - (12)²
+P² = 169-144
+P² = 25
+P = √25
+P = 5
+Sin θ = P/H = 5/13
+Tan θ = P/B = 5/12
+Question 16: (Sec A + tan A)(1-Sin A) = Cos A
+(1/cos A + Sin A/cos A) (1-Sin A)
+((1+Sin A)/cos A) (1-Sin A)
+(1+Sin A)(1-Sin A) / cos A
+(1² - Sin² A) / cos A
+cos² A / cos A = cos A
+Question 17: PR + QR = 25cm
+PR² = (PQ)² + (QR)²
+PR² = (5)² + (QR)²
+(PR)² - (QR)² = 25
+(PR+QR)(PR-QR) = 25
+25 . (PR-QR) = 25
+PR-QR = 25/25
+PR-QR = 1
+PR+QR = 25
+PR-QR = 1
+2PR = 26
+PR = 26/2
+PR = 13
+PR+QR = 25
+13 + QR = 25
+QR = 25-13
+QR = 12
+Sin P = P/H = 12/13
+cos P = B/H = 5/13
+tan P = P/B = 12/5
+Question 18: (5cos²60° + 4sec²30° - tan²45) / (sin²30° + cos²30°)
+(5(1/2)² + 4(2/√3)² - (1)²) / ((1/2)² + (√3/2)²)
+(5/4 + 16/3 - 1) / (1/4 + 3/4)
+(15+64-12)/12
+(79-12)/12
+67/12
+Question 19: √(1+Sin A / 1-Sin A) = Sec A + tan A
+√(1+Sin A / 1-Sin A) * (1+Sin A / 1+Sin A)
+√((1+Sin A)²) / (1² - (Sin A)²)
+√((1+Sin A)²) / (sin²A)
+√((1+Sin A)²) / cos²A
+√((1+Sin A) / cos A)²
+(1+Sin A) / cos A
+1/cos A + Sin A / cos A
+Sec A + tan A
+Question 20: sin θ + cos θ = √3
+[crossed out text: tan θ + cos θ = 1, SBS, sinθ/cosθ + cosθ/sinθ, (sin²θ+cos²θ)/cosθsinθ, (sinθ+cosθ)²=1, sin²θ+cos²θ=1, cosθsinθ]
+cos θ + Sin θ = √3
+SBS
+(cos θ + sin θ)² = (√3)²
+Tan θ + Cot θ = 1
+cos²θ + sin²θ + 2cossin = 3
+cos²θ + sin²θ = 3 - 2cossin
+cos θ / sin θ + sin θ / cos θ = 1
+sec θ
+(cos²θ + sin²θ) / sinθcosθ = 1
+1 / sinθcosθ
+3/(2cossin) x cossin
+3/2 = 1
+1 - 2/3
