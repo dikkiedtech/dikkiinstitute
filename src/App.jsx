@@ -1474,14 +1474,14 @@ export default function App() {
                                     <div className="flex flex-wrap items-center justify-between gap-2">
                                       <div>
                                         <div className="text-sm font-bold text-slate-900">Week: {fmtDMY(w.weekStart)} → {fmtDMY(w.weekEnd)}</div>
-                                        <div className="text-[11px] text-slate-500">Attended {w.attended} of {w.total} class(es)</div>
+                                        <div className="text-[11px] text-slate-500">Attended <strong>{w.attended}/{w.total}</strong> working days</div>
                                       </div>
                                       <span className={`px-3 py-1 rounded-full text-xs font-extrabold border ${
                                         (w.pct ?? 0) >= 85 ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
                                           : (w.pct ?? 0) >= 65 ? 'bg-amber-50 text-amber-800 border-amber-200'
                                             : 'bg-rose-50 text-rose-800 border-rose-200'
                                       }`}>
-                                        {w.pct ?? 0}%
+                                        {w.attended}/{w.total} · {w.pct ?? 0}%
                                       </span>
                                     </div>
                                     <div className="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
@@ -1512,14 +1512,14 @@ export default function App() {
                                     <div className="flex flex-wrap items-center justify-between gap-2">
                                       <div>
                                         <div className="text-sm font-bold text-slate-900">{m.month}</div>
-                                        <div className="text-[11px] text-slate-500">Attended {m.attended} of {m.total} class(es)</div>
+                                        <div className="text-[11px] text-slate-500">Attended <strong>{m.attended}/{m.total}</strong> working days</div>
                                       </div>
                                       <span className={`px-3 py-1 rounded-full text-xs font-extrabold border ${
                                         (m.pct ?? 0) >= 85 ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
                                           : (m.pct ?? 0) >= 65 ? 'bg-amber-50 text-amber-800 border-amber-200'
                                             : 'bg-rose-50 text-rose-800 border-rose-200'
                                       }`}>
-                                        {m.pct ?? 0}%
+                                        {m.attended}/{m.total} · {m.pct ?? 0}%
                                       </span>
                                     </div>
                                     <div className="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
@@ -1541,14 +1541,14 @@ export default function App() {
                                     <div className="flex flex-wrap items-center justify-between gap-2">
                                       <div>
                                         <div className="text-base font-extrabold text-slate-900">Year {y.year}</div>
-                                        <div className="text-xs text-slate-500">Attended {y.attended} of {y.total} class(es)</div>
+                                        <div className="text-xs text-slate-500">Attended <strong>{y.attended}/{y.total}</strong> working days</div>
                                       </div>
                                       <span className={`px-3.5 py-1 rounded-full text-sm font-extrabold border ${
                                         (y.pct ?? 0) >= 85 ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
                                           : (y.pct ?? 0) >= 65 ? 'bg-amber-50 text-amber-800 border-amber-200'
                                             : 'bg-rose-50 text-rose-800 border-rose-200'
                                       }`}>
-                                        {y.pct ?? 0}%
+                                        {y.attended}/{y.total} · {y.pct ?? 0}%
                                       </span>
                                     </div>
                                     <div className="w-full h-2.5 rounded-full bg-slate-100 overflow-hidden">
