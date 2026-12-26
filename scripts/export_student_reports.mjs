@@ -474,6 +474,7 @@ const students = db.prepare(`
   SELECT s.id, s.roll_no, s.name, s.admitted_subjects_json, s.subjects, b.name AS cls
   FROM students s
   JOIN batches b ON b.id = s.batch_id
+  WHERE s.status = 'active' AND COALESCE(s.app_access_enabled, 1) = 1
 `).all();
 
 const plansByStudent = new Map(
@@ -509,6 +510,86 @@ const testsStmt = db.prepare(`
   WHERE tr.student_id = ?
   ORDER BY t.date DESC, tr.id DESC
 `);
+
+// Prepared statement for per-student Attendance + lecture subject/topic + daily teacher comment (`note`) + `left_early`
+const attendanceStmt = db.prepare(`
+  SELECT a.date, a.status, a.left_early, a.note,
+         l.subject AS lecture_subject, l.topic AS lecture_topic
+  FROM attendance a
+  LEFT JOIN lectures l ON l.id = a.lecture_id
+  WHERE a.student_id = ?
+  ORDER BY a.date DESC, a.id DESC
+`);
+
+function getWeekStart(dateStr) {
+  const d = new Date(`${dateStr}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return dateStr;
+  const day = d.getUTCDay(); // 0=Sun..6=Sat
+  const diff = day === 0 ? -6 : 1 - day; // Monday start
+  d.setUTCDate(d.getUTCDate() + diff);
+  return d.toISOString().slice(0, 10);
+}
+
+function buildAttendanceSummary(rows) {
+  const records = rows.map((r) => ({
+    date: r.date,
+    status: String(r.status || 'present').toLowerCase(),
+    leftEarly: Boolean(r.left_early),
+    note: String(r.note || '').trim(),
+    subject: r.lecture_subject ? normSubj(r.lecture_subject) : '',
+    topic: String(r.lecture_topic || '').trim(),
+  }));
+
+  const summarize = (list) => {
+    const total = list.length;
+    const present = list.filter((x) => x.status === 'present').length;
+    const late = list.filter((x) => x.status === 'late').length;
+    const absent = list.filter((x) => x.status === 'absent').length;
+    const leftEarly = list.filter((x) => x.leftEarly).length;
+    const attended = present + late;
+    const pct = total > 0 ? Math.round((attended / total) * 100) : null;
+    const comments = list
+      .filter((x) => x.note)
+      .map((x) => ({ date: x.date, subject: x.subject, status: x.status, leftEarly: x.leftEarly, note: x.note }));
+    return { total, present, late, absent, leftEarly, attended, pct, comments };
+  };
+
+  const weeklyMap = new Map();
+  const monthlyMap = new Map();
+  for (const r of records) {
+    const wk = getWeekStart(r.date);
+    if (!weeklyMap.has(wk)) weeklyMap.set(wk, []);
+    weeklyMap.get(wk).push(r);
+
+    const mo = String(r.date || '').slice(0, 7);
+    if (mo) {
+      if (!monthlyMap.has(mo)) monthlyMap.set(mo, []);
+      monthlyMap.get(mo).push(r);
+    }
+  }
+
+  const weekly = [...weeklyMap.entries()]
+    .sort((a, b) => b[0].localeCompare(a[0]))
+    .slice(0, 12)
+    .map(([weekStart, list]) => {
+      const endD = new Date(`${weekStart}T00:00:00Z`);
+      if (!Number.isNaN(endD.getTime())) endD.setUTCDate(endD.getUTCDate() + 6);
+      const weekEnd = !Number.isNaN(endD.getTime()) ? endD.toISOString().slice(0, 10) : weekStart;
+      return { weekStart, weekEnd, ...summarize(list) };
+    });
+
+  const monthly = [...monthlyMap.entries()]
+    .sort((a, b) => b[0].localeCompare(a[0]))
+    .slice(0, 12)
+    .map(([month, list]) => ({ month, ...summarize(list) }));
+
+  return {
+    overall: summarize(records),
+    weekly,
+    monthly,
+    records: records.slice(0, 120),
+  };
+}
 
 // Pre-compute privacy-safe cumulative Class Rank, Subject-wise Class Ranks, AND per-test Ranks across ALL tests (offline + online_mcq)
 const rankRows = db.prepare(`
@@ -676,6 +757,7 @@ try {
 } catch {}
 
 const rosterOut = {};
+const activeReportKeys = new Set();
 let exportedCount = 0;
 let detailFilesExported = 0;
 let extractedFilesExported = 0;
@@ -698,6 +780,7 @@ for (const s of students) {
 
   // Unguessable per-student report file key (uses roll + full name hash)
   const reportKey = sha24(`dikki_rep:${roll}:${full}`);
+  activeReportKeys.add(reportKey);
   rosterOut[roll] = {
     c: s.cls,
     s: subjList,
@@ -891,12 +974,38 @@ for (const s of students) {
     };
   });
 
+  const attRows = attendanceStmt.all(s.id);
+  const attTotal = attRows.length;
+  const attPresent = attRows.filter((a) => a.status === 'present' || a.status === 'late' || a.status === 'left_early').length;
+  const attAbsent = attRows.filter((a) => a.status === 'absent').length;
+  const attLate = attRows.filter((a) => a.status === 'late').length;
+  const attLeftEarly = attRows.filter((a) => Boolean(a.left_early) || a.status === 'left_early').length;
+  const attendanceSummary = {
+    total: attTotal,
+    present: attPresent,
+    absent: attAbsent,
+    late: attLate,
+    leftEarly: attLeftEarly,
+    pct: attTotal > 0 ? Math.round((attPresent / attTotal) * 100) : 0,
+  };
+  const attendanceLog = attRows.map((a) => ({
+    date: a.date,
+    status: a.status === 'left_early' ? 'present' : a.status,
+    leftEarly: Boolean(a.left_early) || a.status === 'left_early',
+    note: a.note ? String(a.note).trim() : '',
+  }));
+
+  const attendance = buildAttendanceSummary(attRows);
+
   const payload = {
     classLevel: s.cls,
     subjects: subjList,
     updatedAt: new Date().toISOString().slice(0, 10),
     classRank,
     assignedSubjectiveTests,
+    attendance,
+    attendanceSummary,
+    attendanceLog,
     analysis: plan ? {
       testsAnalyzed: plan.tests_analyzed,
       overallAvg: plan.overall_avg !== null ? Math.round(plan.overall_avg * 10) / 10 : null,
@@ -917,6 +1026,17 @@ for (const s of students) {
   fs.writeFileSync(path.join(REPORTS_DIR, `${reportKey}.json`), JSON.stringify(payload));
   exportedCount++;
 }
+
+// Remove stale report JSON files for disabled, revoked, left, or purged students
+try {
+  for (const fname of fs.readdirSync(REPORTS_DIR)) {
+    if (!/^[a-f0-9]{24}\.json$/i.test(fname)) continue;
+    const key = fname.replace(/\.json$/i, '');
+    if (!activeReportKeys.has(key)) {
+      fs.unlinkSync(path.join(REPORTS_DIR, fname));
+    }
+  }
+} catch {}
 
 fs.writeFileSync(ROSTER_PATH, JSON.stringify(rosterOut, null, 2));
 console.log(`EXPORTED: ${exportedCount} private student report(s) + ${detailFilesExported} offline Typora Markdown report(s) + ${extractedFilesExported} extracted answer text file(s) + ${keyCopiedCache.size} unique Question Paper/Marking Scheme file(s) -> public/reports/`);
