@@ -770,13 +770,21 @@ export default function App() {
                 </div>
               ) : (
                 <>
-                  {/* Instant Opening Snapshot Strip: Attendance · Class Rank · Score Meter · Latest Teacher Comment */}
+                  {/* Instant Opening Snapshot Strip: Weekly Attendance · Class Rank · Score Meter · Pending Fees + Today Status & Daily Comment */}
                   {(() => {
-                    const attSum = hubReport?.attendanceSummary || hubReport?.attendance?.overall || null;
-                    const attLog = Array.isArray(hubReport?.attendanceLog) && hubReport.attendanceLog.length > 0
+                    const attLog = (Array.isArray(hubReport?.attendanceLog) && hubReport.attendanceLog.length > 0
                       ? hubReport.attendanceLog
-                      : (hubReport?.attendance?.records || []);
-                    const latestComment = attLog.find((r) => r.note && String(r.note).trim()) || null;
+                      : (hubReport?.attendance?.records || []))
+                      .slice()
+                      .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+                    const weeklyArr = hubReport?.attendance?.weekly || [];
+                    const thisWeek = weeklyArr[0] || hubReport?.attendanceSummary || hubReport?.attendance?.overall || null;
+                    const todayIso = new Date().toISOString().slice(0, 10);
+                    const todayEntry = attLog.find((r) => String(r.date || '').slice(0, 10) === todayIso) || attLog[0] || null;
+                    const isActualToday = Boolean(todayEntry && String(todayEntry.date || '').slice(0, 10) === todayIso);
+                    const dailyCommentEntry = (todayEntry?.note && String(todayEntry.note).trim())
+                      ? todayEntry
+                      : (attLog.find((r) => r.note && String(r.note).trim()) || null);
                     const cRank = hubReport?.classRank || null;
                     const graded = (hubReport?.subjectiveTests || []).filter((t) => !t.isAbsent && t.pct !== null && t.pct !== undefined);
                     const avgPct = graded.length > 0
@@ -792,23 +800,36 @@ export default function App() {
                     const pendingFee = fee ? Number(fee.pendingAmount || 0) : 0;
 
                     return (
-                      <div className="space-y-2.5 pb-4 border-b border-slate-100">
-                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                      <div className="space-y-3 pb-4 border-b border-slate-100">
+                        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
                           <button
                             type="button"
                             onClick={() => setHomeTab('attendance')}
-                            className="text-left rounded-2xl border border-teal-200 bg-teal-50/70 hover:bg-teal-50 px-3.5 py-2.5 transition cursor-pointer"
+                            className="group text-left rounded-2xl border border-teal-200/80 bg-gradient-to-br from-teal-50 via-white to-teal-50/40 hover:border-teal-300 hover:shadow-md p-4 transition-all cursor-pointer"
                           >
                             <div className="flex items-center justify-between gap-2">
-                              <span className="text-[10.5px] font-extrabold uppercase tracking-wider text-teal-700">Attendance</span>
-                              <Calendar className="w-3.5 h-3.5 text-teal-600" />
+                              <span className="text-[10.5px] font-extrabold uppercase tracking-wider text-teal-700">This Week</span>
+                              <span className="w-7 h-7 rounded-lg bg-teal-100 text-teal-700 flex items-center justify-center shrink-0">
+                                <Calendar className="w-3.5 h-3.5" />
+                              </span>
                             </div>
-                            <div className="text-xl font-black text-teal-950 leading-tight mt-0.5">
-                              {attSum && attSum.total > 0 ? `${attSum.pct ?? 0}%` : '—'}
+                            <div className="flex items-baseline gap-1.5 mt-1.5">
+                              <span className="text-2xl font-black text-teal-950 leading-none">
+                                {thisWeek && thisWeek.total > 0 ? `${thisWeek.attended ?? (Number(thisWeek.present || 0) + Number(thisWeek.late || 0))}/${thisWeek.total}` : '—'}
+                              </span>
+                              {thisWeek && thisWeek.total > 0 && (
+                                <span className="text-xs font-extrabold text-teal-700">({thisWeek.pct ?? 0}%)</span>
+                              )}
                             </div>
-                            <div className="text-[10.5px] font-semibold text-teal-800 truncate">
-                              {attSum && attSum.total > 0
-                                ? `A: ${attSum.absent || 0} · Late: ${attSum.late || 0} · Early: ${attSum.leftEarly || 0}`
+                            <div className="w-full h-1.5 rounded-full bg-teal-100 overflow-hidden mt-2">
+                              <div
+                                className="h-full rounded-full bg-teal-600 transition-all"
+                                style={{ width: `${thisWeek && thisWeek.total > 0 ? Math.min(100, thisWeek.pct ?? 0) : 0}%` }}
+                              />
+                            </div>
+                            <div className="text-[10.5px] font-semibold text-teal-800 mt-1.5 truncate">
+                              {thisWeek && thisWeek.total > 0
+                                ? `A: ${thisWeek.absent || 0} · Late: ${thisWeek.late || 0} · Early: ${thisWeek.leftEarly || 0}`
                                 : 'No records yet'}
                             </div>
                           </button>
@@ -816,16 +837,23 @@ export default function App() {
                           <button
                             type="button"
                             onClick={() => setHomeTab('performance')}
-                            className="text-left rounded-2xl border border-amber-200 bg-amber-50/70 hover:bg-amber-50 px-3.5 py-2.5 transition cursor-pointer"
+                            className="group text-left rounded-2xl border border-amber-200/80 bg-gradient-to-br from-amber-50 via-white to-orange-50/40 hover:border-amber-300 hover:shadow-md p-4 transition-all cursor-pointer"
                           >
                             <div className="flex items-center justify-between gap-2">
                               <span className="text-[10.5px] font-extrabold uppercase tracking-wider text-amber-800">Class Rank</span>
-                              <Award className="w-3.5 h-3.5 text-amber-600" />
+                              <span className="w-7 h-7 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+                                <Award className="w-3.5 h-3.5" />
+                              </span>
                             </div>
-                            <div className="text-xl font-black text-slate-900 leading-tight mt-0.5">
-                              {cRank ? `Rank #${cRank.rank} / ${cRank.totalStudents}` : '—'}
+                            <div className="flex items-baseline gap-1 mt-1.5">
+                              <span className="text-2xl font-black text-slate-900 leading-none">
+                                {cRank ? `#${cRank.rank}` : '—'}
+                              </span>
+                              {cRank && (
+                                <span className="text-xs font-bold text-slate-500">of {cRank.totalStudents}</span>
+                              )}
                             </div>
-                            <div className="text-[10.5px] font-semibold text-amber-900 truncate">
+                            <div className="text-[10.5px] font-semibold text-amber-900 mt-3 truncate">
                               {cRank ? `Top ${Math.max(1, 100 - cRank.percentile)}% in ${hubReport.classLevel}` : 'Across graded tests'}
                             </div>
                           </button>
@@ -833,57 +861,97 @@ export default function App() {
                           <button
                             type="button"
                             onClick={() => setHomeTab('performance')}
-                            className="text-left rounded-2xl border border-indigo-200 bg-indigo-50/70 hover:bg-indigo-50 px-3.5 py-2.5 transition cursor-pointer"
+                            className="group text-left rounded-2xl border border-indigo-200/80 bg-gradient-to-br from-indigo-50 via-white to-blue-50/40 hover:border-indigo-300 hover:shadow-md p-4 transition-all cursor-pointer"
                           >
                             <div className="flex items-center justify-between gap-2">
                               <span className="text-[10.5px] font-extrabold uppercase tracking-wider text-indigo-700">Score Meter</span>
-                              <Target className="w-3.5 h-3.5 text-indigo-600" />
+                              <span className="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0">
+                                <Target className="w-3.5 h-3.5" />
+                              </span>
                             </div>
-                            <div className="flex items-baseline gap-1.5 mt-0.5">
-                              <span className="text-xl font-black text-slate-900 leading-tight">{avgPct !== null ? `${avgPct}%` : '—'}</span>
+                            <div className="flex items-baseline gap-1.5 mt-1.5">
+                              <span className="text-2xl font-black text-slate-900 leading-none">{avgPct !== null ? `${avgPct}%` : '—'}</span>
                               <span className="text-[10.5px] font-bold text-indigo-700">/ {targetPct}% goal</span>
                             </div>
-                            <div className="w-full h-1.5 rounded-full bg-indigo-200/70 overflow-hidden mt-1.5">
+                            <div className="w-full h-1.5 rounded-full bg-indigo-100 overflow-hidden mt-2">
                               <div
-                                className={`h-full rounded-full ${avgPct !== null && avgPct >= targetPct ? 'bg-emerald-500' : 'bg-indigo-600'}`}
+                                className={`h-full rounded-full transition-all ${avgPct !== null && avgPct >= targetPct ? 'bg-emerald-500' : 'bg-indigo-600'}`}
                                 style={{ width: `${avgPct !== null ? Math.min(100, (avgPct / targetPct) * 100) : 0}%` }}
                               />
+                            </div>
+                            <div className="text-[10.5px] font-semibold text-indigo-800 mt-1.5 truncate">
+                              {avgPct !== null ? (avgPct >= targetPct ? 'Target achieved!' : `${Math.round((targetPct - avgPct) * 10) / 10}% to target`) : 'No graded tests yet'}
                             </div>
                           </button>
 
                           <div
-                            className={`text-left rounded-2xl border px-3.5 py-2.5 ${
+                            className={`text-left rounded-2xl border p-4 shadow-xs ${
                               pendingFee > 0
-                                ? 'border-rose-200 bg-rose-50/70'
-                                : 'border-emerald-200 bg-emerald-50/70'
+                                ? 'border-rose-200/80 bg-gradient-to-br from-rose-50 via-white to-rose-50/40'
+                                : 'border-emerald-200/80 bg-gradient-to-br from-emerald-50 via-white to-emerald-50/40'
                             }`}
                           >
                             <div className="flex items-center justify-between gap-2">
                               <span className={`text-[10.5px] font-extrabold uppercase tracking-wider ${pendingFee > 0 ? 'text-rose-700' : 'text-emerald-700'}`}>
                                 Pending Fees
                               </span>
+                              <span className={`px-2 py-0.5 rounded-full text-[9.5px] font-extrabold ${pendingFee > 0 ? 'bg-rose-100 text-rose-800' : 'bg-emerald-100 text-emerald-800'}`}>
+                                {pendingFee > 0 ? 'DUE' : 'PAID'}
+                              </span>
                             </div>
-                            <div className={`text-xl font-black leading-tight mt-0.5 ${pendingFee > 0 ? 'text-rose-900' : 'text-emerald-900'}`}>
+                            <div className={`text-2xl font-black leading-none mt-1.5 ${pendingFee > 0 ? 'text-rose-900' : 'text-emerald-900'}`}>
                               ₹{pendingFee.toLocaleString('en-IN')}
                             </div>
-                            <div className={`text-[10.5px] font-semibold truncate ${pendingFee > 0 ? 'text-rose-800' : 'text-emerald-800'}`}>
+                            <div className={`text-[10.5px] font-semibold mt-3 truncate ${pendingFee > 0 ? 'text-rose-800' : 'text-emerald-800'}`}>
                               {pendingFee > 0
                                 ? (fee?.nextDueDate ? `Due: ${fmtShortDate(fee.nextDueDate)}` : `${fee?.pendingCount || 1} installment(s)`)
-                                : 'All fees paid'}
+                                : 'All fees cleared'}
                             </div>
                           </div>
                         </div>
 
-                        {latestComment && (
+                        {/* Daily Live Attendance Status (Present / Absent / Late / Left Early) + Teacher Comment */}
+                        {todayEntry && (
                           <button
                             type="button"
                             onClick={() => setHomeTab('attendance')}
-                            className="w-full text-left rounded-xl bg-indigo-50/80 border border-indigo-200 px-3.5 py-2 text-xs text-indigo-950 flex items-start gap-2 hover:bg-indigo-50 transition cursor-pointer"
+                            className="w-full text-left rounded-2xl border border-slate-200 bg-slate-50/80 hover:bg-slate-50 px-4 py-3 flex flex-col gap-1.5 transition cursor-pointer"
                           >
-                            <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
-                            <span className="leading-snug">
-                              <strong className="text-indigo-900">Latest Teacher Comment ({fmtShortDate(latestComment.date)}):</strong> {latestComment.note}
-                            </span>
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                              <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-600">
+                                {isActualToday ? 'Today' : `Latest Class (${fmtShortDate(todayEntry.date)})`}
+                              </span>
+                              <div className="flex flex-wrap items-center gap-1.5">
+                                <span className={`px-2.5 py-0.5 rounded-full text-[10.5px] font-extrabold border capitalize ${
+                                  todayEntry.status === 'present' ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
+                                    : todayEntry.status === 'late' ? 'bg-amber-100 text-amber-800 border-amber-200'
+                                      : 'bg-rose-100 text-rose-800 border-rose-200'
+                                }`}>
+                                  {todayEntry.status === 'late' ? 'Late' : todayEntry.status === 'absent' ? 'Absent' : 'Present'}
+                                </span>
+                                {(todayEntry.leftEarly === true || todayEntry.leftEarly === 1) && (
+                                  <span className="px-2.5 py-0.5 rounded-full text-[10.5px] font-extrabold bg-orange-100 text-orange-800 border border-orange-200">
+                                    Left Early
+                                  </span>
+                                )}
+                              </div>
+                            </div>
+                            {dailyCommentEntry ? (
+                              <div className="flex items-start gap-2 text-xs text-indigo-950 bg-indigo-50/80 border border-indigo-200/80 rounded-xl px-3 py-2">
+                                <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
+                                <span className="leading-snug">
+                                  <strong className="text-indigo-900">
+                                    Teacher&apos;s Daily Comment ({fmtShortDate(dailyCommentEntry.date)}):
+                                  </strong>{' '}
+                                  {dailyCommentEntry.note}
+                                </span>
+                              </div>
+                            ) : (
+                              <div className="text-[11px] text-slate-500 flex items-center gap-1.5">
+                                <MessageSquare className="w-3.5 h-3.5 text-slate-400" />
+                                No teacher comment added yet today.
+                              </div>
+                            )}
                           </button>
                         )}
                       </div>
