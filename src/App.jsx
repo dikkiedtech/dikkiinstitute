@@ -115,6 +115,30 @@ export default function App() {
   const [targetPct, setTargetPct] = useState(90);
   const [revisedKeys, setRevisedKeys] = useState({});
 
+  const renderRemarkChips = (noteStr) => {
+    const parts = String(noteStr || '').split(';').map((s) => s.trim()).filter(Boolean);
+    if (parts.length <= 1) return <span>{String(noteStr || '').trim()}</span>;
+    return (
+      <span className="inline-flex flex-wrap gap-1.5 mt-0.5">
+        {parts.map((p, i) => {
+          const low = p.toLowerCase();
+          const cls = /ok\s*report|focused|active|improvement|good|excellent|well\s*done/.test(low)
+            ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
+            : /cheat|zero\s*attention|disturb|phone|misbehav|absent/.test(low)
+              ? 'bg-rose-100 text-rose-800 border-rose-200'
+              : /homework|incomplete|unprepared|no\s*notebook|concentrat|talk|late/.test(low)
+                ? 'bg-amber-100 text-amber-800 border-amber-200'
+                : 'bg-indigo-100 text-indigo-800 border-indigo-200';
+          return (
+            <span key={i} className={`px-2 py-0.5 rounded-full text-[10.5px] font-bold border ${cls}`}>
+              {p}
+            </span>
+          );
+        })}
+      </span>
+    );
+  };
+
   const toggleRevised = (key) => {
     setRevisedKeys((prev) => {
       const next = { ...prev, [key]: !prev[key] };
@@ -977,7 +1001,7 @@ export default function App() {
                                   <strong className="text-indigo-900">
                                     Teacher&apos;s Daily Comment ({fmtShortDate(dailyCommentEntry.date)}):
                                   </strong>{' '}
-                                  {dailyCommentEntry.note}
+                                  {renderRemarkChips(dailyCommentEntry.note)}
                                 </span>
                               </div>
                             ) : (
@@ -1873,7 +1897,7 @@ export default function App() {
                                                   <div className="rounded-xl bg-indigo-50/80 border border-indigo-200/80 px-3 py-2 text-xs text-indigo-950 flex items-start gap-2">
                                                     <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
                                                     <span className="leading-snug">
-                                                      <strong className="text-indigo-900">Teacher Remark:</strong> {r.note}
+                                                      <strong className="text-indigo-900">Teacher Remark:</strong> {renderRemarkChips(r.note)}
                                                     </span>
                                                   </div>
                                                 )}
@@ -1921,7 +1945,7 @@ export default function App() {
                                       {r.note && String(r.note).trim() ? (
                                         <div className="rounded-lg bg-indigo-50/70 border border-indigo-100 px-3 py-1.5 text-xs text-indigo-950 flex items-start gap-1.5">
                                           <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
-                                          <span><strong>Teacher&apos;s Daily Comment:</strong> {r.note}</span>
+                                          <span><strong>Teacher&apos;s Daily Comment:</strong> {renderRemarkChips(r.note)}</span>
                                         </div>
                                       ) : (
                                         <div className="text-[11px] text-slate-400 italic pl-0.5">
