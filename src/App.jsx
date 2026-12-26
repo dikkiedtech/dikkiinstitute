@@ -110,7 +110,7 @@ export default function App() {
   }); // { name, classLevel, rollNo, subjects }
   const [catalogSubject, setCatalogSubject] = useState('all');
   const [homeTab, setHomeTab] = useState('tests'); // tests | reports | mistakes | attendance | performance
-  const [attView, setAttView] = useState('daily'); // daily | weekly | monthly
+  const [attView, setAttView] = useState('remarks'); // remarks (collective parent report) | daily | weekly | monthly | yearly
   const [targetPct, setTargetPct] = useState(90);
   const [revisedKeys, setRevisedKeys] = useState({});
 
@@ -1526,11 +1526,11 @@ export default function App() {
                               </div>
                             )}
 
-                            {/* View Toggle: Daily | Class Work & Remarks | Weekly | Monthly | Yearly */}
+                            {/* View Toggle: Collective Parent Report | Daily Log | Weekly | Monthly | Yearly */}
                             <div className="flex flex-wrap items-center gap-2">
                               {[
+                                { id: 'remarks', label: 'Class Work, Tests & Remarks' },
                                 { id: 'daily', label: `Daily Log (${records.length})` },
-                                { id: 'remarks', label: `Class Work & Remarks (${records.filter((r) => r.note || r.topic || r.summary).length})` },
                                 { id: 'weekly', label: `Weekly (${weekly.length})` },
                                 { id: 'monthly', label: `Monthly (${monthly.length})` },
                                 { id: 'yearly', label: `Yearly (${yearly.length})` },
@@ -1651,67 +1651,181 @@ export default function App() {
                               </div>
                             ) : attView === 'remarks' ? (
                               (() => {
+                                const nowMs = Date.now();
+                                const cutoff7 = new Date(nowMs - 7 * 86400000).toISOString().slice(0, 10);
+                                const cutoff30 = new Date(nowMs - 30 * 86400000).toISOString().slice(0, 10);
+                                const allSubjTests = (hubReport?.subjectiveTests || [])
+                                  .slice()
+                                  .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+                                const tests7 = allSubjTests.filter((t) => String(t.date || '').slice(0, 10) >= cutoff7);
+                                const tests30 = allSubjTests.filter((t) => String(t.date || '').slice(0, 10) >= cutoff30);
+                                const avgOf = (list) => {
+                                  const scored = list.filter((t) => !t.isAbsent && t.pct !== null && t.pct !== undefined);
+                                  if (!scored.length) return null;
+                                  return Math.round((scored.reduce((a, t) => a + Number(t.pct || 0), 0) / scored.length) * 10) / 10;
+                                };
+                                const avg7 = avgOf(tests7);
+                                const avg30 = avgOf(tests30);
+                                const att7 = records.filter((r) => String(r.date || '').slice(0, 10) >= cutoff7);
+                                const att30 = records.filter((r) => String(r.date || '').slice(0, 10) >= cutoff30);
+                                const attRate = (list) => {
+                                  if (!list.length) return null;
+                                  const ok = list.filter((r) => r.status === 'present' || r.status === 'late').length;
+                                  return { ok, total: list.length, pct: Math.round((ok / list.length) * 100) };
+                                };
+                                const r7 = attRate(att7);
+                                const r30 = attRate(att30);
                                 const timeline = records.filter((r) => (r.note && String(r.note).trim()) || (r.topic && String(r.topic).trim()) || (r.summary && String(r.summary).trim()));
-                                if (timeline.length === 0) {
-                                  return (
-                                    <div className="py-10 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
-                                      No class work or teacher remarks recorded yet.
+
+                                const renderMiniTests = (heading, list) => (
+                                  <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2.5">
+                                    <div className="flex flex-wrap items-center justify-between gap-2">
+                                      <div className="text-xs font-extrabold uppercase tracking-wider text-slate-700">{heading}</div>
+                                      <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                                        {list.length} test(s){avgOf(list) !== null ? ` · Avg ${avgOf(list)}%` : ''}
+                                      </span>
                                     </div>
-                                  );
-                                }
-                                return (
-                                  <div className="relative pl-4 sm:pl-5 border-l-2 border-indigo-200 space-y-3">
-                                    {timeline.map((r, idx) => {
-                                      const st = String(r.status || 'present').toLowerCase();
-                                      const isLeftEarly = r.leftEarly === true || r.leftEarly === 1;
-                                      return (
-                                        <div key={`cw-${r.date}-${idx}`} className="relative rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-2">
-                                          <span className="absolute -left-[23px] sm:-left-[27px] top-5 w-3 h-3 rounded-full bg-indigo-600 ring-4 ring-white" />
-                                          <div className="flex flex-wrap items-center justify-between gap-2">
-                                            <div className="flex flex-wrap items-center gap-2">
-                                              <span className="text-xs sm:text-sm font-extrabold text-slate-900">{fmtDMY(r.date)}</span>
-                                              {r.subject && (
-                                                <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
-                                                  {r.subject}
-                                                </span>
-                                              )}
+                                    {list.length === 0 ? (
+                                      <div className="text-xs text-slate-500 italic">No tests recorded in this period.</div>
+                                    ) : (
+                                      <div className="space-y-2">
+                                        {list.map((t, i) => (
+                                          <div key={`${t.testId || t.title}-${i}`} className="rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+                                            <div className="min-w-0">
+                                              <div className="flex flex-wrap items-center gap-1.5 text-[10px] font-bold">
+                                                <span className="px-2 py-0.5 rounded-full bg-white text-indigo-700 border border-indigo-200">{t.subject}</span>
+                                                <span className="text-slate-400">{fmtDMY(t.date)}</span>
+                                                {t.testRank && !t.isAbsent && (
+                                                  <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">
+                                                    Rank {t.testRank.rank}/{t.testRank.totalStudents}
+                                                  </span>
+                                                )}
+                                              </div>
+                                              <div className="text-xs font-bold text-slate-900 mt-0.5">{t.title}</div>
                                             </div>
-                                            <div className="flex flex-wrap items-center gap-1.5">
-                                              <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold border ${
-                                                st === 'present' ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
-                                                  : st === 'late' ? 'bg-amber-50 text-amber-800 border-amber-200'
-                                                    : 'bg-rose-50 text-rose-800 border-rose-200'
-                                              }`}>
-                                                {st === 'late' ? 'Arrived Late' : st === 'absent' ? 'Absent' : 'Present'}
-                                              </span>
-                                              {isLeftEarly && (
-                                                <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-orange-50 text-orange-800 border border-orange-200">
-                                                  Left Early
+                                            <div className="text-right shrink-0">
+                                              {t.isAbsent ? (
+                                                <span className="px-2 py-0.5 rounded-full text-[10.5px] font-bold bg-rose-100 text-rose-800">Absent / Skipped</span>
+                                              ) : (
+                                                <span className="text-xs font-extrabold text-slate-900">
+                                                  {t.marks ?? '—'}/{t.maxMarks || '—'} {t.pct !== null ? `(${t.pct}%)` : ''}
                                                 </span>
                                               )}
                                             </div>
                                           </div>
-                                          {(r.topic || r.summary) && (
-                                            <div className="rounded-xl bg-slate-50 border border-slate-200/80 px-3 py-2 text-xs text-slate-800 space-y-1">
-                                              <div className="font-bold text-slate-900 flex items-center gap-1.5">
-                                                <BookOpen className="w-3.5 h-3.5 text-indigo-600 shrink-0" />
-                                                Work Done in Class
-                                              </div>
-                                              {r.topic && <div className="font-semibold text-slate-800">{r.topic}</div>}
-                                              {r.summary && <div className="text-slate-600 leading-relaxed">{r.summary}</div>}
-                                            </div>
-                                          )}
-                                          {r.note && String(r.note).trim() && (
-                                            <div className="rounded-xl bg-indigo-50/80 border border-indigo-200/80 px-3 py-2 text-xs text-indigo-950 flex items-start gap-2">
-                                              <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
-                                              <span className="leading-snug">
-                                                <strong className="text-indigo-900">Teacher Remark:</strong> {r.note}
-                                              </span>
-                                            </div>
-                                          )}
+                                        ))}
+                                      </div>
+                                    )}
+                                  </div>
+                                );
+
+                                return (
+                                  <div className="space-y-4">
+                                    {/* Collective Parent Summary Card (Last 7 Days vs Last 30 Days) */}
+                                    <div className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 via-white to-teal-50/50 p-4 sm:p-5 space-y-3">
+                                      <div className="text-xs font-extrabold uppercase tracking-wider text-indigo-900">
+                                        Collective Report for Parents
+                                      </div>
+                                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                        <div className="rounded-xl bg-white border border-slate-200/80 p-3 space-y-1">
+                                          <div className="text-[10.5px] font-extrabold uppercase text-teal-700">Last 1 Week (7 Days)</div>
+                                          <div className="text-xs text-slate-700">
+                                            Attendance: <strong>{r7 ? `${r7.ok}/${r7.total} (${r7.pct}%)` : '—'}</strong>
+                                          </div>
+                                          <div className="text-xs text-slate-700">
+                                            Class Tests: <strong>{tests7.length}</strong>{avg7 !== null ? <> · Avg <strong>{avg7}%</strong></> : ''}
+                                          </div>
                                         </div>
-                                      );
-                                    })}
+                                        <div className="rounded-xl bg-white border border-slate-200/80 p-3 space-y-1">
+                                          <div className="text-[10.5px] font-extrabold uppercase text-indigo-700">Last 1 Month (30 Days)</div>
+                                          <div className="text-xs text-slate-700">
+                                            Attendance: <strong>{r30 ? `${r30.ok}/${r30.total} (${r30.pct}%)` : '—'}</strong>
+                                          </div>
+                                          <div className="text-xs text-slate-700">
+                                            Class Tests: <strong>{tests30.length}</strong>{avg30 !== null ? <> · Avg <strong>{avg30}%</strong></> : ''}
+                                          </div>
+                                        </div>
+                                      </div>
+                                      <p className="text-xs text-slate-700 leading-relaxed">
+                                        {verifiedStudent?.name || 'Your child'} attended{' '}
+                                        <strong>{r30 ? `${r30.ok}/${r30.total} classes (${r30.pct}%)` : `${summary.present + summary.late}/${summary.total} classes`}</strong>{' '}
+                                        over the last month
+                                        {avg30 !== null ? <> with an average test score of <strong>{avg30}%</strong> across {tests30.length} test(s)</> : ''}.
+                                        {hubReport?.classRank ? <> Current overall standing: <strong>Rank #{hubReport.classRank.rank} of {hubReport.classRank.totalStudents}</strong>.</> : ''}
+                                      </p>
+                                    </div>
+
+                                    {/* Tests Happened in Last 1 Week & Last 1 Month */}
+                                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+                                      {renderMiniTests('Tests in Last 1 Week', tests7)}
+                                      {renderMiniTests('Tests in Last 1 Month', tests30)}
+                                    </div>
+
+                                    {/* Daily Work Done in Class & All Past Teacher Remarks */}
+                                    <div className="space-y-2.5">
+                                      <div className="text-xs font-extrabold uppercase tracking-wider text-slate-600">
+                                        Daily Work in Class &amp; Teacher Remarks ({timeline.length})
+                                      </div>
+                                      {timeline.length === 0 ? (
+                                        <div className="py-8 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
+                                          No class work or teacher remarks recorded yet.
+                                        </div>
+                                      ) : (
+                                        <div className="relative pl-4 sm:pl-5 border-l-2 border-indigo-200 space-y-3">
+                                          {timeline.map((r, idx) => {
+                                            const st = String(r.status || 'present').toLowerCase();
+                                            const isLeftEarly = r.leftEarly === true || r.leftEarly === 1;
+                                            return (
+                                              <div key={`cw-${r.date}-${idx}`} className="relative rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-2">
+                                                <span className="absolute -left-[23px] sm:-left-[27px] top-5 w-3 h-3 rounded-full bg-indigo-600 ring-4 ring-white" />
+                                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                                  <div className="flex flex-wrap items-center gap-2">
+                                                    <span className="text-xs sm:text-sm font-extrabold text-slate-900">{fmtDMY(r.date)}</span>
+                                                    {r.subject && (
+                                                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                                                        {r.subject}
+                                                      </span>
+                                                    )}
+                                                  </div>
+                                                  <div className="flex flex-wrap items-center gap-1.5">
+                                                    <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold border ${
+                                                      st === 'present' ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                                                        : st === 'late' ? 'bg-amber-50 text-amber-800 border-amber-200'
+                                                          : 'bg-rose-50 text-rose-800 border-rose-200'
+                                                    }`}>
+                                                      {st === 'late' ? 'Arrived Late' : st === 'absent' ? 'Absent' : 'Present'}
+                                                    </span>
+                                                    {isLeftEarly && (
+                                                      <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-orange-50 text-orange-800 border border-orange-200">
+                                                        Left Early
+                                                      </span>
+                                                    )}
+                                                  </div>
+                                                </div>
+                                                {(r.topic || r.summary) && (
+                                                  <div className="rounded-xl bg-slate-50 border border-slate-200/80 px-3 py-2 text-xs text-slate-800 space-y-1">
+                                                    <div className="font-bold text-slate-900 flex items-center gap-1.5">
+                                                      <BookOpen className="w-3.5 h-3.5 text-indigo-600 shrink-0" />
+                                                      Work Done in Class
+                                                    </div>
+                                                    {r.topic && <div className="font-semibold text-slate-800">{r.topic}</div>}
+                                                    {r.summary && <div className="text-slate-600 leading-relaxed">{r.summary}</div>}
+                                                  </div>
+                                                )}
+                                                {r.note && String(r.note).trim() && (
+                                                  <div className="rounded-xl bg-indigo-50/80 border border-indigo-200/80 px-3 py-2 text-xs text-indigo-950 flex items-start gap-2">
+                                                    <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
+                                                    <span className="leading-snug">
+                                                      <strong className="text-indigo-900">Teacher Remark:</strong> {r.note}
+                                                    </span>
+                                                  </div>
+                                                )}
+                                              </div>
+                                            );
+                                          })}
+                                        </div>
+                                      )}
+                                    </div>
                                   </div>
                                 );
                               })()
