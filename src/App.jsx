@@ -686,11 +686,27 @@ export default function App() {
         <div className="max-w-4xl mx-auto">
           <div className="bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden">
             <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-indigo-900 text-white p-7 sm:p-9">
-              <div className="flex items-center gap-2.5 mb-3">
-                <GraduationCap className="w-7 h-7 sm:w-8 sm:h-8 text-indigo-300 shrink-0" />
-                <span className="text-xl sm:text-2xl font-black tracking-wider uppercase text-white">
-                  DIKKI INSTITUTE
-                </span>
+              <div className="flex items-start justify-between gap-3 mb-3">
+                <div className="flex items-center gap-2.5">
+                  <GraduationCap className="w-7 h-7 sm:w-8 sm:h-8 text-indigo-300 shrink-0" />
+                  <span className="text-xl sm:text-2xl font-black tracking-wider uppercase text-white">
+                    DIKKI INSTITUTE
+                  </span>
+                </div>
+                {verifiedStudent && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setVerifiedStudent(null);
+                      setVerifyError('');
+                      setHomeTab('attendance');
+                      try { localStorage.removeItem('dikki_verified_student'); } catch {}
+                    }}
+                    className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs font-bold transition cursor-pointer shrink-0"
+                  >
+                    Logout
+                  </button>
+                )}
               </div>
               <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
                 {verifiedStudent?.name
@@ -1030,17 +1046,6 @@ export default function App() {
                               <BookOpen className="w-3.5 h-3.5" /> Test Reports ({onlineCount + offlineCount})
                             </button>
                           </div>
-                          <button
-                            onClick={() => {
-                              setVerifiedStudent(null);
-                              setVerifyError('');
-                              setHomeTab('attendance');
-                              try { localStorage.removeItem('dikki_verified_student'); } catch {}
-                            }}
-                            className="text-xs font-semibold text-slate-500 hover:text-indigo-700 underline cursor-pointer"
-                          >
-                            Switch Student
-                          </button>
                         </div>
 
                         {/* Sub-toggle inside Test Reports: Online | Offline */}
