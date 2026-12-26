@@ -109,7 +109,7 @@ export default function App() {
     }
   }); // { name, classLevel, rollNo, subjects }
   const [catalogSubject, setCatalogSubject] = useState('all');
-  const [homeTab, setHomeTab] = useState('tests'); // tests | reports | mistakes | attendance | performance
+  const [homeTab, setHomeTab] = useState('attendance'); // attendance (default Parent Update) | performance | mistakes | tests | reports
   const [attView, setAttView] = useState('remarks'); // remarks (collective parent report) | daily | weekly | monthly | yearly
   const [targetPct, setTargetPct] = useState(90);
   const [revisedKeys, setRevisedKeys] = useState({});
@@ -975,7 +975,7 @@ export default function App() {
                     );
                   })()}
 
-                  {/* 4 Clean Primary Tabs: Test Reports | Attendance & Report | Mistakes | Performance */}
+                  {/* 4 Clean Primary Tabs (Parent-First Order): Attendance & Report · Performance · Mistakes · Test Reports */}
                   {(() => {
                     const onlineCount = studentTests.length + studentReports.length;
                     const offlinePendingCount = hubReport?.assignedSubjectiveTests?.filter((a) => {
@@ -988,53 +988,53 @@ export default function App() {
                     return (
                       <div className="space-y-3 pb-4 border-b border-slate-100">
                         <div className="flex flex-wrap items-center justify-between gap-3">
-                          <div className="flex flex-wrap items-center gap-2">
-                            <button
-                              onClick={() => setHomeTab(isTestReportsTab ? homeTab : 'tests')}
-                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                                isTestReportsTab
-                                  ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
-                                  : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
-                              }`}
-                            >
-                              <BookOpen className="w-3.5 h-3.5" /> Test Reports ({onlineCount + offlineCount})
-                            </button>
+                          <div className="inline-flex flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-slate-100/90 border border-slate-200/80">
                             <button
                               onClick={() => setHomeTab('attendance')}
-                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
                                 homeTab === 'attendance'
-                                  ? 'bg-teal-600 text-white border-teal-600 shadow-sm'
-                                  : 'bg-teal-50/70 text-teal-800 border-teal-200 hover:bg-teal-100'
+                                  ? 'bg-teal-600 text-white shadow-sm'
+                                  : 'text-slate-700 hover:bg-white/80 hover:text-teal-800'
                               }`}
                             >
                               <Calendar className="w-3.5 h-3.5" /> Attendance &amp; Report
                             </button>
                             <button
+                              onClick={() => setHomeTab('performance')}
+                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
+                                homeTab === 'performance'
+                                  ? 'bg-amber-500 text-white shadow-sm'
+                                  : 'text-slate-700 hover:bg-white/80 hover:text-amber-800'
+                              }`}
+                            >
+                              <TrendingUp className="w-3.5 h-3.5" /> Performance
+                            </button>
+                            <button
                               onClick={() => setHomeTab('mistakes')}
-                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
                                 homeTab === 'mistakes'
-                                  ? 'bg-rose-600 text-white border-rose-600 shadow-sm'
-                                  : 'bg-rose-50/70 text-rose-800 border-rose-200 hover:bg-rose-100'
+                                  ? 'bg-rose-600 text-white shadow-sm'
+                                  : 'text-slate-700 hover:bg-white/80 hover:text-rose-800'
                               }`}
                             >
                               <AlertTriangle className="w-3.5 h-3.5" /> Mistakes
                             </button>
                             <button
-                              onClick={() => setHomeTab('performance')}
-                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                                homeTab === 'performance'
-                                  ? 'bg-amber-500 text-white border-amber-500 shadow-sm'
-                                  : 'bg-amber-50/70 text-amber-800 border-amber-200 hover:bg-amber-100'
+                              onClick={() => setHomeTab(isTestReportsTab ? homeTab : 'tests')}
+                              className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer ${
+                                isTestReportsTab
+                                  ? 'bg-slate-900 text-white shadow-sm'
+                                  : 'text-slate-700 hover:bg-white/80 hover:text-slate-900'
                               }`}
                             >
-                              <TrendingUp className="w-3.5 h-3.5" /> Performance
+                              <BookOpen className="w-3.5 h-3.5" /> Test Reports ({onlineCount + offlineCount})
                             </button>
                           </div>
                           <button
                             onClick={() => {
                               setVerifiedStudent(null);
                               setVerifyError('');
-                              setHomeTab('tests');
+                              setHomeTab('attendance');
                               try { localStorage.removeItem('dikki_verified_student'); } catch {}
                             }}
                             className="text-xs font-semibold text-slate-500 hover:text-indigo-700 underline cursor-pointer"
