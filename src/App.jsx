@@ -658,14 +658,10 @@ export default function App() {
         <div className="max-w-4xl mx-auto">
           <div className="bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden">
             <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-indigo-900 text-white p-7 sm:p-9">
-              <div className="flex flex-wrap items-center gap-2 mb-4">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 border border-white/20 text-xs font-semibold tracking-wide">
-                  <GraduationCap className="w-3.5 h-3.5 text-indigo-300" />
+              <div className="flex items-center gap-2.5 mb-3">
+                <GraduationCap className="w-7 h-7 sm:w-8 sm:h-8 text-indigo-300 shrink-0" />
+                <span className="text-xl sm:text-2xl font-black tracking-wider uppercase text-white">
                   DIKKI INSTITUTE
-                </span>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/30 border border-indigo-300/30 text-xs font-semibold">
-                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-300" />
-                  NTA-Style CBT Portal
                 </span>
               </div>
               <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
