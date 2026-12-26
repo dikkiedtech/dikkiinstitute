@@ -564,6 +564,7 @@ function buildAttendanceSummary(rows) {
 
   const weeklyMap = new Map();
   const monthlyMap = new Map();
+  const yearlyMap = new Map();
   for (const r of records) {
     const wk = getWeekStart(r.date);
     if (!weeklyMap.has(wk)) weeklyMap.set(wk, []);
@@ -573,6 +574,12 @@ function buildAttendanceSummary(rows) {
     if (mo) {
       if (!monthlyMap.has(mo)) monthlyMap.set(mo, []);
       monthlyMap.get(mo).push(r);
+    }
+
+    const yr = String(r.date || '').slice(0, 4);
+    if (yr) {
+      if (!yearlyMap.has(yr)) yearlyMap.set(yr, []);
+      yearlyMap.get(yr).push(r);
     }
   }
 
@@ -591,10 +598,15 @@ function buildAttendanceSummary(rows) {
     .slice(0, 12)
     .map(([month, list]) => ({ month, ...summarize(list) }));
 
+  const yearly = [...yearlyMap.entries()]
+    .sort((a, b) => b[0].localeCompare(a[0]))
+    .map(([year, list]) => ({ year, ...summarize(list) }));
+
   return {
     overall: summarize(records),
     weekly,
     monthly,
+    yearly,
     records: records.slice(0, 120),
   };
 }

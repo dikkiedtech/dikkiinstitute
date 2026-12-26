@@ -1380,6 +1380,7 @@ export default function App() {
                         const records = rawLog.slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
                         const weekly = att?.weekly || [];
                         const monthly = att?.monthly || [];
+                        const yearly = att?.yearly || (records.length > 0 ? [{ year: String(records[0]?.date || '').slice(0, 4) || 'This Year', ...summary, attended: (summary.present || 0) + (summary.late || 0) }] : []);
 
                         const fmtDMY = (iso) => {
                           const p = String(iso || '').slice(0, 10).split('-');
@@ -1440,12 +1441,13 @@ export default function App() {
                               </div>
                             )}
 
-                            {/* View Toggle: Daily (DD-MM-YYYY) | Weekly | Monthly */}
+                            {/* View Toggle: Daily (DD-MM-YYYY) | Weekly | Monthly | Yearly */}
                             <div className="flex flex-wrap items-center gap-2">
                               {[
                                 { id: 'daily', label: `Daily Log (${records.length})` },
                                 { id: 'weekly', label: `Weekly (${weekly.length})` },
                                 { id: 'monthly', label: `Monthly (${monthly.length})` },
+                                { id: 'yearly', label: `Yearly (${yearly.length})` },
                               ].map((v) => (
                                 <button
                                   key={v.id}
@@ -1528,6 +1530,35 @@ export default function App() {
                                       <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200">Absent: {m.absent}</span>
                                       {m.late > 0 && <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">Late: {m.late}</span>}
                                       {m.leftEarly > 0 && <span className="px-2 py-0.5 rounded-full bg-orange-50 text-orange-800 border border-orange-200">Left Early: {m.leftEarly}</span>}
+                                    </div>
+                                  </div>
+                                ))}
+                              </div>
+                            ) : attView === 'yearly' ? (
+                              <div className="space-y-3">
+                                {yearly.map((y) => (
+                                  <div key={y.year} className="rounded-2xl border border-teal-200 bg-white p-4 space-y-2.5">
+                                    <div className="flex flex-wrap items-center justify-between gap-2">
+                                      <div>
+                                        <div className="text-base font-extrabold text-slate-900">Year {y.year}</div>
+                                        <div className="text-xs text-slate-500">Attended {y.attended} of {y.total} class(es)</div>
+                                      </div>
+                                      <span className={`px-3.5 py-1 rounded-full text-sm font-extrabold border ${
+                                        (y.pct ?? 0) >= 85 ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                                          : (y.pct ?? 0) >= 65 ? 'bg-amber-50 text-amber-800 border-amber-200'
+                                            : 'bg-rose-50 text-rose-800 border-rose-200'
+                                      }`}>
+                                        {y.pct ?? 0}%
+                                      </span>
+                                    </div>
+                                    <div className="w-full h-2.5 rounded-full bg-slate-100 overflow-hidden">
+                                      <div className="h-full bg-teal-600 rounded-full" style={{ width: `${y.pct ?? 0}%` }} />
+                                    </div>
+                                    <div className="flex flex-wrap gap-1.5 text-[11px] font-semibold">
+                                      <span className="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">Present: {y.present}</span>
+                                      <span className="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200">Absent: {y.absent}</span>
+                                      <span className="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">Late: {y.late}</span>
+                                      <span className="px-2.5 py-0.5 rounded-full bg-orange-50 text-orange-800 border border-orange-200">Left Early: {y.leftEarly}</span>
                                     </div>
                                   </div>
                                 ))}
