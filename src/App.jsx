@@ -1072,7 +1072,8 @@ export default function App() {
                     );
                   })()}
 
-                  {/* Opted Subject Filter Pills */}
+                  {/* Opted Subject Filter Pills (hidden on Attendance & Report) */}
+                  {homeTab !== 'attendance' && (
                   <div className="flex flex-wrap items-center gap-2">
                     <button
                       onClick={() => setCatalogSubject('all')}
@@ -1098,6 +1099,7 @@ export default function App() {
                       </button>
                     ))}
                   </div>
+                  )}
 
                   {/* My Past Reports Status Filter Bar (All | Attempted | Skipped | Pending) — shown on Online & Offline tabs */}
                   {homeTab !== 'performance' && homeTab !== 'mistakes' && homeTab !== 'attendance' && (() => {
@@ -1526,27 +1528,54 @@ export default function App() {
                               </div>
                             )}
 
-                            {/* View Toggle: Collective Parent Report | Daily Log | Weekly | Monthly | Yearly */}
-                            <div className="flex flex-wrap items-center gap-2">
-                              {[
-                                { id: 'remarks', label: 'Class Work, Tests & Remarks' },
-                                { id: 'daily', label: `Daily Log (${records.length})` },
-                                { id: 'weekly', label: `Weekly (${weekly.length})` },
-                                { id: 'monthly', label: `Monthly (${monthly.length})` },
-                                { id: 'yearly', label: `Yearly (${yearly.length})` },
-                              ].map((v) => (
+                            {/* Two Clean Sections: Parent Report | Attendance (Daily, Weekly, Monthly, Yearly) */}
+                            <div className="space-y-2.5">
+                              <div className="inline-flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-slate-100 border border-slate-200">
                                 <button
-                                  key={v.id}
-                                  onClick={() => setAttView(v.id)}
-                                  className={`px-3.5 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
-                                    attView === v.id
-                                      ? 'bg-teal-600 text-white border-teal-600 shadow-xs'
-                                      : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                                  onClick={() => setAttView('remarks')}
+                                  className={`px-4 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer ${
+                                    attView === 'remarks'
+                                      ? 'bg-indigo-600 text-white shadow-xs'
+                                      : 'text-slate-600 hover:text-slate-900'
                                   }`}
                                 >
-                                  {v.label}
+                                  Parent Report
                                 </button>
-                              ))}
+                                <button
+                                  onClick={() => setAttView(attView === 'remarks' ? 'daily' : attView)}
+                                  className={`px-4 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer ${
+                                    attView !== 'remarks'
+                                      ? 'bg-teal-600 text-white shadow-xs'
+                                      : 'text-slate-600 hover:text-slate-900'
+                                  }`}
+                                >
+                                  Attendance
+                                </button>
+                              </div>
+
+                              {/* Sub-toggle strictly inside Attendance */}
+                              {attView !== 'remarks' && (
+                                <div className="flex flex-wrap items-center gap-2">
+                                  {[
+                                    { id: 'daily', label: 'Daily' },
+                                    { id: 'weekly', label: 'Weekly' },
+                                    { id: 'monthly', label: 'Monthly' },
+                                    { id: 'yearly', label: 'Yearly' },
+                                  ].map((v) => (
+                                    <button
+                                      key={v.id}
+                                      onClick={() => setAttView(v.id)}
+                                      className={`px-3.5 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                                        attView === v.id
+                                          ? 'bg-teal-600 text-white border-teal-600 shadow-xs'
+                                          : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                                      }`}
+                                    >
+                                      {v.label}
+                                    </button>
+                                  ))}
+                                </div>
+                              )}
                             </div>
 
                             {summary.total === 0 ? (
