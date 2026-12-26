@@ -56,30 +56,6 @@
     ],
     "r": "75cef54ed8ade06f2ded37a1"
   },
-  "C906": {
-    "c": "Class 9",
-    "s": [
-      "Mathematics",
-      "Science"
-    ],
-    "h": [
-      "3fbc718732002c5ac3f5fced",
-      "620736f4de3b16ffad122248"
-    ],
-    "r": "c35c56a33bf3e858476d6be7"
-  },
-  "C907": {
-    "c": "Class 9",
-    "s": [
-      "Mathematics",
-      "Science"
-    ],
-    "h": [
-      "399c3ee296fe6384cfc7b619",
-      "f4e8d13d8128a94845a5a9b2"
-    ],
-    "r": "48ee446208571b583f9a6a84"
-  },
   "C908": {
     "c": "Class 9",
     "s": [
@@ -92,18 +68,6 @@
     ],
     "r": "f1a8783bebaf6ea07e17d3cb"
   },
-  "C909": {
-    "c": "Class 9",
-    "s": [
-      "Mathematics",
-      "Science"
-    ],
-    "h": [
-      "6ab1b384db5553e3b5040f5b",
-      "b6a5c03a1d7b0ad67b0b1e78"
-    ],
-    "r": "a1381209cc0903f2a418a56e"
-  },
   "C910": {
     "c": "Class 9",
     "s": [
@@ -115,19 +79,6 @@
     ],
     "r": "808f6d5117fc7f47d65c5805"
   },
-  "C911": {
-    "c": "Class 9",
-    "s": [
-      "Mathematics",
-      "Science",
-      "English"
-    ],
-    "h": [
-      "bdf3b2b28c72d83f90406e89",
-      "dbd6c800f8ad9a615bf46d9d"
-    ],
-    "r": "ed78a92482f192a6799dde78"
-  },
   "C912": {
     "c": "Class 9",
     "s": [
@@ -138,18 +89,6 @@
       "1868fb9161ae4ab781ed2260"
     ],
     "r": "66776fc392d38d6850fd2ed7"
-  },
-  "C1001": {
-    "c": "Class 10",
-    "s": [
-      "Mathematics",
-      "Science",
-      "English"
-    ],
-    "h": [
-      "f934a08c30fad694fe196ebf"
-    ],
-    "r": "3411098fc470830f0e2a0144"
   },
   "C1002": {
     "c": "Class 10",
@@ -233,17 +172,6 @@
       "87daf4cc5b2f203ccd099063"
     ],
     "r": "2e4341bf18f6c8c2796adada"
-  },
-  "C10R15": {
-    "c": "Class 10",
-    "s": [
-      "Mathematics",
-      "Science"
-    ],
-    "h": [
-      "194e17fae43d96be936ea4f9"
-    ],
-    "r": "6044efab02c40b0313d660b8"
   },
   "C1101": {
     "c": "Class 11",
@@ -331,18 +259,6 @@
     ],
     "r": "d3c18424d4bc52e2bf14214a"
   },
-  "C1108": {
-    "c": "Class 11",
-    "s": [
-      "Biology"
-    ],
-    "h": [
-      "482473476f399196eb8a63b1",
-      "4fde366f814adaa8c2474b2d",
-      "36dc3695a96c99cf3c28726c"
-    ],
-    "r": "b4c4de0efbec8f5cda8c45ed"
-  },
   "C1109": {
     "c": "Class 11",
     "s": [
@@ -368,18 +284,6 @@
     ],
     "r": "199913497f90b9471043ac08"
   },
-  "C1111": {
-    "c": "Class 11",
-    "s": [
-      "Physics",
-      "Chemistry",
-      "Biology"
-    ],
-    "h": [
-      "9c46013fb85626f008e4c7ad"
-    ],
-    "r": "cc93208158e0902f47c68f5f"
-  },
   "C1112": {
     "c": "Class 11",
     "s": [
@@ -391,18 +295,6 @@
       "8ac6afba2a762e8ebb562d1e"
     ],
     "r": "e761e0fafcaf39000b741ced"
-  },
-  "C1113": {
-    "c": "Class 11",
-    "s": [
-      "Physics",
-      "Chemistry"
-    ],
-    "h": [
-      "ded1c732634430209b45a351",
-      "c2643575c97c61ca85ceafc3"
-    ],
-    "r": "4450c8615e9cb7c484d72034"
   },
   "C1114": {
     "c": "Class 11",
