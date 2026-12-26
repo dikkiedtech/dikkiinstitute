@@ -1,0 +1,59 @@
+Question 1: (b) mole
+Question 2: (C) Electron
+Question 3: (b) 6
+Question 4: (C) astanine flurine. fluorine.
+Question 5: (b) Trigonal planar
+Question 6: (C) 3
+Question 7: (a) Temperature
+Question 8: (a) Positive (>0)
+Question 9: (C) +6
+Question 10: (C) Propanal
+Question 11: (C) Free Radical
+Question 12: (b) Bromine water.
+Question 13: (a) Both A & R are correct and R is the correct explanation of A
+Question 14: (a) Both A & R are correct and R is the correct explanation of A
+Question 15: (a) Both A & R are correct explanation and R is the correct explanation of A
+Question 16: (a) Both A and R are correct and R is the correct explanation of A
+Question 17: $H_2SO_4$
+no of molecules in $49g$ of $H_2SO_4$
+$2 + 32 + 4(16)$
+$2 + 32 + 64 = 98$
+Question 18: NO ANSWER PROVIDED
+Question 19: Ionisation Enthalpy is the minimum bound of energy required to remove the electron from the most closely bound atom.
+Question 20: Oxidation - Removal of hydrogen, addition of oxygen.
+Reduction - Removal of oxygen, addition of hydrogen.
+Oxidation is the gain of electron and reduction is the removal of electron.
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: $Fe^{2+} + MnO_4^- + H^+ \rightarrow Fe^{3+} + Mn^{3+} + H_2O$
+$Fe^{2+} \rightarrow Fe^{3+}$
+$MnO_4^- + H^+ \rightarrow Mn^{3+} + H_2O$
+$Fe^{2+} \rightarrow Fe^{3+}$
+$3MnO_4^- + 24H^+ \rightarrow Mn^{3+} + 12H_2O$
+$Fe^{2+} + 3MnO_4^- + 29H^+ \rightarrow Fe^{3+} + Mn^{2+} + 12H_2O$
+$Fe^{2+} + 3MnO_4^- + 24H^+ \rightarrow Fe^{3+} + Mn^{3+} + 12H_2O$
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) spin
+(ii) NO ANSWER PROVIDED
+Question 30: (i) Inductive effect is a permanent effect. It is of two types +I & -I. There is electron displacement in sigma bond.
+(ii) $3, 2, 1$
+(iii) 
+\begin{tabular}{|c|c|}
+\hline
+Inductive Effect & Resonance Effect \\
+\hline
+- It is permanent effect. & It is temporary effect. \\
+\hline
+- It is of two types $(+I, -I)$ & It is of two types $(+r, -r)$ \\
+\hline
+\end{tabular}
+Question 31: $O_2$ ($16 e^-$)
+$(\sigma 1s^2), (\sigma^* 1s^2), (\sigma 2s^2), (\sigma^* 2s^2), (\sigma 2p_z^2), (\pi 2px^2, \pi 2py^2), (\pi^* 2px^1, \pi^* 2py^1)$
+Bond order $= \frac{10-6}{2} = \frac{4}{2} = 2$
+$O_2 \rightarrow$ Paramagnetic
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED

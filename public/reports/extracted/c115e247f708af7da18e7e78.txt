@@ -1,0 +1,113 @@
+Question 1: b) Mole
+Question 2: c) electrons
+Question 3: b) 6
+Question 4: b) Chlorine
+Question 5: b) Trigonal planar
+Question 6: $N_2 \rightarrow Z=7 \quad \sigma 1s^2 \,\, \sigma^* 1s^2 \,\, \sigma 2s^2 \,\, \sigma^* 2s^2 \,\, \sigma 2p_z^2 \,\, \pi 2p_x^2 = \pi 2p_y^2$
+$B.O = \frac{1}{2} (N_b - N_a)$
+$\frac{1}{2} (10 - 4) \Rightarrow \frac{6}{2} = \boxed{3}$
+Question 7: d) Volume
+Question 8: c) zero
+Question 9: $H_2SO_4 \rightarrow 2 + x + 4(-2) = 0$
+$2 + x = 8 \Rightarrow x = 6$
+(C) $S = +6$
+Question 10: $H - C - C - C - OH \Rightarrow$ a) Propan-1-ol
+Question 11: c) Free radical
+Question 12: d) Lime water
+Question 13: b) Both true but not correct explanation of A.
+Question 14: A) Both are true and R is correct explanation.
+Question 15: C) A is true R is false.
+Question 16: A) Both are true and R is correct explanation of A.
+Question 17: $H_2SO_4 \rightarrow 2(1) + 4(16) + 32 = 2 + 64 + 32$
+$\Rightarrow \underline{98}$ molar mass of $H_2SO_4$
+No. of moles = $\frac{\text{given mass}}{\text{molar mass}} \Rightarrow \frac{49}{98} = \underline{0.5 \text{ mol}}$
+Question 18: $\lambda = \frac{c}{\nu} \Rightarrow \frac{3 \times 10^8}{6 \times 10^{14}}$
+$\Rightarrow 0.5 \times 10^{14-8} \Rightarrow 0.5 \times 10^6$ in metres
+Question 19: Ionisation enthalpy $\rightarrow$ Removing of electrons from a compound is known as Ionisation ethalpy.
+a) across a period ionisation enthalpy increases and b) down a group in the periodic table ionisation enthalpy decreases.
+Question 20: $\rightarrow$ Oxidation $\rightarrow$ loss of electrons from a compound or elements is known as oxidation.
+ex: $Mg_2 + O_2 \rightarrow MgO$ (oxidised)
+$\rightarrow$ Reduction $\rightarrow$ gain of electrons from a element is known as reduction.
+$CH_4 + 2O_2 \rightarrow CO_2 + 2H_2O$ (Reduced)
+Question 21: It is a family of organic functional group which share same functional group and general formula.
+Characteristics
+i) It has same properties of each other.
+ii) Similar chemical properties.
+constant difference b/w neighbours.
+Question 22: $40\%$ carbon, $6.67\%$ Hydrogen, $53.33\%$ oxygen molar mass = $180\text{ g/mol}$
+i) find no. of moles of each $\Rightarrow C = \frac{40}{12} = 3.33 \text{ mol}$
+$H = \frac{6.67}{1} = 6.67 \text{ mol}$
+$O = \frac{53.33}{16} = 3.33 \text{ mol}$
+ii) Now divide all of them by smallest no. of moles $\Rightarrow$
+$C = \frac{3.33}{3.33} = 1, \quad H = \frac{6.67}{3.33} = 2.00$
+$O = \frac{3.33}{3.33} = 1 \quad (1:2:1)$
+empirical formula $\Rightarrow CH_2O \Rightarrow 12+2+16 = 30$
+Molecular formula = $n \times$ empirical formula
+$n = \frac{\text{molecular mass}}{\text{empirical formula mass}} \Rightarrow \frac{180}{30} = 6$
+$n = 6$
+Molecular formula = $6 \times CH_2O \Rightarrow \{C_6H_{12}O_6\}$
+Question 23: NO ANSWER PROVIDED
+Question 24: c) Modern periodic law $\rightarrow$ This law state that periodic element are the periodic function of their atomic number.
+b) Nitrogen slightly greater than that of oxygen in first ionisation enthalpy bec of small atomic number, and has less electron in their outer most shell.
+Question 25: a) $BeCl_2 \rightarrow Cl - Be - Cl \rightarrow$ See-Saw shape (180° angle)
+b) $BF_3 \rightarrow F - B - F \rightarrow$ Trigonal planer with angle $109.5^\circ$ b/w them.
+Question 26: First law $\rightarrow$ energy can neither be created nor destroyed and it can be transfer from one form to another form.
+Mathematically $\Rightarrow \Delta U = \Delta Q - \Delta W$
+if $\Delta Q = 500\text{ J}, \Delta W = -200\text{ J}$
+$\Delta U = 500 - (-200)$
+$\Delta U = 500\text{ J} + 200\text{ J}$
+$\Delta U = 700\text{ J}$
+Question 27: $Fe^{2+} + MnO_4^- + H^+ \rightarrow Fe^{3+} + Mn^{2+} + H_2O$
+Divide oxidation or reduction half $\Rightarrow$
+$Fe^{2+} \rightarrow Fe^{3+}$
+no need to find oxidation number.
+oxidation number of $Mn$ in $MnO_4^- \Rightarrow x + 4(-2) = -1$
+$x - 8 = -1$
+$x = 8 - 1 = \underline{7}$
+ii) Balance hydrogen and oxygen $\Rightarrow 7H^+ + H^+ + MnO_4^- \rightarrow Mn^{2+} + H_2O + 3H_2O$
+$Fe^{2+} \rightarrow Fe^{3+}$
+$8H^+ + MnO_4^{7+} \rightarrow Mn^{2+} + 4H_2O$
+iii) Balance electron on both side
+$Fe^{2+} \rightarrow Fe^{3+} + e^-$
+$8H^+ + MnO_4^{7+} \rightarrow Mn^{2+} + 4H_2O$
+$7^+ \rightarrow 2^+$
+$5e^- + 8H^+ + MnO_4^- \rightarrow Mn^{2+} + 4H_2O$
+To balance electrons multiply this $(Fe^{2+} \rightarrow Fe^{3+} + e^-)$ to $5$
+$5Fe^{2+} \rightarrow 5Fe^{3+} + 5e^-$
+Now combine all of them and electron cancel out also
+$5Fe^{2+} + 8H^+ + MnO_4^{7+} \rightarrow Mn^{2+} + 5Fe^{3+} + 4H_2O$
+Now it is balanced.
+Question 28: Markovnikov's rule $\rightarrow$ This rule state that if we add $HBr$ to any alkyne or alkene then $H(\text{Hydrogen})$ adds where more hydrogen attaches or $Br$ attach where less hydrogen attaches.
+ex $\quad CH_3 - CH = CH_2 + HBr \longrightarrow CH_3 - CH - CH_2 - H$
+$Br$
+$CH_3 - CH = CH_2 + HBr \longrightarrow CH_3 - CH(Br) - CH_3$
+2-Bromopropane is bromed
+Question 29:
+a) Principal $(n)$ determines the shape of an orbital.
+b) $l = 1$ for $n=2$ because $n=2$ means $p$-orbital.
+c) Pauli exclusion principal $\rightarrow$ This principal state that no orbital filled with 2 electron until each subshell is singly occupied with or each subshell is filled with maximum 2 electrons with parallel spin.
+Question 30:
+a) inductive effect $\rightarrow$
+b) $3^\circ > 2^\circ > 1^\circ$ g of stability.
+c) nucleophile are negatively +vely charged loving species attract toward cation. electrophile are +vely charged, loving species attact toward anion.
+Question 31:
+a) $O_2 \Rightarrow Z = 8 \quad A = 16$
+electronic configuration $\Rightarrow \sigma 1s^2 \,\, \sigma^* 1s^2 \,\, \sigma 2s^2 \,\, \sigma^* 2s^2 \,\, \pi 2p_x^2 = \pi 2p_y^2 \,\, \sigma 2p_z^2 \,\, \pi^* 2p_x^1 = \pi^* 2p_y^1$
+$BO = \frac{1}{2} |N_b - N_a|$
+$N_b = 10 \quad N_a = 6$
+$= \frac{1}{2}(10-6)$
+$= \frac{4}{2} = \underline{2}$
+$O_2$ is paramagnetic bec in this electronic configuration two subshell is not completly filled.
+b) Hydrogen bonding $\rightarrow$ bonding of Hydrogen is known as Hydrogen bonding.
+Question 32:
+a) Gibbs free energy $\rightarrow$ In this, gibbs free energy is the maximum work done happened at the constant temperature and pressure.
+$\Delta G = \Delta H - T\Delta S$
+b) $\Delta G = 40 - 120 = -80 \text{ J/K}$ it is non-spontaneous.
+Question 33:
+a) $C_2H_6 \rightarrow$ eclipsed, staggered
+This conformation of ethane is according to Newman projection and staggered one is more stable than the eclipsed one because it has more dihedral angle between them.
+b) friedel-crafts alkylation of benzene
+$C_6H_5Cl + CH_3Cl \xrightarrow{\text{Anhyd. } AlCl_3} C_6H_6 + CH_3Cl_2$
+32) b) i) $C(s) + O_2(g) \rightarrow CO_2(g) \quad \Delta H = -393.5\text{ kJ/mol}$
+ii) $CO(g) + \frac{1}{2}O_2(g) \rightarrow CO_2(g) \quad \Delta H = -283.0\text{ kJ/mol}$
+$C(s) + \frac{1}{2}O_2(g) \rightarrow CO(g) \quad \Delta H = -110.5\text{ kJ/mol}$

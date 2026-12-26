@@ -1,0 +1,70 @@
+Question 1: (b) Mole
+Question 2: (c) Electron
+Question 3: (b) 6
+Question 4: (c) flourine
+Question 5: (c) Tetrahedral
+Question 6: (c) 3
+Question 7: (d) Volume
+Question 8: (b) Negative (< 0)
+Question 9: (c) +6
+Question 10: (a) propan-1-ol
+Question 11: (c) free radical
+Question 12: (b) Bromine water (Br2/H2O)
+Question 13: option b
+Question 14: option a
+Question 15: option a
+Question 16: option (d)
+Question 17: NO ANSWER PROVIDED
+Question 18: Molar mas of $H_2SO_4 = 2\times 1 + 32 + 64 = 98\text{ g}$
+$n\text{ of mols} = \frac{\text{given mass}}{\text{molar mass}} = \frac{49}{98\text{ g}} = 0.5$
+Question 19: $\nu\lambda = c$
+$6\times 10^{14}\text{ Hz} = \frac{6.626\times 10^{-34}\text{ J}\cdot\text{s} \times 3\times 10^8\text{ m/s}}{\lambda}$
+$\lambda = \frac{6.626\times 10^{-34}\times 3\times 10^8}{6\times 10^{14}}$
+$= 3.313 \times 10^{-34 - 14 + 8}$
+$= 3.313 \times 10^{-40}$
+Question 20: Ionisation Enthalpy is the energy of the electron. It is (a) decreases across a period (b) increase down the group.
+Oxidation means transferring of electron for eg $H_2SO_4^-$
+Reduction means gaining of electrons for eg $NaOH^+$
+Question 21: Homologous series is a series in which has the same chemical properties but different physical properties. Two general characteristics of a homologous series are:
+(i) all they have same characteristics
+(ii) they differ by $C_nH_{2n+1}$
+Question 22: $40\%$ carbon, $6.67\%$ Hydrogen, $53.33\%$ oxygen
+No of mols of $C = \frac{40}{12} = 3.33\text{ mol}$
+$H = \frac{6.67}{1} = 6.67\text{ mol}$
+$O = \frac{53.33}{16} = 3.33\text{ mol}$
+Divide all by $3.33$:
+$C = \frac{3.33}{3.33} = 1$
+$H = \frac{6.67}{3.33} = 2$
+$O = \frac{3.33}{3.33} = 1$ ($1:2:1$)
+empirical formula $CH_2O$
+Question 23: NO ANSWER PROVIDED
+Question 24: (a) Modern periodic law + periodic element are the periodic function of their atomic numbers
+(b) 
+(c) 
+Question 25: $\text{Fe}^{2+} + \text{MnO}_4^- + \text{H}^+ \rightarrow \text{Fe}^{3+} + \text{Mn}^{2+} + \text{H}_2\text{O}$
+Divide Oxidation and Reduction Half:
+$\text{Fe}^{2+} \rightarrow \text{Fe}^{3+}$ | $\text{H}^+ + \text{MnO}_4^- \rightarrow \text{Mn}^{2+} + \text{H}_2\text{O}$
+Charge Balancing:
+$\text{Fe}^{2+} \rightarrow \text{Fe}^{3+} + e^-$ | Oxidation number of $\text{Mn}$:
+$x + 4(-2) = -1$
+$x - 8 = -1$
+$x = 7$
+$5e^- + 8\text{H}^+ + \text{MnO}_4^- \rightarrow \text{Mn}^{2+} + 4\text{H}_2\text{O}$
+Multiply $\text{Fe}^{2+} \rightarrow \text{Fe}^{3+} + e^-$ by $5$
+$5\text{Fe}^{2+} \rightarrow 5\text{Fe}^{3+} + 5e^-$
+Combine all:
+$5e^- + 5\text{Fe}^{2+} + 8\text{H}^+ + \text{MnO}_4^- \rightarrow \text{Mn}^{2+} + 5\text{Fe}^{3+} + 4\text{H}_2\text{O} + 5e^-$
+Now it is Balanced
+Question 26: $\text{CH}_3 - \text{CH} = \text{CH}_2 + \text{HBr} \rightarrow \text{CH}_3 - \text{CH(Br)} - \text{CH}_3$
+$\text{CH}_3 - \text{CH(Br)} - \text{CH}_3 \rightarrow \text{2-Bromopropane}$
+Question 27:
+| Sigma bond | Pi bond |
+|---|---|
+| (1) They are strong | They are weak |
+| (2) They can move freely | They cannot move freely |
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED

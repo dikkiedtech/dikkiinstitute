@@ -1,0 +1,79 @@
+Question 1: (b) mole
+Question 2: (c) electron
+Question 3: (b) 6
+Question 4: (d) Flourine
+Question 5: (b) trigonal planner (a) Tetrahedral
+Question 6: (c) 3
+Question 7: (d) Volume
+Question 8: (a) Positive
+Question 9: (c) +6
+Question 10: (a) propan-1-ol (a) propan-1-ol
+Question 11: (c) Free radical
+Question 12: (b) Bromine water
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: (a) Both A & R are true & R is correct explanation of A
+Question 16: NO ANSWER PROVIDED
+Question 17: $H_2SO_4 \Rightarrow 2(1) + (32) + 4(16) = 98$
+$\text{no. of moles} \Rightarrow \frac{\text{given mass}}{\text{molar mass}} = \frac{49}{98} = \frac{1}{2} = 0.5 \text{ mole}$
+Question 18: $\nu = 6 \times 10^{14} \text{ Hz}$, find $\lambda$ in $\text{m}$ & nanometers
+$\lambda = \frac{1}{\nu}$
+$\lambda = \frac{1}{6 \times 10^{14}} \approx 0.16 \times 10^{-14}$
+Question 19: $\text{ionisation enthalpy} \to \text{Min}^m \text{ amount of energy required to remove a } e^- \text{ from the most loosely bonded atom.}$
+$\rightarrow \text{Across a period}$
+Question 20: $Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu$
+$\text{e}^- \text{ loss} = 2 (\text{oxidation})$
+$\therefore \text{Oxidising agent} = Cu$
+$\text{Reducing agent} = Zn$
+Question 21: NO ANSWER PROVIDED
+Question 22:
+$$\begin{array}{c|c|c|c|c|c}
+\% & \text{mass } \% & \text{atomic mass} & \text{no. of moles} & & \\
+\hline
+C & 40\% & 40\text{g} & 12 & \frac{40}{12} = 3.33 & \frac{3.33}{3.33} = 1 \\
+H & 6.67\% & 6.67\text{g} & 1 & \frac{6.67}{1} = 6.67 & \frac{6.67}{3.33} \approx 2 \\
+O & 53.3\% & 53.3\text{g} & 16 & \frac{53.3}{16} = 3.33 & \frac{3.33}{3.33} = 1
+\end{array}$$
+(a) $EF = CH_2O$
+(b) $MF = \frac{\text{given mass}}{\text{molar mass}} \frac{\text{molar/mass}}{\text{given/mass}} \implies \text{molar mass} = \frac{180}{30} = 6$
+$\therefore MF = C_6H_{12}O_6$
+Question 23: $\text{Every moving particle of an atom has an associated wave like nature with wavelength inversely proportion to momentum}$
+$\lambda = \frac{h}{p} \text{ or } \lambda = \frac{h}{mv}$
+$\lambda = \frac{6.626 \times 10^{-34}}{0.1 \times 10}$
+$\lambda = 6.6 \times 10^{-34} \text{ Hz}$
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: $\text{First law of thermodynamics} \Rightarrow \text{Energy can neither be created nor be destroyed}$
+$Q = \Delta U + W$
+$Q = 500 \text{ J}$
+$W = 200 \text{ J}$
+$500 = \Delta U + 200$
+$\Delta U = 300\text{ J}$
+Question 27: $Fe^{2+} + MnO_4^- + H^+ \rightarrow Fe^{3+} + Mn^{2+} + H_2O$
+$\text{Oxidation half} \Rightarrow Fe^{2+} = Fe^{3+} + 1e^\Theta \text{ --- (1)}$
+$\text{Reduction half} \Rightarrow MnO_4^- B \Rightarrow Mn^{2+}$
+$8H^+ + MnO_4^- = Mn^{2+} + 4H_2O$
+$5e^\Theta + 8H^+ + MnO_4^- = Mn^{2+} + 4H_2O \text{ --- (3)}$
+$\text{Multiply (1) by } 5$
+$5Fe^{2+} = 5Fe^{3+} + 5e^- \text{ --- (2)}$
+$\text{Add (1) \& (2) and } H^+ \text{ \& } H_2O$
+$MnO_4^- + 5Fe^{2+} + 10H^+ = Mn^{2+} + 5Fe^{3+} + 5H_2O$
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31:
+(d) $\text{hydrogen bonding} = \text{It is a strong, directional attraction b/w hydrogen atom covalently bonded to a very electro negative atom usually } N \text{ \& } O$
+$\text{Exampe: } H_2O, \text{st ortho nitro phenol}$
+Question 32:
+(b)
+$C + O_2 \Rightarrow CO_2 + 393.5 \text{ kJ/mol}$
+$CO + \frac{1}{2} O_2 \Rightarrow CO_2 + 283.0 \text{ kJ/mol}$
+$\text{Find for } C + \frac{1}{2} O_2 \rightarrow CO$
+(b) $T = 300 \text{ K}, \Delta H = 40 \text{ kJ}, \Delta S = 120 \text{ J/K}, \Delta G$
+$\Delta G = \Delta H - T\Delta S$
+$= 40 - 120(300)$
+$= 40 - 36000$
+$= -35960$
+$\text{It is a spontaneous reaction}$
+(a) $\text{Gibs free energy} \rightarrow$
+Question 33: NO ANSWER PROVIDED

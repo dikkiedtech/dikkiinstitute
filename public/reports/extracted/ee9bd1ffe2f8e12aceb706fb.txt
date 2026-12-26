@@ -1,0 +1,130 @@
+Question 1: (b) Mole
+Question 2: (c) Electron
+Question 3: (b) 6
+Question 4: (b) chlorine
+Question 5: (a) linear
+Question 6: (c) 3
+Question 7: (a) Temperature
+Question 8: (a) Positive (>0)
+Question 9: H2SO4
+2(1) + x + (-2)4 = 0
+2 + x - 8 = 0
+x = 6
+c) +6
+Question 10: a) propan-1-ol
+Question 11: c) free radical
+Question 12: b) Bromine water
+Question 13: a)
+Question 14: a)
+Question 15: a)
+Question 16: a)
+Question 17: H2SO4
+2(1) + 32 + 4(16)
+2 + 32 + 64
+98g
+mass = 49g
+Molar mass = 98g
+n = 49 / 98
+n = 0.5 moles
+Question 18: $\lambda = \frac{3 \times 10^8}{2.6 \times 10^4}$
+$10^{8-4} = 10^4$
+$\frac{5}{10} \times 10^4$
+$\lambda = 5 \times 10^3\text{ m}$
+Question 19: Ionisation Enthalpy :- The minimum energy required to remove the most loosely bounded atom in its isolated gaseous atom is known as ionisation enthalpy.
+$\rightarrow$ It increases across a period, but decreases down the period.
+Question 20: Zn + Cu$^{2+}$ $\rightarrow$ Zn$^{2+}$ + Cu
+Reducing agent $\rightarrow$ Zn
+Oxidising agent $\rightarrow$ Cu
+Question 21: Homologous series $\rightarrow$ In this, the chemical properties are same but different physical properties.
+# it is differ by CH2 unit.
+# it is differ by 14u in mass.
+Question 22: Carbon :- 40% | 12 | $\frac{40}{12} = 3.3$
+hydrogen :- 6.67% | 1 | $\frac{6.67}{1} = 6.6$
+Oxygen :- 53.33% | 16 | $\frac{53.33}{16} = 3.3$
+$\frac{3.3}{3.3} = 1$
+$\frac{6.6}{3} = 2$
+$\frac{3.3}{3} = 1$
+[1 : 2 : 1]
+CH2O $\rightarrow$ 12 + 2 + 16 = 30g
+Molar mass = 180
+$\frac{180}{30} = 6$
+(CH2O)6
+C6H12O6 Ans.
+Question 23: $\lambda = \frac{h}{mv}$  de Brogile $\rightarrow$ it explains the wave nature of the particle.
+$= \frac{6.626 \times 10^{-34}}{0.1 \times 10}$
+$= 6.626 \times 10^{-34}\text{ m}$ Ans.
+$\lambda = \frac{h}{mv}$
+$mv = p$
+$\lambda = \frac{h}{p}$
+Question 24: a) Cation always smaller than its parent atom because it has less nuclear charge and due to this, the atomic size is larger.
+$\therefore$ it is always smaller than it parent atom.
+b) Nitrogen is slightly greater than oxygen because to the electronic configuration of $N \rightarrow (1s^2 2s^2 2p^3)$, it has very stable half-filled p subshell, in which it is harder to remove an election than $O \rightarrow (1s^2 2s^2 2p^4)$ because it has unstable one election which contains less energy to remove the election from the orbital.
+c) Modern Periodic Law $\rightarrow$ The chemical and physical properties of the atom is considered by the atomic numbers.
+Question 25: hybridisation :- The intermixing of different orbitals of different energies to form a new hybrid orbitals is known as hybridisation.
+a) BeCl$_2$ $\rightarrow$ $sp^3$, tetrahedral shape
+b) BF$_3$ $\rightarrow$ $sp^2\ \sigma$, trigonal planar shape
+Sigma ($\sigma$) bond
+1) It is formed by head on overlap of the orbitals
+2) It is stronger
+3) Free rotation is allowed.
+Pi ($\pi$) bond
+1) It is formed by the lateral sideways of the orbitals.
+2) it is weaker
+3) Free rotation is restricted.
+Question 26: First law of Thermodynamics :- The energy is neither be created nor be destroyed, it just change in the one form to another.
+$\Delta U = \Delta Q - \Delta W$
+$\Delta U = 500 - 200$
+$\Delta U = 300\text{J}$
+Question 27: $+2\text{ Fe}^{2+} + \text{MnO}_4^- + \text{H}^+ \rightarrow \text{Fe}^{3+} + \text{Mn}^{2+} + \text{H}_2\text{O}$
+$x + (-2)4 = -1$
+$x - 8 = -1$
+$x = -1 + 8$
+$x = 7$
+Multiply Fe by 5
+$5\text{Fe}^{2+} + \text{MnO}_4^- + \text{H}^+ \rightarrow 5\text{Fe}^{3+} + \text{Mn}^{2+} + \text{H}_2\text{O}$
+$10 - 1 + 1$
+$10$
+$15 + 2 -$
+$17$
+$5\text{Fe}^{2+} + \text{MnO}_4^- + 14\text{H}^+ \rightarrow 5\text{Fe}^{3+} + \text{Mn}^{2+} + 7\text{H}_2\text{O}$
+Ans.
+Question 28: Markovnikov's Rule :- The negative part of the addendum gets attached to the carbon chain with fewer hydrogens.
+$\text{CH}_3 - \text{CH} = \text{CH}_2 + \text{HBr}$
+$\text{H}^+$
+$\text{Br}^-$
+$\text{CH}_3 - \text{CH} = \text{CH}_2 + \text{HBr}$
+e$^-$ density high
+$2^\circ$ carbocation more stable
+$\text{CH}_3 - \text{CH}_2 - \text{CH}_2 - \text{Br} \rightarrow \text{CH}_3 - \text{CH} - \text{CH}_2$
+$\text{CH}_3 - \text{CH} - \text{CH}_3 \rightarrow \text{CH}_3 - \text{CH} - \text{CH}_2$
+Question 29: a) $l$-azimuthal determining the shape of an orbital $s, p, d, f$
+b) $[-1, 0, 1]\ \ [-2, -1, 0, 1]$
+c) Pauli's Exclusion :- No two electrons can have the same set of all four quantum numbers identical
+OR
+Hund's Rule $\rightarrow$ Pairing in degenerate orbitals does not take place until each orbital is singly occupied with parallel signs.
+Question 30: a) Inductive effect $\rightarrow$ The temporary transfer of $\sigma$ electrons by the displacement of $\sigma$ electrons in the presence of an attacking reagent.
+b) $3^\circ < 2^\circ < 1^\circ$
+c) nucleophile $\rightarrow$ electron-rich species seeking the centre
+Eg :- $\text{NH}_3, \text{AlCl}_3$
+Electrophile $\rightarrow$ electron-deficient species
+Eg :- $\text{BF}_3$
+Question 31 (Section E): a) $\sigma 1s^2\ \sigma^*1s^2\ \sigma 2s^2\ \sigma^*2s^2\ \sigma 2p_z^2\ (\pi 2p_x^2 = \pi 2p_y^2)\ (\pi^* 2p_x^1 = \pi^* 2p_y^1)$
+B.O = $\frac{1}{2}(10 - 6)$
+$\frac{1}{2} \times 4 = 2$
+Paramagnetic
+It is paramagnetic, because of the 2 unpaired electrons.
+b) hydrogen bonding :- it is defined as the, some are attached with the hydrogen atom, but some with electronegative atom like $(\text{C}, \text{O}, \text{N})$ etc.
+Eg i-) $\text{CH}_3\text{CH}_2\text{CH}_2$ ii) $\text{CH}_3\text{CH}_2\text{COOH}$
+OR
+a) Postulates of VSEPR Theory :-
+# Sequence :- lone-lone pair > lone pair - bond-pair > bond pair - bond pair
+# The atoms place themselves as far as possible to find the most convenient position ever.
+# They treated triple and double as a single bond.
+b) Because $\text{H}_2\text{O}$ has 2 bond pairs and 2 lone pairs $\therefore$ therefore $\text{H}_2\text{O}$ is less than $\text{NH}_3$ and $\text{CH}_4$.
+Question 32: a) Hess's law :- The change in enthalpy accompanying a chemical reaction takes place in a single step or a series of steps.
+b) $-393 + 2(-28.3) - 0$
+$-393 - 566$
+$\Delta H = -959$
+Question 33: a) Angle of torsion
+This is more stable
+b) $\text{CH}_3\text{Cl} + \text{CO}_2 \xrightarrow{\text{AlCl}_3} \text{CH}_4 + \text{HCl}$

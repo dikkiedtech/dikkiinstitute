@@ -1,0 +1,117 @@
+Question 1: Mole -(M)
+Question 2: Electron -(C)
+Question 3: 6 -(M)
+Question 4: Fluorine -(C)
+Question 5: Tetrahedral -(C)
+Question 6: $\frac{N_2-Na}{2} \rightarrow \frac{6}{2} = 3$ -(C)
+Question 7: Temperature -(a)
+Question 8: Positive ($>0$) -(a)
+Question 9: $H_2SO_4$ (1) $\times 2 + x + (-2 \times 4)$  $2+x-8=0$  $-6+x=0$  $x=6$ -(C)
+Question 10: Propanal -(C)
+Question 11: Free Radical -(C)
+Question 12: Bromine Water -(M)
+Question 13: Both Assⁿ and Reason are Correct and Correct exp of it -(A)
+Question 14: Both are Correct But not correct exp of it -(B) (A)
+Question 15: Both Assⁿ are Reason are Correct and Correct exp of it -(A)
+Question 16: Both Assⁿ are Reason are Correct and Correct exp of it -(A)
+Question 17: $H_2SO_4$  $H \rightarrow 2 \times 1$, $S \rightarrow 31$, $O \rightarrow 16$  
+Molar Mass = $(2 \times 1) + 32 + (4 \times 16)$  
+$= 2 + 32 + 64$  
+$= 34 + 64$  
+$= 98$ Ans!
+Question 18: Wavelength = $\frac{c}{2\nu}$  
+$\lambda = \frac{1 \times 3 \times 10^8}{2 \times 6 \times 10^{14}}$  
+$\lambda = \frac{1}{2} \times 10^{8-14} \rightarrow 0.5 \times 10^{-6}$ Ans!
+Question 19: Ionization enthalpy is the enthalpy required by an atom  
+Minimum energy required by an atom to remove the electron for from the most loosely bonded atom.
+Question 20: Oxidation:- Removal of Hydrogen and addition of Oxygen in the $RX^n$ is Oxidation.  
+Reduction:- Removal of Oxygen and addition of hydrogen in the $RX^n$ is Reduction.  
+For ex:  
+Oxidation:- $H^+ \longrightarrow H_2O$  
+Reduction:- $MnO_4^- \longrightarrow Mn^{2+}$
+Question 21: NO ANSWER PROVIDED
+Question 22: Carbon $\rightarrow 40\%$, Hydrogen $\rightarrow 6.67\%$, Oxygen $\rightarrow 53.33\%$.  
+Molar Mass $= 180 \text{ g/mol}$  
+Carbon $\rightarrow \frac{40}{8} \rightarrow 1$  
+Hydrogen $\rightarrow \frac{6.67}{1} \rightarrow 2$  
+Oxygen $\rightarrow \frac{53.33}{8} \rightarrow 1$  
+$1:2:1$  
+Molecular formula = $\frac{\text{Molar Mass}}{\text{Total of car, H and } O_2}$
+Question 23: De Brogile's hypothesis  
+Mass = $0.1 \text{ kg}$  
+Speed = $10 \text{ m/s}$  
+$h = 6.626 \times 10^{-34}$  
+Wavelength = $\frac{6.626 \times 10^{-34}}{0.1 \times 10 \text{ m/s}}$  
+$= \frac{6626 \times 10^{-34} \times 10^9}{10000 \times 10}$  
+$= 6626 \times 10^{-34-4} \longrightarrow [6626 \times 10^{-38}] \rightarrow 6.626 \times 10^{-34}$ Ans
+Question 24: (a) Cation is always smaller than parent atom because cation contains positive charge it gains the electron.  
+(b) The first Ionization enthalpy of Nitrogen is slightly greater than that of Nitrogen.  
+Let 2:  
+$O_2 \rightarrow \sigma 1s^2 \sigma^* 1s^2 \sigma 2s^2 \sigma^* 2s^2 \pi 2p_x^2 \pi 2p_y^2 \pi^* 2p_x \pi^* 2p_y$.  
+$N_2 \rightarrow \sigma 1s^2 \sigma^* 1s^2 \sigma 2s^2 \sigma^* 2s^2 \sigma 2p_x \pi 2p_y \pi 2p_z$.  
+As the p-orbital of $N_2$ is filled rather than that of Oxygen.  
+(c) Modern periodic Law:-
+Question 25: 
+\begin{tabular}{|c|c|}
+\hline
+$\sigma$ Bond & $\pi$ Bond \\
+\hline
+It is more effective than $\pi$ bond. & It is less effective than $\sigma$ bond. \\
+\hline
+\end{tabular}
+Question 26: First Law of Thermodynamics:  
+$dq = du + dW$.  
+$Cp - Cv = R$  
+Absorb Heat = $500 \text{ J}$.  
+Work = $200 \text{ J}$.  
+Change = ?  
+$dU = dq - dW$  
+$dU = 500 \text{ J} - 200 \text{ J}$  
+$dU = 300 \text{ J}$
+Question 27: $Fe^{2+} + MnO_4^- + H^+ \longrightarrow Fe^{3+} + Mn^{2+} + H_2O$.  
+$\underline{\text{In Acidic Medium}}$  
+$\hookrightarrow \text{ Oxidation No.}$  
+$Fe \rightarrow 2+$  
+$MnO_4^- \rightarrow x + (-2 \times 4) = -1$  
+$x - 8 = -1$  
+$x = -1 + 8 \rightarrow x = 7$  
+$H^+ \rightarrow 1$  
+$Fe^{3+} \rightarrow 3$  
+$Mn \rightarrow 2$  
+$H_2O \rightarrow (1 \times 2) + (-2) \rightarrow 0$  
+($Fe^{2+} + MnO_4^- + H^+ \rightarrow Fe^{3+} + Mn^{2+} + H_2O$) -> (with arrows showing reduction/increase)
+Question 28: NO ANSWER PROVIDED
+Question 29: (a) Spin.  
+(b) $1$.  
+(c) Pauli's Exclusion Principle.
+Question 30: Case Study - 2  
+(a) Inductive effect:- It is of 2 types $-I$ effect and $+I$ effect. It is a permanent effect of e$^{-}$ displacement of $\sigma$ bond.  
+(b) $1^\circ, 2^\circ, 3^\circ \rightarrow 3^\circ < 2^\circ < 1^\circ$.  
+(c) 
+\begin{tabular}{|c|c|}
+\hline
+Inductive effect & Resonance effect \\
+\hline
+It is of two type $+I$ effect and $-I$ effect. & It is of two types $+R$ effect and $-R$ effect. \\
+\hline
+It is a permanent effect & It is a temporary effect. \\
+\hline
+e$^{-}$ displacement occurs permanently & It explains the stability of carbocation \& acidity of organic compounds. \\
+\hline
+\end{tabular}
+Question 31: Molecular Orbital Theory  
+$O_2 \rightarrow \sigma 1s^2 \sigma^* 1s^2 \sigma 2s^2 \sigma^* 2s^2 \pi 2p_x^2 \pi 2p_y^2 \pi 2p_z^2$  
+(MO diagram drawn)  
+Bond Order = $\frac{N_b - Na}{2} = \frac{8-4}{2} = \frac{4}{2} = 2$  
+And it is paramagnetic.
+Question 32: Hess's Law of Constant Heat Summation.  
+(a) The change in total enthalapy is always equal to every change whether the change is done.  
+(b) Hess Law of Constant Heat Summation.  
+(a) The change in total enthalapy is always equal to the every change in enthalapy.  
+(b) $C + O_2 \rightarrow CO_2 \quad \Delta H \rightarrow -393.5 \text{ kJ/mol}$.  
+$CO + \frac{1}{2}O_2 \rightarrow CO_2 \quad \Delta H \rightarrow -283.0 \text{ kJ}$.  
+Calculate $\Delta H$. $C + \frac{1}{2}O_2 \rightarrow CO \quad \Delta H \rightarrow [(110.5)]$ Ans.  
+$-393.5 + -(-283.0)$  
+$= 110.5$
+Question 33: (a) Hydrogen Bonding is used to fulfil and stable the Carbon atom.  
+(C-H skeletal structure drawn)
