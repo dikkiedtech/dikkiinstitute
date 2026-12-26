@@ -772,9 +772,9 @@ export default function App() {
                 <>
                   {/* Instant Opening Snapshot Strip: Weekly Attendance · Class Rank · Score Meter · Pending Fees + Today Status & Daily Comment */}
                   {(() => {
-                    const attLog = (Array.isArray(hubReport?.attendanceLog) && hubReport.attendanceLog.length > 0
-                      ? hubReport.attendanceLog
-                      : (hubReport?.attendance?.records || []))
+                    const attLog = (Array.isArray(hubReport?.attendance?.records) && hubReport.attendance.records.length > 0
+                      ? hubReport.attendance.records
+                      : (Array.isArray(hubReport?.attendanceLog) ? hubReport.attendanceLog : []))
                       .slice()
                       .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
                     const weeklyArr = hubReport?.attendance?.weekly || [];
@@ -910,24 +910,31 @@ export default function App() {
                           </div>
                         </div>
 
-                        {/* Daily Live Attendance Status (Present / Absent / Late / Left Early) + Teacher Comment */}
+                        {/* Daily Live Card: Topic Discussed · Attendance (Present / Absent / Arrived Late / Left Early) · Teacher Comment */}
                         {todayEntry && (
                           <button
                             type="button"
                             onClick={() => setHomeTab('attendance')}
-                            className="w-full text-left rounded-2xl border border-slate-200 bg-slate-50/80 hover:bg-slate-50 px-4 py-3 flex flex-col gap-1.5 transition cursor-pointer"
+                            className="w-full text-left rounded-2xl border border-slate-200 bg-slate-50/80 hover:bg-slate-50 px-4 py-3 flex flex-col gap-2 transition cursor-pointer"
                           >
                             <div className="flex flex-wrap items-center justify-between gap-2">
-                              <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-600">
-                                {isActualToday ? 'Today' : `Latest Class (${fmtShortDate(todayEntry.date)})`}
-                              </span>
+                              <div className="flex flex-wrap items-center gap-2">
+                                <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-600">
+                                  {isActualToday ? `Today (${fmtShortDate(todayEntry.date)})` : `Latest Class (${fmtShortDate(todayEntry.date)})`}
+                                </span>
+                                {todayEntry.subject && (
+                                  <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white text-indigo-700 border border-indigo-200">
+                                    {todayEntry.subject}
+                                  </span>
+                                )}
+                              </div>
                               <div className="flex flex-wrap items-center gap-1.5">
-                                <span className={`px-2.5 py-0.5 rounded-full text-[10.5px] font-extrabold border capitalize ${
+                                <span className={`px-2.5 py-0.5 rounded-full text-[10.5px] font-extrabold border ${
                                   todayEntry.status === 'present' ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
                                     : todayEntry.status === 'late' ? 'bg-amber-100 text-amber-800 border-amber-200'
                                       : 'bg-rose-100 text-rose-800 border-rose-200'
                                 }`}>
-                                  {todayEntry.status === 'late' ? 'Late' : todayEntry.status === 'absent' ? 'Absent' : 'Present'}
+                                  {todayEntry.status === 'late' ? 'Arrived Late' : todayEntry.status === 'absent' ? 'Absent' : 'Present'}
                                 </span>
                                 {(todayEntry.leftEarly === true || todayEntry.leftEarly === 1) && (
                                   <span className="px-2.5 py-0.5 rounded-full text-[10.5px] font-extrabold bg-orange-100 text-orange-800 border border-orange-200">
@@ -936,6 +943,16 @@ export default function App() {
                                 )}
                               </div>
                             </div>
+
+                            {todayEntry.topic && (
+                              <div className="flex items-start gap-2 text-xs text-slate-800 bg-white border border-slate-200/80 rounded-xl px-3 py-1.5">
+                                <BookOpen className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
+                                <span className="leading-snug">
+                                  <strong className="text-slate-900">Topic Discussed:</strong> {todayEntry.topic}
+                                </span>
+                              </div>
+                            )}
+
                             {dailyCommentEntry ? (
                               <div className="flex items-start gap-2 text-xs text-indigo-950 bg-indigo-50/80 border border-indigo-200/80 rounded-xl px-3 py-2">
                                 <MessageSquare className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5" />
@@ -947,9 +964,9 @@ export default function App() {
                                 </span>
                               </div>
                             ) : (
-                              <div className="text-[11px] text-slate-500 flex items-center gap-1.5">
+                              <div className="text-[11px] text-slate-500 flex items-center gap-1.5 px-0.5">
                                 <MessageSquare className="w-3.5 h-3.5 text-slate-400" />
-                                No teacher comment added yet today.
+                                No teacher comment added yet for this class.
                               </div>
                             )}
                           </button>
@@ -1442,9 +1459,9 @@ export default function App() {
                         const summary = hubReport?.attendanceSummary || att?.overall || {
                           total: 0, present: 0, absent: 0, late: 0, leftEarly: 0, pct: 0,
                         };
-                        const rawLog = Array.isArray(hubReport?.attendanceLog) && hubReport.attendanceLog.length > 0
-                          ? hubReport.attendanceLog
-                          : (att?.records || []);
+                        const rawLog = Array.isArray(att?.records) && att.records.length > 0
+                          ? att.records
+                          : (Array.isArray(hubReport?.attendanceLog) ? hubReport.attendanceLog : []);
                         const records = rawLog.slice().sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
                         const weekly = att?.weekly || [];
                         const monthly = att?.monthly || [];
@@ -1654,7 +1671,7 @@ export default function App() {
                                               : st === 'late' ? 'bg-amber-50 text-amber-800 border-amber-200'
                                                 : 'bg-rose-50 text-rose-800 border-rose-200'
                                           }`}>
-                                            {st === 'late' ? 'Late' : st === 'absent' ? 'Absent' : 'Present'}
+                                            {st === 'late' ? 'Arrived Late' : st === 'absent' ? 'Absent' : 'Present'}
                                           </span>
                                           {isLeftEarly && (
                                             <span className="px-2.5 py-0.5 rounded-full text-[10.5px] font-bold bg-orange-50 text-orange-800 border border-orange-200">
