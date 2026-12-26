@@ -608,7 +608,7 @@ function buildAttendanceSummary(rows) {
     weekly,
     monthly,
     yearly,
-    records: records.slice(0, 120),
+    records: records.slice(0, 400),
   };
 }
 

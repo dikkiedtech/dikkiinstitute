@@ -111,6 +111,7 @@ export default function App() {
   const [catalogSubject, setCatalogSubject] = useState('all');
   const [homeTab, setHomeTab] = useState('attendance'); // attendance (default Parent Update) | performance | mistakes | tests | reports
   const [attView, setAttView] = useState('remarks'); // remarks (collective parent report) | daily | weekly | monthly | yearly
+  const [onlyWithRemarks, setOnlyWithRemarks] = useState(false);
   const [targetPct, setTargetPct] = useState(90);
   const [revisedKeys, setRevisedKeys] = useState({});
 
@@ -1709,7 +1710,11 @@ export default function App() {
                                 };
                                 const r7 = attRate(att7);
                                 const r30 = attRate(att30);
-                                const timeline = records.filter((r) => (r.note && String(r.note).trim()) || (r.topic && String(r.topic).trim()) || (r.summary && String(r.summary).trim()));
+                                const allTimeline = records.filter((r) => (r.note && String(r.note).trim()) || (r.topic && String(r.topic).trim()) || (r.summary && String(r.summary).trim()));
+                                const remarksOnlyCount = records.filter((r) => r.note && String(r.note).trim()).length;
+                                const timeline = onlyWithRemarks
+                                  ? records.filter((r) => r.note && String(r.note).trim())
+                                  : allTimeline;
 
                                 const renderMiniTests = (heading, list) => (
                                   <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2.5">
@@ -1797,8 +1802,26 @@ export default function App() {
 
                                     {/* Daily Work Done in Class & All Past Teacher Remarks */}
                                     <div className="space-y-2.5">
-                                      <div className="text-xs font-extrabold uppercase tracking-wider text-slate-600">
-                                        Daily Work in Class &amp; Teacher Remarks ({timeline.length})
+                                      <div className="flex flex-wrap items-center justify-between gap-2">
+                                        <div className="text-xs font-extrabold uppercase tracking-wider text-slate-600">
+                                          Daily Work in Class &amp; Teacher Remarks ({timeline.length})
+                                        </div>
+                                        <div className="inline-flex items-center gap-1 p-0.5 rounded-lg bg-slate-100 border border-slate-200">
+                                          <button
+                                            type="button"
+                                            onClick={() => setOnlyWithRemarks(false)}
+                                            className={`px-2.5 py-1 rounded-md text-[10.5px] font-bold transition cursor-pointer ${!onlyWithRemarks ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600 hover:text-slate-900'}`}
+                                          >
+                                            All Days ({allTimeline.length})
+                                          </button>
+                                          <button
+                                            type="button"
+                                            onClick={() => setOnlyWithRemarks(true)}
+                                            className={`px-2.5 py-1 rounded-md text-[10.5px] font-bold transition cursor-pointer ${onlyWithRemarks ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:text-indigo-800'}`}
+                                          >
+                                            Teacher Remarks ({remarksOnlyCount})
+                                          </button>
+                                        </div>
                                       </div>
                                       {timeline.length === 0 ? (
                                         <div className="py-8 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
