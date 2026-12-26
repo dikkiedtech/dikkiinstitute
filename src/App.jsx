@@ -1544,7 +1544,7 @@ export default function App() {
                                       : 'text-slate-600 hover:text-slate-900'
                                   }`}
                                 >
-                                  Parent Report
+                                  Parent Section
                                 </button>
                                 <button
                                   onClick={() => setAttView(attView === 'remarks' ? 'daily' : attView)}
@@ -1554,7 +1554,7 @@ export default function App() {
                                       : 'text-slate-600 hover:text-slate-900'
                                   }`}
                                 >
-                                  Attendance
+                                  Attendance &amp; Daily Remarks
                                 </button>
                               </div>
 
