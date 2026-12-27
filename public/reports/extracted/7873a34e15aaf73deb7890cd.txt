@@ -1,0 +1,60 @@
+Question 1: (c) 3n.
+Question 2: (b) LH.
+Question 3: (c) Vasectomy.
+Question 4: (a) 22%
+Question 5: (b) RNA Polymerase II.
+Question 6: (c) AUG.
+Question 7: (b) Widal Test.
+Question 8: (a) Ligases.
+Question 9: (c) Negatively charged.
+Question 10: (b) Cotton bollworm.
+Question 11: (a) Commensalism.
+Question 12: (b) Biosphere reserve.
+Question 13: (a)
+Question 14: (d)
+Question 15: (a)
+Question 16: (a)
+Question 17: Sertoli cells: (i) These cells release hormones like testosterone in the human testis. (ii) Sertoli cells
+Leydig cells: (i) These cells
+Question 18: Distinguish between tubectomy and vasectomy as permanent methods of contraception:
+• Tubectomy (in females): In this method of contraception, the female reproductive system is cut from one side because egg can't reach at the fertilisation region isthmicampullary region and egg is destroy because of cutting of one section of female reproductive system.
+• Vasectomy (in males): In this method, the male reproductive system, vas deforns is cut from one side so sperms cannot produce and because of cutting of vas deforns sperms cannot reach at the region.
+Question 19: Roles of β-galactosidase: Its role is that β-galactosidase in presence of lactose its work is to inducer to give promoter.
+Question 20: Swiss cheese is full of large holes because Saccharomyces cerevisial bacteria is used in its production because of this bacteria production of oxygen gas in its manufacturing so, Swiss cheese is full of large holes in it.
+Question 21: Eli Lilly overcame the maturation problem while producing genetically engineered human insulin (Humulin) using E. coli in the production of insulin is used and β-galactosidase and permease is also used in the production of insulin.
+Question 22: Hormonal control of parturition (childbirth) in humans:
+(i) Relaxin hormone is released so mother has no problem in giving birth to child.
+(ii) Progesterone hormone is released for baby to feed milk, it is help in production of milk in mother's mammary glands.
+(iii) hPL, etc. hormones are released during child birth.
+• Role of oxytocin: Oxytocin hormone
+Question 23: Normal carrier female: ($X^H X^h$)
+Normal Male: ($X^H Y$)
+Female is suffered from haemophilia but male is normal.
+[Diagram showing crosses]
+From this Punnett square, we understand that (a) 50% chances a haemophilic son has birth and 50% not be haemophilic son and normal son and another side (b) 50% chances a carrier daughter take birth and 50% chances daughters should be normal.
+Question 24: DNA is considered a better genetic material than RNA on any three biochemical grounds because DNA is a double-stranded while RNA is a single-stranded.
+• DNA has pentose sugar with Nitrogen and Phosphorous acid and -OH on its structure while RNA has not structure like this one thing is missing from this!
+• DNA has four base pairs like Adenine, Guanine, Cytosine and Thymine while RNA has also same base pairs Adenine, Guanine, Cytosine and Uracil.
+Question 25: Hardy weinberg principle equation is that: $p^2 + 2pq + q^2 = 1$, it is mathematically expressed in this way.
+In a population at equilibrium, 16% individual express a recessive trait (aa). The frequency of (a) recessive allele
+Question 26: • Active immunity: Host produces antibodies by its own body. This antibodies works slowly, but they are long-lasting. E.g. Polio vaccine, etc.
+• Passive Immunity: Antibodies are taken from hospitals / medical shops for problems like infection/vaccination. It works fast, but short lived. E.g. Tetanus serum.
+Question 27: Gene therapy is defined as the in which if genes of any person is suffered from the any problem and genes are affected in these problems gene therapy is used for the cusification of genes. But gene therapy treatment is not permanently curative.
+Question 28: Lindeman's 10% law of energy transfer: This law is defined as the energy is transferred from the sun is 1% and from this 1% energy is transferred to plants and
+Question 29: (a) The role of ori site in this vector is that E. coli cloning vector to select recombinant transformants after inserting a foreign gene.
+(b) If foreign DNA is inserted, the antibiotic resistance gene becomes inactivated.
+Question 30: (a) J-shaped exponential.
+(b) Carrying capacity (K) of a habitat is defined as the
+(c) Equation:
+Question 31: Double fertilisation: In double fertilisation one male gamete (n) + polar nuclei (n), $(n+n) \rightarrow (2n)$ Diploid is used in two fusion events.
+• Syngamy: In this one male gamete (n), polar nuclei (n), $(n+n) \rightarrow (2n)$
+• Triple fusion: In this one male gamete (n), two polar nuclei $(n+n) \rightarrow (3n)$ PEN, Primary endosperm nucleus, Triploid is formed.
+(b) Diagram: [Embryo sac diagram with labels: Antipodal, central cell, polar nuclei, egg, synergids, filiform apparatus, micropylar end]
+Question 32: (a)(i) $F_1$ generation: $RrYy \times RrYy \rightarrow$ [crossed out text]
+(ii) $F_2$ generation: $RrYy \times RrYy = RY, Rr, Xry, Xry$ and the ratio is 9 (Round yellow) : 3 (Wrinkled yellow) : 3 (Round green) : 1 (Wrinkled green)
+(b) Red : RR
+White : rr
+$F_1$ generation: [Punnett square showing Rr]
+All Pink flowers are obtained with the cross of Red (RR) and white (flowers).
+$F_2$ generation: [Punnett square showing RR, Rr, Rr, rr]
+1 (Red) : 2 (Pink) : 1 (white)

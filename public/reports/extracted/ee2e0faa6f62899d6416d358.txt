@@ -1,0 +1,113 @@
+Question 1: (A)
+Question 2: (A)
+Question 3: (B)
+Question 4: (A)
+Question 5: (A)
+Question 6: (B)
+Question 7: (A)
+Question 8: (B)
+Question 9: (A)
+Question 10: (A)
+Question 11: (d)
+Question 12: (b)
+Question 13: (b)
+Question 14: (A)
+Question 15: (d)
+Question 16: (c) 24
+Question 17: (d)
+Question 18: (A)
+Question 19: (A)
+Question 20: (A)
+Question 21: $\cos^{-1}\left(\frac{1}{2}\right) + 2\sin^{-1}\left(\frac{1}{2}\right)$
+$\Rightarrow \cos^{-1}\left(\pi - \frac{\pi}{3}\right) + 2\left(\frac{\pi}{6}\right)$
+$\Rightarrow \cos^{-1}\left(\frac{2\pi}{3}\right) + \left(\frac{2\pi}{6}\right)$
+$\Rightarrow \frac{2\pi}{3} + \frac{2\pi}{6}$
+$\Rightarrow \frac{12\pi + 6\pi}{18} \Rightarrow \frac{18\pi}{18}$
+$\Rightarrow \pi$
+Answer
+
+$\cos^{-1}\left(\frac{1}{2}\right) + 2\sin^{-1}\left(\frac{1}{2}\right)$
+$\Rightarrow \cos^{-1}\left(\pi - \frac{\pi}{3}\right) + \frac{\pi}{3}$
+$\Rightarrow \frac{2\pi}{3}$
+Ans
+$\frac{2\pi}{3}$ is the answer of (21).
+Question 22: volume of sphere $= 4\pi r^2$
+$\frac{dv}{dt} \Rightarrow 8\pi r$
+$\frac{dv}{dt} \Rightarrow 8\pi \times 10 \Rightarrow 80\pi\text{ cm}^3$
+Ans
+Question 23: $\int \frac{e^{\tan^{-1} x}}{1+x^2} dx$
+$\Rightarrow \text{let } \tan^{-1} x = t$
+let $1+x^2 \Rightarrow t$
+$\tan^{-1} x = \frac{dt}{dx}$
+$\Rightarrow \int \frac{e^{dt}}{t}$
+$\Rightarrow \log |e^{dt} + t| + C$
+
+$\Rightarrow \text{let } \tan^{-1} x = t$
+$1+x^2 \Rightarrow \frac{dt}{dx}$
+$\Rightarrow \int \frac{e^t}{dt}$
+$\Rightarrow \log |t| + C$
+$\log |\tan^{-1} x| + C$
+Answer
+Question 24: $\lambda = ?$
+$\vec{a} \Rightarrow 2\hat{i} + \lambda\hat{j} + \hat{k} \ \& \ \vec{b} \Rightarrow \hat{i} - 2\hat{j} + 3\hat{k}$
+Answer $\rightarrow \frac{5}{2}$
+$\lambda = \frac{5}{2}$
+answer
+Question 25: $E = [1,3,5] \ \& \ F = [2,3]$
+$E \cap F \Rightarrow [3]$
+$P(E \cap F) \Rightarrow 1$
+
+$E = [1,3,5] \ \& \ F = [2,3]$
+Probability of $E \cap F \Rightarrow 1$
+Probability of $F = 2$
+Probability of $E = 3$
+$P(E/F) \Rightarrow \frac{P(E \cap F)}{P(F)}$
+$\Rightarrow \frac{1}{2}$
+$P(F/E) \Rightarrow \frac{P(E \cap F)}{P(E)}$
+$\Rightarrow \frac{1}{3}$
+$\Rightarrow \frac{1}{2}, \frac{1}{3}$ Ans
+Question 26: NO ANSWER PROVIDED
+Question 27: $\frac{x^2}{2}$
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: $Z \Rightarrow 200x + 500y$ (given)
+$x+2y = 10$, $3x+4y = 24$
+
+| x | 0 | 10 |
+|---|---|----|
+| y | 5 | 0  |
+
+| x | 8 | 0 |
+|---|---|---|
+| y | 0 | 6 |
+
+[Graph of $x+2y=10$ and $3x+4y=24$]
+
+$\Rightarrow$ points $\rightarrow (0,0), (0,5), (5,10), (10,0), (10,5), (8,6), (6,8), (8,0), (0,6)$
+$Z = (8,0)$
+$200(8) + 500(0)$
+$\Rightarrow 1600$ is minimized
+Answer
+Question 31: A & B probabilities of solving problem independently is $\frac{1}{2} \& \frac{1}{3}$
+$\Rightarrow$ i) The problem is solved $\rightarrow (A \cap B) \Rightarrow \frac{1}{6}$
+$P(A/B) \Rightarrow \frac{P(A \cap B)}{P(B)} \Rightarrow \frac{\frac{1}{6}}{\frac{1}{3}} \Rightarrow \frac{3}{6} = \frac{1}{2}$
+$P(B/A) \Rightarrow \frac{P(A \cap B)}{P(A)} \Rightarrow \frac{\frac{1}{6}}{\frac{1}{2}} \Rightarrow \frac{2}{6} = \frac{1}{3}$
+
+ii) Exactly one of them solves the problem $\rightarrow$
+Answer
+Question 32: NO ANSWER PROVIDED
+Question 33: $\begin{bmatrix} 2 & -3 & 5 \\ 3 & 2 & -4 \\ 1 & 1 & -2 \end{bmatrix}$
+$\Rightarrow A^{-1} \Rightarrow \frac{1}{|A|} \times \text{adjoint of } A$
+$2 \in$
+$\Rightarrow \text{adjoint of } A \Rightarrow$
+$A = \begin{bmatrix} 2 & -3 & 5 \\ 3 & 2 & -4 \\ 1 & 1 & -2 \end{bmatrix} \quad B = \begin{bmatrix} 11 \\ -5 \\ -3 \end{bmatrix} \quad X = \begin{bmatrix} x \\ y \\ z \end{bmatrix}$
+$\Rightarrow$
+Question 34: NO ANSWER PROVIDED
+Question 35: NO ANSWER PROVIDED
+Question 36: NO ANSWER PROVIDED
+Question 37: $\frac{99}{100} \Rightarrow 0.99$
+i) $P(E_1) = 0.005 \quad 0.001$
+$P(E_2) = 0.001 \quad 0.005$
+ii) $P(A/E_1) \Rightarrow \frac{0.005}{0.001} \Rightarrow 5$
+$P(A/E_2) \Rightarrow \frac{0.005}{0001} \Rightarrow 1$
+Answer

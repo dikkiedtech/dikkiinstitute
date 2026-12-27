@@ -1,0 +1,67 @@
+Question 1: (d) 4-Methylpentan-4-ol
+Question 2: (d) Pentan-1-ol
+Question 3: (a) Conc. Hcl & anhydrous Zncl₂
+Question 4: (c) 2-Methylpropan-2-ol
+Question 5: (d) 2,4,6-Tribromophenol
+Question 6: (c) Pyridinium chlorochromate (PCC)
+Question 7: (b) Phenol & Methyl iodide
+Question 8: (a) Phenol < P-Cresol < P-Nitrophenol
+Question 9: (c) 443K
+Question 10: (c) Nucleophilic substitution (Sn2)
+Question 11: (b) Acetone
+Question 12: (a)
+Question 13: (a) Both A&R are true & R is the Correct exp. of A.
+Question 14: (a) Both A&R are true & R is the correct exp. of A.
+Question 15: (d) A is false but R is true.
+Question 16: (a) Both A&R are true & R is the correct exp. of A.
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) Phenol is weaker than Carbonic acid. So it Cannot displace Carbondioxide from sodium bicarbonate. Carboxylic acids are sufficiently acidic to react with NaHCO₃ & release CO₂
+(ii) P-Nitrophenol is more acidic because the electron withdrawing -NO₂ group stabilies its phenoxide ion.
+(iii) P-Cresol < Phenol < O-Nitrophenol < 2,4-Dinitrophenol.
+Question 30: (i) (CH₃)₃COCH₃ + HI -> (CH₃)₃CI + CH₃OH
+The tertiary alkyl iodide is formed preferentially under suitable Condition.
+(ii) The aryl C-O bond has partial double-bond Character due to resonance & is difficult to break. Therefore, cleavage occurs at the methyl oxygen bond
+C₆H₅OCH₃ + HI -> C₆H₅OH + CH₃I
+(iii) First Cleavage
+C₂H₅OC₃H₇ + HI -> C₂H₅I + C₃H₇OH
+The alcohol then reacts with excess HI
+C₃H₇OH + HI -> C₃H₇I + H₂O
+Question 31: (a) overall rxn
+2C₂H₅OH --H₂SO₄/413K--> C₂H₅OC₂H₅ + H₂O
+Step1- Protonation of ethanol
+C₂H₅OH + H⁺ -> C₂H₅OH₂⁺
+Step 2 A second ethanol molecule attaches the protonated ethanol
+C₂H₅OH₂⁺ + C₂H₅OH -> [C₂H₅]₂OH⁺ + H₂O
+Step 3. deprotonation produces diethyl ether & regenerates the acid Catalyst
+[C₂H₅]₂OH⁺ -> C₂H₅OC₂H₅ + H⁺
+(b) (i) Primary alcohol
+React asa grignard reagent with formal dehyde, followed by the acidic Hydrolysis.
+RMgX + HCHO -> RCH₂OMgX
+RCH₂OMgX + H₂O -> RCH₂OH
+Question 32: (b) (i) Phenol to Ethanol
+Add neutral ferric chloride sol.
+* Phenol: gives a Violet Colour
+* Ethanol: no violet Colour.
+(ii) Both are secondary alcohols & both can give turbidity in the Lucas test. A more suitable distinction is oxidation followed by the identification of the ketone products.
+* Pentan-2-ol gives pentan-2-one
+* Pentan-3-ol gives pentan-3-one
+Question 33: (b) A Compound with formula C₆H₆O gives a characteristic colour with neutral FeCl₃, reacts with CO₂ & NaOH under pressure & produces a compound that can be acetylated
+* A: Phenol, C₆H₅OH
+* B: Salicylic acid, O-HOC₆H₅COOH
+Step 1: Kolbe - Schmitt rxn
+C₆H₅OH + NaOH -> C₆H₅ONa
+C₆H₅ONa + CO₂ --400k--> O-HOC₆H₄
+Step 2:
+O-HOC₆H₄COONa + HCl
+O-HOC₆H₅COOH + NaCl.

@@ -1,0 +1,117 @@
+Question 1: (d)
+Question 2: (b)
+Question 3: (c)
+Question 4: (b)
+Question 5: (c)
+Question 6: (b)
+Question 7: (b)
+Question 8: (c)
+Question 9: (b)
+Question 10: (a)
+Question 11: (d)
+Question 12: (c)
+Question 13: (b)
+Question 14: (d)
+Question 15: (c)
+Question 16: (b)
+Question 17: (a)
+Question 18: (a)
+Question 19: (c)
+Question 20: (b)
+Question 21: Two methods of separation | mixtures separated by them
+1. Sedimentation and decantation | Water and Sand.
+2. Distillation | water and alkine
+Question 22: on basis of | plant cell | animal cell
+- cell wall | in plant cells cell wall is present. | in animal cells cell wall is absent.
+- Vacuoles | large vacuole present | Small tiny many vacuoles present sometimes absent.
+Question 23: F = acceleration X mass
+$= 4\text{ ms}^{-2} \times 5\text{ kg}$
+$= 4 \times 5 = 20\text{ N}$
+ans - $20\text{ N}$ force is required.
+Question 24: (i) $a = \frac{v-u}{t}$
+$= \frac{20-0}{5} = \frac{20}{5} = 4\text{ ms}^{-2}$
+(ii) $s = ut + \frac{1}{2}at^2$
+$= 0 \times 5 + \frac{1}{2} \times 4 \times 5 \times 5$
+$= 2 \times 25$
+Ans = $50\text{ m}$
+Question 25: Biosphere means life, it refers to all living organisms. The three main spheres of Earth are, Atmosphere, Lithosphere and Hydrosphere.
+Question 26: Renewable resources | non-renewable resources
+(i) Renewable resources means the resources which are in infinite amount. | (i) non-renewable resources means the resources which are in limited amount or takes millions of years to make.
+(ii) we can use it as much as we like. | (ii) We have to use these resources sustainably.
+eg:- Wind Energy, Solar Energy. | eg:- Coal, petroleum.
+Question 27: Homogeneous mixtures | Heterogeneous mixtures
+(i) In homogeneous mixtures components are mixed equally or evenly. | (i) In heterogeneous mixtures components are not evenly mixed.
+(ii) In homogeneous mixtures no separate boundary is visible. | (ii) Separate boundary is formed.
+(iii) It does not show tyndell effect. | (iii) It does show tyndell effect.
+eg - Salt and water etc. | eg - oil and water.
+Question 28: (i) $\text{CaCO}_3$
+$40 + 12 + 16 \times 3 =$
+$40 + 12 + 48$
+$= 100\text{ u.}$
+(ii) $\text{H}_2\text{SO}_4$
+$1\times 2 + 32 + 16\times 4$
+$2 + 32 + 64$
+$= 96\text{ u.}$
+(iii) $\text{NH}_3$
+$14 + 1\times 3$
+$14 + 3$
+$= 17\text{ u.}$
+Question 29: (i) kingdom monera = prokaryotic cells (unicellular).
+(ii) kingdom protista = Eukaryotic cells (unicellular).
+(iii) king. fungi = multicellular organisms (Yeast).
+(iv) king. Plantae = multicellular organisms (Algae, Byrophetes).
+(v) king. animalia = multicellular organisms (Birds, reptiles, mammals etc.)
+Question 30: on the basis of | Sexual reproduction | asexual reproduction
+- parent. | 2 parents are required | only single parent is required.
+- Zygote | gametes fuse to form zygote: | No zygote is formed.
+- Identical. | child are genetically identical to parents | They are exactly same also known as clones.
+Question 31: (i) Beaker A has homogeneous mixture.
+Beaker B has colloidal mixture.
+(ii) Beaker C has the largest particle size.
+(iii) True Solution | Suspension
+(i) It is a homogeneous mixture. | (i) It is a heterogenous mixture.
+(ii) It does not show tyndell effect. | (ii) It does show tyndell effect.
+Question 32: (i) $\text{work done} = F \times S = 50 \times 8$
+$= 400\text{ Nm}$ is the work done by the boy.
+(ii) $\text{Power} = \frac{\text{work done}}{t} = \frac{400}{10} = 40\text{W}$
+Question 33: Newton's first law -> An object is at rest and an object in motion is in motion until or unless an external force is applied.
+Newton's second law -> If on object in constant motion changes its direction of stop suddenly. The sudden change in motion will cause the person to fall. It is also known as law of inertia.
+Newton's third law -> Every action has an equal or opposite reaction on both bodies.
+Question 34: (a) $Z = 11$
+$\text{electronic configuration} = 2, 8, 1$
+$\text{protons} = 11$
+$\text{neutrons} = 23$
+$\text{electrons} = 12$
+(b) valency is numbers of electrons in the outermost shell.
+valency of Sodium is $1$ because it has $1$ electron in its outermost shell.
+(c) Isotopes are elements with same atomic number but different mass number.
+eg $\text{O}_2\text{ (oxygen)}$ and $\text{O}_3\text{ (ozone)}$.
+Question 35: (i) Endoplasmic Reticulum (SER & RER) :- Its main function is to produce proteins.
+(ii) Golgi apparatus :- It is a network spread in cytoplasm of cell. Its function is to transfer proteins and other stuff across the whole cell.
+(iii) Chloroplast :- It is the kitchen of the cell. It has green pigment which helps in making food for cell using carbon dioxide. It plays important role in giving the plant the green colour and helps in photosynthesis.
+(b) On the basis of | Prokaryotic cell | Eukaryotic cell
+- Nuclear membrane | Undefined nuclear membrane. | well defined membranes.
+- Size | $10^{-9}\text{m}$ to $10^{-7}\text{m}$ it is smaller than Eukaryotic cell | $10^{-7}\text{m}$. It is bigger than prokaryotic cell.
+Question 36: (a) • Kinetic energy is the energy possessed by an moving object. formula = $\frac{1}{2}mv^2$.
+• Potential energy is the energy possessed by an stationary object. formula = $mgh$.
+(b) (i) $\text{KE} = \frac{1}{2}mv^2$
+$= \frac{1}{2} \times 4 \times (10)^2$
+$= 2 \times 100$
+$= 200\text{ J}$
+(ii) $\text{PE} = mgh$
+$= 5 \times 10 \times 6$
+$= 300\text{ J}$
+Question 37: NO ANSWER PROVIDED
+Question 38: (i) Stamen is the male reproductive part of plant, and Pistil is the female reproductive part of plant.
+(ii) growing plant from stem cutting is type of vegetative propagation.
+(iii) Two advantages of growing plant from vegetative propagation are:-
+(i) Plants grows much faster than seed.
+(ii) It is cheaper than buying seeds.
+Question 39: (i) The initial velocity of the ball is $0$.
+$u = 0$
+(ii) The constant acceleration acting on the ball is gravitational acceleration. Its SI unit is $\text{g}$.
+(iii) $v^2 = u^2 + 2gh$
+$v^2 = 0 + 2 \times 10 \times 20$
+$v^2 = 400$
+$v = 20\text{ m}$
+Ans: final velocity is $20\text{ m}$.

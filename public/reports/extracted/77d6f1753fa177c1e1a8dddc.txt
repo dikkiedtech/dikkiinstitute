@@ -1,0 +1,60 @@
+Question 1: b) 8 units
+Question 2: d) θ/360 x πR²
+Question 3: a)
+Question 4: b)
+Question 5: b)
+Question 6: r = 6
+θ = 60°
+θ/360° x πr² = Area of Sector
+(60°/360°) x (22/7) x 6x6 = 132/7 Cm²
+Question 7: θ = (360/60) x 5 = 30°
+(θ/360) x πr² = Area of sector
+(θ/360) x (22/7) x 14x14 = Area
+(30/360) x (22/7) x 14x14 = 462/9 Cm²
+Question 8: r = 10cm
+right angle = θ = 90°
+Area of minor = (θ/360) x πr²
+= (90/360) x (314/100) x 10x10
+= 78.5 cm²
+Question 9: r = 21 cm
+θ = 60°
+length of arc = (θ/360°) x 2πr
+= (60°/360°) x 2 x (22/7) x 21
+= 22cm
+Question 10: θ = 90°
+r = 5m
+(θ/360) x πr²
+= (90/360) x (314/100) x 5x5
+= 157/8 cm²
+Question 11: Area of Sector = 2 x (θ/360°) x πr²
+= 2 x (115/360) x (22/7) x 25x25
+= 2 x (115/360) x (314/100) x 25x25
+= (2 x 115 x 22 x 25x25) / (360 x 7)
+= 153125/18 cm²
+Question 12: r = 14cm
+θ = 60°
+Minor Segment = Area of minor sector - ΔOAB
+=> (θ/360°) x πr² - (√3/4)a²
+=> (60°/360°) x (22/7) x 14x14 - (√3/4) x 14x14
+=> (308/3) - 49√3 cm²
+Question 13: θ = 80°
+r = 16.5 km
+(θ/360) x πr²
+(80/360) x (314/100) x (165/10) x (165/10)
+=> 1727/100 cm²
+=> 17.27 cm²
+Question 14: i) Area of minor segment = Area of minor sector - area of ΔOB
+= (θ/360°) x πr² - r² x Sin(θ/2) x Cos(θ/2)
+= (120/360) x (314/100) x 12x12 - 12x12 x Sin120° x Cos120°
+= (120/360) x (314/100) x 12x12 - 12x12 x Sin60° x cos60°
+= (120/360) x (314/100) x 12x12 - 12x12 x (√3/2) x (1/2)
+= 22608 - 36√3
+22608 - 36(1.73)
+=>
+Question 15: radius = 45 cm
+i) θ = 360/8 = 45°
+(θ/360) x πr² => (45/360) x (22/7) x 45x45
+= 42075/28 Cm²
+ii) θ = 360/10 = 36°
+(36/360) x (22/7) x 45x45
+= 4455/7 Cm²

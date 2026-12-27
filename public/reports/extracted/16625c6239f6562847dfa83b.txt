@@ -1,0 +1,53 @@
+Question 1: b
+Question 2: a
+Question 3: a
+Question 4: d
+Question 5: c
+Question 6: c
+Question 7: b
+Question 8: b
+Question 9: c
+Question 10: c
+Question 11: b
+Question 12: a
+Question 13: a
+Question 14: a
+Question 15: a
+Question 16: c
+Question 17: Reimer-Tiemann Reaction:
+Question 18: Compounds in order of their increasing boiling points: Q: Pentan-1-ol, Butan-1-ol, Butan-2-ol, Ethanol, Propan-1-ol, Methanol. A: Methanol, Ethanol, Propan-1-ol, Butan-2-ol, Butan-1-ol, Pentan-1-ol.
+Question 19: Mechanism of the hydration of ethene to yield ethanol in the presence of few drops of concentrated H₂SO₄. CH₃=CH₂ H₂SO₄
+Question 20: To distinguish between Propan-1-ol and Propan-2-ol, we used
+Question 21: Williamson's Synthesis is a nucleophilic Substitution in which the nucleophiles gets Substituted, therefore william--son's Synthesis cannot be used to prepare di-tert butyl ether.
+Question 22: Alcohols are easily Soluble in water, but their Solubility decreases as the Size of the alkyl group increases.
+Q: cleavage of Phenyl alkyl ethers with HBr always produces phenol and an alkyl bromide, never bromobenzene and an alkanolias ethers are the least reactive of the functional groups, The cleavage of c-o bond in ethers takes place under drastic conditions with excess of hydrogen halides (HX). The reaction of dialkyl ethers yields two molecules of alkyl halides.
+Qi. The reactions of phenols are heavily influenced by -OH group. Phenol turns blue litmus red and reacts with alkali metals and Sodium hydroxide to form phenoxide, indicating its acidic nature. The acidity of Phenols is due to the formation of the resonance Stabilized phenoxide ion. The presence of electron withdrawing like -NO₂ enhances the acidic streng--th of Phenol, especially when present at ortho and para position.
+Question 23: Q: Propene to Propan-2-ol
+Qi: Phenol to Benzoquinone
+Qii: Phenol to Salicylic acid
+Question 24: i: CH₃-CH₂-CH=CH₂ --(i) B₂H₆, (ii) 3H₂O₂, OH⁻-->
+ii: C₆H₅-O-CH₃ + HI --> A
+Qii: C₆H₅OH + Br₂(aq) -->
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: Case-Study 1: Acidity of phenols:-
+i. Phenol do not react with NaHCO₃ unlike Carboxylic acids as it is a electron-donating groups like alkyl group.
+ii. It is an electron withdrawing groups that enhances its acidic strength, therefore p-nitrophenol is more acidic as the phenol is present at para position.
+iii. Phenol, 2-4-dinitrophenol, p-cresol, p-nitrophenol :-
+Decreasing order of their acidic character:-
+2-4-dinitrophenol, p-nitrophenol, Phenol, p-cresol.
+Question 30: Case-Study 2: Cleavage of Ethers:-
+i. Products of the reaction when tert-butyl methyl ether reacts with HI.
+ii. Because cleavage takes place under drastic conditions with excess of hydrogen halides (HX).
+iii. When ethyl isopropyl ether is heated with excess HI, it forms halides, hydrogen, water is releas-ed.
+Question 31: b) Propanol has a higher boiling point than that of butane due to its Intermolecular hydrogen bond.
+ii. The c-o-c bond angle in ether is slightly greater than the tetrahedral angle.
+iii. Phenol is highly reactive towards electrophilic Substitution reaction as phenols are, highly reactive influenced by OH group.
+Question 32: (b) (i) Anisole --Conc. H₂SO₄, Conc. HNO₃--> o-Nitroanisole + p-Nitroanisole
+(ii) CH₃-CH₂-COOH --Br--> CH₃-CH₂-Br
+Ethanoic acid
+Question 33: (i) CH₃-CH₂-OH --PCl₅--> CH₃-CH₂-Cl --KCN--> CH₃-CH₂-CN
+(ii) Phenol --NaOH--> Sodium Phenoxide --CH₃I--> Anisole (O-CH₃ on benzene ring) + NaI
+(iii) CH₃-CH=CH₂ --H₂O/H⁺--> CH₃-CH(OH)-CH₃

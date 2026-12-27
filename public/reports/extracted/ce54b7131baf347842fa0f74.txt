@@ -1,0 +1,37 @@
+Question 1: D
+Question 2: A
+Question 3: C
+Question 4: C
+Question 5: A
+Question 6: B
+Question 7: C
+Question 8: A
+Question 9: C
+Question 10: B
+Question 11: D
+Question 12: C
+Question 13: A
+Question 14: A
+Question 15: A
+Question 16: A
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: a) oxidation acts as anode and cathode in standard hydrogen - oxygen fuel cell.
+b) -
+c) Two advantages-
+Primary batteries (like dry cells) cannot be recharged while secondary batteries (like lead storage batteries) can be recharged.
+fuel cell are galvanic cells designed to convert the energy of combustion of fuel like hydrogen.
+Question 30: a) Aldehydes and ketones both contain the polar carbonyl (>C=O) group and undergo nucleophilic addition rxn.
+Aldehydes are generally more reactive than ketones towards nucleophilic addition due to both steric and electronic factors.
+b) -
+c) CH₃COOH < FCH₂COOH < ClCH₂COOH

@@ -1,0 +1,86 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: (c)
+Question 3: (b)
+Question 4: Newtons Second low states That Rate of change of Momentim w.r.t To Time IS Directly puropotional To FourQ.
+Question 5: (c)
+Question 6: (b)
+Question 7: (c)
+Question 8: (b)
+Question 9: (c)
+Question 10: (c)
+Question 11: (a)
+Question 12: (c)
+Question 13: (a)
+Question 14: (c)
+Question 15: (a)
+Question 16: (a)
+Question 17: S = ut + 1/2 at²
+L = L/T x T + 1/2 x L/T² x T²
+L = L
+Question 18: U=0
+[Diagram of a 2kg block with an arrow pointing right labeled 10N]
+Fnet = 10-0 = 2xa
+a = 5m/s²
+s = ut + 1/2 at²
+s = 0 + 1/2 x 5 x 5 x 5 = 125/2
+W.D = F x S
+= 10 x 125/2 = 625 Joule
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: Minimum Velocity Required To escope the gravitational Force of The earth.
+Question 22: NO ANSWER PROVIDED
+Question 23: (ii) Time of flight.
+[Diagram of a parabolic trajectory]
+uy = usinθ
+Vy = 0
+ay = -g
+v = u + at
+0 = usinθ - gt => t = usinθ/g = tA
+(Time of flight = 2usinθ/g)
+(i) Maximum Height =
+[Diagram of a parabolic trajectory with height h indicated]
+uy = usinθ
+vy = 0
+ay = -g
+v² - u² = 2ah
+0 - u²sin²θ = -2g-h
+(h = u²sin²θ/2g)
+Question 24: NO ANSWER PROVIDED
+Question 25: Mass = m
+Velocity changes From 'u' To 'v'
+W = FS = (mxa) x (s)
+W = FS = mas
+v²-u² = 2as, (as = (v²-u²)/2)
+W = m ( (v²-u²)/2 )
+W = 1/2 mv² - 1/2 mu²
+Hence Proved
+Question 26: (i) Formula = xcm = (m₁x₁ + m₂x₂) / (m₁ + m₂)
+xcm = (2(1) + 3(4)) / (2+3) = 14/5
+Ans] (x)cm = 2.8cm
+(ii) Three equations of Rotational Motion Four Body Moving with uniform Angular Acch
+F ∝ m ( (v-u)/t )
+F ∝ ma
+F = ma
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (a) Apparent weight will Increase
+(b) Apparent weight will Decrease
+(c) The Head of The Body Collided with The Roof of elevataus and There will Be weightlessness
+Question 30: NO ANSWER PROVIDED
+Question 31: (a)
+[Diagram of a projectile trajectory with angle θ]
+(x) Axis | (y) Axis
+ux = ucosθ | uy = usinθ
+sx = x | ay = -g
+t = ? | t = x/ucosθ => sy=y
+(t = x/ucosθ)
+y = usinθ (x/ucosθ) + 1/2 x (-g) x x²/u²cos²θ
+[y = Tanθx - gx²/2u²cos²θ]
+* This equation shows path is parabolic !
+(b)
+[Diagram of a projectile launched horizontally at 15m/s from a height of 490m]
+uy = 0m/s
+ay = -9.8m/s
+ux = 15m/s
+ax = 0m/s
+Time = √(2H/G) = √(2x490/9.8) = 10 Seconds

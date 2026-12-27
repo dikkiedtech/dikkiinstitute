@@ -1,0 +1,39 @@
+Question 1: (C)
+Question 2: (C)
+Question 3: (A)
+Question 4: (C) (4) (b)
+Question 5: (A) 1/E
+Question 6: (C) They form
+Question 7: (b) q / 6ε₀
+Question 8: (b) 1/100
+Question 9: (A)
+Question 10: (A)
+Question 11: (C)
+Question 12: (b) [ML²T⁻³A⁻²]
+Question 13: (b) O
+Question 14: (c)
+Question 15: A
+Question 16: Q
+Question 17: (A)
+Question 18: (D)
+Question 19: (D)
+Question 20: (C)
+Question 21: quantisation of charge -> It is the integral multiple of an elementary charge. The term contains that it is produced in pack not in bulk of charge. There are present in pack like structure. Q = ne where n = 0,1,2,3 , e = elementary charge They can't deal with big charges because it is very detailed in nature. It makes packet of charges. The quantisation of big charges is very tough.
+Question 22: NO ANSWER PROVIDED
+Question 23: Electric dipole movement =) It is either charge multiply by the distance present between the dipole. It is denoted with 'p'. p = q(2a) S.I unit = C-m (coulomb - meter) Vector quantity as it moves from (-) to (+)
+Question 24: linear charge density -> λ = q/l, λ = 9x10⁴/2 => 4.5x10⁴
+Question 25: F = k q1 q2 / r² F = 9x10⁹ x 1q x 4q / (6)² F = 9/36 x 10⁹ x 1 x 4. F = 10⁹ x 4 F = 10⁴
+Question 26: 1) Two equal & positive point charges 2.) An electric dipole -)
+Question 27: Infinitely straight wire E.A = q enclosed / ε₀ q = λl θ=0 => E.A = q enclosed / ε₀ λ = q/l => E.Acosθ = q enclosed / ε₀ q = λl => E.2πrl = λl / ε₀ cos0 = 1 => E = λ / 2πε₀r
+Question 28: We can see due from the diagram that sin components will get cancell & cos components will add up. Enet => Eθcosθ + Eθcosθ Eeq => 2 Eθcosθ Eeq => 2 k q / (√(r²+a²))² cosθ Eeq = (2 k q / (r²+a²)) x a / (√(r²+a²)) Eeq = 2 k q a / (r²+a²) (√(r²+a²)) (Eeq = 2 k q a / (r²+a²)³/²) For short dipole a << r so we can neglect a So, Eeq = 2 k q a / r³ = k p / r³ Answer
+Question 29: side = 10 cm F = k q1 q2 / r² F = (2 x -5 x 9 x 10⁹) / 100 F = (-10 x 9 x 10⁹) / 100 F = -1 x 9 x 10⁹ / 10 F = -9 x 10⁹ / 10 F = -9 x 10⁸
+Question 30: NO ANSWER PROVIDED
+Question 31: Torque question C. (31) Torque question
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED
+Question 34: i) O = Electric field. ii) -q iii) electrostatic shielding iv) +q, charge is induced on another surface
+Question 35: i) q = ne ii) +q
+Question 36: i) zero ii) W = PE (cosθ1 - cosθ2) iii) θ = 0 iv) W = PE (cos0 - cos180) (1 - (-1)) = 2PE
+Question 37: (a) electric flux -> According to faraday, The no. of electric field lines touching the surface is known as flux. S.I unit of electric flux -> Vm (b) ii) gaussian surface Electric field inside a thin spherical shell is zero E.A = q enclosed / ε₀ = 0 so E = 0 i) outside the shell -> E.A = q enclosed = 4πr² / ε₀ EA = λl x 4πr² / ε₀ EA = 4πr² λl / ε₀
+Question 38: a) electric field lines -> The lines in which the direction of electric field or lines were shown by the tangent of the lines. 3 properties of electric field lines -> (1) They can't intersect each other. (2) They don't form closed loops. (3) They formed from positive charges & terminate at negative charges. (b) Fnet =) kq / (x+a)² + (-kq) / (x-a)² Fax -> kq (1/(x+a)² - 1/(x-a)²) Fax -> kq ( (x-a)² - (x+a)² / (x²-a²)² ) Fax -> kq ( -4ax / (x²-a²)² ) Fax =) -2 (k (q)(2a)) x / (x²-a²)² Fax =) -2C k p x / (x²-a²)² For short dipole a << r where r or a can be neglected so, Fax -> -2 k p / r³
+Question 39: Coulomb's law: -> It is the law, which states that the multiple of both charge Force is inversely proportional to the charges & is inversely proportional to the square of r (which is distance) F = K q1 q2 / r² where K = dielectric constant -> 9x10⁹ N M² C⁻² K = 1 / 4πε₀ where ε₀ => permitivity of free space & it is 8.85x10⁻¹² C²N⁻¹m⁻² F = (1 / 4πε₀) * (q1 q2 / r²)

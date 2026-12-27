@@ -1,0 +1,104 @@
+Question 1: sin(x²+5)
+=> x -> x²+5 -> sin(x²+5)
+=> Cos(x²+5) 2x
+=> (B) 2xcos(x²+5)
+Question 2: (B) esinx cosx
+Question 3: (B) 0
+Question 4: (d) -cot t (x=acost & y=asint dy/dx = -cot t)
+Question 5: log(cos eˣ)
+=> (a) -eˣ tan(eˣ)
+Question 6: x -> sqrt(x) -> tan(sqrt(x)) -> sec(tan(sqrt(x)))
+=> sec tan(tan(sqrt(x))) -> sec² sqrt(x) .-1.
+=> sec(tan sqrt(x)) tan(tan sqrt(x)) 2x 1/(2sqrt(x))
+=> (B) sec(tan sqrt(x)) tan(tan sqrt(x))
+Question 7: x²+y²=a²
+=> d(x²+y²)/dx = d a²/dx
+=> 2x + 2y dy/dx = 0
+=> (b) -x/y
+Question 8: derivative of aˣ => aˣ log a
+=> (a) aˣ loge a
+Question 9: y = sin⁻¹(2x / (1+x²))
+=> dy/dx = sin⁻¹(2x / (1+x²))
+let x = tan
+dy/dx = sin⁻¹(2 tan / (1+tan²))
+=> (c) 2 / (1+x²)
+Question 10: y = x³ + tan x.
+=> d²y/dx² => 3x² + sec²x
+=> (c) 6x + 2 sec²x tan x
+Question 11: y = xˣ
+=> (b) xˣ log x
+Question 12: y = sqrt(sinx+y)
+=> Taking log both sides,
+=> log y = log sqrt(sinx+y)
+=> (a) cosx / (2y-1)
+Question 13: (a) 1/x
+Question 14: y = cos³x
+Question 15: NO ANSWER PROVIDED
+Question 16: (a) d/dx (sin x with respect to cos x)
+Question 17: (b) -1
+Question 18: (a) -1/sqrt(1-x²)
+Question 19: (A) Both A&R are True
+Question 20: (A) Both A&R are True
+Question 21: y = cos⁻¹( (1-x²)/(1+x²) )
+=> x = tan θ
+=> θ = tan⁻¹x
+=> y = cos⁻¹( (1-tan²θ)/(1+tan²θ) )
+Question 22: 2x+3y = siny
+=> 2 + 3 dy/dx = sin y dy/dx
+=> 2 + 3 dy/dx = cos y dy/dx
+=> 2 = cos y dy/dx - 3 dy/dx
+=> 2 / (cosy - 3)
+Question 23: y = log(sqrt(x) + 1/sqrt(x))
+=> y = log( (sqrt(x) * sqrt(x) + 1)/sqrt(x) )
+=> log((x+1))
+=> log(2+1)
+=> log 3 Ans.
+Question 24: (sin x)^cosx
+=> x -> cosx -> sinx
+=> cosx * log(sinx) - sinx
+=> cosx * 1/sinx * cosx - sinx
+=> -sinx cosx
+Question 25: y = A sinx + B cosx
+=> dy/dx = A cosx - B sinx
+=> d²y/dx² = -A sinx - B cosx
+answer
+Question 26: sin y = x sin(a+y)
+=> sin²(a+y)/sin a
+=> u/v => (v du/dx - u dv/dx)/v² =>
+Question 27: tan⁻¹( (sqrt(1+x²) - 1)/x )
+=> let x = tan θ
+=> θ = tan⁻¹x
+=> tan⁻¹( (sqrt(1+tan²θ)² - 1)/tan θ )
+=> tan⁻¹( (1+tanθ - 1)/tanθ )
+answer
+Question 28: x = a(cos t + t sin t) y = a(sin t - t cos t)
+=> x = a(cos at + ta sin ta)
+y => sin at - ta cos ta
+=> -sin at + ta cos ta
+cos at - ta - sin ta
+Ans
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: y = tan⁻¹( (cosx - sinx)/(cosx + sinx) )
+=> y = tan⁻¹ x =
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED
+Question 34: sin⁻¹( (2^x θ)/(1+4^x) )
+=> let 2^x = ?, tan θ
+=> θ = dan x / 2
+=> tan⁻¹ = 1/(1+x²)
+Question 35: y = x^sinx + (sin x)^cosx
+=> x^sinx
+=> x -> sinx -> x^sinx
+=> sinx x cosx
+=> (sin x)^cosx
+=> x -> cosx -> sinx
+=> cosx * log(sinx) - sinx
+=> sinx cosx + cosx logx - sinx
+Question 36: x = 2 cos t
+y = 3 cos t
+Question 37: NO ANSWER PROVIDED
+Question 38: s(t) = t³ - 6t² + 9t + 15
+=> ds/dt => 3t - 12t + 9
+=> d²s/dx² => 3 - 12
+=> 9

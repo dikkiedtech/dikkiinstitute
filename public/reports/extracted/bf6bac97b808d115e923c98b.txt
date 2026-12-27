@@ -1,0 +1,37 @@
+Question 1: (d)✓
+Question 2: (d)✓
+Question 3: (C) ✓
+Question 4: (b)✓
+Question 5: (d)✓
+Question 6: (C)✓
+Question 7: (b)✓
+Question 8: (C)✓
+Question 9: (a)✓
+Question 10: (b)✓
+Question 11: (a)✓
+Question 12: (C)✓
+Question 13: (b)✓
+Question 14: (a)✓
+Question 15: (C)✓
+Question 16: (a)✓
+Question 17: (i) Two magnetic field lines never intersect each other. (ii) Magnetic field lines are very tagher strong near the poles but weak far from the holes. Magnetic field lines form a closed loop but an electric field lines does not form a closed loop.
+Question 18: NO ANSWER PROVIDED
+Question 19: Magnetization It is defined as the magnetic moment per unit Volume. Magnetisation = magnetic moment / Volume.
+Question 20: NO ANSWER PROVIDED
+Question 21: Permanent magnets are these magnets which is having both north and South pole both and permanent magnet having same magnetic strength we cannot change it.
+Question 22: (a) Magnetic flux through a closed surface is always Zero. ∮ B→⋅ds→ = 0 (b) The physical significance of this law states that it does not contains Monopole. (c) If magnetic monopole were to exist Gauss law in magnetism would not be equal to zero.
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: Diamagnetic [A diagram is drawn showing a bar magnet with N and S poles. Magnetic field lines are depicted bending away from, and being repelled by, the magnet.] Paramagnetic [A diagram is drawn showing a bar magnet with N and S poles. Magnetic field lines are depicted as slightly bending towards and concentrating through the magnet.]
+Question 26: NO ANSWER PROVIDED
+Question 27: 
+Diamagnetic
+☆ Diamagnetic are weekly attractive.
+☆ Relative permeability in diamagnetic are Small and negative
+☆ Magnetic susceptibility in this are small and negative
+
+Ferromagnetic
+Ferromagnetic are strongly attracted
+☆ Relative permeability in ferromagnetic are very large
+☆ Ferromagnetic susceptibility in this are very strong
+Question 28: NO ANSWER PROVIDED

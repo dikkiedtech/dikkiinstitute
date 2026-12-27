@@ -1,0 +1,59 @@
+Question 1: option C
+Question 2: option B
+Question 3: option A
+Question 4: option B
+Question 5: option B
+Question 6: option C
+Question 7: option B
+Question 8: option B
+Question 9: option C
+Question 10: Option A
+Question 11: option B
+Question 12: option D
+Question 13: option A
+Question 14: option A
+Question 15: option A
+Question 16: option A
+Question 17: Sertoli cell - provides nourishment and support to developing germ cell (spermatogenesis).
+- Leydig cell - synthesize and secrete testicular androgens.
+Question 18: 
+| Tubectomy | Vasectomy |
+|---|---|
+| - Surgical cutting of fallopian tube in female to block ovum transport. | - Surgical cutting of vas deferens in male to block sperm transport. |
+
+Question 19: - $\beta$-galactosidase - Hydrolyze lactose in galactose and glucose.
+- Permease increase permeability of the bacterial cell to $\beta$-galactosidase (lactose).
+Question 20: - Propionibacterium shermanii produces holes due to $CO_2$ releases.
+- Cyclosporin A is used as an immunosuppressive agent in organ transplant.
+Question 21: Synthesize A and B chain of human insulin separately in $E. coli$, extracted and purified them using disulphide bond.
+Question 22: Hormonal control of parturition -
+- Signals from the fully developed fetus and placenta trigger mild uterine contraction (feotal ejection reflex).
+- this stimulates pituitary oxytocin release causing stronger contraction, which trigger more oxytocin.
+- this estates pituitary oxytocin release, causing stronger contraction which in turn trigger more oxytocin.
+Question 23: - Gamete - ($X^H X^h$) and ($X^H Y$)
+- offspring - $X^H X^H$ (normal female)
+$X^H X^h$ (carrier female)
+$X^H Y$ (normal male)
+$X^h Y$ (haemophilic Male)
+- Probability -
+a) Haemophilic son = $1/4$ ($25\%$)
+b) Carrier daughter = $1/4$ ($25\%$)
+Question 24: NO ANSWER PROVIDED
+Question 25: - $p^2 + 2pq + q^2 = 1$ (with $p + q = 1$)
+- Given $q^2 = 0.16 \implies q = 0.4$.
+- $p = 1 - 0.4 = 0.6$
+- Heterozygote $2pq = 2(0.6)(0.4) = 0.48 = 48\%$
+Question 26: - Active - Host produces its own antibodies, so long-lasting memory cell formed.
+eg - infection
+- passive - Readymade antibodies transferred, fast, short lived, no memory.
+eg - antitoxins
+Question 27: NO ANSWER PROVIDED
+Question 28: Starting with 10,000 trapped by producers.
+i) Primary consumer = $4000\text{ J}$
+ii) Secondary consumer = $100\text{ J}$
+iii) Tertiary consumer = $10\text{ J}$
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED

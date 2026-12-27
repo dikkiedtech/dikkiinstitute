@@ -1,0 +1,82 @@
+Question 1: CH₃-NH-CH-CH₃
+|
+CH₃
+N-methylmethanamine
+Question 2: Increasing order of basic strength in aqueous solution:
+(CH₃)₂NH > (CH₃)₃N > CH₃NH₂
+Question 3: Benzenesulphonamide (SOCl₂) is used as reagent in the Hinsberg's test to identify primary, secondary and tertiary amine.
+Question 4: Isocyanide is the offensive smelling compound formed.
+Question 5: 2,4,6-tribromoaniline is formed with at room temperature.
+Question 6: Primary amines have higher boiling points than tertiary amines because it has number of hydrogen bonds linked with it.
+Question 7: A drawn reaction: A benzene ring with a NO₂ group reacts with Sn/HCl to form a benzene ring with an NH₂ group (labeled Aniline) + SnCl₂.
+Question 8: One Carbon loss in the product.
+Question 9: (a) Both A and R are true and R is the correct explanation of A.
+Question 10: (d) A is false R is true.
+Question 11: (i) Methylamine And Dimethylamine:
+* Test Name: Carbylamine test.
+* Reagents: Chloroform and ethanolic potassium hydroxide (KOH).
+* Observation for Methylamine: The offensive foul smelling compound formed isocyanide.
+* CH₃-NH₂ + 3KOH + CHCl₃ -> CH₃-NC + 3KCl + 3H₂O (isocyanide).
+* Observation for Dimethylamine: There is no foul smell product formed.
+(ii) Aniline And N-methylaniline:
+* Test Name: Carbylamine Test.
+* Reagents: Chloroform (CHCl₃) and KOH is used.
+* Observation for Aniline: Aniline reacts with this reagents foul smelling compound formed.
+* Observation for N-methylaniline: There is no foul smell product formed.
+Question 12: (i) Amines are basic in nature because
+(ii) Aromatic primary amines cannot be prepared by gabriel phthalimide Synthesis because it has a nucleophillic substitution in the reaction of nitrogen atom.
+Question 13: Convert benzene into Aniline:
+A drawn reaction scheme: A benzene ring (labeled Benzene) reacts with Conc HNO₃ to form a benzene ring with a NO₂ group. This then reacts with Fe/HCl to form a benzene ring with an NH₂ group (labeled Aniline) + FeCl₂.
+Question 14: (C₂H₅)₂NH > (C₂H₅)₃N > C₂H₅NH₂ > C₆H₅NH₂
+Question 15: (i) Carbylamine Reaction: In this reaction primary amine is identified. It is a test reaction to detect primary amine. When primary amine reacts with Chloroform and potassium hydroxide there is a offensive foul smelling compound is produced in this reaction. Secondary and tertiary amine do not participate in this reaction.
+(ii) Diazotisation: When a nitrous acid reacts with primary aliphatic aniline then product obtained is diazonium chloride and byproducts are R-OH and hydrochloric acid is produced. When it reacts with primary aromatic amine then product obtained is benzene diazonium chloride and byproducts are NaOH and HCl.
+Question 16: (i) C₆H₅NH₂ + CHCl₃ + 3KOH → C₆H₅N=C + 3KCl + 3H₂O
+(Isocyanide)
+(ii) C₆H₅N₂⁺Cl⁻ + H₃PO₂ + H₂O → C₆H₅-H + H₃PO₄ + N₂ + HCl
+(iii) CH₃CONH₂ + Br₂ + 4NaOH → CH₃-NH₂ + Na₂CO₃ + 2NaBr + 2H₂O
+(1° amine)
+Question 17: (i) A drawing of anilinium ion. Direct nitration of aniline yield as significant amount of m-nitroaniline because it has stearic hindrance at o-position and p-position has less amount than m-position.
+(ii) Aceylation of aniline reduces its activation effect and 1° amine formed.
+(iii) CH₃NH₂ is more basic than C₆H₅NH₂ because primary amine methylamine is more soluble in aqueous solution than C₆H₅NH₂ because C₆H₅NH₂ has not soluble easily in aqueous solution.
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: (i) C₂H₅NH₂ > (C₂H₅)₂NH > (C₂H₅)₃N
+NH₃ >
+(ii) C₂H₅OH > C₂H₅NH₂ > (CH₃)₂NH
+(iii) C₆H₅NH₂ > C₆H₅NHCH₃ > (C₆H₅)₂NH
+Question 21: (i) Ethanoic Acid into Methanamine:
+A drawn reaction scheme: CH₃COOH (labeled Ethanoic Acid) reacts with NH₃ excess to form CH₃CONH₂. This then reacts with Br₂/NaOH to form CH₃-NH₂ (labeled Methanamine).
+(ii) Aniline to chlorobenzene:
+A drawing of an Aniline molecule with an arrow pointing to the right, indicating an incomplete reaction.
+(iii) Methyl chloride to ethylamine:
+CH₃Cl →
+Methyl chloride
+Question 22: Method for the identification of primary, secondary and tertiary amines:
+(i) Primary Amines: Primary amines can be identified by the two methods these are Carbylamine (isocyanide) test and Hinsberg's test. In Carbylamine test when primary amines reacts with chloroform and ethanolic potassium hydroxide it formed a isocyanide which is foul in smell and in this reaction 2° and 3° amine do not participate. In hinsberg's test primary amine can be identified by this reactions also it reacts with benzene sulphonamide (SOCl₂) and forms a product which is soluble in alkali.
+* Carbylamine test: CH₃-NH₂ + CHCl₃ + 3KOH -> CH₃-NC + 3KCl + 3H₂O
+Isocyanide
+* Hinsberg's test:
+A drawn reaction: Benzenesulphonyl chloride + H₂N-CH₂-CH₃ → N-ethylbenzenesulphonamide (labeled N-ethylsulphonamide (Soluble in alkali)). A note ↑HCl is written above the benzenesulphonyl chloride.
+(ii) Secondary Amines: Secondary amines can be identified by Hinsberg's test when it reacts with benzene sulphonamide it forms a product which is insoluble in alkali because of the absence of hydrogen atom in the reaction.
+A drawn reaction: Benzenesulphonyl chloride + HN(C₂H₅)₂ → N,N-Diethylbenzenesulphonamide (labeled N,N-Diethylsulphonamide (Insoluble in alkali)). A note ↑HCl is written above the benzenesulphonyl chloride.
+(iii) Tertiary Amines: Tertiary amines do not participate in this reaction because it has no free hydrogen atoms present in 3° amine. It has no intermolecular hydrogen bonding because of the absence of hydrogens it does not take place in this reaction.
+Question 23: (a) A drawn reaction scheme: A benzene ring with a COOH group (labeled (A) (Benzoic Acid)) reacts with (NH₃) excess to form a benzene ring with a CONH₂ group (labeled (B) Benzamide). This then reacts with Br₂/KOH to form a benzene ring with an NH₂ group (labeled (C) Aniline).
+(b) Tertiary Amines do not undergo acylation Reaction because it has no intermolecular hydrogen Bonding in the amines. Because of the absence of hydrogen atoms it does not undergo acylation reaction.
+Question 24: (a) (i) Gabriel phthalimide synthesis: In this reaction phthalimide compound is used in which potassium hydroxide is added and water is released then a product is formed is shown below and in last primary amine formed.
+A drawn reaction scheme: Phthalimide reacts with HOK. The product, N-potassium phthalimide, then reacts with R-X to form N-alkylphthalimide. This product undergoes reaction with NaOH to yield Sodium phthalate and H₂N-R (labeled 1° amine is formed).
+(ii) Hoffmann bromamide degradation Reaction:
+In this reaction bromine water and sodium hydroxide is added to the reaction, the product formed is primary amine
+R-C(=O)-NH₂ + Br₂ + 4NaOH → R-NH₂ + Na₂CO₃ + 2NaBr + 2H₂O
+(labeled 1° amine ... formed)
+(b) (ii) Aliphatic amines are stronger bases than ammonia because they are linked in a straight chain whereas ammonia is attached to the benzene ring and lone pairs are delocalised on the benzene ring.
+Question 25: (a) (i) CuCN/KCN in diazonium chloride:
+A drawn reaction: A benzene ring with a N₂⁺Cl⁻ group reacts with CuCN/KCN to form a benzene ring with a CN group (labeled Benzenecyanide) + N₂.
+(ii) KI:
+A drawn reaction: ArN₂⁺Cl⁻ + KI⁻ → Ar-I + N₂ + KCl⁻
+(Iodobenzene)
+(iii) Phenol in a weakly alkaline medium;
+A drawn reaction: A benzene ring with a N₂⁺Cl⁻ group reacts with phenol in the presence of H₃O⁺ to form p-hydroxyazobenzene (labeled phenol) + HCl + N₂.
+(b) (i) Aniline to p-bromoaniline:
+A drawn reaction scheme: Aniline reacts with (CH₃CO)₂O/Pyridine to form acetanilide. This reacts with Br₂ to form p-bromoacetanilide (labeled Major). This then reacts with OH⁻ or H⁺ to form p-bromoaniline (labeled p-bromoaniline).
+(ii) Nitrobenzene to aniline:
+A drawn reaction: A benzene ring with a NO₂ group reacts with Fe/HCl to form a benzene ring with an NH₂ group (labeled Aniline) + FeCl₃. An arrow from FeCl₃ is labeled "Hydrolysis of HCl in reaction".

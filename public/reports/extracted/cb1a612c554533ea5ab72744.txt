@@ -1,0 +1,194 @@
+Question 1: (c) -1
+Question 2: (a) 47
+Question 3: (c) 6
+Question 4: (b) 55
+Question 5: (c) 14
+Question 6: (c) 8th
+Question 7: (a) -32
+Question 8: (d) 8
+Question 9: (d) √112
+Question 10: (c) 25
+Question 11: (b) A and R are true but R is not correct explanation of A.
+Question 12: (d) A is false but R is true
+Question 13: 7, 13, 19 ... , 205,
+a = 7
+d = 13-7=6
+an = 205
+205 = 7 + (n-1)6
+198 = 6n-6
+204 = 6n
+204/6 = n
+n=34
+There are total 34 terms
+Question 14: 3, 15, 27, 39
+a=3
+d=12
+a₂₁ = 3+(20)12
+= 3+240 = 243
+243 + 120 = 363
+363 = 3 + (n-1)12
+360 = 12n-12
+372 = 12n
+372/12 = n
+31 = n
+It will be 31st term
+Question 15: Smallest two digit divisible by 3= 12
+largest two digit divisible by 3= 99
+AP= 12, 15, 18 ... 99
+a=12
+d=3
+an=99
+99 = 12 + (n-1)3
+87 = 3n-3
+90 = 3n
+90/3 = n
+30
+Total 30 term are there.
+Question 16: 15 Multiples of 8= 8,16,24 ... 120
+Sum of them = n/2(a+l)
+= 15/2(8+120)
+= 15/2 x 128
+= 960
+Question 17: a + 16d = a + 9d + 7
+7d = 7
+d=1
+a=5
+a₂₀ = 5+(19)1
+= 5+19
+= 24
+Question 18: S₁₄= 1050
+a=10
+14/2 x (la + l) = 1050
+140 + 14l = 2100
+14l = 1960
+l = 1960/14 = 140
+l = 140
+l = (a + (n-1)d)
+140 = 10 + 13d
+130 = 13d
+d = 10
+a₂₀ = 10 + (19)10
+= 10 + 190
+= 200
+Question 19: a+3d+a+7d = 24
+2a+10d = 24 - (i)
+a+5d+a+9d = 44
+2a+14d = 44 - (ii)
+2a+14d=44
+2a+10d=24
+-
+4d = 20
+d=5
+2a + 50 = 24
+2a = -26
+a = -13
+-13, -13+5, -13+2x5
+-13, -8, -3
+Question 20: first three digit no = 100
+last three digit no = 999
+first three digit no divisible by 11 = 110
+largest three digit no divisible by 11 = 990
+110, 121, 132 ... 990
+a = 110
+l = 990
+990 = 110 + (n-1)11
+880 = 11n-11
+891 = 11n
+891/11 = n
+n=81
+S₈₁= 81/2(110+990)
+= 81/2 x 1100
+= 81 x 550
+44550
+Question 21: (Section-D)
+i) S₁ = 4(1) - (1)²
+= 4-1
+= 3
+ii) S₂ = 4(2) - (2)²
+= 8-4
+= 4
+a₁ = S₁ = 3
+iii) a₂ = 4-3=1 = second term
+iv) S₃ = 4(3) - (3)² = 12-9 = 3
+third term = S₃ - S₂
+= 3-4
+= -1
+AP= 3,1,-1
+a=3
+d=1-3=-2
+a₁₀ = 3+(9)-2
+= 3-18
+= -15
+aₙ = 3+(n-1)-2
+= 3-2n+2
+= 5-2n
+Question 22: ratio of sum of nth term := (7n+1):(4n+27)
+n/2(2a+(n-1)d) : n/2(2a' + (n-1)d')
+2a+nd-d : 2a'+nd'-d'
+Question 23: production in 3rd year = 600
+a+2d = 600
+production in 7th year = 700
+a+6d=700
+a+6d=700
+a+2d=600
+-
+4d=100
+d=25
+a+50=600
+a=550
+i) Production in 1st year = 550
+ii) a₁₀ = 550 + (9)25
+= 550+225
+= 775
+iii) S₇ = 7/2(550+700) = 7/2 x 1250 = 4375
+Question 24: 7/2(2a+(6)d) = 49
+7(2a+6d) = 98
+14a+42d=98
+14(a+3d) = 98
+a+3d = 98/14 = 7
+a+3d = 7 - (i)
+17/2(2a+16d)=289
+34a+272d=578
+34(a+8d)=578
+a+8d = 578/34 = 17 - (ii)
+a+8d = 17
+a+3d = 7
+-
+5d=10
+d=2
+a+6=7
+a=1
+Sum of n terms = n/2(2+(n-1)2)
+= n/2(2+2n-2)
+= n²
+Question 25: Section - E
+(i) AP=20, 19, 18 ...
+d = 19-20 = -1, a=20
+200 = n/2(2a+(n-1)d)
+400 = n(40+(n-1)-1)
+400 = n(40-n+1)
+400 = 41n-n²
+n²-41n+400=0
+D = b²-4ac
+= (41)² - 4(1)400
+= 1681 - 1600
+= 81
+√81 = 9
+-b ± √D / 2a
+(41+9)/2 = 25
+(41-9)/2 = 16
+(ii) No of rows = 16
+(iii) a₁₆ = 20+(15)-1
+= 20-15
+= 5
+Question 26: a=5
+d=1.75
+AP = 5, 6.75, 8.50 ... 20.75
+i) a=5
+d=1.75
+ii) 20.75 = 5+(n-1)1.75
+15.75 = 1.75n-1.75
+17.50 = 1.75n
+n = 17.50/1.75 = 1750/175 = 10
+in 10 week she saved 20.75 ruppees
+iii) in 10th week saving will be ₹ 20.75

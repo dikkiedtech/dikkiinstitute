@@ -1,0 +1,50 @@
+Question 1: Cu :- 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹⁰
+Cu²⁺:- 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁹
+Question 2: ψ² is used to find probability of e⁻ in orbit
+Question 3: Heisenberg Uncertanity Principle states that we can not find position & velocity of e⁻ simu.
+Question 4: 6 electrons in an atom can have the quantum numbers n=3, l=1.
+Question 5: Balmer Series.
+Question 6: Angular nodes:- 3 } 3p orbital
+Radial nodes:- 2
+Question 7: Pauli's Exclusion states that no 2e⁻ in an same orbital has same properties
+Question 8: 5 is the lowest Value.
+Question 9: (a) Both A and R are true and R is correct explanation
+Question 10: (a) Both A and R are true and R is correct explanation.
+Question 11: velocity = 2.05 X 10⁷ m/s
+λ = h/mv
+λ = 6.626X10⁻³⁴ / 9.1X10⁻³¹ X 2.05 X 10⁷
+Question 12: 1.) Stability
+2.) Exchange energy
+Question 13: Mathematical expression :- λ = h/mv
+Question 14: (i) P(z=15)
+1s² 2s² 2p⁶ 3s² 3p³
+3-unpaired e⁻
+(ii) Fe(Z=26)
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶
+Fe²⁺
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁶
+Unpaired electron=4
+Question 15: n=3
+l=2
+m = -2,-1, 0, 1, 2.
+Question 16: mass = 40g
+Speed = 45m/s
+mv = h/4π
+v=45m/s 2% accuracy
+m = 40kg/1000
+9.1X10⁻³¹ = 6.626X10⁻³⁴ / 4π X 48
+Question 17: (a) Electrons in orbitals pair up only when all the orbitals are singly occupied with parallel spins.
+(b) Cr(Z=24)
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁵
+Cu(Z=29)
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹⁰
+Question 18: NO ANSWER PROVIDED
+Question 19: (a) Photoelectric effect is a the effect in which minimum amount of energy is required to eject the e⁻ from outermost orbital.
+(b) Threshold frequency:- Threshold frequency is minimum frequency require by light to eject the e⁻
+Work function:- Minimum energy required to eject e⁻ denoted by Φ.
+Question 20: (a) n=2, l=1
+=2s
+(b) n=4, l=0
+4s
+(c) n=5, l=3
+5f

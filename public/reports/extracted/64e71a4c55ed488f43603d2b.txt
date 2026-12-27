@@ -1,0 +1,124 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: NO ANSWER PROVIDED
+Question 3: NO ANSWER PROVIDED
+Question 4: NO ANSWER PROVIDED
+Question 5: NO ANSWER PROVIDED
+Question 6: NO ANSWER PROVIDED
+Question 7: NO ANSWER PROVIDED
+Question 8: NO ANSWER PROVIDED
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: (a) Both A and R are true and R is the correct explanation of A.
+Question 18: (d)
+Question 19: (a)
+Question 20: (c)
+Question 21: Quantization of charge: Quantization of charge is defined as the where n can be negative integer or positive integer, isolated on the surface. It is represented as Q = ±n x e, where for electron (e) is written as (-e) and for proton it is written as (+e). The quantization of charge have other entities called quarks. However, isolated quarks have not been observed.
+We can ignore the quantization of electric charge when dealing with macroscopic (large-scale) charges because the electric charge (e=1.6x10⁻¹⁹) is microscopically so tiny compared to the total electric charge of the electrons, so we ignore the quantization of charge when dealing with macroscopic charges. Its distribution is continuous throughout.
+Question 22: charge on sphere 1 = q₁
+charge on sphere 2 = q₂
+Radius of sphere 1 = radius of sphere 2
+r₁ = r₂
+r₁ = r₂ = r
+distance between two spheres (R) = 0.90 m
+f = 0.025 N
+q = ?
+F = k q₁q₂/r²
+0.025 = 9x10⁹ x q² / (0.9)²
+0.025 = 9x10⁹ x q² / 8.1
+0.025 = 9x10⁹ x q² x 10 / 81
+q² = 0.025 x 9 / 10¹¹
+q² = 0.025 25x9 / (10¹¹ x 1000) = 225/10¹⁴ = 0.225 x 10⁻¹¹ C
+q = 1.5 x 10⁻⁶ C approx.
+Question 23: Electric Dipole moment: Electric Dipole moment of an electric dipole is defined as the product of the magnitude of the charge and its separated by a distance (2a) between charges.
+p = 2aq p̂
+* It is a vector quantity.
+* S.I. unit of electric dipole moment is Cm.
+Question 24: E = 9x10⁴ N/C
+r = 2cm = 0.02m
+λ = Q/l ; Q = λl
+E = kQ/r² = kλl/r²
+λ = 9x10⁴ x 0.02
+λ = 0.18 x 10³
+λ = 18 x 10³ C/m.
+Q = Er²/kλl
+Question 25: q₁=q₂
+r₁=r₂
+r₁=r
+Question 26: (i) [A diagram showing the electric field lines emanating from two nearby positive point charges, repelling each other.]
+(ii) Electric Dipole:
+[A diagram of an electric dipole with charges -q and +q separated by a distance 2a. The axis of the dipole and the perpendicular bisector are labeled.]
+Question 27: Gauss's law: Gauss's law is defined as the total electric flux is 1/ε₀ times the net charge (q) enclosed by the surface.
+Φ = ∮ E⃗⋅ds⃗ = q_enclosed / ε₀
+Derivation:
+Question 28: Derivation of electric field intensity at a point on the equatorial line of an electric Dipole.
+[A diagram showing an electric dipole with charges -q and +q. A point A is on the equatorial line. The electric field vectors E₁, E₂, and their components E₁sinθ, E₂sinθ, E₁cosθ, E₂cosθ are drawn. The distance from the center to point A is r, and the distance from the charges to point A is √(r²+a²).]
+sinθ = a/√(r²+a²)
+E = E₁ + E₂
+E = 1/(4πε₀) * Q/((√r²+a²))² + 1/(4πε₀) * Q/((√r²+a²))²
+E = E₁sinθ + E₂sinθ
+E = 1/(4πε₀) * Q/((√r²+a²))² sinθ + 1/(4πε₀) * Q/((√r²+a²))² sinθ
+E = 2 x 1/(4πε₀) * Q/((√r²+a²))² sinθ
+∴ sinθ = a/√(a²+r²)
+E = 2 x 1/(4πε₀) * Q/((√r²+a²)²) * a/(√r²+a²)
+E = 2aQ/(4πε₀) * 1/((r²+a²)^(3/2))
+E = p/(4πε₀) * 1/((r²+a²)^(3/2))
+E = 2aQ/(4πε₀)
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: The principle of superposition states that the electrostatic field is conservative in nature.
+Question 34: NO ANSWER PROVIDED
+Question 35: NO ANSWER PROVIDED
+Question 36: NO ANSWER PROVIDED
+Question 37: (a) Electric flux: Electric flux is defined as the product of the magnitude
+* Its SI unit is Vm or Nm²/C.
+(b). Consider a thin spherical shell of radius (R or r) at a point.
+* There are two gaussian surfaces in the shell.
+* Gaussian surface has two radius (r>R) or Radius R of the surface is (r<R).
+* Case I: (r>R):
+[A diagram of a charged spherical shell with a Gaussian surface drawn outside it (radius r) and another one inside (not labeled with r).]
+Case I: (r>R): Inside the sphere there is no net charge enclosed by the surface.
+Φ = ∮ E⃗⋅ds⃗ = q_enclosed / ε₀
+Φ = E x 4πr² = q_enclosed / ε₀
+E = 1/(4πε₀) * q/r²
+* Case II: (r<R): Outside the sphere their is no net charge enclosed by the surface.
+* Φ = ∮ E⃗⋅ds⃗ = q_enclosed / ε₀
+* Φ = ∮ E⃗⋅ds⃗ = 0 / ε₀
+⇒ E → 0
+[A graph of E vs. r for a spherical shell, showing E=0 inside the shell (r<R) and E decreasing as 1/r² outside the shell (r>R).]
+Question 38: (a) Electric field lines:
+* Three important properties of electric field lines is that:
+(i) They originate from positive charges and terminate at negative charge.
+(ii) Two field lines can never intersect each other.
+(iii) They are always normal to the surface of a conductor.
+(b) Derivation of electric field intensity at a point on the axial line:
+[A diagram showing a dipole with charges -q and +q on an axis, with a point P on the axis at a distance r from the center.]
+E_A = E₁ + E₂
+E_A = 1/(4πε₀) * Q/(r-a)² p̂ + 1/(4πε₀) * Q/(r+a)² (-p̂)
+E_A = Q/(4πε₀) [ 1/(r-a)² - 1/(r+a)² ] p̂
+E_A = Q/(4πε₀) * [ (r²+a²+2ar) - (r²+a²-2ar) ] / [ (r-a)²(r+a)² ] * p̂
+E_A = Q/(4πε₀) * [ r²+a²+2ar - r²-a²+2ar ] / [ (r-a)²(r+a)² ] * p̂
+E_A = Q/(4πε₀) * 4ar / [ (r-a)²(r+a)² ] * p̂
+Assumption: r >>> a, a ≈ 0
+E_A = 2aQ/(4πε₀) * 2r / [ r⁴(1-a²/r²)² ] * p̂
+E_A = 2aQ/(4πε₀) * 2r / [ r⁴ ] * p̂
+E_A = 2aQ/(4πε₀) * 2r/r³ * p̂
+E_A = p/(4πε₀) * 2/r³ * p̂ ⇒ E_A = 2p/(4πε₀r³) * p̂ ⇒ E_A = 2p⃗/(4πε₀r³)
+Question 39: (a) Coulomb's law states that (when the two point charges are) force is directly proportional to the two point charges and inversely proportional to the distance between two point charges.
+f ∝ q₁xq₂
+f ∝ 1/r²
+f ∝ q₁xq₂/r²
+f = k q₁xq₂/r²
+where k = 1/(4πε₀)
+f = 1/(4πε₀) * q₁xq₂/r²
+where 1/(4πε₀) = 9x10⁹ Nm²C⁻² and ε₀ is the permittivity of free space.
+So ε₀ = 8.85 X 10⁻¹² C²N⁻¹m⁻²
+* Coulomb's law in vector form:- F = 1/(4πε₀) * q₁xq₂/r²
+f=

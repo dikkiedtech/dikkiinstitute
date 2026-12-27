@@ -1,0 +1,30 @@
+Question 1: N-methyl propan-2-amine
+Question 2: CH₃-NH₂ > CH₃-NH-CH₃ > CH₃-N(CH₃)-CH₃
+Question 3: Acyl sulphonate chloride
+Question 4: Produces foul smell
+Question 5: [A chemical reaction is drawn showing a benzene ring with an NH₂ group reacting with +Br₂ to form a benzene ring with an NH₂ group and Br atoms at the 2, 4, and 6 positions.]
+Question 6: Primary Amines having highly boiling point than tertiary due to Hydrogen bonding.
+Question 7: [A chemical reaction is drawn showing a benzene ring with an NO₂ group reacting via an arrow labeled "Sn/HCl" to form a benzene ring with an NH₂ group.]
+Question 8: NO ANSWER PROVIDED
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: (a) Carbylamine reaction- In this reaction primary amines are treated with chloroform and 3KOH to form isocyanide (foul smelling compound). Reaction:- R-NH₂ + CHCl₃ + 3KOH → R-NC + 3KCl + 3H₂O (Isocyanide) (b) Diazotisation:- [A chemical reaction is drawn showing a benzene ring with an NH₂ group reacting with +NaNO₂ to form a benzene ring with an N₂⁺Cl⁻ group.]
+Question 16: i) C₆H₅NH₂ + CHCl₃ + 3KOH → C₆H₅N=C + 3KCl + 3H₂O
+ii) C₆H₅N₂⁺Cl⁻ + H₃PO₂ + H₂O ↓
+iii) CH₃CONH₂ + Br₂ + 4NaOH ↓ CH₃-NH₂ + Na₂CO₃ + 2NaBr + 2H₂O
+Question 17: (i) Because at nitration NO₃⁺ are produced which is meta directing so it yields a significant amount of m-nitroaniline.
+(ii) .
+(iii) CH₃NH₂ is more basic than C₆H₅NH₂ because metane has high Kb value.
+Question 18: C₆H₅NO₂ Fe/HCl →
+Question 19: (i) [A reaction sequence is drawn. A benzene ring with -NH₂ reacts via an arrow labeled with (CH₃CO)₂O and Pyridine to a benzene ring with -NHCOCH₃. This intermediate reacts via an arrow labeled with Br₂/CH₃COOH to a benzene ring with -NH₂ and a -Br at the para position, labeled (Major) Br.]
+(ii) [A reaction is drawn. A benzene ring with -NH₂ (labeled Aniline) reacts with +3Br via an arrow labeled Br₂/water to a benzene ring with -NH₂ and -Br at positions 2, 4, and 6, plus +3HBr. The product is labeled (2,4,6-tribromoaniline).]
+(ii) [A reaction is drawn. A benzene ring with -NH₂ reacts via an arrow labeled NaNO₂ + HCl and 273-278K to a benzene ring with -N₂⁺Cl⁻.]
+Question 20: (i) (CH₃)₂NH > C₂H₅NH₂ > (C₂H₅)₃N > NH₃
+(ii) C₂H₅NH₂ > C₂H₅OH > (CH₃)₂NH
+(iii) (C₂H₅)₂NH > C₆H₅NH₂ > C₆H₅NHCH₃
+Question 21: (i) Ethanoic acid to methanamine
+C₂H₅COOH

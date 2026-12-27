@@ -1,0 +1,86 @@
+Question 1: Chemical bond- Chemical bond refers to the attractive force that holds the atom together in a molecule.
+Acc. to the thermodynamic principle atoms combine to form a molecule because atoms has lower energy and are more stable than sepeste form.
+Question 2: Nace is highly stable because a lot of lattice enthalpy is released as Na⁺ & Cl⁻ form the ion together and both are of V opporise Charges.
+Question 3: Bond order refers to the no. of bonde present between two atom moleculu.
+Bond Order ↑s Bond enthalpy ↓
+Bond order high- Bond enthalpy low attraction decrees
+Bond Order ↑ → Bond Length ↓
+Bond order high- Bond length low- length increases
+Question 4: Non Popalar Covalant Bonds refers to the no. of e⁻ atoms share equally For ex's H₂ etc.
+Polar Covalant Bonds refers to the no. of e⁻ share unequally. For ex H₂O etc.
+Question 5: BeF₂ Beryllium Flouride contains Be-F bonds, yet its net molecular dipole moment is zero. It is because of molecular Geometry. As the dipole moment of both are different as they both are in opposite direction and cancel each other.
+∴ The net dipole monsent is zero.
+Question 6: According to the CN Lewis model of the atoms the nuclei and outer shell of the e⁻ contains 8e⁻. He experienced that the atom should contain 8e⁻ to complete it's octet shell. He also assumed that the first shell of the central atom should contain 2e⁻.
+Question 7: Octet rule state that for the stability of the atoms it should contain 8e⁻ to complete it's octet shell.
+Whereas.
+The Octet rule fails to tell about the incomplete shell whose octet shell is not complete.
+Question 8: Expanded octet refers to the arrangement of the e⁻ in an atom. Taking Example of BF₃ & BeF₂ in It BF₃ B Contains 4e⁻ wherease BeF₂ contains 6e⁻.
+Question 9: Lattice enthalapy refers to the energy
+Lattice Enthalapy refers to the compounds which ar
+Lattice enthalapy istates that ionic crystals & solids formed through its gaseous form.
+For ex→ NaCl, → Na⁺ & Cl⁻ in it large amount of lattice Enthalapy is released.
+Basically, It is the amount of energy that is needed when the compound is formed.
+Question 10: Bond Enthalpy is the energy required to form a compound.
+In H₂O, the no. of molecules are different so the mean or average bond enthalpy is Considered
+Question 11: Single Classical lewis Structure is inadequate to describe O₃ molecule. As the molecules of O₃ is O=O <=> O-O this & according to the bond pair these are different. But experimentally it is prooved bond ord
+Single lewis classical structure is inadequate to describe Ozone molecule. As the structure O=O having different bond Order wherease it is experimentally proove that both are having Same bond pair.
+Question 12: Misconceptions assosiated with Resonance.
+→ The shape o
+→ The molecules are not different whereas the arrangemat of molecules are diff.
+→ These moleculs doesnot change their structure from one resonance structur to another
+→ Having Same atoms but different electrons.
+Question 13: CaF₂ → Ca+F₂
+(Calcium) Ca needs to e⁻ los loose the 2e⁻ for its complete shell stability
+Ca → Ca⁺² + 2e⁻
+(Fluorine) Whereas F needs 2e⁻ to form stable their shell ∴ 2F + 2e⁻ → 2F⁻
+Question 14: Ozone
+O-O=O
+[Box with V-L-B / 2]
+Now V→ Valence shell. B→ Bond Order. L→ Lone Pair
+Left O 6-6-2/2 = -1
+Middle O 6-3-4/2 → 1
+Right O. 6-4-4/2 → 0
+(-1, 1, 0)
+Question 15: The key thermodynamic factors that govern the ease formation of an ionic compound are Electron gain enthalpy → which helps to gain the electron.
+Lattice Enthalapy → is the ionic solid that forms from the compound of its gaseous state
+Electro negativity → which helps to gain the electron.
+Question 16: Covalant Radius → Covalant radius is half the distance b/w the nuclei of the similar atoms of covalant bonds.
+Van Der Waals Radius → Van der waals radius is half the distance b/w the two non bonded similar covalent bond.
+Van der Waals radius of an atom is always greater than Covalant radius because of its bonded and non bonded states.
+Question 17: Dipole Moment → Dipole moment is the product of the magnitude & the distance b/w the opposite +ve 1 -ve charge.
+S.I Unit - Coloumb Metre.
+Mathematical Expression → μ = q x r.
+1 Debye → 3.336 x 10⁻³⁰
+Question 18: The Net dipole moment of Ammonia NH₃ is significantly higher than NF₃ even though fluorine is more electronegative than hydrogen because of its direction. The direction of the NH₃ & NF₃ are opposite to each other so they reinforce & it's dipole moment is different so, they cancel each other. ∴ Net dipole moment of NH₃ is higher than NF₃.
+Question 19: Fajan's Rule state that the Covalant bond of an Ionic bond increases with the increase in polarisibi-lity in iour the bond.
+Character.
+→ Larger the size of cation
+→ Smaller the size of anion
+→ Charge on the Cation is positive
+→ Charge on the anion is negative.
+Question 20: The govern of both NH₃ & H₂O are based on a tetrahydral arrangement of e⁻ pairs, yet the bond angle in H₂O is 104.5° is less than Ammonia 107° Because it is a tetrahydral bipyramidal geometry. It is having high polarisibility. Electronic configuration of the ion.
+Question 21: Hybridization is the process of mixing of orbitals to form an compound.
+features :-
+The hyrbid orbital is equal to the shape of the atomic orbital.
+The size of the atomi- hybrid orbital is equal to the atomic orbital.
+Question 22: Postulates of VSEPR Theory.
+→ The e⁻ present at the central atom repel each other
+→ The arrangement of the e⁻ depends upon the arrangement of bond pairs & lone pairs.
+→ The lone pair is higher than bond pair
+→ The shape of the molecule depends on the bond pair & lone pair.
+Question 23: In sp³d phosphorus undergoes hybridization & form one s, three p & One d during hybridization.
+The antal bonder longer and weaker than equatorial bonds because of their angles strong repulsion at the that angle of 90°. Because equatorial bonds are made at 120°.
+Question 24: The formation of a double bond C₂H₄ molecule is. It is formed by mixing one s & 2p, and two 2p orbitals to form hybrid orbitals
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: O₂ → Oxygen z=8.
+Configuration.
+σ1S² σ*1S² σ2S² σ*2S² σ2px π2py σ*2py² σ*2pz
+[underneath last part: π*2px² π*2pz]
+Nee-Na / 2 Formula.
+Nb → Bond. Na → Anti. Antibonding Electron
+Na → 10
+Na → 6
+10-6 / 2 → 4/2 → 2
+∴ It is a paramagnetic.

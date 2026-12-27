@@ -1,0 +1,194 @@
+Question 1: b) 8.85 x 10⁻¹² C² N⁻¹ m⁻² ☑
+Question 2: c) giving some electrons to it ☑
+Question 3: a) F/K ☑
+Question 4: b) Vm ☑
+Question 5: a) pE ☑
+Question 6: c) They form closed loops ☑
+Question 7: c) q / 4πε₀ ☑
+Question 8: b) 1/r ☑
+Question 9: a) 6.25 x 10¹⁸ e⁻ ☑
+Question 10: a) it remains the same ☑
+Question 11: b) increased four times ☑
+Question 12: a) [MLT⁻³ A⁻¹] ☑
+Question 13: b) zero ☑
+Question 14: c) both a net force and a torque ☑
+Question 15: a) -q ☑
+Question 16: a) it is a conservative field ☑
+Question 17: a) ☑
+Question 18: d) ☑
+Question 19: a) ☑
+Question 20: c) ☑
+Question 21: The quantisation of charge means that the total charge on any body is the integral multiple of a basic quantum of charge i.e.
+Q = ±n x e
+We may ignore the quantisation of charge with macroscopic charges as we can ignore the grainy nature of charges. In macroscopic aspect, charge is considered to be continuous, its distribution is continuous throughout.
+Question 22: charge on sphere 1 = q₁
+charge " 2 = -q₂
+radius of sphere 1 = radius of sphere 2
+r₁ = r₂ = r
+distance between two spheres (R) = 0.90m
+F = 0.025N
+q = ?
+F = k q₁q₂ / r²
+0.025 = 9x10⁹ x q² / (0.9)²
+0.025 = 9x10⁹ x q² / 8.1
+0.025 = 9x10⁹ x q²x10 / 81 9
+q² = 0.025 x 9 / 10¹¹
+q² = 25x9 / 10¹¹x1000 = 225 / 10¹⁴ = 0.225X10⁻¹² C
+q = 1.5 X 10⁻⁶ C. approx. ans.
+Question 23: An electric dipole is when two equal and opposite charges are placed at a distance '2a' from each other. Then, the electric dipole moment is represented by p:
+p = (2a) (q)
+It is equal to the product of distance between two point charges and the charge on it.
+It is a vector quantity. Its S.I unit is Cm.
+Question 24: E = 9 x 10⁴ N/C
+r = 2 cm = 0.02 m
+λ = Q / l ; Q = λl
+λ = E / 2πrε₀ ? ; λ = E x 2πrε₀
+λ = 9x10⁴ x 2x(22/7)x(2/100) x 8.85x10⁻¹²
+= 35 x 10⁻⁷ C/m ans.
+Question 25: q₁ = +q, q₂ = +4q
+r = 6a
+let point on which electric field is zero be O.
+F = k q₁q₂ / l² , FE = qE , E = F/q
+F = 9x10⁹ x q x 4q / (6a)²
+if E = 0
+9x10⁹ x 4q² = 0
+∴ F = 0
+Question 26: a) +q and +q
+(Diagram showing electric field lines repelling from two positive charges)
+They repel each other.
+b) (Diagram showing electric field lines attracting between a positive and a negative charge)
+They attract each other.
+Question 27: Gauss law states that the flux in a body the 1/ε₀ times the charge enclosed in that body. It is a theoretical law and if there is no charge enclosed in the body, there will be no flux in it.
+Φ = ∫E.dS = P enclosed / ε₀
+This law is also valid for rapidly moving charges.
+Electric field due to an infinitely long straight uniformly charged wire:
+Φ = ∫E.dS
+Φ = ∫E.dS + ∫E.dS
+circular faces curved faces
+Φ = ∫EdsCos90° + ∫EdsCos0°
+circular faces curved faces
+Φ = ∫Eds = E∫ds = E x 2πrl
+Φ = P enclosed / ε₀ (by gauss law)
+∴ Φ = P enclosed = E x 2πrl
+E = Q / 2πrl ε₀
+λ = Q/l ∴ Q = λl
+E = λl / 2πrl ε₀ = λ / 2πr ε₀
+Hence proved
+Question 28: Here,
+E = E₁ = E₂ = 1 / 4πε₀ * q₁q₂ / (√r²+a²)²
+∴ E = E₁sinθ + E₂sinθ
+E = 1 / 4πε₀ * q₁q₂ / r² * sinθ + 1 / 4πε₀ * q₁q₂ / r² * sinθ
+E = 2X * 1 / 4πε₀ * q / (√a²+r²)² * sinθ
+sinθ = a / (√a²+r²)
+E = 2X * 1 / 4πε₀ * q / (a²+r²) X a / √a²+r²
+assume r >> a
+E = 1/4πε₀ X 2aq / (a²+r²)³/²
+E = 1/4πε₀ * P / r³(a²/r² + 1)³/²
+E = 1/4πε₀ X P / r³
+E = P / 4πr³ε₀
+Question 29: F₈ = Fᴅ
+They totally cancel out each other.
+Fₐ = Fᴄ
+They also cancel out each other.
+therefore, there will be no net force acting on the central charge.
+Question 30: A = 25cm² = 25/100 x 25/100 m² = 0.625m²
+l = 1m
+E⃗ = 50 x î N/C
+a) Φ = ∫E.dS = E x 2πrl
+Φ = 50 X 0.625
+= 50 x 625 / 1000
+= 3125 / 100 = 31.25 Vm
+b) Φ = Qenclosed / ε₀
+31.25 = Q / 8.85 x 10⁻¹²
+Q = 3125 x 885 x 10⁻¹² / 100 x 100
+Q = 3125 x 885 x 10⁻¹⁶
+Q = 2.76 x 10⁻¹⁰ C ans.
+Question 31: if two equal and opposite charges are at a distance '2a' from each other and the angle is 'θ', there will be a torque acting on them.
+τ = r⃗ x F⃗
+τ = 2a x qE x sinθ
+but p = 2aq
+∴ τ = pE sinθ
+∴ τ = p⃗ x E⃗
+Torque will be maximum when the angle θ = 90°
+Torque will be minimum when angle θ = 0°
+Question 32: 2a = 0.1m
+a = 1/10 x 1/2 = 1/20
+a = 0.05m
+q₁ = 0.2 C
+q₂ = 0.4 C
+F = 1/4πε₀ * q₁q₂ / r² = 9x10⁹ x 0.2 x 0.4 / (0.05)²
+F = 9x10⁹ x 2x4x100 x100 / 10x10 x 5 x 5
+F = 72 x 100 x 10⁹ / 25
+F = 3, 2.88 x 10¹² N
+E = F=qE
+E = F/q
+E = 2.88 x 10¹¹ / 0.2 = 288 x 10¹¹ x 10 / 2 x 100
+E = 14.4 x 10¹¹ N/C ans.
+Question 33: The principle of superposition of electrostatic forces states that the force applied on one charge in a system of charges is the vector sum of all the forces being applied to on that charge by every other charge present in the system of charges.
+F = 1/4πε₀ [ q₁q₂r⃗₁₂ / |r⃗₂-r⃗₁|³ + q₁q₃r⃗₁₃ / |r⃗₃-r⃗₁|³ + ... + q₁qₙr⃗₁ₙ / |r⃗ₙ-r⃗₁|³ ]
+Question 34: (I) The electric field inside a hollow metallic conductor is zero because the charge on the metal surface acts on the surface or outside the metal but its effect is never seen inside the conductor.
+(II) The net charge will be zero inside the cavity of hollow sphere conductor.
+(III) Faraday caging or galvanization
+(IV) charge will be: ±q
+Question 35: (I) Q = ±n x e
+(II) positive
+(III) F = k q₁q₂ / l² = kq / l²
+ma = kq / l²
+qE = F = ma = kq / l²
+qE = ma
+q = mg / E
+(IV) yes, charge...
+Q = ±nxe
+n = 0.32 x 10⁻¹⁹ / 1.6 x 10⁻¹⁹ = 32 x 10 / 100 x 16
+n = 1/5 = 0.2
+Hence, no; a body cannot have a charge of 0.32 x 10⁻¹⁹ C.
+Question 36: (I) zero
+(II) NO ANSWER PROVIDED
+(III) at θ = 90°
+(IV) W = FSCosθ
+Question 37: a) The electric flux is the no. of electric field lines passing through the surface of the conductor. It is represented by Φ.
+Φ = ∫E⃗.dS⃗ = Qenclosed / ε₀
+The S.I. unit of electric flux is Vm.
+b) Φ = ∫E.dS
+Φ = E ∫ds = E X 4πr²
+(I) r > R
+Φ = E X 4πr² = Qenclosed / ε₀
+E = Q / 4πε₀r²
+(II) r < R
+ans.
+There is no net charge inside the conductor sphere so,
+Φ = E X 4πr² = 0 / ε₀ = 0
+E = 0
+ans.
+Question 38: a) Electric field lines is a way of representation of electric field around the charge.
+(Diagram of electric field lines from a positive charge and towards a negative charge)
+1) electric field lines form closed loops.
+2) They never intersect each other so that they are not two directions at a point.
+3) These lines originate from positive charge and ends up in negative charge.
+b) Here,
+E = E₁ + E₂
+E = 1/4πε₀ * q / (r-a)² + 1/4πε₀ * (-q) / (r+a)² p̂
+E = q/4πε₀ [ 1/(r-a)² - 1/(r+a)² ] p̂
+E = q/4πε₀ [ (r+a)² - (r-a)² / ((r-a)²(r+a)²) ] p̂
+E = q/4πε₀ [ r²+a²+2ar - (r²-a²)² ] p̂
+E = q/4πε₀ [ r²+a²+2ar - r²+a²+2ar / (r²-a²)² ] p̂
+E = q/4πε₀ [ 4ar / (r²-a²)² ] x p̂
+assume r >> a
+E = q/4πε₀ X 4ar / r⁴(1-a²/r²)² p̂
+E = q x 2a . X 1 / 4πε₀ . X 1/r³ p̂
+E = p / 4πr³ε₀ p̂ = p / 4πε₀r³ ans
+Question 39: a) Coulomb's law states that the force between two point charges is directly proportional to the product of charges on a point charge and inversely proportional to the square of distance between them.
+F ∝ q₁q₂
+F ∝ 1/r²
+F ∝ q₁q₂ / r² , F = k q₁q₂ / r²
+F = 1/4πε₀ * q₁q₂ / r²
+ε₀ is the permittivity of free space.
+b) F⃗₂₁ = 1/4πε₀ * q₁q₂ / r²₂₁ x r̂₂₁
+F⃗₂₁ = 1/4πε₀ x q₁q₂ / |r⃗₂-r⃗₁|³ * r⃗₂₁
+(r₂₁ = r⃗₂-r⃗₁)
+similarly, F⃗₁₂ = 1/4πε₀ * q₁q₂ / r₁₂² * r̂₁₂
+F⃗₁₂ = 1/4πε₀ * q₁q₂ / |r⃗₁-r⃗₂|² * r̂₁₂
+(r₁₂ = r⃗₁ - r⃗₂)
+F⃗₁₂ = 1/4πε₀ * q₁q₂ / |r⃗₁-r⃗₂|³ * r⃗₁₂
+∴ F⃗₁₂ = -F⃗₂₁
+In vector form, direction is also known by us.

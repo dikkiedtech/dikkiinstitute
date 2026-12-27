@@ -1,0 +1,282 @@
+Question 1: √P²+(2)²+(3)² = √14
+P²+4+9 = 14
+P² + 13 = 14
+P² = 14-13
+P = √1
+P = 1
+
+Question 2: A⃗ = 2î + λĵ + k̂
+B⃗ = 4î - 2ĵ - 2k̂
+(2x4)î + (λx-2)ĵ + (1x(-2))k̂
+8î + (-2λ)ĵ + (-2k̂)
+8 - 2λ - 2
+8 - 2 - 2λ = 0
+6 - 2λ = 0
+-2λ = -6
+λ = -6/-2
+λ = 3
+
+Question 3: u = 10m/s
+θ = 15°
+R = u²sin2θ / g
+= 10²x10 sin 2x15 / 10
+= 10 x Sin30
+= 10 x 1/2
+R = 5m
+
+Question 4: t = 2s.
+H = ?
+t = √2h/g
+2 = √2h/10.5
+2 = √h/5
+Side calculation:
+10 = √h
+10² = h
+100m = h
+
+Question 5: A⃗ = 3î + 4ĵ - 5k̂
+|V| = √(3)²+(4)²+(-5)²
+= √9+16+25
+= √50
+= 5√2 units.
+
+Question 6: P⃗ = 2î + ĵ, Q⃗ = 3î - ĵ
+(2x3)î + (1x(-1))
+6 + (0)j
+6+0 = 6
+
+Question 7: A⃗ = î + ĵ
+|A| = √1²+1²
+|A| = √1+1 = √2
+Â = A⃗/|A⃗| = (î+ĵ)/√2
+
+Question 8: 2ĵ x 3k̂
+Main Calculation:
+| î  ĵ  k̂ |
+| 0  2  0 |
+| 0  0  3 |
+î((2x0)-(3x0))  ĵ((0x0)-(3x0))  k̂((0x6)-(2x0))
+0-0             0-0             0-0
+0î              0ĵ              0k̂
+Ans - 0 (Zero)
+Side Calculation:
+2ĵ x 3k̂
+6 ĵ x k̂
+6î
+
+Question 9: P⃗ = 2î - ĵ + 2k̂
+|P⃗| = √(2)²+(-1)²+(2)²
+= √4+1+4
+= √9 = 3 units
+p̂ = P⃗/|P⃗| = (2/3)î - (1/3)ĵ + (2/3)k̂
+
+Question 10: 6 = A x B x cosθ
+6 = 3 x 4 cosθ
+6 = 12 cosθ
+6/12 = cosθ
+1/2 = cosθ
+cosθ | θ=60°
+
+Question 11: θ=45°
+T.P. => R=4H
+R = u²Sin2θ / g
+Highest max Range = u²/g
+H = u²sin90 / g = u²/g
+at highest pt.
+H = u²sin²90 / g
+4 x u²/2g = 4H
+R=4H (H.P.)
+
+Question 12: 3km - East
+4km - North
+|R| = √3²+4²
+= √9+16 = √25 = 5 units
+√A²+B²+2ABCosθ
+√9+16 + 2Cos90°
+√25 = 5
+direction is 0°
+
+Question 13: A⃗ = 2î + 3ĵ
+B⃗ = 6î - 4ĵ
+(2x6) + (3x(-4))
+12 + (-12)
+12-12=0
+It's value is 0, .. It is Orthogonal (Perpendiculars). (H.P)
+
+Question 14: θ=30°
+u=20m/s
+H = u²sin²θ / 2g
+= (20x20xsin30x1) / (2x10x4)
+H=5m
+
+Question 15: X A⃗ = 2î+3ĵ+2k̂
+B⃗ = î+2ĵ+k̂
+
+Question 16: A⃗ x B⃗ = ?
+A⃗ = 2î+3ĵ-k̂
+B⃗ = î-ĵ+2k̂
+| î      ĵ      k̂ |
+| 2      3     -1 |
+| 1     -1      2 |
+î: (3x2) - (-1x-1) = 6-1 = 5î
+ĵ: (2x2) - (-1x1) = 4 - (-1) = 4+1 = 5ĵ
+k̂: (2x-1) - (3x1) = -2 - (3) = -2-3 = -5k̂
+Final Answer => 5î - 5ĵ - 5k̂
+
+Question 17: ux = ucosθ
+ax=0
+Position Speed = Distance / time
+Time of Flight = 2usinθ / g
+Range = ux x t
+= ucosθ x 2usinθ / g
+= u²2sinθcosθ / g
+R = u²sin2θ / g
+Hence Proved
+Side calculation:
+Maximum at 45°
+R = u²sin2(45) / g
+= u²sin90 / g
+Sin90 = 1
+Rmax = u²/g
+
+Question 18: sinθ = CB/B
+Sox = Bsinθ
+AD = AB+BD
+= A+y
+AD = A+Bcosθ
+In ΔACD
+H² = P²+B²
+R² = CD²+AD²
+R² = (Bsin²θ) + (A+Bcosθ)²
+R² = (B²sin²θ) + A²+B²cos²θ+2abcosθ
+= A²+B²(sin²θ+cos²θ)+2abcosθ
+R² = A²+B²+2abcosθ
+R = √A²+B²+2ABCosθ
+tanα = P/B = x/AD
+= Bsinθ / (A+Bcosθ)
+tanα = Bsinθ / (A+Bcosθ)
+
+Question 19: u = 28m/s
+θ = 30°
+a) H = u²sin²θ / 2g
+= (28x28x1)/(2x10x4)
+H = 98/10
+H = 9.8m
+b) t = 2usinθ / g
+= (2x28xSin30)/10
+= (2x28x1)/(10x2)
+= 28/10
+= 2.8s
+
+Question 20: x-axis
+ux = ucosθ
+ax = 0
+sx = ux x t
+sx = x
+x = ucosθ t
+t = x / ucosθ (1)
+y-axis
+uy = usinθ
+ay = -g
+sy = uyt - 1/2gt²
+sy = y
+y = (usinθ)(x/ucosθ) - 1/2g(x/ucosθ)²
+y = xtanθ - gx²/(2u²cos²θ)
+General Eqn of Motion (HP)
+
+Question 21: P⃗ = î+2ĵ+3k̂
+Q⃗ = 2î-3ĵ+k̂
+| î     ĵ     k̂ |
+| 1     2     3 |
+| 2    -3     1 |
+î: (2x1)-(3x-3) = 2-(-9) = 2+9 = 11î
+ĵ: (1x1)-(2x3) = 1-6 = -5ĵ
+k̂: (1x-3)-(2x2) = -3-4 = -7k̂
+R = √(11)²+(-5)²+(-7)²
+= √121+25+49 = √195
+
+Question 22: For θ, R = u²sin2θ / g
+For 90-θ, R = u²sin2θ / g
+= u²sin2(90-θ) / g
+= u²sin(180-2θ) / g
+sin(180-2θ)=sin2θ
+= u²sin2θ / g
+Range are same at θ and 90-θ
+
+Question 23: a) i) uy = usinθ
+ay = -g
+vy = 0
+From 1st Eqn of Motion
+v=u+at
+v=u-gt
+v=usinθ-gt
+gt = usinθ
+t = usinθ/g
+Total Time of Flight = Time of ascent + Time of descent
+Time of ascent = usinθ/g
+Time of descent = usinθ/g
+usinθ/g + usinθ/g = 2usinθ/g
+ii) From 3rd Eqn of Motion
+v²-u² = 2as
+0-(usinθ)² = 2(-g)H
+-u²sin²θ = -2gH
+H = u²sin²θ/2g
+b) u=100m/s
+θ=60°
+t = 2usinθ / g
+= (2x100xSin60)/10
+= (2x100x√3/2) / 10
+= 10√3 = 10x1.73
+= 10 x 173/100 = 17.3 seconds
+
+Question 24: a) |A⃗xB⃗|² + (A⃗.B⃗)² = A²B²
+|ABsinθ|² + (ABcosθ)² = A²B²
+A²B²sin²θ + A²B²cos²θ = A²B²
+A²B²(sin²θ+cos²θ) = A²B²
+A²B²(1) = A²B²
+A²B² = A²B²
+LHS = RHS (HP)
+b) A⃗ = 3î-4ĵ+5k̂
+B⃗ = -2î+ĵ-3k̂
+(3x-2)î + (-4x1)ĵ + (5x-3)k̂
+-6 + (-4) + (-15)
+-6-4-15
+-10-15
+-25
+
+Question 25: a) x-axis
+ux = ucosθ
+ax = 0
+sx = ux.t
+sx = x
+x = ucosθt
+t = x/ucosθ (1)
+y-axis
+uy = usinθ
+ay = -g
+sy = uyt - 1/2gt²
+sy=y
+y = (usinθ)(x/ucosθ) - 1/2(g)(x/ucosθ)²
+y = xtanθ - gx²/(2u²cos²θ)
+It is parabolic (HP)
+b) 360 km/h -> m/s
+360 x 5/18 = 100m/s
+2nd Eq of Motion s = ut + 1/2gt²
+490 = 100t + 1/2(9.8)t²
+490 = 100t + 4.9t²
+490x2 = 200t + 9.8t²
+980 = 200t + 9.8t²
+980 = t(200+9.8t)
+980 = 200 + 9.8t
+980-200 = 9.8t
+780 = 9.8t
+780/9.8 = t
+t = 100s
+iii) Vy = Uy + gt
+= 100 + (9.8)(100)
+= 100 + 98x100/10
+= (1000+9800)/10
+=> 10800/10
+= 1080m
+
+Question 26: NO ANSWER PROVIDED

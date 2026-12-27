@@ -1,0 +1,168 @@
+Question 1: (a) ✓
+Question 2: (c) ✓
+Question 3: (b) ✓
+Question 4: (c) ✓
+Question 5: (b) ✓
+Question 6: (b) ✓
+Question 7: (c) ✓
+Question 8: (b) ✓
+Question 9: (d) ✓
+Question 10: (d) ✓
+Question 11: (c) ✓
+Question 12: (b) ✓
+Question 13: tan⁻¹(-1) + cos⁻¹(-1/√2)
+Sol-> -tan⁻¹(1) + (π - cos⁻¹(1/√2))
+- tan⁻¹(tan π/4) + π - π/4
+-π/4 + π - π/4
+(-π+4π-π)/4 = 2π/4 = π/2 Ans.
+Question 14: NO ANSWER PROVIDED
+Question 15: Sin(π/3 - Sin⁻¹(-1/2))
+Sol = Sin[π/3 + Sin⁻¹(1/2)]
+Sin[π/3 + π/6] = Sin[(2π+π)/6]
+Sin(3π/6) = Sin(π/2)
+= 1 Ans
+Question 16: Z = 11x + 7y
+x≤3 | y≤2 | x≥0 | y≥0
+Consider | Consider | consider | Consider
+x=3 | y=2 | x=0 | y=0
+(3,0) | (0,2)
+[A graph is drawn with axes, origin O(0,0), point A(3,0) on the x-axis, point B(0,2) on the y-axis, and a shaded rectangular region with vertices at (0,0), (3,0), (3,2), and (0,2).]
+Z = 11x + 7y
+Z at (0,0) = 11x0 + 7x0 = 0
+Z at (3,0) = 11x3 + 7x0 = 33
+Z at (0,2) = 11x0 + 7x2 = 14
+Z Max = 33
+at A(3,0) Ans
+Question 17: Let Model A be produced Units x
+Model B be " " y
+Question 18: Cos⁻¹(1/2) + 2 Sin⁻¹(1/2) + tan⁻¹(tan 3π/4)
+Sol-> π/3 + 2xπ/6 + tan⁻¹ tan(π - π/4) ; tan(π-π/4) = -tan π/4
+π/3 + π/3 + tan⁻¹ tan(-π/4)
+π/3 + π/3 - tan⁻¹ tan(π/4)
+π/3 + π/3 - π/4 = (4π+4π-3π)/12 = { 5π/12 } Ans.
+Question 19: f(x) = Cosec⁻¹ x
+Range = [-π/2, π/2] - {0}
+= Cosec⁻¹(-√2)
+= - Cosec⁻¹(√2)
+= -π/4 Ans
+Question 20: Z = 4x + y
+x+y ≤ 50
+Consider
+x+y = 50
+x | 0 | 50
+y | 50 | 0
+(0,50) (50,0)
+x+y ≤ 50
+Put (0,0)
+0+0=0
+0 ≤ 50 (True)
+3x+y ≤ 90
+Consider
+3x+y = 90
+x | 0 | 30
+y | 90 | 0
+(0,90) (30,0)
+3x+y ≤ 90
+Put (0,0)
+3(0)+0 ≤ 90
+0 ≤ 90 True
+x ≥ 0 | y ≥ 0
+x=0 | y=0
+[A graph is drawn showing two lines intersecting. The feasible region is a quadrilateral with vertices O(0,0), A(30,0), C(20,30), and B(0,50).]
+Coordinate of Point 'C'.
+x+y = 50
+- 3x+y = 90
+- - -
+-2x = -40
+{x=20}
+20+y=50
+{y=30}
+Z = 4x+y
+Z at (0,0) = 4(0)+0 = 0
+Z at (30,0) = 4(30)+0 = 120
+Z at (20,30) = 4(20)+4(30) = 80+120=200
+Z at (0,50) = 4(0)+50 = 50
+Z max = 200 at Point C(20,30)
+Question 21: Z = 200x + 500y.
+x+2y ≥ 10
+Consider
+x+2y = 10
+x | 0 | 10
+y | 5 | 0
+(0,5) (10,0)
+3x+4y ≤ 24
+consider
+3x+4y = 24
+x | 0 | 8
+y | 6 | 0
+(0,6) (8,0)
+x ≥ 0
+x=0
+y ≥ 0
+y=0
+x+2y ≥ 10
+Put(0,0)
+0+0 ≥ 10
+0 ≥ 10 (false)
+3x+4y ≤ 24
+Put(0,0)
+3(0)+4(0) ≤ 24
+0 ≤ 24 True
+[A graph is drawn with a shaded triangular feasible region with vertices A(0,5), B(0,6), and C(4,3).]
+Coordinate of C.
+3(x+2y=10) , 3x+6y=30
+3x+4y=24 , -3x+4y=24
+- - -
+2y = 6
+{y=3}
+x+2x3=10
+{x=4}
+Z = 200x+500y
+Z at A(0,5) = 200x0+500x5 = 2500
+Z at B(0,6) = 200x0+500x6 = 3000
+Z at C(4,3) = 200x4+500x3 = 800+1500 = 2300
+Z min = 2300 at 'C'(4,3) Ans
+Question 22: NO ANSWER PROVIDED
+Question 23: (a) Find the Value of the follong
+(i) Sin⁻¹(Sin 2π/3)
+= Sin⁻¹ sin (π - π/3)
+Sin⁻¹ Sin(π/3)
+= π/3 Ans
+(ii) Cos⁻¹(Cos 13π/6)
+Cos⁻¹ Cos (2π + π/6)
+Cos⁻¹ Cos(π/6)
+= π/6 Ans
+(iii) tan⁻¹(tan 7π/6)
+= tan⁻¹ tan(π + π/6)
+= tan⁻¹ tan(π/6) = π/6 Ans.
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: (i) θ = Sin⁻¹(h/L) h=5 L=10
+θ = Sin⁻¹(5/10) = θ = Sin⁻¹(1/2)
+{θ = π/6}
+(ii) f(x) = Sin⁻¹x
+Range = [-π/2, π/2], domain = [0, π]
+(iii) α = cos⁻¹(-1/2) + Sin⁻¹(-1/2)
+α = π - cos⁻¹(1/2) - Sin⁻¹(1/2)
+α = π - π/3 - π/6
+α = (6π-2π-π)/6 = 3π/6 = π/2
+{α=π/2}
+Question 27: (i) 20x + 10y = 400
+x | 0 | 10
+y | 40 | 0
+(0,40) (10,0)
+(ii) 15x + 15y = 450
+x | 0 | 30
+y | 30 | 0
+(0,30) (30,0)
+Point of intersection
+15(20x+10y=400)
+10(15x+15y=450)
+= 300x + 150y = 6000
+- 150x + 150y = 4500
+150x = 1500 {x=10}
+20x10+10y=400
+200+10y=400
+10y=200
+{y=20}
+[A graph is drawn with a feasible region with vertices O(0,0), A(10,0), C(10,20), and B(0,30).]

@@ -1,0 +1,38 @@
+Question 1: The Kinetic energy is changed if its linear momentum is doubled because if the linear momentum is doubled there will be change in mass and velocity. So, the Kinetic Energy will automatically be changed K.E. = 1/2 mv²
+Question 2: The force which is being applied on the object by the Earth. The same amount of the force is being applied back
+Question 3: For a frictionless, Simple Machine there is a direct relationship between Wi and Wo. The force applied will be zero but work will be done.
+Question 4: 1 kWh In Joule = 1kJh
+Question 5: The mechanical energy will decrease eventually due to absence of air resistance
+Question 6: Joule is equal to the force applied 1 Newton & the displacement should be 1m. covered 1J=1Nx1m = 1Nm
+Continued
+Given:-
+F=7n
+S=8m
+W=FxS
+=7x8
+=56J
+Question 7: A simple machine is a machine which makes task easier without using less amount of or no amount of friction.
+Two types of simple machines are:-
+* Pulley
+* wheels
+Question 8: Relationship between Kinetic energy & Linear momentum
+p=mv
+v=p/m
+KE = 1/2 mv²
+KE=1/2 m (p/m)² KE=1/2 m (p²/m²)
+Ke = p²/2m
+p²=2m.KE
+=p=√2m.KE
+Question 9: Work Energy Theorem
+Question 10: Mass = 50kg
+Steps = 45
+Height per step = 15cm
+Time = 9s
+Force = m x a
+= 50 X 10
+= 500N
+Workdone = F x S
+= 500 x 675
+= 33800J
+Question 11: X
+Question 12: NO ANSWER PROVIDED

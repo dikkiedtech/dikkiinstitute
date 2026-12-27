@@ -1,0 +1,32 @@
+Question 1: (c) sin⁻¹(1.5/1.33)
+Question 2: (c) 2 f
+Question 3: (b) wave length increases
+Question 4: (c) T I R
+Question 5: (d) Decrease
+Question 6: (c) 50°
+Question 7: (C A B 33.3cm
+Question 8: (c) virtual erect & diminished
+Question 9: (c) T I R
+Question 10: (c) At its actual depth
+Question 11: (d) sin⁻¹ 1/3
+Question 12: (a) red
+Question 13: (A) Both A & B are correct
+Question 14: (c) A is true but R is false
+Question 15: (b) Both A & B are correct
+Question 16: (c) A is true, R is false
+Question 17: Two necessary conditions for T I R to take place:-) i) angle of incidence > critical angle ii) light always goes through denser to rarer medium. -> Critical angle:-) when light goes through denser to rarer medium & angle of refraction at a point turns out to be θ=90, then it is known as critical angle.
+Question 18: tank containing water to depth = 80m. Refractive index = 1.33 => area of surface = 80/1.33 => 80 / (133/100) => 8000/133 = 6.1 (Apparent depth formula.)
+Question 19: NO ANSWER PROVIDED
+Question 20: Two thin lenses of focal lengths => f1 & f2 are sadht coaxially. equivalent focal length => 1/fe = 1/f1 + 1/f2 Power = 1/f , Pe => P1 + P2 where fe or Pe (shares equivalent focal length & equivalent power.
+Question 21: μ=1.5, f=20cm, μ2=1.33. Convex lens = 0 -f => 1.5/1.33 x 20/f2 => 15/10 x 20/f2 133/100 => 1500/1330 x 20/f2 => 1.1 x 20 / f2 => f2=) 20x11/10 = 22cm
+Question 22: Refractive in dec => 1.5, radii of curvature = 20cm height = 5cm, u=-15cm. => f = R/2 = +10cm -> lens formula =) 1/f = 1/v - 1/u => 1/10 = 1/v - 1/-15 => 1/10 = 1/v + 1/15 => 1/v = 1/10 - 1/15 => 1/v = 15-10/150 => 1/v = 5/150 => v=30cm. M = v/u => 30/-15 => -2 (height)
+Question 23: μ = sin(A+δm/2) / sin(A/2)
+Question 24: NO ANSWER PROVIDED
+Question 25: Due to μ = Apparent depth / real depth
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: Lateral shift-)
+Question 29: i) mirage occur on a hot summer day due to TIR (total internal reflection(light get bounce back)). ii) critical angle is inversely proportional to refractive index ic ∝ 1/μ. or. ic = sin⁻¹(1/μ). iii) ic = sin⁻¹(1/μ2) -> ic = sin⁻¹(1.48/1.52). ic = sin⁻¹(1.52/1.48) => sin⁻¹((148/100)/(152/100)) = 1480/1520. ic = sin⁻¹ ie = sin⁻¹(1/0.9)
+Question 30: i) violet ii) dispersion of light / scattering of light
+Question 31: lens formula. convex lens:-) n2-n1/R = n2/v - n1/u. concave lens:-) n1-n2/v = n1-n2/R. combining & adding both the lenses => n2-n1/R = n2-n1/v = n1-n2/v = n1-n2/u => 1/f = (μ-1)(1/R1 - 1/R2). (C) R = 20 cm, f = R/2 = 10cm, Refractive index= 1.5. Power = 1 / focal length. P = 1/10 Dioptre
+Question 32: (b)-> u=40cm, f=20 in convex. f2=-10cm in concave lens => Use lens formula =) 1/f = 1/v - 1/u. => 1/20 = 1/v - 1/-40 => 1/20 = 1/v + 1/40 => 1/v = 1/20 - 1/40 => 1/v = (20-40)/80 => 1/v = -20/80 => 1/v = -1/4 => v = -4cm for convex -> for concave:-) 1/f = 1/v - 1/u => 1/-10 = 1/v - 1/-40 => 1/-10 = 1/v + 1/40 => 1/v = -1/10 - 1/40 => v = 40(-13.1)/30 => 40-10=) 30/400

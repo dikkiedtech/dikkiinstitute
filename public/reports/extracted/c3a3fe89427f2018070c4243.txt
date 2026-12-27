@@ -1,0 +1,60 @@
+Question 1: N-Methyl Propan-2-amine
+Question 2: CH3-NH2 > CH3-NH-CH3 > CH3-N-CH3 CH3
+Question 3: Aryl Sulphonate chloride
+Question 4: Produces foul smell
+Question 5: NH2 group on a benzene ring + Br2 -> NH2 group on a benzene ring with Br at positions 2, 4, and 6.
+Question 6: Primary amines having high boiling point than the tertiary due to hydrogen bonding.
+Question 7: NO2 group on a benzene ring --Sn/HCl--> NH2 group on a benzene ring.
+Question 8: There are only 1 Carbon atom in the primary amine product Compare to the reactant amide.
+Question 9: (a) Both A & R are true & R is correct explanation of A.
+Question 10: (d) A is false R is true.
+Question 11: (w) Aniline & N-methyaniline.
+Test Name: Carbylamine Test
+Chloroform (CHCl3) & ethanolic (KOH)
+Reagent
+1st Aromatic [Aniline]: Evolution of an extremely foul, offensive smell of phenyl Isocyanide
+2nd Aromatic (N-Methylaniline): no rxn of foul Smell observed.
+C6H5NH2 + CHCl3 + 3KOH -> C6H5-N=C↑ + 3KCl + 3H2O
+(i) Methylamine & dimethylamino
+Carbylamine Test
+Chloroform (CHCl3) & ethanolic potassium hydroxide (KOH)
+Reagents
+1st aromatic [Methylamine]. Evolution of an extremely offensive, foul Smell of methyl isocyanide
+2nd aromatic [dimethylamine]. No change of foul Smell observed.
+CH3NH2 + CHCl3 + 3KOH -> CH3-N=C↑+ 3KCl + 3H2O
+Question 12: (i) Amines are basic in nature because
+(ii) Aromatic primary amines cannot be prepared by gabriel pthalimide Synthesis because it has nucleophilic Substitution in the rxn at nitrogen atom.
+Question 13: (i) Carbylamino rxn
+R-NH2 + CHCl3 + 3KOH (alc) -> R-N=C + 3KCl + 3H2O
+They are highly specific for all primary amines (1°) both aliphatic & aromatic. Reagent of this test is chloroform (CHCl3) & ethanolic potassium hydronide (KOH). Evolution of an extremely foul, offensive & highly characteristic Smell of isocyanides. Secondary & Tertiary amines do not show this rxn.
+(ii) Diazotisation
+When a nitrous acid reacts with primary aliphatic amiling the product obtained is diazonium chloride & by products are ROH & hydrochloric acid is produced. when it reacts with primary aromatic amine then product obtand is benzene diazonium chloride & by products are NaOH & HCl.
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: (i) C6H5NH2 + CHCl3 + 3KOH -> C6H5N=C + 3KCl + 3H2O (Isocyanide)
+(ii) C6H5N2+Cl- + H3PO2 + H2O -> C6H5-H + H3PO3 + N2 + HCl-
+(iii) CH3CONH2 + Br2 + 4NaOH -> CH3-NH2 + Na2CO3 + 2NaBr + 2H2O (1° amine)
+Question 17: NO ANSWER PROVIDED
+Question 18: C6H5NO2 --Fe/HCl--> C6H5NH2 + FeCl2 (Aniline) (A)
+C6H5N2+Cl- --H2O--> C6H5OH + N2 + HCl- (Diazonium) Chloride (B) (Benzene hydronide) (C)
+There is also a note above the first reaction arrow: "NaNO2, HCl 273K"
+Question 19: (ii) Aniline --NaNO2, HCl, 273-278K--> Benzene diazonium Chloride + NaCl + H2O
+(iii) Aniline + 3Br2 --Br2--> 2,4,6-tribromoaniline + 3HBr
+Question 20: (i) NH3 > C2H5NH2 > (C2H5)2NH > (C2H5)3N
+(ii) C2H5OH > C2H5NH2 > (CH3)2NH
+(iii) C6H5NH2 > C6H5NHCH3 > (C2H5)2NH
+Question 21: (i) Ethanoic Acid into Methanamine
+CH3COOH (Ethanoic acid) --NH3, excess--> CH3CONH2 --Br2/NaOH--> CH3-NH2 (Methanamine)
+(ii) Aniline to chlorobenzene
+Aniline ->
+(iii) methyl chloride to ethylamine
+CH3Cl (Methyl Chloride) ->
+Question 22: (i) Primary amines
+Primary amines can be identified by the two methods these are Carbylamino (Isocyanide) test & Hinsberg test. In Carbylamino test When primary amines reacts with chloroform & ethanolic potassium hydroxide it formed a isocyanide which is foul in smell & in the rxn 2°-3° amine do not participate. In hinsberg test primary amine can be identified by this test's also it reacts with benzene Sulphonamide (SOCl2) and forms a product which is soluble in alkali.
+* Carbylamino test: CH3-NH2 + CHCl3 + 3KOH -> CH3-NC + 3KCl + 3H2O Isocyanide
+* Hinsberg test: A benzene ring with S(=O)2-Cl + H-N(H)-CH2-CH3' -> A benzene ring with S(=O)2-N(H)-CH2-CH3
+(ii) Secondary amine
+Secondary amines can be identified by hinsberg test when it reacts with benzene sulphoamide it forms a product which is insoluble in alkali because of the absence of hydrogen atom in the rxn.
+A benzene ring with S(=O)2-Cl + H-N(C2H5)2 -> A benzene ring with S(=O)2-N(C2H5)2
+Question 23: (a) A reaction scheme is drawn:
+Benzoic acid (A) --(NH3) excess--> Benzamide (b) --Br2, KOH--> Aniline (c)

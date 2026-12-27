@@ -1,0 +1,155 @@
+Question 1: Oersted's state that current carrying wire produce magnetic field around it. This magnetic field produce deflect the needle compass placed around it.
+Question 2: Total lorentz force
+electric field F = qE Magnetic field = q(V x B)
+F = q(E + (V x B))
+Question 3: F=qVBsinθ If angle b/w velocity vector & magnetic field is zero
+θ=0 sinθ = Sin0=0.
+If velocity is zero
+or if magnetic field is zero.
+Question 4: Magnetic field exert no work on a moving charged particle as force is perpendicular to velocity vect displacement vector.
+W = FDcosθ = FD cos 90 = 0.
+Question 5: (a) an angle of 90° circular path is followed.
+(b) an acute angle heatix helix path is followed.
+Question 6: Direction of magnetic force acting of on a straight-carrying conductor placed in uniform magnetic field by Flemming's left hand rule.
+If Forefinger represent dir of magnetic field.
+If midfinger represent dir of velocity or motion of charge particle.
+Then, thumb represent dir of magnetic force.
+Question 7: magnetic dipole moment
+m = iA.
+For n no of turns
+m = niA.
+SI unit = Am².
+Question 8: Role of radial magnetic field.
+(i) Produce constant Torque.
+(ii) Help to derive relation b/w current and deflection angle.
+(iii) Help to maintain plane of coil perpendicular to
+Question 9: Moving coil galvanometer is converted into an ammeter by connecting low resistance wire (shunt) in ||lel.
+S(shunt)
+[A diagram shows a resistor 'S' in parallel with a galvanometer 'G'.]
+Question 10: Voltmeter is connected in parallel. It have high electrical resistan so that current pass to resistor. If voltmeter have low electric resistance than current pass through voltmeter & result in false false reading.
+Question 11: Biot savart's law.
+mag. of Magnetic field is directly proportional to current element dl and inversely proportional to square of distance b/w them.
+In vector form,
+dB = (μ₀/4π) * (idl x r⃗) / r³
+Question 12: Magnetic field :- Depend on vector source, namely Idl and perpendicular to Idl.
+Electric field :- Depend on scalar source, namely charge and along the direction of source vector and field vector.
+Question 13: Ampere's circuital law
+Magnetic field along the plane bounded by curve is equal to μ₀ times total current
+∮B.dl = μ₀ienclosed.
+Question 14: Parallel wire carrying current in same direction attract each other
+because F = i(dl x B) dir of force can be find by FLHR when current is flowing in same dir in both the wire they attract as force act in same dir.
+Antiparallel current repel each other.
+F = i(dl x B)
+dir current is flowing in opposite dir thus force apply in opposite direction. Hence wire repel each other.
+Question 15: Current sensitivity.
+Deflection per unit current.
+I_s = θ/I = (NABI)/(KI) = NAB/K.
+Current sensitivity is increased
+by increasing no. of turns.
+Area of loop.
+Magnetic field.
+If Torsional Constant (K) is decrease than Is also inc.
+Question 16: If Current sensitivity increased by increasing no. of loop N→2N.
+Voltage sensitivity remain same as
+If no of loop inc (N→2N)
+than length of loop also inc
+This will inc resistance as (R ∝ l)
+V = NAB/KR
+V' = 2NAB / K(2R) = NAB/K.
+Question 17: Shunt:- low resistance wire.
+It is connected in parallel to convert a galvanometer into an ammeter because
+(i) galvanometer is sensitive device which show large deflection even for small current.
+(ii) shunt is low resistance wire so most of current flow from shunt as resistance is small. It help to measure current accurately.
+Question 18: Acc, Biot savarts law
+dB = (μ₀/4π) * (Idl sinθ)/R²
+θ=90°
+dB = (μ₀/4π) * (I dl)/R²
+B = ∫dB = (μ₀I / 4πR²) ∫dl
+B = (μ₀ / 4πR²) * I x 2πR = μ₀I/2πR.
+B = μ₀I/2R.
+For n no of loops.
+B = nμ₀I/2R
+Dir of mag field is find by R.H.T.R.
+which is inward.
+Question 19: Acc to Ampere Circuital law,
+∮Bdl = μ₀i.
+B∮dl = μ₀i.
+B x 2πr = μ₀i
+B = μ₀i/2πr.
+Dir of mag. field can be find by RHTR
+which I is anticlockwise.
+Question 20: B₂₁(Mag field on 2 due to 1) = (μ₀i₁)/(2πd)
+F₂₁ = i₂dlB
+F₂₁ = i₂l x (μ₀i₁)/(2πd).
+F₂₁/l = (μ₀i₁i₂)/(2πd).
+Dir of Force
+If current is in same dir than wire attract each other.
+If current is in opp. dir than wire repel each other.
+Question 21: Moving coil galvanometer.
+Principle :- It is used to measure and detect the current flowing through.
+Working:- when coil rotates it produce torque. Hence, it help for detection of current.
+Construction :-
+(i) It Consist of coil PQRS wound around non-metallic frame.
+(ii) N & S are two pole.
+(iii) Upper end is connecting to torssional head (H) with mirror and phosphor Bronze wire.
+T = mBsinα.
+θ=0.
+α+θ+90°=180°
+α=90°
+T = mBsin(90) = mB = NIAB. (ii) [m=NIA].
+T ∝ θ
+T = Kθ. (i)
+From (i) & (ii).
+Kθ = NIAB
+I = (K/NAB)θ
+I ∝ θ
+I = Gθ. [G=K/NAB]
+Role of soft Iron.
+It help to maintain the Radial magnetic field.
+Question 22: (a) an ammeter. S(shunt)
+Moving Coil galvanometer can be converted into an ammeter by connecting a low resistance wire in parallel paralled.
+R_s = (I_g Vg)/(I-I_g)
+(b) an voltmeter. S(shunt)
+Moving coil galvanometer can be converted into voltmeter, by connecting high resistance wire in series.
+V = I(R+G).
+Question 23: (a) r = √(R²+x²)
+dB = (μ₀/4π) * (Idlsin90)/(r²)
+dB = (μ₀/4π) * (I x 2πR)/r²
+B_net = ∫dBsinθ.
+= (2πxμ₀R i sinθ) / (4πr²)
+{r=√(R²+x²), sinθ = P/H = R/√(R²+x²)}
+= (2πxμ₀/4π) * (RixR) / ((√R²+x²)² √R²+x²) = (μ₀iR²x2π) / (4π(R²+x²)³/²) = (μ₀iR²) / (2(R²+x²)³/²)
+(b) At centre of loop x=0.
+B = (μ₀iR²x2π) / (4π(R²)³/²) = (μ₀ix2π) / (4πR) = μ₀i/2R.
+Question 24: (a) solenoid :- long current carrying wire wound closely in form of helix.
+Magnetic field B outside a long solenoid carrying current I is zero
+because θ=180°. B.dl cos 180.
+(b) ∮B.dl = μ₀i.
+∮B.dl = ∫_a^b Bdl + ∫_b^c Bdl + ∫_c^d Bdl + ∫_d^a B.dl
+cb & ad is perpendicular to magnetic field.
+θ=90° cos90°=0.
+∫_a^b Bdl = B x h.
+For Let' n is no of loop per unit length.
+Bh = μ₀(nhi).
+B = μ₀ni
+Question 25: (a) dB = (μ₀/4π) * (Idlsin90)/r².
+dB = (μ₀/4π) * (I x 2πR)/r².
+B_net = ∫dBsinθ.
+= (2πxμ₀/4π) * (Risinθ)/r²
+{r=√(R²+x²), sinθ = P/H = R/√(R²+x²)}
+= (2πxμ₀/4π) * (RixR) / ((√R²+x²)² √R²+x²) = (μ₀iR²2π) / (2π(R²+x²)³/²)
+= (μ₀iR²)/(2(R²+x²)³/²) x π/π = (μ₀iπR²)/(2π(R²+x²)³/²)
+= (μ₀iA)/(2π(R²+x²)³/²) = (μ₀m)/(2π(R²+x²)³/²) [m=iA magnetic dipole moment]
+magnetic dipole moment (m) = iA.
+(b) dF = idlBsin90 = idlB.
+F₁ = ilB = ibB.
+similarly F₂=ibB.
+τ = F₁a/2 + F₂a/2.
+τ = ibBa/2 + ibBa/2 = 2ibBa/2.
+τ = iAB.
+A = area of Rectangular loop.
+For n no. of loops.
+τ = niAB.
+magnetic Dipole moment m = niB
+τ = m x B
+τ = mBsinθ.

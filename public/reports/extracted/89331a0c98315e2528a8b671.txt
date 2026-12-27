@@ -1,0 +1,186 @@
+Question 1: Work function (Φ): The minimum energy required to remove the electron from the surface of a metal is work function (Φ) of that metal. The SI unit is joule but is usually measured in electron volts (ev).
+
+Question 2: I₃ > I₂ > I₁
+[A graph is drawn showing Photocurrent on the y-axis and Collector Plate Potential on the x-axis. The x-axis is marked with -V₀ (Stopping potential) at a negative potential, and the origin. The y-axis shows Photocurrent. Three curves are drawn, all starting from the origin and leveling off at different saturation currents labeled I₁, I₂, and I₃, where I₃ is the highest and I₁ is the lowest. All three curves originate from the same stopping potential -V₀. The region to the left of the y-axis is labeled 'Retarding potential' and the region to the right is labeled 'Collector Plate potential'.]
+
+Question 3: NO ANSWER PROVIDED
+
+Question 4: IF v remains affected (a) the maximum kinetic energy decreased (b) Saturation current becomes maximum.
+
+Question 5: Everyday objects does not show wave like properties because it has a larger subatomic particles. The wavelength of wave is inversely proportional to mass λ = h/mv. So, the wave nature is does not observed in real life such as moving cricket ball.
+
+Question 6: Bohr's Second Postulate: In the stationary orbit, the angular momentum (L) of an exactly is an integral multiple of mvr and divided by 2π.
+L = mvr = nh/2π
+
+Question 7: The physical significance of the negative sign of the total energy of an electron in Bohr orbit is that electron is bound to the positive nucleus due to attractive forces. Energy must be supplied by from outside to free electron from the atom.
+
+Question 8: Ionization energy: Ionization energy is the minimum energy required to eject electrons from the higher orbit to lower orbit and lower to higher. Its value for hydrogen is -13.6 ev in ground state.
+
+Question 9: Relation between impact parameter (b) and Scattering angle 's (θ) :
+b = 1/4πε₀ (Ze² Cot θ/2)/Ek
+Z = Atomic number of an atom
+Ek = Kinetic energy of an alpha particle
+
+Question 10: N(θ) is inversely proportional to sin⁴ θ/2
+N(θ) ∝ 1/sin⁴ θ/2
+
+Question 11: [A graph is drawn with Stopping Potential V₀ on the y-axis and frequency v on the x-axis. Two lines are drawn with the same positive slope, originating from different points on the x-axis, labeled v₀ and v₀'. The lines are labeled Metal I and Metal II. Metal I has a smaller x-intercept (v₀) and a smaller y-intercept. Metal II has a larger x-intercept (v₀') and a larger y-intercept.]
+(i) Slope of the curve is constant and is equal to h/e, so and it is same for all the metals.
+(ii) Greater the y-intercept, greater will be the value of emitted electrons required.
+(iii) y-intercept is equal to Φ, where Φ is the work function.
+(iv) In the graph mentioned, threshold energy of metal I is smaller than metal II because of y-intercept.
+
+Question 12: λ = 1.227/√V nm -> formula
+Potential difference V = 100 V
+λ = 1.227/√100 nm
+λ = 1.227/10 nm
+
+Question 13: Instantaneous Nature: The electromagnetic wave theory fail to explain this nature of photoelectric effect in the wave process when the photons/light falls on the metal surface it is distributed over the surface. In this theory, it has many collisions because of waves,
+
+Question 14: In one cycle of rotation Distance travelled by an electron = 2πR
+[A diagram of a circular orbit around a central nucleus is shown, with a standing wave pattern drawn along the circumference.]
+Nucleus
+2πR = nλ
+λ = h/mv
+2πR = nh/mv
+mvr = nh/2π
+Note: The number of waves is equal to principal quantum number 6.
+
+Question 15: λ = 330 nm = 330 x 10⁻⁹ m
+Φ = 4.2 ev
+h = 6.626 x 10⁻³⁴ / 6.63 x 10⁻³⁴ J/s
+c = 3x10⁸ m/s
+E = hc/λ
+E = (6.63x10⁻³⁴ x 3x10⁸) / (330 x 10⁻⁹)
+E = 19.89x10⁻²⁶ / 330x10⁻⁹
+E = 0.6x10⁻¹⁷
+E = 6x10⁻¹⁶
+Kmax = Ein - Φ
+= 6x10⁻¹⁶ - 4.2
+= 1.8 x 10⁻¹⁶ ev
+
+Question 16: Distance of closest approach (r₀): The minimum distance upto which an particle can approach the nucleus just before retracing its path is known as Distance of closest approach.
+r₀ = (1/4πε₀) (Zex2e)/Ek
+where
+Z = Atomic no. of an atom
+Ek = Kinetic energy of alpha particle
+r₀ = Distance of closest approach
+r₀ = (1/4πε₀) (2Ze²)/(mv²)
+Proof:
+K.E. = 1/2 mv²
+P.E. = (1/4πε₀) (Zex2e)/r₀
+K.E. = P.E.
+1/2 mv² = (1/4πε₀) (Zex2e)/r₀
+r₀ = (1/4πε₀) (2Zex2e)/mv²
+
+Question 17: NO ANSWER PROVIDED
+
+Question 18: (a) I₃ > I₂ > I₁
+[A graph is drawn showing Photocurrent on the y-axis and Collector plate potential on the x-axis. The region left of the origin is 'Retarding potential' and to the right is 'Collector plate potential'. Three curves are shown, all starting from the same stopping potential -V₀, rising and then saturating at different levels I₁, I₂, I₃ where I₃>I₂>I₁.]
+(i) The photoelectric current increases then accelerating potential also increases.
+(ii) At some stage, for a certain positive potential applied on the collector plate emitted electrons reaches the plate, photocurrent becomes maximum.
+(iii) If we increases accelerating potential, photoelectric current does not increase in the situation.
+(iv) Maximum value of photocurrent is saturation current.
+(v) Saturation current corresponds to the case when all the photoelectrons reaches the collector plate.
+(vi) I₃ > I₂ > I₁ because the intensity of light increases as photocurrent increases.
+(b) v₃ > v₂ > v₁
+[A graph is drawn showing Photocurrent on the y-axis and Collector plate potential on the x-axis. The region left of the origin is 'Retarding potential' and to the right is 'Collector plate potential'. Three curves are shown, all rising to the same Saturation Current level, but starting from different stopping potentials, -V₀₃, -V₀₂, and -V₀₁, where V₀₃ is the most negative.]
+(i) Stopping potential is directly proportional to frequency of incident light. As the value of frequency increases incident light also increases. V₀ = (h/e)v - Φ/e
+(ii) In the graph mentioned, intensity of incident light becomes constant and all the emitted electrons reaches the collector plate. So, the saturation current is achieved.
+
+Question 19: Charge on nucleus is +Ze where Z is atomic number.
+Electrostatic force of attraction between them
+f = (1/4πε₀) (Zex(-e))/r²
+Electrostatic force of attraction acts as a centripetal force from the nucleus is:
+F = (1/4πε₀) (Ze²)/r² = mv²/r
+r = (1/4πε₀) (Ze²)/mv² ... (i)
+Applying Bohr's Quantisation for angular momentum:
+L = mvr = nh/2π
+v = nh/2πmr ... (ii)
+from eq. (i) and (ii)
+r = (1/4πε₀) (Ze²)/(m(nh/2πmr)²) = (1/4πε₀) (Ze²)/(m n²h²/(4π²m²r²))
+v = Ze²/(2ε₀nh)
+v = (e²/2ε₀h) x (Z/n)
+Substitute the value of v in eq. I
+r = (1/4πε₀) (Ze²)/(m(Ze²/2ε₀nh)²)
+r = ε₀n²h²/πmZe²
+r = (ε₀h²/πme²) x (n²/Z)
+a₀ = (ε₀h²/πme²) x 1²/1²
+r = a₀ x n²/Z
+Substitute the value we get a₀ = 52.9 pm.
+
+Question 20: Kinetic energy of electron = work done on it by electric field
+λ = h/mv
+p = mv
+p² = m²v²
+p²/m = mv²
+p²/2m = 1/2 mv² -> kinetic energy
+p² = 2mE
+p = √2mE
+E = ev
+p = √2meV
+λ = h/√2meV
+Substitute the value of h, e, m we get:
+λ = 1.227/√V nm
+
+Question 21: NO ANSWER PROVIDED
+
+Question 22: The standing waves on a circular orbit represents waves around the nucleus
+[A diagram shows a circular orbit around a central nucleus, with a complete standing wave pattern along the circumference.]
+Nucleus
+In one cycle of rotation distance travelled by an electron = 2πR
+2πR = nλ
+λ = h/mv
+2πR = nh/mv
+mvr = nh/2π
+Note: The number of waves is equal to the principal quantum number 6.
+
+Question 23: (a) Einstein's photoelectric equation: The maximum kinetic energy required to eject electron photoelectric effect will be equal to the energy projected and threshold energy.
+hv - hv₀ = 1/2 mv²
+This is called an Einstein's photoelectric equation. He was awarded by a Nobel prize in physics in 1921 for this equation.
+(b) (i) The existence of a threshold energy: If The threshold energy is the energy required to remove the electron from the metal surface. If the threshold energy is lower than incident energy, no photoelectric effect takes place.
+(ii) The linear relation between Kmax and v of incident radiation:
+(Kmax vs v graph)
+hv - Φ₀ = 0
+hv = Φ₀
+v = Φ₀/h
+(iii) Instantaneous emission: In this emission of photoelectrons emitted by the collector plate from the metal surface.
+(c) v = 6.0 x 10¹⁴ Hz
+P = 2.0 x 10⁻³ W
+(i) E = P/v
+E = 2x10⁻³ / 6x10¹⁴
+E = 3x10⁻¹⁷ J/s
+(ii)
+
+Question 24: (a) (i) charge, on nucleus is +Ze where Z is Atomic number.
+Electrostatic force of attraction between them is:
+f = (1/4πε₀) (Zex(-e))/r²
+Electrostatic force acts as a centripetal force from the nucleus is:
+F = (1/4πε₀) (Ze²)/r² = mv²/r
+r = (1/4πε₀) (Ze²)/mv² (i)
+Applying Bohr's Quantisation for Angular Momentum:
+L = mvr = nh/2π
+v = nh/2πmr ....(ii)
+from eq. (i) and (ii) we get:
+r = (1/4πε₀) (Ze²)/(mv²) = nh/2πmv
+v = Ze²/(2ε₀nh)
+v = (e²/2ε₀h) x (Z/n)
+(ii) kinetic energy of an electron k.E. = 1/2 mv²
+Substitute the value of v:
+k.E. = 1/2 m(Ze²/2ε₀nh)²
+k.E. = me⁴Z²/8ε₀²n²h²
+P.E. = (1/4πε₀) (Zex(-e))/r
+P.E. = (-1/4πε₀) Ze²/r
+r = ε₀n²h²/πmZe²
+P.E. = (-1/4πε₀) (Ze² / (ε₀n²h²/πmZe²))
+P.E. = -me⁴Z²/4ε₀²n²h²
+T.E. = P.E. + k.E.
+T.E. = -me⁴Z²/4ε₀²n²h² + me⁴Z²/8ε₀²n²h²
+T.E. = -me⁴Z²/8ε₀²n²h²
+T.E. = (-me⁴/8ε₀²h²) x (Z²/n²)
+En = -13.6 Z²/n² ev
+(b) The region in which Lyman and Balmer series lie are ultravoilet and visible region.
+
+Question 25: (b) Stopping potential: Stopping potential is the magnitude of minimum potential needed to stop the photoelectric current is called stopping potential. Stopping potential does not depend on the intensity of light it only depends upon the nature of the material and the intensity of incident radiation.
+(c) v = 8.2 x 10¹⁴ Hz
+v₀ = 3.3 x 10¹⁴ Hz

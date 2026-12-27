@@ -1,0 +1,51 @@
+Question 1: (b) 1
+Question 2: (a) 15/17
+Question 3: (a) sin 60°
+Question 4: (c) 60°
+Question 5: (b) 9
+Question 6: (b) 7/25
+Question 7: (d) 0
+Question 8: (b) √7/4
+Question 9: (b)
+Question 10: (b) 2
+Question 11: (a)
+Question 12: (a)
+Question 13: 2 tan²45° + cos²30° - Sin²60°
+2 x [1]² + [√3/2]² - [√3/2]²
+2 + 3/2 - 3/2
+= 2 Ans
+Question 14: Tan (A+B) = √3 - (i)
+Tan: (A-B) = 1/√3, 0 < A+B < 90° - (ii)
+To find A and B
+Value of Tan = P/B
+from eq (i)
+A+B = √3 = P/B
+Question 15: Sec θ = 13/12 = H/B
+H = 13, B = 12, P = ?
+By Pythagoras
+(H)² = (P)² + |B|²
+(13)² = (P)² + |12|²
+169 = (P)² + 144
+P = √25
+P = 5
+Sin θ = P/H
+Sin θ = 5/13
+tan θ = P/B
+tan θ = 5/12
+ans
+Question 16: NO ANSWER PROVIDED
+Question 17: [A diagram of a right-angled triangle PQR, with the right angle at Q. PQ is the vertical side, QR is the horizontal base, and PR is the hypotenuse. PQ is labeled "5cm".]
+Given - PQ = 5 cm
+PR + QR = 25
+B=SP, H=
+sin P = P/H
+cos P = B/H
+tan P = P/B
+PR + QR = PQ = 30
+2(PQ) + 5 = 30
+QR = (30-5)/2 -> 15.5
+QR = 10
+PR = 15
+Sin P = 10/15 2/3
+cos = 5/15 1/3
+Tan = 10/5 2/1

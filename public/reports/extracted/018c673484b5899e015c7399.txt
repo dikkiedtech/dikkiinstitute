@@ -1,0 +1,32 @@
+Question 1: The term Inertia refers to the reaction of a action for example a human is walking its foot pushes the floor baupside so that the human can move.
+Question 2: Yes, a object can have zero displacement even if it has moved through a certain distance for example a player complete a round of a circular track and its final position is at the same position of its initial position.
+Question 3: acceleration
+Question 4: Kg m/s². It is a vector quantity.
+Question 5: Newton's third law of motion State that every action have a equal and opposite reaction.
+Question 6: Speed 1. Speed is a scaler quantity 2. S = distance/time 3. It is measured only in magnitude | Velocity 1. Velocity is a vector quantity 2. V = displacement/time 3. It is measured in magnitude as well as direction
+Question 7: It is caused because of the law of inertia
+Question 8: initial velocity = 0 The acceleration is caused by gravity g = 9.48 m/s²
+Question 9: because when the water ejects in a large amount of high velocity it pushes the fireman towards bacpside at a high force.
+Question 10: [A distance-time graph is drawn. The y-axis represents distance in km, marked at 1km, 2km, and 3km. The x-axis represents time in hours, marked from 1h to 6h. A straight line starts from the origin (0,0) and goes up to the point (6h, 3km).] The object is moving an a uniform speed and travels at a speed 2 km/h
+Question 11: Balanced force 1. When two forces are applied at a equal level and in Opposite direction then the net force is zero 2. Example-game of tug of war if team A and team B Puts the equal force on both sides | Unbalanced force 1. when two forces are applied at unequal level or in same direction then the net force will be non zero 2. Example-game of tug of war if team A puts more force then team B then the rope will go towards the team A
+Question 12: momentum is the product of mass and velocity. It is denoted by p. (Example) let mass = 5 Kg & acceleration = 2 m/s F = ma F = 5 X 2 F = 10 N
+Question 13: The uniform circular motion is the constant speed of an object in a circular path. The motion of a object moving in a circular path considered an accelerated motion because the object changes its direction after a very short interval of time causing it velocity acceleration.
+Question 14: the law of conservation of Momentum State that the momentum of an object is transferred to another object closer to it meaning that if a person pushes a table on 5N force then the table is also applying 5N force on the person the recoil of a gun is caused by the force applyed by the gun on bullet then the bullet applied the same force on gun.
+Question 15: Distance 1. It is a scaler quantity 2. Distance can be always Positive 3. Distance can be used in these quantities like speed etc. | Displacement 1. It is a vector quantity 2. Displacement can be negative or Positive or zero. 3. Displacement can be used in these quantities like Velocity Etc.
+Question 16: when the carpet is beater with a stip the dust came of out it of because the force applied by the stip on carpet pushes the dust in the upward direction causing the dust out of the carpet.
+Question 17: a) uniform acceleration mean's a object is moving with a constant acceleration for example the car is moving on a slop on dailnside
+b) [A velocity-time graph is drawn. It shows a straight line sloping downwards from a point labeled 'initial velocity (u)' on the y-axis to a point on the x-axis (time). The slope is labeled 'acceleration'. The equation v = u + at is written next to the graph.]
+ii) [A distance-time graph is drawn. It shows a parabolic curve starting from the origin, going up and then coming down, labeled 'object'. The equation S = ut + 1/2 at² is written next to the graph.]
+Question 18: a) it State's that when the time increases the force acting on an object decreases
+b) because the cricpet fielder give time to ball and lowers his hand bacpward so that the force acting on ball decreases then the fielder catches the ball easily if he stop the ball suddenly then the fielder might cause injury in his hand because of force acting on ball.
+Question 19: a) momentum is product of mass and velocity. It is denoted by p p=mXv
+b) m₂ = V₁-v₁ / t
+U₁-V₁ = mxt
+V₁/t = t
+m₂ = V₂-v₂ / t
+U₂-U₂ = mxt
+V₂/t = t
+Question 20: a) (i) [A distance-time graph is drawn. The y-axis is 'Distance' and x-axis is 'time'. A straight line slopes downwards from a point on the y-axis to a point on the x-axis, labeled 'object'.]
+(ii) [A displacement-time graph is drawn. The y-axis is 'Displacement' and x-axis is 'time'. A straight line slopes upwards from the origin, labeled 'Object'.]
+(iii) [A distance-time graph is drawn. The y-axis is 'Distance' and x-axis is 'time'. A horizontal line is drawn, labeled 'object'.]
+b) [A velocity-time graph is drawn. The y-axis is 'Velocity' and x-axis is 'time'. A straight line slopes upwards from the origin, labeled 'Object'.]

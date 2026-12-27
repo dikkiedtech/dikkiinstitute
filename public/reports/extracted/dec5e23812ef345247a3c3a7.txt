@@ -1,0 +1,187 @@
+Question 1: (a) -π/3
+Question 2: (a) [0,1]
+Question 3: (b) [0, π] - {π/2}
+Question 4: (C) π/6
+Question 5: (b) -π/3
+Question 6: (b) (0, π)
+Question 7: (c) a set of linear inequalities.
+Question 8: (b) corner points of the feasible region.
+Question 9: (d) contains the origin
+Question 10: (d) 22.
+Question 11: (c) no solution.
+Question 12: (b) non--ve. constraints.
+Question 13: tan⁻¹(-1) + cos⁻¹(-1/√2)
+-tan⁻¹(1) + π - cos⁻¹(1/√2)
+-π/4 + π - π/4 = (π - 2π)/4
+(4π - 2π)/4 = 2π/4 = π/2
+Question 14: f(x) = sin⁻¹(√x-1)
+-1 ≤ √x-1 ≤ 1
+√x-1 ≥ 0
+x ≥ 1.
+√x-1 ≤ 1.
+S.B.S.
+x-1 ≤ 1.
+x ≤ 2.
+Question 15: sin(π/3 - sin⁻¹(-1/2))
+sin(π/3 + π/6) = sin((2π+π)/6)
+sin(3π/6) = sin π/2 = sin 90
+= 1.
+Question 16: Maximum
+Z = 11x + 2y
+x ≤ 3. y ≤ 2 x ≥ 0. y ≥ 0
+A graph is drawn with a shaded feasible region with corner points (0,0), (3,0), (3,2), and (0,2).
+Corner Points.
+(0, 2)
+(3, 2)
+(3, 0)
+(0, 0)
+Z = 11x + 2y.
+14
+47 - Maximum.
+33
+0
+Question 17: NO ANSWER PROVIDED
+Question 18: cos⁻¹(1/2) + 2sin⁻¹(1/2) + tan⁻¹(tan 3π/4)
+π/3 + 2xπ/6 + tan⁻¹(tan(π-π/4))
+(2π)/3 + tan⁻¹(-tan(π/4))
+(2π)/3 - π/4 = (8π-3π)/12 = 5π/12.
+Question 19: f(x) = cosec⁻¹x
+Domain
+R-{-1,1}
+Range
+[-π/2, π/2] - {0}
+cosec⁻¹(-√2)
+-cosec⁻¹(√2)
+-π/4
+Question 20: Maximize Z = 4x+y.
+x+y ≤ 50
+Table:
+x | 0 | 50
+y | 50 | 0
+(0,0)
+0 ≤ 50
+True
+3x+y ≤ 90 x≥0, y≥0
+Table:
+x | 0 | 30
+y | 90 | 0
+(0,0)
+0 ≤ 90
+True.
+A graph is drawn showing the feasible region. The intersection of the lines is found:
+3x + y = 90
+x + y = 50
+2x = 40
+x = 20.
+x + y = 50
+20 + y = 50
+y = 30.
+Corner Points.
+(20, 30)
+(0, 50)
+(30, 0)
+Z=4x+y.
+110
+50
+120 - Max.
+Max -> 120 At (30,0).
+Question 21: Minimum
+Z = 200x + 500y.
+x + 2y ≥ 10
+Table:
+x | 0 | 10
+y | 5 | 0
+At (0,0)
+0 ≥ 10
+false.
+3x + 4y ≤ 24 x≥0 y≥0.
+Table:
+x | 0 | 8
+y | 6 | 0
+At (0,0).
+0 ≤ 24.
+True.
+A graph is drawn showing the feasible region. The intersection of the lines is found:
+(x+2y=10)2.
+2x + 4y = 20.
+3x + 4y = 24.
+-x = -4.
+x = 4.
+4 + 2y = 10
+2y = 6
+y = 3
+Corner Point.
+(4, 3)
+(0, 5)
+(0, 6)
+Z = 200x + 500y
+2300
+2500.
+3000
+Minimum
+2300 At: (4,3)
+Question 22: NO ANSWER PROVIDED
+Question 23: (i) sin⁻¹(sin 2π/3) = sin⁻¹(sin(π-π/3))
+sin⁻¹(sin π/3) = π/3.
+(ii) cos⁻¹(cos(13π/6)) = cos⁻¹(cos(2π+π/6))
+cos⁻¹(cos(π/6)) = π/6.
+(iii) tan⁻¹(tan 7π/6)
+tan⁻¹(tan(π+π/6))
+tan⁻¹(tan(π/6)) = π/6.
+(b) f(x) = sec⁻¹(2x+1).
+-1 ≤ 2x+1 ≤ 1
+-1-1 ≤ 2x ≤ 1-1
+-2 ≤ 2x ≤ 0
+-1 ≤ x ≤ 0.
+A number line is drawn with points -1, -1/2, 0.
+(-∞, -1] U [0, ∞)
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: θ = sin⁻¹(h/L)
+(i) h = .5m L = 10m.
+θ = sin⁻¹(5/10)
+θ = sin⁻¹(1/2)
+θ = π/6.
+(ii) sin⁻¹x.
+Domain.
+[-1, 1]
+Range
+[-π/2, π/2]
+(iii) α = cos⁻¹(-1/2) + sin⁻¹(-1/2)
+π - π/3 - π/6
+(6π - 2π - π)/6 = (6π - 3π)/6
+3π/6
+π/2 = α
+Question 27: (i) 20x + 10y = 400.
+y=0.
+20x = 400
+x = 400/20 = 20.
+x = 20
+Line 20x + 10y = 400 intersects the coordinate axes at 20.
+(ii) wood constraint (20x+10y=400) x3
+labour constraint (15x+15y=450) x2.
+60x + 30y = 1200
+-30x + 30y = -900
+30x = 300
+x = 10.
+20x + 10y = 400.
+20(10) + 10y = 400.
+200 + 10y = 400
+10y = 200
+y = 20.
+Intersection point (10, 20)
+(iii) 20x + 10y ≤ 400
+Table:
+x | 0 | 20
+y | 40 | 0
+At (0,0)
+0 ≤ 400
+True
+15x + 15y ≤ 450.
+Table:
+x | 0 | 30
+y | 30 | 0
+At (0,0)
+0 ≤ 450
+True.
+A graph is drawn showing the feasible region. Key points labelled are (0,40), (0,30), (10,20), (30,0), (20,0). The lines are labelled 15x+15y≤450 and 20x+10y≤400.

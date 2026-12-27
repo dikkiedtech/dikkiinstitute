@@ -1,0 +1,38 @@
+Question 1: (a)
+Question 2: (c)
+Question 3: (b)
+Question 4: (c)
+Question 5: (b)
+Question 6: (b)
+Question 7: (b)
+Question 8: (a)
+Question 9: (a)
+Question 10: (b)
+Question 11: (a)
+Question 12: (c)
+Question 13: (a)
+Question 14: (a)
+Question 15: (a)
+Question 16: (a)
+Question 17: Electric dipole = 4×10⁻⁹ C m
+at angle = 30°
+Electric field Magnitude = 5×10⁴ N C⁻¹
+= (4×10⁻⁹ × 30)/(5×10⁴) [crossed out] (4×10⁻⁹ × 5×10⁴)/30 = (2×10⁻⁹ × 10000)/3
+Question 18: The two Kirchhoff's rule :-
+(i)
+(ii) Kirchhoff's loop rule is based on the law of conversation of energy. The electrostatic force in a conservative force, so that the net work done in moving a charge around a closed loop is zero.
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) When light enters one end of the fibre at a suitable angle, it strikes the core-cladding interface at an angle greater than the critical angle undergoes repeated total internal reflections along the length of the fibre, even if the fibre is bent.
+(ii) Each fibre consists of a central core of high refractive index glass or quartz surrounded by a cladding interface of [crossed out] slightly lower refractive index.
+(iii) it strikes the core-cladding interface at an angle greater than the critical angle undergoes.
+(iv)
+Question 30: (i)

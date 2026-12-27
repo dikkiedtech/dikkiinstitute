@@ -1,0 +1,112 @@
+Question 1: S.cm⁻¹ (c)
+Question 2: from anode to cathode through the external circuit. (b)
+Question 3: 0.0V (b)
+Question 4: They convert the energy of combustion of fuels directly into electrical energy (C)
+Question 5: Decreases linearly with an inc. in concentration (b)
+Question 6: Chlorine gas (Cl₂) (c)
+Question 7: 3F (c)
+Question 8: Λm = κ / 1000 x M (b)
+Question 9: 38% solution of H₂SO₄ (a)
+Question 10: Negative; Positive
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: Infinite dilution each ion makes ad (a)
+Question 14: Zn|Zn²⁺||Cu²⁺|Cu (b)
+Question 15: Both A and R are true and R is correct exp of A (a)
+Question 16: Both A and R are true and R is correct exp. of A (a)
+Question 17: It is false R is true (d)
+Question 18: Both A and R are correct and R is correct explanation of A. (a)
+Question 19: i) Cell Constant: It is defined as the ratio of the dist. b/w the electrodes to the cross-sectional area of the electrodes.
+G* = l/A
+ii) Primary batteries - In which a cell reaction only happens once.
+Question 20: M(Cu) = 63.5 g/mol
+1F = 96500 C/mol
+Cu²⁺ + 2e⁻ → Cu
+1.27 = (63.5 x t) / 96500 = 1930 seconds
+Question 21: At anode: Zn(s) → Zn²⁺ + e⁻
+At cathode: MnO₂ + NH₄⁺ → MnOOH + NH₃
+Question 22: The mass of a substance deposited or liberated at any electrode during electrolysis is the quantity of electricity passed through it.
+5 x 96500 = 482500
+Question 23: Conductivity dec- Because it is the conductance of 1 cm³ of solⁿ and the no. of ions. per unit vol. decrease upon dilution
+Molar Conductivity -
+Because Λm = k.V. The total V containing 1 mole of electrolyte inc. significantly which over compensates for the decrease in k.
+Question 24: Λ°m(CH₃COOH) = Λ°m(CH₃COONa) + Λ°m(HCl) - Λ°m(NaCl)
+91.0 + 425.9 - 126.4 = 390.5 S cm² mol⁻¹
+Question 25: 1) Completes the inner circuit by allowing movements of ion without mix solution
+2) Mantains electrical neutrality in both half cells.
+KCl, KNO₃ or NH₄NO₃
+Question 26: Overall Rxn
+Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s)
+E°cell = E°cathode - E°anode
+= 0.34V - (-2.37V)
+= 0.34 + 2.37V
+= +2.71V
+Ecell = E°cell - (0.0591/n) log ([Mg²⁺]/[Cu²⁺])
+= 2.71 - 0.0295 log(10)
+= 2.68V
+Question 27: M = 0.05M
+d=1cm or r=0.5cm l=50cm
+R = 5.55 x 10³ Ω
+A = πr²
+3.1416 x (0.5)² = 0.784 cm
+i) Resistivity
+ρ = R x A / l
+= (5.55 x 10³ x 0.7854) / 50
+= 87.18 Ωcm
+ii) Conductivity
+k = 1/ρ = 1/87.18 = 0.011475 S cm⁻¹
+iii) Molar Conductivity
+Λm = k x 1000 / m
+= (0.01147 x 1000) / 0.05
+= 229.4 S cm² mol⁻¹
+Question 28: at Anode
+Fe(s) → Fe²⁺(aq) + 2e⁻
+At Cathode
+O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)
+Overall rxn
+2Fe(s) + O₂(g) + 4H⁺(aq) → 2Fe²⁺(aq) + 2H₂O(l)
+The Fe²⁺ ions are oxidised by atmospheric oxygen to hydrated ferric oxide, which forms rust.
+Question 29: i) Anode: Ag(s) → Ag⁺(aq) + e⁻
+Cathode: Ag⁺(aq) + e⁻ → Ag(s)
+ii) Anode rxn: 2H₂(g) + 4OH⁻(aq) → 4H₂O(l) + 4e⁻
+Cathode rxn: O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)
+Overall rxn: 2H₂(g) + O₂(g) → 2H₂O(l)
+Question 30: n=2 E°cell = 1.10V
+F = 96500 C.mol⁻¹
+ΔG° = -nFE°cell = -2 x 96500 x 1.10
+= -212,300 J
+= -212.3 kJ mol⁻¹
+2) Equilibrium Constant:
+(2 x 1.10) / 0.0591 = 37.225
+Kc = 10³⁷.²²⁵ = 1.68 x 10³⁷
+Question 31: i) It is a straight line with a straight negative slope
+ii) For weak electrolytes as concentration of products zero disociation inc. rapidly and curve is perpendicular to y axis making extraplation to zero concentration to impossible
+iii) a = 16.55 / 390.05
+a ≈ 0.0424
+or
+4.2%
+Question 32: i) Mercury cell
+ii) 38% dilute sulfuric acid solution
+iii) 2PbSO₄ + 2H₂O → Pb + PbO₂ + 2H₂SO₄
+Question 33: a) The limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of electrolyte
+λ°m(BaCl₂) = λ°Ba²⁺ + 2λ°Cl⁻
+b) Λm = k x 1000 / M = (7.896 x 10⁻⁵ x 1) / 0.00241
+32.76 / 390.5 ≈ 0.084
+Ka = (0.00241 x (0.084)²) / (1 - 0.084) ≈ 1.85 x 10⁻⁵ mol/L
+Question 34: a) It consists of a platinum electrode coated with platinum black dipped in an acidic solution of 1M H⁺ concentration. Pure hydrogen gas is continuously bubbled through it a 1bar pressure at 289K.
+Oxidation ½lf-rxn
+½ H₂ → H⁺ + e⁻
+Reduction half rxn
+H⁺ + e⁻ → ½ H₂(g)
+b) Ni²⁺ + 2e⁻ → Ni
+Q = I.t = 5.0 x 20 x 60 = 6000
+m = 352200 / 193000 ≈ 1.825g
+Question 35: a) Sn(s) + 2H⁺(aq) → Sn²⁺(aq) + H₂(g)
+E°cell = E°cathode - E°anode
+E°cathode - E°anode = 0.00 - (-0.14)
+= 0.14V
+Nernst equation
+Ecell = E°cell - (0.059/2) log ([Sn²⁺]/[H⁺]²)
+= 0.14 - (0.0295 x 2.0969)
+= 0.14 - 0.0620
+= 0.078V

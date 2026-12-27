@@ -1,0 +1,68 @@
+Question 1: (b)
+Question 2: (a)
+Question 3: (a)
+Question 4: (b)
+Question 5: (d)
+Question 6: (c)
+Question 7: (b)
+Question 8: NO ANSWER PROVIDED
+Question 9: (c)
+Question 10: (c)
+Question 11: (b)
+Question 12: (a)
+Question 13: (a)
+Question 14: (a)
+Question 15: (a)
+Question 16: (c)
+Question 17: (i) Reimer-Tiemann Reaction:
+[A diagram of a chemical reaction shows a phenol ring reacting with CHCl₃ and aq. NaOH to form a sodium phenoxide ring with a CHCl₂ group attached at the ortho position. This intermediate reacts with H₂O to form a phenol ring with a COOH group at the ortho position, plus HCl.]
+(ii) Kolbe's Reaction:
+Question 18: Methanal > Ethanol > Propan-1-ol > Butan-2-ol- Butan-1-ol > Pentan-1-ol
+Alcohols have high boiling point because of presence of H-bonding between them and as the branching increases H-bonding becomes less and leads to low boiling point at large branching.
+Question 19: Mechanism of hydration of ethene to ethanol :-
+Step 1: Protonation -
+[A chemical diagram shows H₂C=CH₂ reacting with H₃O⁺ to form H₃C-CH₂⁺ + H₂O.]
+Step 2: Nu⁻ attack-
+[A chemical diagram shows H₃C-CH₂⁺ reacting with H₂O: to form H₃C-CH₂-O⁺H₂.]
+Step 3: Deprotonation-
+[A chemical diagram shows H₃C-CH₂-O⁺H₂ reacting to form H₃C-CH₂-OH.]
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: (i) Because of presence of H-bonding & alcohols are soluble in water but their solubility decreases as the size of alkyl group increase because solubility is inversely proportional to molecular mass.
+(iii) Because NO₂ is electron withdrawing group and is at para position so their is no steric hindernce. Hence, p-Nitrophenol is more acidic than phenol.
+Question 23: (i) CH₃-CH₂-CH=CH₂ --(i) B₂H₆ (ii) H₂O₂/H⁺--> CH₃-CH₂-CH₂-CH₂-OH
+(ii) C₆H₅-O-CH₃ + HI --Δ--> C₆H₅-OH + CH₃-I
+(iii) C₆H₅OH + Br₂ (aq) --> [Two products are shown. The first is 2-bromophenol, labeled [Minor]. The second is 2,4-dibromophenol, labeled [Major].]
+Question 24: NO ANSWER PROVIDED
+Question 25: Acid-Catalysed Mechanism:-
+Step 1: Protonation-
+[A diagram shows CH₃-CH₂-OH reacting with H⁺ to form CH₃-CH₂-O⁺H₂.]
+Step 2: Formation of Carbocation-
+[A diagram shows CH₃-CH₂-O⁺H₂ forming CH₃-CH₂⁺ + H₂O.]
+Step 3: Deprotonation-
+[A diagram shows H₃C-CH₂⁺ forming H₂C=CH₂ + H⁺.]
+Question 26: NO ANSWER PROVIDED
+Question 27: (i) [A diagram shows phenol reacting with dil HNO₃ at 298K to form two products: o-Nitrophenol and p-Nitrophenol.]
+(iii) [A diagram shows anisole reacting with CH₃Cl in the presence of anhy. AlCl₃ to form two products: 2-methylanisole and 4-methylanisole.]
+Question 28: (i) [A diagram shows phenol reacting with Zn to form benzene + ZnO.]
+(ii) CH₃CH₂-OH + NaOH -> CH₃-CH₂-ONa + H₂O
+Question 29: (i) Because phenols are heavily influenced by the -OH group.
+(ii) p-nitrophenol is more acidic because of presence of electron withdrawing group -NO₂ enhances the acidic strength of phenol, when present at ortho and para position.
+(iii) p-cresol > Esed p-nitrophenol > 2,4-dinitrophenol
+Question 30: (ii) [A diagram shows anisole reacting with HI to form phenol + CH₃-I.]
+(iii) C₂H₅-O-CH₂-CH₂-CH₃ + HI -> C₂H₅-OH + CH₃-CH₂-CH₂-I
+Question 31: (a) Mechanism:-
+Step-1: Protonation-
+CH₃-CH₂-ÖH + H⁺ -> CH₃-CH₂-O⁺H₂
+Step-2: Nu⁻ Substitution-
+CH₃-CH₂-O⁺H₂ -> CH₃-CH₂⁺ + H₂O
+Step-3: Deprotonation-
+[A diagram shows H₃C-CH₂⁺ forming H₂C=CH₂.]
+(b) (i) R-MgX + HCHO -> [An intermediate R-C(H)(H)-O-MgX is shown] -> R-CH₂-OH + Mg(OH)X
+(ii) R-MgX + R'-C(=O)-R'' -> [An intermediate R-C(R')(R'')-O-MgX is shown] -> R-C(OH)(R')(R'') + Mg(OH)X
+Question 32: (b) (i) [A diagram shows Anisole reacting with Conc. H₂SO₄ and Conc. HNO₃ to form two products: o-nitrophenol and p-nitrophenol.]
+(ii) CH₃-CH₂-COOH --Br₂--> CH₃-CH₂-Br
+Ethanoic acid
+Question 33: (i) CH₃-CH₂-OH --PCl₅--> CH₃-CH₂-Cl --KCN--> CH₃-CH₂-CN
+(ii) [A diagram shows phenol reacting with NaOH to form sodium phenoxide, which then reacts with CH₃I to form anisole + NaI.]
+(iii) CH₃-CH=CH₂ --H₂O/H⁺--> CH₃-CH(OH)-CH₃

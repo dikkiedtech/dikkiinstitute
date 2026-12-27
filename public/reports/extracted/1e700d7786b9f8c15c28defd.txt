@@ -1,0 +1,84 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: NO ANSWER PROVIDED
+Question 3: NO ANSWER PROVIDED
+Question 4: NO ANSWER PROVIDED
+Question 5: NO ANSWER PROVIDED
+Question 6: Huygens Principle
+Each point of the Wavefront acts as a fresh source of new disturbance called secondary wavelet which travels in all the directions with the velocity of light.
+A surface touching these secondary wavelets tangential in the forward direction at any instant, gives a new wavefront called Secondary Wavefront.
+Question 7: a₁:a₂ = 1:3
+max. intensity
+Imax ∝ (a₁+a₂)² = (1+3)² = 16
+min intensity
+Imin ∝ (a₂-a₁)² = (3-1)² = 4
+Therefore,
+Imax = Imin = 16:4
+= 4:1
+Question 8: Interference of light
+- It is produced by superposition of waves from two Coherent Source.
+- The fringes are generally equally spaced.
+Diffraction of light
+- It is produced by superposition of wavelengths from diff. parts of the same wavefront.
+- The fringes are not equally spaced & the central maximum is wider.
+Question 9: law of reflection of light.
+Normal at A is perpendicular to MN
+∠r + ∠2 + ∠1 = 90° - ①
+Waveform is perpendicular to the motion
+∠r + ∠2 + ∠i = 90° - ②
+from eqⁿ ① & ②
+∴ ∠1 = ∠i
+In ΔAEC
+∠1 + ∠2 + ∠3 = 90° [Sum of angles of Δ] - ③
+∠1 + ∠2 + ∠r = 90° [AN is perpendicular to mirror] - ④
+from eqⁿ ③ & ④
+∠3 = ∠r
+In ΔAEC & ΔABC
+AE = BC (Dis. travelled by light in same med.)
+∠ABC = ∠AEC = 90°
+AC = AC (Common)
+∴ ΔAEC ≅ ΔABC
+∴ ∠3 = ∠1 (By CPCT)
+∴ ∠i = ∠r.
+Question 10: law of Refraction for a planewavefront incident on a plane surface.
+After time t
+sin i = BC/AC = V₁t/AC
+sin r = AE/AC = V₂t/AC
+sin i / sin r = V₁/V₂
+V₁ = C/μ₁
+V₂ = C/μ₂
+Refractive index = Speed of light in Vacuum / Speed of light in medium
+Substituting Value of V₁ & V₂ in the above eqⁿ
+sin i / sin r = V₁/V₂ = (C/μ₁) / (C/μ₂) = μ₂/μ₁
+= ¹μ₂
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: Diffraction of light at single slit
+Path diff. = a sin θ
+For nᵗʰ minima
+a sin θ = n x λ
+sin θ = n x λ / a
+where θ gives the direction of nᵗʰ secondary minima
+n = 0,1,2,3,4, ..., on Integer
+For nᵗʰ Secondary maxima
+a sin θ = (2n+1) x λ/2
+sin θ = (2n+1) x λ/2a
+n = 0,1,2,3,4, ..., on integer
+with Central maxima
+a sin θ = n x λ
+for n=1 (first minima)
+a sin θ = λ
+sin θ = λ/a
+sin θ ~ θ ~ tan θ (for small value of θ)
+x/D = λ/a
+x = λD/a
+Central maxima width = 2x = 2λD/a
+Angular width of Central maxima
+a sin θ = n x λ
+For θ approaches to 0
+a x θ = n x λ
+For n=1 (First minima)
+a x θ = λ
+θ = λ/a
+angular width of central maxima = 2θ = 2λ/a

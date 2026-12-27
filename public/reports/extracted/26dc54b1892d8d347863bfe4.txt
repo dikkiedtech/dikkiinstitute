@@ -1,0 +1,88 @@
+Question 1: b) 100J
+Question 2: (c) sex chromosomes
+Question 3: (b) Chlorofluorocarbons (CFCs)
+Question 4: (a) Round and Yellow
+Question 5: (d) Birds
+Question 6: (c) sex chromosome in the sperm
+Question 7: (c) Plastic
+Question 8: (c) 9:3:3:1
+Question 9: (A) A is true & R is true R is correct explanation of A.
+Question 10: (A) A is true & R is true R is correct explanation of A.
+Question 11: (A) A is true & R is true, R is correct explanation of A.
+Question 12: (C) A is true R is false.
+Question 13: Biodegradable: These are the substances which can be decomposed easily. ex:- fruit peels, paper etc.
+Non-biodegradable: These are the substances which cannot be decomposed. ex:- Glass, plastic etc.
+Question 14: They act as natural Scavengers, decomposing organic material and creating humus. They clean the environment.
+Question 15: No, this information alone is not sufficient to tell wether A or O is dominant. There are ables in blood abo which can be Ai or Oi, so we cannot tell whether which one is dominant. After the reproduction there are chances of Oi to be dominant or Ai. So we can say that this information alone is not sufficient.
+Question 16: Sex of new born baby is determined through its sex hormones. Father has contribution of XY chromosomes in his eggs, on other hand Mother has XX chromosomes in egg. So if male's X chromosome fertilises the egg then it will be a baby girl(xx) if Y chromosome fertilises the egg then it will be a baby boy (XY). So through this we can say that sex of hormone depends on father.
+male Female ->
+| X | X
+--|---|---
+X | XX| XX
+Y | XY| XY
+50% girls
+50% Boys.
+Question 17: Trophic level are the level on which organism of different levels of chain lie in a ecosystem. for ex:- level 1 Grass -> level 2 insect -> Level 3 Frog -> level 4 Bird. food chain generally consists of 3 to 4 trophic level bcs of the energy distribution 10% of energy is transferred from one trophic level to next one. this energ remain upto 3 to 4 levels. after that there is very less energy to be transferred to next level that's why there is no next trophic level to be exist.
+Question 18: It is concept of concentration of viruses, poison to be transferred from one trophic level to next. for ex grass is poisonous, insects eat it the poison is transferred to them, similarly in next trophic level poison is transferred through this we get to know that maximum concentration of poison or chemical will be in highest trophic level.
+Question 19: Genes control the characteristic of or traits in organism as it has the information about how to distribute protiens. There are two types of traits recessive & dominat. Dominat traits are represented through capital letter and recessive through small letters. If two gene genes are together which are one a dominant & one recessive then physically dominat will be represented. There is no half way representation. for ex tall plant is reproduced with dwarf plant both with pure genes (homozygous) tall plant-(TT), dwarf-(tt). Then the new infant plant will grow tall as genetic info provided by genes will show dominant trait.
+| t | t
+--|---|---
+T | Tt| Tt
+T | Tt| Tt
+Question 20: Food web is multiple food chain which are interconnected where one organism of one food chain can be part of another food chain.
+A diagram shows Grass being eaten by insects, cow, deer, and goat. Insects are eaten by a frog. The frog is eaten by a bird. The bird is eaten by a lion.
+Question 21: i)
+| t | t
+--|---|---
+T | Tt| Tt
+T | Tt| Tt
+Tall: Dwarf
+Phenotype = 4:0
+ii)
+| T | t
+--|---|---
+T | TT| Tt
+t | Tt| tt
+Phenotype ratio = 3:1 :: Tall : Dwarf
+Genotype ratio = 1:2:1 :: TT:Tt:tt
+Question 22: i) It had various variety.
+ii) It had very distinctive characteristics which were opposing each other like violet or white or purple flower, round or wrinkled seeds, tall or dwarf.
+iii) It took less time to grow.
+iv) It was easy to breed.
+Question 23: O₂ + uv -> O + O
+O₂ + O -> O₃
+O₃ is ozone it forms when O₂ reacts with UV rays and O is released this O reacts with O₂ to form O₃ (Ozone). Ozone has three atoms of O.
+(b) CFC gass cause depletion of ozone which creates a hole in ozone layer. The primary gass responsible for this is chlorofluorocarbons
+(c) If ozone layer deplets uv rays will directly fall on us which can cause eye related problems like blindness & skin cancer.
+Question 24: a) Mendel's law of Indepent Assortment state that alleles of two different characteristics gets Assorted independently we get to know this as new type of plants were also formed which were earlier not present in parent generation.
+b) round Yellow RRYY x wrinkle greeen rryy
+F1 gen :- RY, Ry, rY, ry
+| RY | Ry | rY | ry
+--|---|---|---|---
+RY | RRYY | RRYy | RrYY | RrYy
+Ry | RRYy | RRyy | RrYy | Rryy
+rY | RrYY | RrYy | rrYY | rrYy
+ry | RrYy | Rryy | rrYy | rryy
+Phenotype of F₂ = 9:3:3:1
+Round Yellow: Wrinkled Yellow: Round green: wrinkle green
+Question 25: a) Inherited traits: i) These are the traits inherited from the parent, they are present by birth. for ex:- hair color, eyes color
+acquired traits: These are the traits acquired throughout the life. for ex:- learning a language.
+B) Sex of baby is determined by what we inherit from father is bcs father has mis matched sex chromosomes (XY). if X fertilises egg (XX) then baby girl will be born if Y fertilises the egg baby boy (XY) will be born.
+Question 26: i) Sun 50,00000 J -> Plant 1/100 x 50,00000 = 50,000 J -> Deer 10/100 x 50,000 = 5000 J -> lion 10/100 x 5000 = 500 J
+lion will have 500 J energy.
+ii) 10% of law is the rule which governs this transfer of energy.
+iii) They are called producers bcs they take energy from sun and make food through process of photosynthesis.
+Question 27: i) Being a violet flower is a dominant trait and being white is recessive trait.
+ii)
+| v | v
+--|---|---
+V | Vv| Vv
+V | Vv| Vv
+4:0 = Genotype
+iii)
+| V | v
+--|---|---
+V | VV| Vv
+v | Vv| vv
+3:1 :: Violet : white
+percentage = 1/4 x 100 25 = 25% of plant are white.

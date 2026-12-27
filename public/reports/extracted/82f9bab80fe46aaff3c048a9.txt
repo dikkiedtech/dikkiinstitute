@@ -1,0 +1,25 @@
+Question 1: electronic Configuration (Cu²⁺) 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁹
+Question 2: (ψ²) Tell us The Probability of Finding of electron in an Particular Area.
+Question 3: Heisenbergs uncertanity purinciple State That it is Impossible To Find Momemtum and Velocity of Microsopic Particle Simuntanously Δx . Δp ≤ h/4π
+Question 4: 6 electron
+Question 5: Balnur Region (n=∞ To n=2)
+Question 6: Angular Nodes = l = ① Radial Nodes = (n-l-1) = (3-1-1) = ①
+Question 7: Pauli's exclusion purinciple states That electron Furet occupy lowest energy orbital Four example Four (2s) (n+l) = (2+0) = 2 (3s) (n+l) = (3+0) = 3 electron First go into '2s' If The Value of (n+l) is Same such as (5s) (n+l) = (5+0) = 5 (3d) (n+l) = (3+2) = 5 Then The smallest Value of 'n' will Take The 'e-' First
+Question 8: [n=5]
+Question 9: (a) Both A&R are Turue and R is Correct explanation
+Question 10: (b)
+Question 11: V = 2.05 x 10⁷ m/s λ = h/mv = 6.623 x 10⁻³⁴ / 9.1 x 10⁻³¹ x 2.05 x 10⁷ λ = 3.323/9.1 = 3.323 x 10⁻¹⁰ λ = 3.75 x 10⁻¹¹ m
+Question 12: Half Filled and Fully Filled degenrate orbital extra Stability Bcz of octet Rule.
+Question 13: Mathematical expression = λ = h/mv = h/√2mK.E
+Question 14: NO ANSWER PROVIDED
+Question 15: Four (n=3) # Values of :- l 0,1,2 m 0, -1,0,1 -2,-1,0,1,2
+Question 16: m = 40g ΔV = 45 x 2 / 100 = 90/100 = 0.9m/s Δx . mΔV ~ h/4π Δx = 6.623 x 10⁻³⁴ / 4 x 3.14 x 40 x 0.9 Δx = 3.14 6.623 x 10⁻³⁴ / 2 x 1 x 4 x 9 x 3.14 = 0.0138/75 x 10⁻³⁴ Δx = 13.8 x 10⁻³⁷
+Question 17: (b) electronic Configuration! (z=24) = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d⁵ (z=29) = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹⁰ (a) Hund's Rule of Maximum multiplicity Filling in an orbital Take place only when All The orbitals are singly occupied with Parallel spine [Diagram 1 for 2p³ showing one up arrow in each of the three boxes, labeled Correct with a checkmark] [Diagram 2 for 2p³ showing a box with two up arrows, a box with one up arrow, and an empty box, labeled wrong with an X]
+Question 18: Atom = He⁺ z=2 E₂ = 2.18 x 10⁻¹⁸ x 4/1 = 8.72 x 10⁻¹⁸ Joule r₂ = 52.9 x 1/2 = (26.45 pm)
+Question 19: (a) when a light of low wavelength and High Firequency Fall on a Metal Surface electron are eject out of the surface. (b) work Function (ϕ) - Minimum Amount of energy Required By an electron To eject out of the metal surfa. • Threshold Frequency = Minimum Amount of Frequency Required By an electron To eject out of The Metal surfas.
+Question 20: (a) 2p (b) 4s (c) 5f
+Question 21: λ = 242 x 10⁻⁹ m
+Question 22: Shape of (s) aurbital = spherical shape of (p) orbital = Dumble directional orientation Four p-aurbital = ③ p-x, p-y, p-z
+Question 23: (a) Postulates of Bohrs Model:- (I) electron Revolve Around The Nucleus Four which The Angular Momentum is the integral multiple nh/2π mvr = nh/2π (II) electron Revolve Around the Nucleus in The Fixed stationary orbit with Fixed energy and Fixed Velocity. (III) if a electron Jumps From Higher To lower orbit, 'e⁻' emits energy, if a electron Jumps From lower To Higher orbit, 'e⁻' Absorb energy. (IV) Bohr Derive :- • Energy of 'e⁻' = 13.6 x Z²/n² (ev). • Velocity of 'e⁻' = 2.18 x 10⁶ x Z/n (m/s) • Radius = 52.9 x n²/Z (pm) (b) limitations Four Boher's Atomic Model :- [I] Atomic Model Failed To explain The splitting of Hydrogen spectral lines in the Presence of Magnetic and electrical Fields. [II] Atomic Model Found The energy, Radius, & Velocity of an 'e⁻' But Acc To Heisenberg uncertanity law It is Impossible. (c) Balmer series of 'H' [n=3 To n=2] v̅ = 1/λ = 109677 x (Z)² [1/n₁² - 1/n₂²] v̅ = 109677 x 1 [1/4 - 1/9] 346.58 109677 X 5/36 = 346.58 x 5 = 173 v̅ = 1732.5m
+Question 24: (b) Mass = 9.1 x 10⁻³¹ Kg K.E = 3 x 10⁻²⁵ J λ = h/√2xm x K.E = 6.623 x 10⁻³⁴ / √2 x 9.1 x 10⁻³¹ x 3 x 10⁻²⁵ λ = 6.623 x 10⁻³⁴ / √54.6 x 10⁻⁵⁶ = 6.623 x 10⁻³⁴ / 7.54 x 10⁻²⁸ λ = 8.82 x 10⁻⁶ (Appurax Value) (a) E = m.c² hc/λ = mc² h/λ = mc h/mc = λ λ = h/mv h = Planks Constant m = Mass V = Velocity
+Question 25: (a) Purincipal Quantum No.'s (n) Tell us About The Size, it is a Positive integer Value (n=1,2,3,4...) (b) Azimuthal Quantum No (l) Tell us About The shape, (l=0 to n-1)) l 0 Name s, l 1 Name p, l 2 Name d, l 3 Name f (c) Magnetic Quantum No (ml) Tell us About The orientation, m = (-l To +l) n 1, l 0, m 0 n 2, l 1, m -1,0,1 n 3, l 2, m -2,-1,0,1,2 n 4, l 3, m -3,-2,-1,0,1,2,3 (b) Four n=4, l=2 (electron are La) (c) 1p, 2d, 3f are Not Possible! [Table showing allowed orbitals] n l 1 0 [1s] 2 0,1 [2s, 2p] 3 0,1,2 [3s, 3p, 3d] 4 0,1,2,3 [4s, 4p, 4d, 4f] As we can see Four (1p) 'p' Does Not exist in (n=1). (2d) 'd' does Not exist in (n=2). (3f) 'f' does Not exist in (n=3).

@@ -1,0 +1,107 @@
+Question 1: Section A
+2 | 140
+2 | 70
+5 | 35
+7 | 7
+  | 1
+2x2x5x7
+2² x 5 x 7
+Question 2: 2 | 156
+2 | 78
+39 | 39
+  | 1
+2² x 39 As
+Question 3: Sum of zeroes = -b/a = 1/4
+Product of zeroes = c/a = -1/1
+Question 4: 3x+2y=5, 2x-3y=7
+a1/a2 ≠ b1/b2 ≠ c1/c2
+3/2 ≠ 2/-3 ≠ 5/7
+Lines are intersecting
+Question 5: 2 | 26
+13 | 13
+  | 1
+91 | 91
+  | 1
+26 = 2x13x1
+91 = 91x1
+HCF = 1
+LCM = 2x13x91
+= 2456
+LCM x HCF = 26x91
+2456 = 2456 Ans.
+Question 6: 2 | 306
+3 | 153
+51 | 51
+  | 1
+3 | 657
+3 | 219
+73 | 73
+  | 1
+306 = 2x3x51
+657 = 3x3x73
+2x3x51x73
+6x51x73
+= 22038
+LCM=22038
+Question 7: (2ⁿx3ⁿ)
+No, 6ⁿ cannot end with zero because (2ⁿx5ⁿ) factor form is absent.
+Question 8: x²-2x-8
+x²-4x+2x-8
+x(x-4)+2(x-4)
+a=1, b=-2, c=-8
+(x+2)(x-4)
+x=-2 α
+x=4 β
+Sum of zeroes = -b/a
+α+β = -b/a
+-2+4 = -(-2)/1
+2=2
+Varified.
+Product of zeroes = c/a
+α.β = c/a
+-2x4 = -8/1
+-8=-8
+hence varified
+Question 9: 4s²-4s+1
+4s²-2s+2s+1
+s(
+Question 10: NO ANSWER PROVIDED
+Question 11: NO ANSWER PROVIDED
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: Section C.
+let √5 is a rational number
+√5 = a/b [co-prime numbers] {b≠0}
+on √5 b
+S.o.b.s
+a²=(√5b)²
+No, √5 is not rational
+√5 is irrational.
+Question 16: 3+2√5
+let 3+2√5 is rational
+3+2√5 = a/b [Co-prime) b≠0]
+2√5 = a/b - 3
+so, RHS a/b - 3 is rational
+but LHS 2√5 is irrational
+This is not possible our assume is wrong.
+3+2√5 is irrational
+Question 17: let one number is = x
+let Second number is = y
+x-y=26
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: Section D
+x+y=5 - (i) and 2x-3y=4 - (ii)
+Substitution
+2[x+y=5]
+2x-3y=4
+2x+2y=10
+2x-3y=4
+5y=6
+y=6/5
+Put y in eq (ii)
+2x - 3(6/5) = 4
+2x - 18/5 = 4
+2x = 18/5 - 4

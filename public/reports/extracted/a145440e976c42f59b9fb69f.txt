@@ -1,0 +1,181 @@
+Question 1: 140
+2|140
+2|70
+5|35
+7|7
+  |1
+2x2x5x7=140
+Question 2: 156
+2|156
+2|78
+3|39
+13|13
+   |1
+2x2x3x13 = 156
+Question 3: 1/4, -1 Sum and product
+Sum = -b/a
+product = c/a
+Question 4: 3x+2y=5
+2x-3y=7
+a1/a2, b1/b2, c1/c2
+a1/a2 = 3/2
+b1/b2 = 2/-3
+c1/c2 = 5/7
+a1/a2 = b1/b2 = c1/c2
+Question 5: 26 and 91
+2|26
+13|13
+   |1
+7|91
+13|13
+   |1
+26=2x13
+91=7x13
+LCM=7
+MCF=13
+LCM X MCF = product of the two No
+7x13 = product of two Number
+Question 6: HCF(306,657)=9 LCM(306,657)
+MCF X LCM = product of two No
+9 X LCM = 306 X 657
+LCM = (306x657)/9 73
+LCM=306X73
+LCM=4041
+Question 7: 6^n end with digit 0.
+6^n = (2x3)^n
+To Make 6^n= end with zero
+it should = (2x5)^n
+Question 8: x^2-2x-8
+x^2-4x+2x-8
+x^2-4x+2x
+x^2-4x+2x-2x
+(x+2)(x-4)
+x+2=0
+x=-2
+x=2
+x-4=0
+x=-4
+x=+4
+Question 9: 4s^2-4s+1
+4s^2-4s+4
+4s^2+4s-4s+4s
+(x-4)(x+4)
+Question 10: t^2-15
+t^2-5x-3
+t^2-5x+3
+(x-5)(x+3)
+Question 11: √2, 1/3
+sum = -b/a
+product = c/a
+Question 12: x+y=14
+x-y=4
+x+y=14
+-x-y=4
++
+2y=10
+y=10/2 y=5
+x+y=14
+x+5=14
+x=14-5
+x=9
+y=5
+x=9
+Question 13: 2x+3y=11 and 2x-4y=-24
+find value of m
+y=mx+3
+4(2x+3y=11)
+3(2x-4y=-24)
+8x+12y=44
+6x-12y=-72
+8x+12y=44
+6x-12y=-72
++
+2x=38
+2x=-38
+x=-38/2 = -19
+x=-19
+2x+3y=11
+2(-19)+3y=11
+-38+3y=11
+-38=11-3y
+-38=8y
+8y=-38
+y=-38/8
+Question 14: NO ANSWER PROVIDED
+Question 15: prove that √5 is irrational
+Let us assume to contract
+√5 is a rational Number
+√5 = p/q where p and q are co prime no q≠0
+Squarring Both side
+5 = p^2/q^2 -> p^2=5q^2
+p^2 is divided by 5
+p is divided by 5
+(5c)^2=5q^2=25c^2
+5q^2 = q^2=5c^2
+our assumption is among wrong
+√5 is an irrational Number
+Question 16: prove that 3+2√5 is irrational
+Let us assume to Contract 3+2√5
+is rational No
+3+2√5 = a/b : co prime b≠0
+2√5 = a/b - 3 = a-3b/b
+√5 = a-3b/2b
+a-3b/2b
+Our assumption is wrong
+3+2√5 is an irrational
+Number.
+Question 17: Two number is 26
+one nume three time other.
+x+2y=180
+x+2y-
+Question 18: x+18y=180
+x+2y=180
+x+18y=180
+-x+2y=180
+16y=0
+y=16
+x+18y=180
+x+18(16)=180
+x+
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: x+y=5
+2x-3y=4
+2(x+y=5)
+1(2x-3y=4)
+2x+y=10
+2x-3y=4
+-
+1y=6
+y=6
+y=6
+x=-1
+x+y=5
+x+6=5
+x=5-6
+x=-1
+Question 22: let Be the distance = x
+let Be the kilometer=y
+x+10y=105
+x+15y=155
+1(x+10y=105)
+1(x+15y=155)
+x+10y=105
+x+15y=155
+-5y=-50
+y=50/5 = 10
+y=10
+x+10y=105
+x+10(10)=105
+x+100=105
+x=105-100
+x=5
+y=10
+x=5
+x+25y
+5+25(10)
+5+250
+=255
+Question 23: let the age of jacob is x
+son age is y
+x+3y=5

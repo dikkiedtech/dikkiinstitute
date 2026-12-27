@@ -1,0 +1,181 @@
+Question 1: (1,13) and (13,1)
+
+Question 2: [x-y 2; 3 x+y] = [-1 2; 3 5]
+comparing, x-y = -1 and x+y = 5
+solving the equations:
+x+y = 5
+x-y = -1
+2x = 4
+x = 2
+and hence,
+y = 5-2
+y = 3
+
+Question 3: Square identity matrix.
+
+Question 4: aij = |-3i+j|/2
+[a11 a12; a21 a22]
+a11 = |-3(1)+1|/2 = 1
+a12 = |-3(1)+2|/2 = 1/2
+a21 = |-3(2)+1|/2 = 5/2
+a22 = |-3(2)+2|/2 = 2
+[1 1/2; 5/2 2] ans.
+
+Question 5: (I+A)² - 3A
+I² + A² + 2IA - 3A
+A² = A
+∴ I² + A + A(2I-3)
+.. ans. is I
+
+Question 6: let A and B be the square matrices of order 2x2...
+
+Question 7: A = [0 1 -2; -1 0 3; x -3 0]
+A' = [0 -1 x; 1 0 -3; -2 3 0]
+fore A = -A'
+∴ by comparing, x=2
+
+Question 8: 2x2.
+
+Question 9: Y = [3 2; 1 4]
+2X + Y = [1 0; -3 2]
+2X = [1 0; -3 2] - Y
+2X = [1 0; -3 2] - [3 2; 1 4]
+2X = [-2 -2; -2 -2]
+∴ X = [-1 -1; -1 -1] ans.
+
+Question 10: A = A' and B = B'
+let A = [a 0; 0 a] , B = [b 0; 0 b]
+AB = [ab 0; 0 ab]
+BA = [ba 0; 0 ba]
+AB-BA = [0 0; 0 0]
+∴ it is also a skew symmetric matrix. despite being a zero matrix.
+
+Question 11: cosθ [cosθ sinθ; -sinθ cosθ] + sinθ [sinθ -cosθ; cosθ sinθ]
+= [cos²θ cosθsinθ; -cosθsinθ cos²θ] + [sin²θ -sinθcosθ; sinθcosθ sin²θ]
+= [1 0; 0 1] ans.
+
+Question 12: A = [1 -2 3; -4 2 5] 2x3, B = [2 3; 4 5; 2 1] 3x2
+AB = [2-8+6 3-10+3; -8+8+10 -12+10+5]
+AB = [0 -3; 10 3]
+it is a matrix of order 2x2
+Hence, proved
+
+Question 13: A = [3 5; 1 -1]
+A' = [3 1; 5 -1]
+let P = 1/2(A+A') = 1/2 [6 6; 6 -2]
+P = [3 3; 3 -1]
+let Q = 1/2(A-A') = 1/2 [0 4; -4 0]
+Q = [0 2; -2 0]
+P+Q = [3 3; 3 -1] + [0 2; -2 0]
+P+Q = [3 5; 1 -1] = A
+Hence, proved
+
+Question 14: F(x) = [cosx -sinx 0; sinx cosx 0; 0 0 1]
+F(y) = [cosy -siny 0; siny cosy 0; 0 0 1]
+LHS:
+F(x) . F(y) = [cosx -sinx 0; sinx cosx 0; 0 0 1] [cosy -siny 0; siny cosy 0; 0 0 1]
+= [cosxcosy-sinxsiny -cosxsiny-sinxcosy 0; sinxcosy+cosxsiny -sinxsiny+cosxcosy 0; 0 0 1]
+= [cos(x+y) -sin(x+y) 0; sin(x+y) cos(x+y) 0; 0 0 1]
+RHS: F(x+y) = [cos(x+y) -sin(x+y) 0; sin(x+y) cos(x+y) 0; 0 0 1]
+
+Question 15: X [1 2 3; 4 5 6] = [-7 -8 -9; 2 4 6]
+let X = [a b; c d]
+∴ [a b; c d] [1 2 3; 4 5 6] = [-7 -8 -9; 2 4 6]
+[a+4b 2a+5b 3a+6b; c+4d 2c+5d 3c+6d] = [-7 -8 -9; 2 4 6]
+a+4b = -7 (I), 2a+5b = -8 (II), 3a+6b = -9 (III)
+c+4d = 2 (IV), 2c+5d = 4 (V), 3c+6d = 6 (VI)
+solving eq. (I) & (III)
+let multiply eq. (I) with 3:
+3a+12b = -21
+3a+6b = -9
+6b = -12
+b = -2
+putting value of b in eq (I)
+a + 4(-2) = -7
+a - 8 = -7
+∴ a = -7+8 = 1
+now, solving eq. (IV) and (V)
+multiplying eq. (IV) with 2:
+2c+8d = 4
+2c+5d = 4
+3d = 0
+d = 0
+putting value of d in eq (IV)
+c+4(0) = 2
+c = 2
+∴ a=1 b=-2 c=2 d=0
+X = [1 -2; 2 0]
+
+Question 16: A = [3 1; -1 2]
+A² = [3 1; -1 2] [3 1; -1 2] = [8 5; -5 3]
+5A = [15 5; -5 10]
+7I = [7 0; 0 7]
+A² - 5A + 7I = 0
+[8 5; -5 3] - [15 5; -5 10] + [7 0; 0 7]
+[8-15+7 5-5+0; -5+5+0 3-10+7]
+= [0 0; 0 0] = 0
+Hence, proved
+
+Question 17: A = [1 0 2; 0 2 1; 2 0 3]
+A² = [1 0 2; 0 2 1; 2 0 3] [1 0 2; 0 2 1; 2 0 3]
+A² = [5 0 8; 2 4 5; 8 0 13]
+A³ = [5 0 8; 2 4 5; 8 0 13] [1 0 2; 0 2 1; 2 0 3]
+A³ = [5+16 0 10+24; 2+10 8 4+4+15; 8+26 0 16+39]
+A³ = [21 0 34; 12 8 23; 34 0 55]
+6A² = [30 0 48; 12 24 30; 48 0 78]
+7A = [7 0 14; 0 14 7; 14 0 21]
+I = [1 0 0; 0 1 0; 0 0 1]
+A³ - 6A² + 7A + 2I = 0
+[21 0 34; 12 8 23; 34 0 55] - [30 0 48; 12 24 30; 48 0 78] + [7 0 14; 0 14 7; 14 0 21] + [2 0 0; 0 2 0; 0 0 2]
+[21-30+7+2 0-0+0+0 34-48+14+0; 12-12+0+0 8-24+14+2 23-30+7+0; 34-48+14+0 0-0+0+0 55-78+21+2]
+= [0 0 0; 0 0 0; 0 0 0]
+Hence, proved
+
+Question 18: let amount invested In first bond = x
+let amount invested In Second = 30,000-x
+matrix A = [x 30,000-x]
+matrix B = [5%; 7%] = [5/100; 7/100]
+matrix X = [2000]
+[x 30000-x] [5/100; 7/100] = [2000]
+[5x/100 + (210000-7x)/100] = [2000]
+(5x-7x+210000)/100 = 2000
+-2x+210000 = 200000
+-2x = 200000 - 210000
+-2x = -10,000
+x = 5000
+∴ first bond = 5000
+Second " = 25000
+ans.
+
+Question 19: A = [2 -1; 3 4] , B = [5 2; 7 4]
+C = [2 5; 3 8] , let D = [a b; c d]
+CD - AB = 0
+∴ CD: [2 5; 3 8] [a b; c d] = [2a+5c 2b+5d; 3a+8c 3b+8d]
+AB = [2 -1; 3 4] [5 2; 7 4] = [10-7 4-4; 15+28 6+16] = [3 0; 43 22]
+CD = 0 + AB
+[2a+5c 2b+5d; 3a+8c 3b+8d] = [3 0; 43 22]
+∴ 2a+5c=3, 2b+5d=0
+3a+8c=43, 3b+8d=22
+2b=-5d
+b = -5d/2
+3(-5d/2)+8d=22
+(-15d+16d)/2 = 22
+d=44
+b = -5(44)/2 = -5(22) = -110
+Similarly, 2a+5c=3
+a = (3-5c)/2
+3((3-5c)/2)+8c=43
+(9-15c+16c)/2 = 43
+9+c = 86
+c = 86-9 = 77
+a = (3-5(77))/2 = (3-385)/2 = -382/2
+a = -191
+
+Question 20: [40 50 20; 25 40 30; 35 50 40] [25; 100; 50]
+= [1000+5000+1000; 625+4000+1500; 875+5000+2000]
+= [7000; 6125; 7875]
+so, fund collected by school A = 7000 Rs.
+" " " " B = 6125 Rs.
+" " " " C = 7875 Rs.
+Total funds collected => 21000 Rs.
+Total funds collected are 9.

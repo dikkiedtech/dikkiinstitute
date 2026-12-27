@@ -1,0 +1,51 @@
+Question 1: 4-Methylpentan-2-ol
+Question 2: Pentan-1-ol
+Question 3: Conc. HCL and anhydrous ZnCl₂
+Question 4: 2-Methylpropan-2-ol
+Question 5: 2,4,6-Tribromophenol
+Question 6: Pyridinium Chlorochromate (PCC)
+Question 7: Phenol and Methyl iodide
+Question 8: P-Cresol < Phenol < P-Nitrophenol
+Question 9: 443K
+Question 10: Nucleophilic Substitution (SN2)
+Question 11: Acetaldehyde
+Question 12: Ethanol containing toxic substances like Methanol, Pyridine or copper Sulphate
+Question 13: Both A and R are true but and R is the correct explanation of A
+Question 14: Both A and R are true and R is the correct explanation of A
+Question 15: A is false but R is true
+Question 16: Both A and R are true and R is the correct explanation of A
+Question 17: Reimer-tiemann reaction
+(i)⇒ [A diagram showing:] A benzene ring with an OH group attached + CHCl₃ NaOH → A benzene ring with an ONa group and a CHCl₂ group attached → [Arrow with NaOH above] → A benzene ring with an ONa group and a CHO group attached → [Arrow with H⁺ above it] → A benzene ring with an OH group and a CHO group attached, labeled Salicylalgde.
+(ii) Kolbe's reaction
+[A diagram showing:] A benzene ring with an OH group attached →[NaOH]→ A benzene ring with an ONa group attached → [Arrow with (i) CO₂ (ii) H⁺ above it] → A benzene ring with an OH group and a COOH group attached, labeled Salicylic acid.
+Question 18: Methanol < Ethanol < propan-1-ol < butan-2-ol < butan-1-ol < Pentan-1-ol. (Boiling Point increases with the number of carbon branching)
+Question 19: Step 1 ⇒ H₂O + H⁺ → H₃O⁺
+Now C=C + H₃O⁺ → [C-C⁺ intermediate] + H₂O
+Ethene
+Step3: [Diagram of CH₃CH₂O⁺H₂] → [Diagram of CH₃CH₂OH] + H⁺
+Step2: [Diagram of ethene] + H₃O⁺ → [Diagram of carbocation CH₃CH₂⁺] + H₂O
+[Diagram of carbocation CH₃CH₂⁺] + H₂O → [Diagram of protonated ethanol CH₃CH₂O⁺H₂]
+CH₃ - Ethanol
+Propan-1-ol & propan-2-ol
+Question 20: Secondary alcohol react with lucas reagent which is Mixture of conc. HCl and Anhydrous ZnCl₂
+Primary alcohol react do not react with lucas reagent
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: Williamson's synthesis cannot be used to prepare di-tert-butyl-ether because it is
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) Phenol is weaker than Carbonic acid so it can't displace Carbon dioxide from sodium bicarbonate Carboxylic acids are sufficiently acidic to react with NaHCO₃ and release CO₂
+(ii) P-Nitrophenol is more acidic because electron withdrawing No. group Stabilies its Phenoxide ion.
+(iii) P-Cresol < Phenol < p-nitrophenol < 2,4-dinitrophenol
+The -CH₃ group increase electron density and reduces acidity, whereas nitro groups, stabilies produce greater Stabilisation than one.
+Question 30: (i) (CH₃)₃COCH₃ + HI → (CH₃)₃CI + CH₃OH
+The tertiary alkyle iodide is formed perfectly under suitable condition.
+(ii) The aryl C-O bond has partial double-bond Character due to resonance and is difficult to break Therefore cleavage occurs at the Methyl-oxygen bond.
+C₆H₅OCH₃ + HI → C₆H₅OH + CH₃I
+(iii) First Cleavage
+C₂H₅OC₃H₇ + HI → C₂H₅I + C₃H₇OH
+The alcohol then reacts with excess Heat
+C₃H₇OH + HI → C₃H₇I + H₂O

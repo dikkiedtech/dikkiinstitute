@@ -1,0 +1,111 @@
+Question 1: (B)
+Question 2: (B).
+Question 3: (B)
+Question 4: (D)
+Question 5: (A)
+Question 6: (B)
+Question 7: (D.)
+Question 8: (C)
+Question 9: (B)
+Question 10: (C)
+Question 11: (C)
+Question 12: (D)
+Question 13: (A)
+Question 14: (C)
+Question 15: (B)
+Question 16: (A)
+Question 17: Henry's Law :-
+This law states that partial pressure is directly proportional to the mole fraction of any solution.
+p ∝ X
+p = KH X
+where KH is Henry's Law constant.
+Application of Henry's Law :-
+It helps Scuba divers to breath at high pressure underwater. Increased pressure increases the solubility of atmospheric gases in blood.
+Question 18: Given mass of ethylene glycol C₂H₆O₂ = 20%
+Let us take the total solution = 100%
+Mass of Water H₂O will be = 80%
+no. of moles of C₂H₆O₂ = 20/62 = 0.33
+no. of moles of H₂O = 80/18 = 4.45
+Mole fraction XC₂H₆O₂ = nC₂H₆O₂ / (nC₂H₆O₂ + nH₂O)
+= 0.33 / (0.33 + 4.45) = 0.33 / 4.78 = 0.8 Approx
+Question 19: Molality :-
+It is defined by the ratio of moles of solute and mass of solvent in Kg
+m = moles of solute / Kg of solvent
+Molality is preferred over molarity for expressing the concentration of a solution because it is temperature Independent. Mass of solvent does not depend on temperature in molality.
+While in Molarity the volume of a solution is dependent on temperature.
+Question 20: Raoult's Law for a solution containing a non-volatile solute is :-
+PA = P°A XA
+PB = P°B XB
+PT = P°A XA + P°B XB
+Question 21: ΔTf = 1.5 °C
+Kf = 3.9 K kg mol⁻¹
+ΔTf = Kf . m
+m = ΔTf / Kf
+m = 1.5 / 3.9 = 0.38
+m = moles of solute / mass of solvent in kg
+0.38 = (n x 1000) / 75
+n = (38 x 75) / (100 x 1000) = 2850 / 100000
+n = 0.02850
+n = Given mass / Molar mass
+Molar mass of C₆H₈O₆ = 176
+0.02850 x 176 = Given mass
+Mass of C₆H₈O₆ = 1.704 Approx
+Question 22: Positive deviation from Raoult's Law :-
+ΔH > zero
+ΔV > zero
+PT < PA + PB
+[A graph is drawn with the y-axis labelled "Vapour pressure" and the x-axis labelled "mole fraction". The x-axis ranges from XA=1, XB=0 on the left to XA=0, XB=1 on the right. There are two points on the y-axis, PA and PB. Two dashed lines represent Raoult's law: one from PA to the right x-axis origin (labelled P°A XA) and one from the left y-axis origin to PB (labelled P°B XB). A dashed line connects PA and PB. Three solid curves are drawn above the dashed lines, showing positive deviation. The top curve is labelled PT = PA + PB.]
+
+Negative Deviation from Raoult's Law :-
+ΔH < zero
+ΔV < zero
+PT > PA + PB
+[A graph is drawn with the y-axis labelled "Vapour pressure" and the x-axis labelled "Mole fraction". The x-axis ranges from XA=1, XB=0 on the left to XA=0, XB=1 on the right. There are two points on the y-axis, PA and PB. Two dashed lines represent Raoult's law: one from PA to the right x-axis origin (labelled P°A XA) and one from the left y-axis origin to PB (labelled P°B XB). A dashed line connects PA and PB (labelled PT = PA + PB). Three solid curves are drawn below the dashed lines, showing negative deviation.]
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: Azeotropes :-
+They are the mixture of two or more substances which are having same boiling point and same molecular enthalpy
+-> Minimum boiling Azeotropes :-
+* They show Large positive deviation from Raoult's Law.
+* Example :- A mixture of ethanol and Acetone.
+ethanol + Acetone
+-> Maximum boiling Azeotropes :-
+* They show Large negative deviation from Raoult's Law.
+* Sample :- A mixture of Chloroform and Acetone
+Chloroform + Acetone.
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) The spreading of CaCl₂ helps in clearing snow on roads because it has very large freezing point.
+(ii) Between NaCl and CaCl₂
+NaCl is more effective in clearing snow at lower temperature because it is strong salt and has very large freezing point.
+(iii) Molar mass of C₂H₆O₂ = 12x2 + 1x6 + 16x2
+= 24 + 6 + 32
+= 62
+Given mass = 222.6
+n = 222.6 / 62
+Molality (m) = n / mass of solvent in kg
+m = (222.6/62) / (200/1000) = (222.6 x 1000) / (62 x 200)
+m = 1113 / 62
+Kf = 1.86 K kg mol⁻¹
+ΔTf = Kf . m
+ΔTf = 1.86 x 1113 / 62
+ΔTf = (186/100) x (1113/62)
+ΔTf = 33.39
+Question 30: (i) Henry's Law
+It states that partial pressure is directly proportional to the mole fraction of any solution.
+p ∝ X
+p = KH X
+(ii) Scuba tanks are filled with a mixture diluted with He because it helps divers to breathe in deep sea underwater and the fare higher pressure in deep sea.
+(iii) Anoxia causes breathing problem at high altitude.
+(iv) KH (Henry's Law constant) relate to the solubility of gas. Because solubility of gas increases with the increase in pressure. And it decreases with increase in temperature.
+Question 31: Osmotic pressure :-
+It is the external pressure applied to the semi-permeable solute and concentrated one is called a osmotic pressure.
+Yes, it is a colligative property because it is widely used for determining the molar masses of polymers and macromolecules.
+Question 32: (a) Raoult's Law for a solution of two volatile liquids is :-
+PA = P°A XA
+PB = P°B XB
+PT = P°A XA + P°B XB
+(b) [A small, simple graph is drawn with the y-axis labelled "Vapour pressure" and the x-axis labelled "mole fraction". A straight line goes up from the origin.]
+Graph for an ideal solution of two volatile components A and B :-
+[A graph is drawn with the y-axis labelled "Vapour pressure" and the x-axis labelled "mole fraction". The x-axis ranges from XA=1, XB=0 on the left to XA=0, XB=1 on the right. There are two points on the y-axis, PA and PB. Three straight lines are drawn. One from PA to the right x-axis origin (labelled P°A XA). One from the left y-axis origin to PB (labelled P°B XB). A third line connects PA and PB (labelled PT = PA + PB).]

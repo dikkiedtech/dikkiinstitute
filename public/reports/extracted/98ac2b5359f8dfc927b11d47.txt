@@ -1,0 +1,53 @@
+Question 1: (d)
+Question 2: (a)
+Question 3: (C)
+Question 4: (a)
+Question 5: (d)
+Question 6: (C)
+Question 7: (C)
+Question 8: (b)
+Question 9: (a)
+Question 10: (d)
+Question 11: (a)
+Question 12: (A)
+Question 13: In ns¹⁻² and (n-1)d¹⁻¹⁰ electrons there is very less energy difference between them. So, both ns and (n-1)d¹⁻¹⁰ participate in this elements which show variable Oxidation state.
+Question 14: Mn (Manganese) is the only element which have maximum no. (+7) oxidation state.
+M²⁺ (Z=>27)
+E.C => 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁷
+EC of ion => 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁵
+[Diagram of a 3d orbital with 5 unpaired electrons, each in a separate box with an up-arrow]
+3d
+n=>3
+M.M => √n(n+2)
+=> √3(3+2)
+=> √15 => 3.78 B.M
+Question 15: Cu⁺ with Electronic configuration -> [Ar] 3d¹⁰ 4s⁰ has a full filled d-orbital so it is colour less whereas Cu²⁺ with Electronic configuration [Ar] 3d⁹ has an unfilled d-orbital so, it is coloured in aqueous solution.
+Question 16: Interstitial compounds:- Interstitial compounds are formed when small atoms are trapped inside the crystal lattice of metals this atom are C, H, B etc. and this known as Carbides & Hydrides etc.
+Question 17: (a) In zinc there is no unpaired electron on 3-d orbital for d-d transition due to which it has low metallic bonding and have low ethalpy of atomisation.
+(b) Yes Transition metals and their many compounds acts as good catalyst because it has unpaired electrons and have high bonding and also have unfilled d orbitals and ability to adopt multiple oxidation states.
+Question 18: (a) NO ANSWER PROVIDED
+(b) In case of Mn³⁺ ([Ar] 3d⁴) by losing one electron it can become Mn²⁺ and the result become half filled. whereas, In case of Cr²⁺ ([Ar] 3d⁴).
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: Prepⁿ of K₂Cr₂O₇ from chromite ore.
+Chromite ore -> chromates -> dischromate.
+Step-1:- fusion of chromite ore (FeCr₂O₄) with sodium or potassium carbonate on free access of air.
+4FeCr₂O₄ + 8Na₂CO₃ + 7O₂ -> 8Na₂CrO₄ + 2Fe₂O₃ + 8CO₂
+The yellow solⁿ of sodium chromate is filterd.
+Step-2:- 2Na₂CrO₄ + 2H₂SO₄ -> Na₂Cr₂O₇ + 2Na₂SO₄ + H₂O
+Step-3:- Na₂Cr₂O₇ + KCl -> K₂Cr₂O₇ + 2NaCl
+Question 22: Atomic radii decreases along the period and increases along the group.
+Question 23: (i) Due to the progressive filling of the d-orbitals.
+(ii) Ti.
+(iii) Because of high enthalpy to remove electron than others.
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: (a) Potassium permangate (KMnO₄) is an important chemical used widely as an oxidising agent in acidic alkaline and neutral media. It is prepared large scale from the mineral pyrolusite (MnO₂). when heated strongly, potassium permanganate undergoes a decomposition reaction.
+(B) manganate ion
+[Structure of manganate ion: Central Mn atom double-bonded to an O atom above and below it, and single-bonded to an O atom to its left and right.]
+• Paramagnetic
+Permanganate ion
+[Structure of permanganate ion: Central Mn atom double-bonded to O atoms above, below, and to its left, and single-bonded to an O atom to its right.]
+• Tetrahedral shape
+• Purple in colour
+• Diamagnetic

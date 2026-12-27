@@ -1,0 +1,140 @@
+Question 1: (C) Pq
+Question 2: (b) 4
+Question 3: (a) always irrational
+Question 4: (b) -10
+Question 5: (b) x²+3x+2
+Question 6: (C) 3
+Question 7: (a) one Solution
+Question 8: (C) 2
+Question 9: (b) (-2,3)
+Question 10: (C) intersecting or coincident
+Question 11: (b) Both A and R are true but (R) is not correct explaination of (A)
+Question 12: (a) Both A and R are true and R is correct explaination of A
+Question 13: 2 | 12   3 | 15   3 | 21
+2 | 6    5 | 5    7 | 7
+3 | 3      | 1      | 1
+  | 1
+12 = 2x2x3
+15 = 3x5
+21 = 3x7
+HCF = 3
+LCM = 140
+Question 14: 3+2√5
+Spase 3+2√5 is rational
+3+2√5=0
+2√5 = -3
+√5 = -3/2
+From LHS equation 3+2√5 is irration
+Question 15: α = 5+√2
+β = 5-√2
+α+β = -b/a
+5+√2+5-√2
+10 = -b/a
+αβ = c/a
+5+√2x5-√2 ⇒ 25(2) ⇒ -50
+-50 = c/a
+x²-10x-50 ans
+Question 16: x+y=14 —I
+x-y=4 —II
+we use eqn 2
+x-y=4
+x=4+y
+Put x=4+y in eqn I
+4+y+y=14
+y+y = 14-4
+2y = 10
+y=5
+Put y=5 in eq II
+x-5=4
+x=4+5
+x=9
+(9,5) Ans
+Question 17: Prove √3 is irrational number
+Let √3 is rational number
+√3 = a/b
+a and b are co-prime number and b≠0
+√3b = a
+Squaring both sides
+3b² = a²
+b² = a²/3
+if a² is divisible by 3 tha a is also divisible by 3 - ①
+Put a = 3C
+√3b = 3C
+Squaring both sides
+3b²/9 = c²
+if b² is divisible by 3 tha b is also divisible by 3 - ②
+from I and II
+3 divides both a & b
+∴ a & b are not a coprime number
+√3 is not rational number
+Hence √3 is irration number.
+Question 18: 6x²-3-7x
+6x²-7x-3
+6x²-9x+2x-3
+3x(2x-3)+1(2x-3)
+2x-3 , 3x+1
+x=3/2 , x=-1/3
+α=3/2 , β=-1/3
+α+β = -b/a
+3/2 + (-1/3) =>
+-5+2/6 -> -a/b -> -(-7)/6
+-7/6 = -7/6
+αβ = c/a
+3/2 x 1/3 = 1/2
+c/a = -3/6 = -1/2
+-1/2 = -1/2
+Question 19: One digit
+Let the number be = x
+Let two digit number be = y
+x+y = 9 - 1.
+9x+y = 81 - 2.
+we use equation 1
+x = 9-y
+Put x = 9-y in eqⁿ 2
+9(9-y)+y = 81
+81-9y+y = 81
+9y+y = 81+81
+10y = 172
+y = 172/10 = 86/5
+Question 20: 40/2 = 20
+b = 4m
+l = 36m
+40 x 20
+400-200
+2 dimensions
+Question 21: Sonia takes 18 miniuts
+Ravi takes 12 miniuts
+2 | 18   2 | 12
+3 | 9    2 | 6
+3 | 3    3 | 3
+  | 1      | 1
+Question 22: √3x²-8x+4√3
+√3x²-6x-2x+4√3
+(√3x²-6x) (2x+4√3)
+√3x(x-3)-2(x+3)
+√3x-2, x-3
+α=2/√3 , β=3
+Sum of zeros = α+β = -b/a
+-(-8)/√3 => 8/√3
+2/√3 + 3/1 => (2+6)/√3 = 8/√3
+Product of zeros = αβ = c/a
+= 4√3/√3 = 4
+2/√3 x 3/1 = 4
+Question 23: NO ANSWER PROVIDED
+Question 24: Let fix charge be x
+Let extra day charge be y
+3x+y=27 — I
+7x+5y=21 — II
+we use eqn I
+y = 27-3x put in eq II
+7x + 5(27+3x) = 21
+7x + 135+15x = 21
+7x+15x = 21-135
+22x = 114
+x = 114/22 = 57/11
+Put x = 57/11 in eq I
+3(57/11) + y = 27
+57+y = 27/11
+y = 9 - 57/11
+y = 11-57/11 = -46/11
+-46/11

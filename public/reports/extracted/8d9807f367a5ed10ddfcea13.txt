@@ -1,0 +1,79 @@
+Question 1: (b) 90°
+Question 2: (c) zero
+Question 3: (A) decreases
+Question 4: (d) q (v + b)
+Question 5: (d) W b m⁻²
+Question 6: (d) I² / 2 L
+Question 7: (b) lags behind the applied voltage by π/2
+Question 8: (c) c => E₀ / B₀
+Question 9: (c) (A) + 50 cm
+Question 10: (b) (2n + 1) λ/2
+Question 11: (b) h / e
+Question 12: (d) 4:1
+Question 13: (A)
+Question 14: (A)
+Question 15: (A)
+Question 16: (A)
+Question 17: given: electric dipole with dipole movement => 4 × 10⁻⁹ C m
+θ = 30°
+electric field of magnitude = 5 × 10⁴ N C⁻¹
+magnitude of Torque => B I N A sin θ
+sin 30° => 1/2
+Answer
+Question 18: Two laws of Kirchhoff's rules:-)
+First law: -> It states that the charge in electrical circuits is zero. It is based upon the conservation of charge.
+Second law (loop law):-) It is based on the law of conservation of energy, as the electrostatic force is a conservative force, so the net work done in moving a charge around a closed loop is 0 (zero)
+Question 19: mvr =>
+Question 20: (a) It is X-rays.
+(b) It is infrarated rays
+X rays has higher wavelength compare to infrarated rays, X rays > Infra rays (wavelength)
+Question 21: n-type semiconductors:-) 1) They have majority of electrons & minority of holes
+2) In these dopants are induced which have a valency of (5) or called pentavalent.
+p-type semiconductors:-) 1) They have majority of holes & minority of electrons.
+2) In these dopants are induced which have a valency of (3) are called Trivalent
+Question 22: In a parallel plate capacitor when a dielectric constant reaches ∞ or is ∞ (K=∞) then d get reduced & capacitance get doubled or increase
+Question 23: (a) equivalent e.m.f (E_eq) => 1/2 + 1/4 => (4+2)/8 => 6/8 = 3/4
+equivalent internal resistance => 1/1 + 1/2 => 3/2 => 1.5
+(b) current flowing through => 4 Ω
+=> 3/4 × 4 => 12/4 = 3
+Ans
+Question 24: moving coil galvanometer => In it as the copper coil is been inserted between soft-iron core which makes deflection easy and constant θ=90
+sin 90 = 1, the batteries & galvanometer are attached below to mark the readings & pointers are attached. A galvanometer can be converted into voltmeter by giving high resistance & attach in parallel
+Question 25: mutual inductance:-) Its S.I unit => Henry
+It is induced current per unit rate of change in neighbouring coils.
+Answer.
+Question 26: Phasor diagram
+[Graph drawn with vertical and horizontal axes and a straight diagonal line extending upwards to the right]
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) state the 2 essential conditions required for TIR to occurs, -> 1) Critical angle is always > then angle of incidence
+2) -) It should always in denser to rarer
+(ii) It is because, if cladding is greater than core, the transmission of audio, video or signals can't be possible.
+iii) 1 / sin ic => refractive index
+(They are inversely proportional)
+iv) Telecommunication can be possible or mirage etc
+Question 30: i) Einstein's photoelectric equation :-)
+K max => hν - Φ₀
+ii) It will not change, photoelectric current is independent of intensity.
+(iii) no change
+(iv) work function -> It is the minimum energy in which photoelectric effect can be be possible, minimum then this it can't be possible.
+It is also known as Threshold energy
+commonly used unit -> J
+Question 31: (a) gauss's law -> In this, the law states that the closed gaussian surface is equal to 1/ε times the net charge enclosed on the surface.
+E⃗ · A⃗ => q_enclosed / ε.
+(b) given: distance => 2 cm
+λ => 2 × 10⁻⁶ m
+1 / (4πε₀) => 9 × 10⁹ N m² C⁻²
+Answer
+Question 32: (a) Two source of energy loss :-)
+(i) eddy energy loss -> By adding lamination to it.
+(ii) copper I² loss -> By putting copper coating on it
+(iii)
+(b) • I₁ / I₂ => 2200 / 220 => 10
+4000 / 10 => 400
+400 turns Ans
+Question 33: A compound microscope has an objective of length 2 cm & an eye piece of focal length 6.25 cm separated by a distance of 15 cm, final image formed D => 25 cm
+given: objective of length => 2 cm
+focal length of eye piece => 6.25 cm
+distance => 15 cm
+final image => 25 cm

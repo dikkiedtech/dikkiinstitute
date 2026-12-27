@@ -1,0 +1,209 @@
+Question 1: b) loss of electrons
+Question 2: b) -1V
+Question 3: KMnO4
+1+x+(-2)4 = 0
+1+x-8=0
+x=+7
+d) 7V
+Question 4: H2SO4
+(1)2+x+(-2)4
++2+x-8
++2-8+x
+-6+x=0
+x=+6
+c) 6V
+Question 5: CuO
+x+(-2)=0
+x+(-2)=0
+x-2=0
+x=2
+b) Copper (II) oxide✓
+Question 6: a) a substance that gains e's✓
+Question 7: b.) Cu²⁺✓
+Question 8: b.) C+O₂ → CO₂✓
+Question 9: a) ✓
+Question 10: a)✓
+Question 11: a)✓
+Question 12: c)✓
+Question 13: Section :B
+a) Oxidation -> addition of oxygen and removal of hydrogen.
+Reduction -> addition of hydrogen and removal of oxygen.
+b.) Oxidation -> addition of oxygen or an electrons in the electropositive elements and reduction in the electronegative elements from the atom to a substance.
+Reduction -> addition of hydrogen or an electrons in the electronegative elements and reduction in the electropositive element of a substance to an atom.
+Question 14: a) K₂Cr₂O₇
+(1)(2)+2x+(-2)(7)=0
+2+2x-14=0
+-12+2x=0
+2x=12
+x=+6
+Ans.
+b.) HNO₃
+(1)+x+(-2)(3)=0
+1+x-6=0
+-5+x=0
+x=+5
+Ans
+Question 15: a.) FeCl₃ -> Fe (III) chloride (Cl)
+x+(-1)3 = 0
+x-3=0
+x=3
+b.) MnO₂ Mn(IV) O (Oxide)
+x+(-2)2=0
+x=+4
+c) FeO
+x(-2)=0
+x=2
+Fe(II) O (oxide)
+d.) SnCl₂
+x+(-2)2=0
+x-4=0
+x=4
+Sn(IV) Cl₂ (Chloride)
+(Tin)
+Question 16: disproportionation Reaction -> In this reaction, the oxidation and reduction takes place at together in the single compound of the same element.
+Eg: H₂O₂ + O₂ -> H₂O + 2O₂
+Question 17: Three Standard Rules:-
+# it is the removal of hydrogen and addition of oxygen.
+# decrease in gaining of electrons in the electronegativity.
+# loosing of electrons.
+Question 18: a) 2Na + Cl₂ -> 2NaCl
+Na is oxidised.
+Cl₂ is reduced
+Oxidising agent -> Cl
+Reducing agent -> Na
+b) CuO + H₂ -> Cu + H₂O
+H₂ is oxidised.
+Cu is reduced.
+H₂ is reducing agent
+Cu is oxidising agent
+Question 19: Cr₂O₇²⁻(aq) + Fe²⁺(aq) -> Cr³⁺(aq) + Fe³⁺(aq)
+Cr₂O₇²⁻ = -2
+2x+(-2)7 = -2
+2x-14 = -2
+2x = -2+14
+x = 12/2 = 6
+x=6
+Final Rx - Cr₂O₇²⁻ + 6Fe²⁺ + 14H⁺ -> 2Cr³⁺ + 6Fe³⁺ + 7H₂O
+Ans
++6 Ge⁻ gain
+Cr₂O₇²⁻ + Fe²⁺ -> 2Cr³⁺ + Fe³⁺
+↓3+ ↑3+
+le⁻ loose
+Multiply @ Fe by 6
+Cr₂O₇²⁻ + 6Fe²⁺ -> 2Cr³⁺ + 6Fe³⁺
+Charge on LHS -> -2+12=10
+6+18=24
+Question 20: MnO₄⁻(aq) + Fe²⁺(aq) -> Mn²⁺(aq) + Fe³⁺(aq)
+MnO₄⁻ -> Mn²⁺
+MnO₄⁻ + 8H⁺ + 5e⁻ -> Mn²⁺ + 4H₂O
+5e⁻ gain
+Fe²⁺ -> Fe³⁺ + e⁻
+1e⁻ loose
+Multiply Fe by 5 and Mn by 2
+MnO₄⁻ = -1
+x+(-2)4 = -1
+x=7
+2MnO₄⁻ + 16H⁺ + 10e⁻ -> 2Mn²⁺ + 8H₂O
+5Fe²⁺ -> 5Fe³⁺ + 5e⁻
+2MnO₄⁻ + 5Fe²⁺ + 16H⁺ + 5e⁻ -> 2Mn²⁺ + 5Fe³⁺ + 8H₂O
+Ans
+Question 21: Section :D
+i) Zn(aq) + CuSO₄ -> ZnSO₄ + Cu
+ii) The blue colour solution fades away after Cu is replaced by Zn.
+iii) Zn is getting oxidised
+so Zn is a Reducing agent
+Cu is getting reduced
+so Cu is an oxidising agent.
+Question 22: i) -2
+ii) -1 in Peroxides
+iii) NO₃⁻
+x+(-2)3=-1
+x-6=-1
+x=-1+6
+x=5
+CO₃²⁻
+x+(-2)3=-2
+x-6=-2
+x=-2+6
+x=4
+Question 23: a) Combination Reaction -> In this, one or more compounds Combine to form a new compound or Product is known as combination Reaction.
+-> C + O₂ -> CO₂
+b) Decomposition Reaction -> The Breakdown of the elements to form two or more compounds
+-> 2H₂O₂ -> H₂O + O₂
+c) Displacement Reaction -> In this a metal is displaced by the another metal who has higher energy to replace them.
+Zn + CuSO₄ -> ZnSO₄ + Cu
+d) Disproportionation Reaction -> In this, the oxidation and reductions takes placed in the Same element. of same compound
+H₂O₂ + O₂ -> H₂O + 2O₂
+Question 24: a) MnO₄⁻(aq) + C₂O₄²⁻(aq) -> Mn²⁺(aq) + CO₂(g)
+MnO₄⁻
+x+(-2)4 = -1
+x-8=-1
+x=-1+8
+x=7
+C₂O₄²⁻
+2x+(-2)4=-2
+2x-8=-2
+2x=-2+8
+x=8/2
+x=4
+CO₂=0
+x+(-2)2=0
+x-4=0
+x=4
+le⁻ loose
++7 MnO₄⁻ + C₂O₄²⁻(+3) -> +2 Mn²⁺ + +4 CO₂
+5e⁻ gain
+3->4=2
+7->2=5
+2MnO₄⁻ + 5C₂O₄²⁻ -> 2Mn²⁺ + 5CO₂
+2(-1) + (-10)
+-2-10
+-12
+4
+-4
+16
+2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ -> 2Mn²⁺ + 5CO₂ + 8H₂O
+Ans.
+b) MnO₄⁻(aq) + I⁻(aq) -> MnO₂(s) + I₂(s)
+MnO₄⁻=-1
+x+(-2)4=-1
+x=+7
+MnO₂
+x+(-2)2=0
+x-4=0
+x=4
+3e⁻ gain
+-1 MnO₄⁻ + 2I⁻ -> +4 MnO₂ + I₂
+2e⁻ loose
+MnO₄⁻ + 4OH⁻ -> MnO₂ + 2H₂O
+MnO₄⁻ + 2I⁻ + 4OH⁻ -> MnO₂ + 2H₂O + I₂
+Question 25: a) H₃PO₄ = 0
+(1)3+x+(-2)4=0
+3+x-8=0
+-5+x=0
+x=+5
+b.) KClO₃
+x+(-1)+(-2)3=0
+x-1-6=0
+x-7=0
+x=+7
+c) SO₄²⁻
+x+(-2)4=-2
+x-8=-2
+x=-2+8
+x=6
+d.) NH₄⁺ = 1
+x+(-1)4=1
+x-4=1
+x=1+4=5
+Ans.
+e) CO₂
+x+(-2)2=0
+x-4=0
+x=4
+Question 26: a.) Zn -> Zn²⁺ + 2e⁻
+b) Cu²⁺ + 2e⁻ -> Cu
+c) Zn/Zn²⁺ || Cu²⁺/Cu
+d) In the opposite direction
+e) # It neutralises the reactions
+# It completes the electric circuit.

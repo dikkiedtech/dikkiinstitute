@@ -1,0 +1,62 @@
+Question 1: (c) insulators
+Question 2: (b) Holes and electron
+Question 3: (C) Perfect insulator
+Question 4: (a)
+Question 5: (b) 0.7 V
+Question 6: (c) ne x nh = ni²
+Question 7: (a) increases
+Question 8: (c) 100 Hz
+Question 9: (a)
+Question 10: (a)
+Question 11: (a)
+Question 12: (a)
+Question 13: The energy band gap in Carbon is so high Election would not able to Jump from low band to higher band. In silicon gap is not so high electron from low energy band Can easily move towards higher.
+Question 14: A diagram showing a rectangular box with a 3x3 grid of dots inside, some of which appear slightly displaced. To the right of the box are three parallel horizontal lines.
+Question 15: (Intrinsic)
+(i) It is pure semiconductor
+(ii) Impurity is not added
+(iii) Having low temperature
+(Extrinsic)
+(i) It is a impure Semiconductor
+(ii) Impurity is added in it.
+(iii) Having high temperature
+Question 16: A circuit diagram of a forward-biased p-n junction connected to a battery. The p-side has electrons (e⁻) and the n-side has holes (o o o).
+(i) Applied voltage increases the depletion layer Width
+(ii) Applied voltage reduces the barrier potential
+Question 17: NO ANSWER PROVIDED
+Question 18: A diagram of a transformer with a Primary coil on the left and a Secondary coil on the right. Labeled "Diagram".
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: (a) Intrinsic semiconductor.
+Question 23: (a) Metals
+A diagram showing two overlapping energy bands.
+In Metals both energy band Overlap each other where is no gap b/w them. Energy is more than 3eV.
+(b) Insulators
+A diagram showing a large gap between two energy bands.
+In an insulator the gap b/w the energy bands are so high. Electron would not able to move the higher energy band.
+(c) Semiconductor
+A diagram showing a small gap between two energy bands.
+In Semiconductor the gap b/w energy bands are not so much electron from lower energy band would easily move to higher energy bands.
+Question 24: NO ANSWER PROVIDED
+Question 25: (i) Because it Conductes only during the forward bias during half Cycle.
+(ii) To get output from half cycle two diodes are used in a full wave rectifier configuration with a Center taped transformer.
+(iii) 2 x 60 => 120 Hz
+(iv) Capacitor filter.
+Question 26: (i) we need some impurities or imprising atoms such as pentavalent or trivalent for doping a semiconductor
+(ii) Trivalent -> Aluminum
+Pentavalent -> Phosphorous.
+(iii) As the temperature is increased the intrinsic semiconductor Carrier Concentration ni increases significantly and at a very high temperature extrinsic semiconductor loses its property. and convert itself into intrinsic
+Question 27: (a) Depletion Layer
+Depletion layer is formed when electrons from n side move towards p side there is a formation of gap between positive layer and negative layer it is Called depletion layer.
+Potential barrier
+Potential barrier is the potential difference between the positive Charge and negative charge.
+(b) Forward biasing
+In forward biasing p-n Junction is Connected with +Ve charge which attracts the -Ve charge and increases the Width of depletion layer.
+Reverse biasing
+In reverse biasing p-n Junction is connected with -Ve Charge which repel the -ve charges and decreases the Width of depletion layer.
+Question 28: (a) forward biasing
+In forward biasing p-n Junction is Connected with +ve Voltage which increases the depletion layer.
+(b) A diagram of a forward-biased p-n junction labeled 'h' and 'n', connected to a battery. Labeled "Forward biasing High depletion layer".
+A diagram of a reverse-biased p-n junction labeled 'h' and 'n', connected to a battery. Labeled "Reverse biasing. low depletion layer".
+(c) A V-I characteristic curve for a diode, showing the behavior in the third quadrant. Labeled "{Reverse biased}".

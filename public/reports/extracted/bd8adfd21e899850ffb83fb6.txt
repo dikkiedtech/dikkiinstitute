@@ -1,0 +1,212 @@
+Question 1: Work function :- the minimum energy required by an electron to vanish or escape from the surface of metal Is called work function.
+SI unit -> Joule
+
+Question 2: A graph with "Photoelectric Current" on the y-axis and "frequency" on the x-axis. A straight line with a positive slope starts from a positive value on the frequency axis and extends upwards.
+
+Question 3: NO ANSWER PROVIDED
+
+Question 4: (a) D K.E also doubled
+(b) Saturation also increased.
+
+Question 5: Because macroscopic particles are very very fast and small. we cannot see it with naked eyes.
+
+Question 6: Bohr's second postulate states that the orbital angular momentum of an electron is given by n times multiple of h/2π.
+mvr = nh/2π
+where, n= 1,2,3 ----- (Principal quantum no)
+
+Question 7: It tells about the energy state of orbit.
+
+Question 8: Ionization energy is the energy required Energy to completely separate the electron.
+In ground state its value -> 13.6
+
+Question 9: Relⁿ b/w impact parameter and angle of scattering:-
+b => (Ze² cot θ/2) / EK
+where, b=> Impact parameter
+Z=> Atomic number
+EK=> Kinetic Energy.
+
+Question 10: NO ANSWER PROVIDED
+
+Question 11: A graph with "Stopping Potential" on the y-axis and "frequency" on the x-axis. Two lines are shown, for Metal I and Metal II. For Metal I, the x-intercept is V₀ and the y-intercept is -Φ₁/e. For Metal II, the x-intercept is V'₀ and the y-intercept is -Φ₂/e. Both lines have the same positive slope. The graph indicates Φ₂ > Φ₁.
+Vo => (hν/e) - (Φ/e)
+compare with y=mx+c
+Slope is same for all metals which is equal to h/e.
+
+Question 12: de-broglie wavelength :-
+λ => h/p
+or
+λ => 1.229/√V
+=> 1.229/√100
+=> 1.229/10
+=> 0.1229 ev
+
+Question 13: Because electromagnetic wave theory predict that light take very time to emites but particle experimentally it emits instantaneously.
+
+Question 14: E => hc/λ
+E => nhc/λ
+λ => nhc/E
+Hence
+λ ∝ n
+
+Question 15: Given :-
+wavelength => 300nm
+Φ => 4.2 eV
+we know,
+E => hc/λ
+=> (6.63x10⁻³⁴ x 3x10⁸) / (300x10⁻⁹)
+=> (6.63x10⁻³⁴ x 3x10⁸) / (3x10⁻⁷)
+=> 6.63 x 10⁻³⁴ x 10¹⁵
+=> 6.63 x 10⁻¹⁹
+In eV
+=> (6.63 x 10⁻¹⁹) / (1.6 x 10⁻¹⁹)
+=> 663x10 / 16x100
+=> 41.4375/10
+=> 4.19375 eV
+Now, Φ > E
+Photoelectric effect will not take place.
+
+Question 16: Distance of Closest approach :-
+-> The minimum distance up to which an electron can approach the nucleus just before retracting its path.
+Mathematical form:-
+r₀ => 1/4πε₀ (Zexze/EK)
+where,
+r₀ => Distance of closest app.
+Z => atomic no.
+EK => Kinetic Energy.
+
+Question 17: Formula :- 1/λ => RH (1/n₁² - 1/n₂²)
+=> 1.0973x10⁷ (1/(2)² - 1/(1)²)
+=> 1.0973x10⁷ (1/4 - 1/1)
+=> -1.0973x10⁷ x 3/4
+=> -3.3x10⁷
+=> -3.3 x 10⁶ / 1
+1/λ => -8.25 x 10⁶
+1 / 8.25x10⁶ => λ
+
+Question 18: (a) A graph with "Photoelectric current" on the y-axis and "Collector plate" voltage on the x-axis. A negative stopping potential V₀ is marked on the x-axis. Three curves emerge from V₀, rising to different saturation current levels labeled I₁, I₂, and I₃, where I₃ > I₂ > I₁.
+1. Photo electric current increases with increase in accelerating potential.
+2. I₃ > I₂ > I₁ because it increases with the increase in intensities.
+(b) A graph with "Photoelectric Current" on the y-axis and "Collector plate" voltage on the x-axis. Three curves are shown, each reaching the same saturation current, but starting from different negative stopping potentials: -V₀₁, -V₀₂, -V₀₃.
+1. Stopping potential V₀ is directly proportional to frequency.
+V₀ = (hν/e) - (Φ/e)
+
+Question 19: A diagram of an atom with a nucleus (+Ze) and an orbiting electron (e).
+F_electrostatic => 1/4πε₀ (zexe/r²)
+=> ze²/4πε₀r² ---(i)
+Now, F_cent. => mv²/r ---(ii)
+Compare (i) & (ii)
+ze²/4πε₀r² => mv²/r
+r => ze²/4πε₀mv² ---(iii)
+Also, L => mvr => nh/2π
+mv => nh/2πr
+mv = nh/2π(ze²/4πε₀mv²)
+v = ze²/2nhε₀
+v ∝ Z/n
+Put v in eqⁿ (iii)
+r = ze²/4πε₀m(z²e⁴/4n²h²ε₀²)
+r = (ze² x 4n²h²ε₀²)/(4πε₀m z²e⁴)
+r = ε₀n²h²/πmze²
+r = (ε₀h²/πme²) x (n²/Z)
+r ∝ n²/Z
+Also, ε₀h²/πme² => a₀
+So, r => a₀ n²/Z
+a₀ => 52.9 pm
+r => 52.9 n²/Z pm
+
+Question 20: We know,
+K.E => p²/2m => 1/2 mv²
+p => √2mKE
+p => √2mE
+Now,
+λ => h/mv
+λ => h/p
+λ => h/√2mE
+
+Question 21: λ => 1.229/√V ev
+(a) NO ANSWER PROVIDED
+(b) NO ANSWER PROVIDED
+
+Question 22: A diagram shows a standing wave pattern along a circular orbit.
+-> In a circular Cpath distance is given by 2πR.
+Now, 2πR => nλ
+λ => h/p
+λ => h/mv
+2πR => n(h/mv)
+mvr => nh/2π Proved
+
+Question 23: (a) Einstein Photoelectric eqⁿ :-
+K.E_max => hν - hν₀
+where, hν => Incident energy
+hν₀ => threshold energy
+(b) (i) Existance of threshold frequency :-
+If threshold frequency is greater than incident frequency photoelectric effect will not take place as incident energy is high or vice versa.
+(ii) Linear relationship b/w K.E_max and hν (incident frequency).
+K.E => hν - hν₀
+or
+K.E => hν - Φ
+(iii) Instantaneous emission :- Due to particle nature of light. Light can instantly emits radiation.
+(c) Given :-
+ν => 6.0 x 10¹⁴ Hz
+P => 2.0 x 10⁻³ W
+we know
+E => hν
+=> 6.626 x 10⁻³⁴ x 6 x 10¹⁴
+=> 6.3 x 6 x 10⁻²⁰
+=> 37.8 x 10⁻²⁰
+=> 3.78 x 10⁻¹⁹
+
+Question 24: (a) (i) we know :-
+K.E => 1/2 mv²
+v => Ze²/2nhε₀
+K.E => 1/2 m (Ze²/2nhε₀)²
+=> m Z²e⁴ / 2 * 4n²h²ε₀²
+K.E => m Z²e⁴ / 8n²h²ε₀²
+(ii) [This part seems to be a combination of derivations and scratch work]
+we know :-
+v => Ze²/2nhε₀
+K.E. => mv²/2
+=> 1/2 m (Z²e⁴/4n²h²ε₀²)
+K.E => Z²me⁴/8n²h²ε₀²
+P.E => 1/4πε₀ x (Zex-e)/r
+=> -Ze²/4πε₀r
+Now, r => ε₀n²h²/πmZe²
+P.E => -1/4πε₀ Ze² x πmZe²/ε₀n²h²
+P.E => -Z²me⁴/4n²h²ε₀²
+Total Energy :- K.E + P.E
+=> Z²me⁴/8n²h²ε₀² - Z²me⁴/4n²h²ε₀²
+=> (Z²me⁴ - 2(Z²me⁴))/8n²h²ε₀²
+T.E => -Z²me⁴/8n²h²ε₀²
+T.E => -(me⁴/8h²ε₀²) x Z²/n²
+↓ 13.6
+T.E => -13.6 Z²/n² eV
+b) n₁->1 Lyman series
+n₂->2 Balmer series
+E₁ => -13.6/(n₁)²
+E₂ => -13.6/(n₂)²
+ΔE => |E₁ - E₂|
+hc/λ => •13.6/(n₁)² + 13.6/(n₂)²
+hc/λ => 13.6 (1/n₁² - 1/n₂²)
+1/λ => 13.6/(6.63x10⁻³⁴ x 3x10⁸) (1/n₁² - 1/n₂²)
+1/λ => 1.0993 x 10⁷ (1/n₁² - 1/n₂²)
+1/λ => RH (1/n₁² - 1/n₂²)
+
+Question 25: (a) Diagram :- [A diagram showing a beam of light hitting a metal surface, with an arrow pointing away labeled 'no of e⁻ ejected'].
+K.E => hν - hν₀
+(b) Stopping potential:- It is the minimum negative voltage required to stop Even the fastest photoelectrons. And making the photoelectric Current zero.
+(c) (i) Given
+hν => 8.2 x 10¹⁴ Hz
+hν₀ => 3.3 x 10¹⁴ Hz
+K.E => hν - hν₀
+=> h(8.2x10¹⁴ - 3.3x10¹⁴)
+=> 6.63x10⁻³⁴ x 10¹⁴ x 4.9
+=> 32.487 x 10⁻²⁰
+=> 3.2 x 10⁻¹⁹ Ans
+(ii) V₀ => (hν/e) - (Φ/e)
+=> (h x 8.2x10¹⁴)/(1.6x10⁻¹⁹) - (3.3x10⁻¹⁹)/(1.6x10⁻¹⁹)
+=> (6.63x8.2x10⁻¹⁴ - 3.3x10⁻¹⁴) / (1.6x10⁻¹⁹)
+=> (54.366-3.3)10¹⁴ / 1.6 x 10⁻¹⁹
+=> (51.07)x10³³ / 1.6
+=> (51.1x10³³)/1.6
+=> 511x10³³/16
+=> 31.94x10³²
+=> 3.2x10³²

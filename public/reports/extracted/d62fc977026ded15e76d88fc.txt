@@ -1,0 +1,145 @@
+Question 1: (b) Sin⁻¹ (1.50/1.33)
+Question 2: (c) 2F.
+Question 3: (a) wavelength decreases,
+Question 4: (a) to Dispersion of light.
+Question 5: (b) Become infinite.
+Question 6: (a) 30°.
+Question 7: (d) -30cm
+Question 8: (a) Real, inverted and magnified.
+Question 9: (c) Total internal reflection.
+Question 10: [scribbled out text]
+Question 11: (a) 30°.
+Question 12: (a) Red.
+Question 13: (a) Both A and R are true and R is the correct explanation of A.
+(c) A is true but R is false.
+Question 14: (d) A is false but R is true
+Question 15: (a) Both (A) and (R) are true and R is the correct explanation of A.
+Question 16: (d) A is false but R is true.
+Question 17: The two conditions for Total internal reflection is :
+(i) The ray must be travel from a denser medium to a rarer medium.
+(ii) It occurs when the angle of incidence is greater than the critical angle for the given pair of media.
+- Critical Angle :- The angle of incidence which travels from the refraction of light, the angle becomes 90° is called critical Angle.
+Critical Total internal Angle Reflection
+90°
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: let f₁ be the focal length
+let f₂ be the focal length
+1/F₁ + 1/F₂
+Question 21: f = +20cm
+μglass = 1.5
+μwater = 1.33
+1/f = 1/μ
+Question 22: NO ANSWER PROVIDED
+Question 23: Relation; μ = Sin(A + δm)/2 / Sin(A/2)
+i=i' r=r' Condition Minima
+δ = i + i' - A | A = r + r'
+δ = i + i - A | A = r + r
+δm = 2i - A | A = 2r
+i = (δm + A)/2 | r = A/2
+from Snell's Law:
+Sini / Sinr = μ₁₂ = μ₁ / μ₂
+Sin(δm + A)/2 / Sin(A/2) = μ₁ / μ₂ = 1/μ
+δm + A / A = 1/μ
+δm + A = μA
+δm = (μ-1)A
+A graph of δ vs i is drawn, with the minimum δm occurring at i=i'.
+Question 24: NO ANSWER PROVIDED
+Question 25: Derivation: Apparent Depth in water:
+μ₁ << μ₂
+Sini/Sinr = μ₁₂ = μ₁/μ₂
+Sini/Sinr = μ₁/μ₂ = 1/μ
+AP/AO / AP/AI = 1/μ
+AP X AI / AO AP = 1/μ
+AO = μAI
+Assumption: A and P are very close to each other.
+AI = PI
+AO = PO
+OP = μPI
+OP/PI = μ
+Real depth / Apparent Depth = μ₂₁, Refractive index of water with respect to air.
+Question 26: NO ANSWER PROVIDED
+Question 27: Refraction at spheral surface:
+i = α + β
+β = r + γ
+r = β - γ
+from snell's law:
+Sini/Sinr = μ₂/μ₁
+Sini (μ₁) = Sinr (μ₂)
+μ₁(α + β) = μ₂(β - γ)
+μ₁α + μ₁β = μ₂β - μ₂γ
+μ₁α + μ₂γ = μ₂β - μ₁β
+μ₁α + μ₂γ = (μ₂ - μ₁)β
+tanα = DP/PO
+tanβ = DP/PI
+tanγ = DP/PC
+μ₁ tanα + μ₂ tanγ = (μ₂ - μ₁) tanβ
+μ₁ (DP/PO) + μ₂ (DP/PC) = (μ₂ - μ₁) DP/PI
+DP(μ₁/PO + μ₂/PC) = (μ₂ - μ₁) DP/PI
+μ₁/-μ + μ₂/V = (μ₂ - μ₁)/R
+μ₂/V - μ₁/μ = (μ₂ - μ₁)/R → formula for refraction at spherical surfaces
+Question 28: Lateral shift: Lateral shift is defined as the distance between two parallel lines is called lateral shift.
+ΔANB
+Cos r = B/H
+Cos r = AN/AB
+Cos r = t/AB
+AB = t/Cosr
+ΔAMB
+Sin(i-r) = P/H
+Sin(i-r) = BM/AB
+Sin(i-r) = S/AB
+Sin(i-r) = S / (t/cosr)
+Sin(i-r) X t/cosr = S
+S = t/cosr X Sin(i-r) Ans
+Question 29: (i) Mirage is an optical illusion observed in deserts or road in a hot day, it is an application of Total internal reflection so it occurs in a hot Summer day.
+(ii) Critical Total internal Angle reflection
+90°
+from Snell's law Sini/Sinr = μ₁/μ₂
+Sin 90°/Sin C = μ₁/μ₂ = 1/μ
+Sin C = 1/μ
+μ = 1/Sin C
+Question 30: NO ANSWER PROVIDED
+Question 31: (a) Sign Convention is: Positive ↑, Negative ↓, Lens → Positive, Negative ←
+(b) Derive the Lens Maker's formula:
+μ₂/v - μ₁/μ = (μ₂-μ₁)/R
+For the first surface: μ₂/v₁ - μ₁/μ = (μ₂-μ₁)/R₁ --- ①
+For the second surface: μ₂/v₁ - μ₁/V = (μ₂-μ₁)/R₂ --- ②
+Add eq. ① and ②
+μ₂/v₁ - μ₁/μ + μ₁/v - μ₂/v₁ = (μ₂-μ₁)/R₁ + (μ₂-μ₁)/R₂
+1/v - 1/μ = (μ₂/μ₁ - 1) (1/R₁ - 1/R₂)
+1/F = (μ-1)(1/R₁ - 1/R₂)
+(c) R = 20cm
+μ = 1.5
+1/f = (1.5-1)(1/20 - 1/20)
+1/f = 0.5 X 0
+f = 0
+its power is equal to zero.
+Question 32: (a) A QVR is a cyclic Quadrilateral
+∠AQV = 90°
+∠ARV = 90°
+∠AQV + ∠ARV = 180°
+∴ AQVR is a cyclic Quadrilateral.
+∠QAR + ∠QVR = 180°
+∠A + ∠V = 180°
+∠V = 180° - A
+∠V = 180° - r - r' , A = r + r'
+δ = i₂ + i₃ (Ext. Angle = Interior)
+δ = (i-r) + (i'-r') opposite
+δ = i + i' - r - r'
+δ = i + i' - A
+Question 33: (a) Let n₁ and n₂ be the refractive index of the surface
+i = α + β
+β = r + γ
+r = β - γ
+from Snell's law:
+Sini/Sinr = n₂/n₁
+Sini(n₁) = Sinr(n₂)
+n₁(α + β) = n₂(β - γ)
+n₁α + n₁β = n₂β - n₂γ
+n₁α + n₂γ = n₂β - n₁β
+n₁α + n₂γ = (n₂ - n₁)β
+n₁ tanα + n₂ tanγ = (n₂-n₁) tanβ
+n₁(DP/PO) + n₂(DP/PC) = (n₂-n₁) DP/PI
+DP(n₁/PO + n₂/PC) = (n₂-n₁) DP/PI
+n₁/-μ + n₂/V = (n₂-n₁)/R
+n₂/V - n₁/μ = (n₂-n₁)/R

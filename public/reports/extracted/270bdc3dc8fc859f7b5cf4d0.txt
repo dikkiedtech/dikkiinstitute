@@ -1,0 +1,62 @@
+Question 1: (a) V.
+Question 2: (a) 5.92 BM
+Question 3: (d) Copper (II)
+Question 4: (a)
+Question 5: (a) Ti³⁺
+Question 6: (c) +7.
+Question 7: (d) they retain metallic conductivity.
+Question 8: (b) Their unfilled d-orbitals and ability to adopt multiple oxidation states.
+Question 9: (a) Ca²⁺.
+Question 10: (a) Both (A) and (R) are true and (R) is the correct explanation of A.
+Question 11: (c) A is false but (R) is true.
+Question 12: (c) A is true but R is false.
+Question 13: Transition elements exhibit variable oxidation states
+Question 14: Co²⁺ Z=27 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁷
+Number of unpaired electrons n=1
+Magnetic moment µ = √n(n+2)
+µ = √1(1+2)
+µ = √1x3
+µ = √3 BM
+Question 15: Cu²⁺ Salts are coloured in aqueous solution because it has completely filled d-orbital and undergoes d-d transition. whereas on the other hand, Cu⁺ (Z=28) is colourless because it has a number of unpaired electrons and does not undergo d-d transition hence, it is colourless, whereas Cu²⁺ Salts are colored.
+Question 16: Interstitial compounds: There are the compounds in which some vacant spaces elements of the d-orbital has interstitial spaces for some non-metals like Hydrogen, Boron, Carbon as Nitrogen. These types of compounds are known as interstitial compounds. They have melting point higher than those of pure metals because pure metals have weak metallic bonding between them, when non-metals have to strong metallic bonding.
+Question 17: (a) Zinc has the lowest enthalpy of atomisation because of metallic bonding. Metallic bonding depends on the number of unpaired electrons. In case of Zn, it has fully filled d-orbital, so it does not undergo d-d transition.
+(b) Transition metals and their many compounds act as good catalyst because it
+Question 18: (b)
+| Ion | Electronic Configuration |
+| :--- | :--- |
+| Cr²⁺ | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁴ |
+| Mn³⁺ | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁴ |
+Cr²⁺ is a strong reducing agent. Cr²⁺ can lose one electron to form Cr³⁺ whereas Mn³⁺ is a strong oxidising agent, it can accept electron to form stable configuration (d⁵) in the orbital.
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: The atomic radii of transition metals decrease with an increase in atomic number, but this decrease becomes less pronounced in the middle of the series. In the 3d series elements from Sc (Z=21) to Zn (Z=23), the atomic radii of Scandium is highest whereas the zinc has lowest atomic radi because atomic radii of transition metal decrease with an increase in atomic number.
+Question 23: (i) due to the less necular neuchar effect and sheliding effect. (difference in atomic no. of 14) Cr, W
+(ii) because there is difference in there atomic no of 14 atoms.
+Question 24: (i) 2MnO₂ + KOH + O₂ -> 2K₂MnO₄ + 2H₂O
+2K₂MnO₄ + Cl₂ -> 2KMnO₂ + HCl
+(ii) MnO₄²⁻ + H⁺ -> Mn²⁺ + H₂O⁻
+Question 25: (a) Transition atoms radily form alloys because in crystal lattics the atoms which are able to form alloys can replace each other.
+(b) Sc³⁺ is colourless in aquous solution because it has completly filled d-orbit and there is no unpaired electron in d-orbit.
+(b) Mn²⁺ is more more stable because, according to Mn²⁺ electric configuration there it's is 3d⁴ and when compound is oxidised to +3 state it will become 3d⁵ which make compound stable, where as in case of Fe²⁺ it's configure is 3d³ If it will oxidised to +3 state is is become 3d⁴ which is not that stable.
+(c) Because it's good oxidising agent.
+Question 26: (a) Pyrolusite are
+2MnO₂ + KOH + O₂ -> 2K₂MnO₄ + 2H₂O
+Pottasium dimagent
+2K₂MnO₄ + Cl₂ -> 2KMnO₂ + HCL
+pottasium Trimagnet
+(b) magante manganate
+[Drawing of a central 'M' atom with double bonds to two 'O' atoms and single bonds to two 'O⁻' atoms, labeled "paramagantic"]
+* It's a par tetrahedral spa
+* green in colour
+* π-bonding
+* weak magnetic behaviour
+[Drawing of a central 'M' atom with double bonds to three 'O' atoms and a single bond to one 'O' atom]
+* It's a tetrahedral spac
+* purple in colour
+* π bond
+* strong magnetic behavio
+Question 27: (i) Cr₂O₇²⁻ + H₂S + H⁺ -> 2Cr³⁺ + 2S + 14H₂O
+(ii) 2MnO₄⁻ + H₂O + I⁻ -> 6I⁺ + 8H₂O + 2Mn
+(iii) 2CrO₄²⁻ + 2H⁺ -> 2Cr³⁺ + 14H₂O
+HCL is not used to acidify a permaganate solution in voltmeter estimations because it shows disproparation reaction on the PH of HCL and permagnet solution is acidity with MnO₂ because than it shows decomposition reaction. reaction.

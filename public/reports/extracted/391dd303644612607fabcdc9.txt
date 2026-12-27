@@ -1,0 +1,78 @@
+Question 1: (d)
+Question 2: (a)
+Question 3: (a)
+Question 4: (C)
+Question 5: (C)
+Question 6: (a)
+Question 7: (C)
+Question 8: (C)
+Question 9: (d)
+Question 10: (C)
+Question 11: (C)
+Question 12: (a)
+Question 13: (C)
+Question 14: (A)
+Question 15: (A)
+Question 16: (A)
+Question 17: Henry's law :- This law states the partial pressure of gas in vapous phase is dierectly proportional to the mole fraction of the solution.
+Mathematical form,
+P∝X
+P = KₕX
+where, Kₕ is Henry's constant
+Application:- Oxygen cylinders of scuba divers filled with He gas so as to prevent from medical conditions known as 'bends'.
+Question 18: Molecularity of reaction, orden of a rxn.
+It may not be a practical value. It is a practical value.
+The no. ions molecules etc. to it is the the sum of participate so as to result the cofficient powers of in a chemical reaction. concentration terms.
+Question 19: Lanthanoid Contraction:- The series of lantharum to leutettium is a unique feature in the chemistry of lanthanoids. The studdy decrease in atomic an and ionic radii across the of series due to poor shielding by 4-f electron is called Canthanoid Contraction.
+Consequences
+Question 20: (a) Kolbe's Rxn
+[A chemical drawing showing a benzene ring with an OH group attached, labeled Phenol, which reacts with NaOH to form a benzene ring with an O⁻Na⁺ group attached. This then reacts with reagents (i) CO₂ and (ii) H⁺ to form a final product of a benzene ring with an OH group and a COOH group at adjacent positions, labeled Salicylic acid.]
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: (a) Faraday's first law
+-> This law states that the mass of electrode is directly proportional to lectricity passing.
+mathemetical form, m ∝ I
+m = ZIt
+Question 24: t₉₉% is 2 t₉₀%
+t₉₉% -> 2.303/K log [R₀]/[R]
+[R] = [R₀] - 0.99[R₀]
+[R] = 0.01[R₀]
+=> 1 x 10⁻² [R₀]
+t₉₉% = 2.303/K log 10²
+t₉₉% = 2.303x2/K
+t₉₉% = 4.606/K
+t₉₀% = 2.303/K Log [R₀]/[R] where [R] = [R₀]-0.9[R₀] = 0.1[R₀] so [R₀]/[R] = 10
+t₉₀% = 2.303/K Log 10
+t₉₀% = 2.303/K
+Compare I, t₉₉% = 2 t₉₀%
+Now,
+t₉₉% = (4.606/2.303) x t₉₀%
+t₉₉% = 2 x t₉₀%
+Question 25: [Ni(CN)₄]²⁻
+Ni (Z=28)
+O.N -> Ni⁺²
+E.C. of ion -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁸
+[Orbital box diagram for 3d subshell with 8 electrons: two pairs and two unpaired electrons. 4s and 4p subshells are empty.]
+Here, CN is a strong field Ligand so, two electrons pairup in 3d.
+[Orbital box diagram for 3d subshell with 8 electrons all paired up, leaving one d orbital empty. 4s and 4p subshells are empty.]
+-> Diamagnetic
+-> hybridisation -> dsp²
+-> Geometry
+Question 26: (a) Haloarenes are less reactive because of partial double bond carry partial double bond character and haloarenes are sp² hybridised. That is why they are less reactive as compared to haloalkanes.
+(b) Phenols more acidic than ethanol because of resonance effect shown by phenols.
+Question 27: (a) [A chemical drawing of a benzene ring with a CHO group attached.] +
+[An arrow is shown with (i) above it and (ii) H⁺ below it. The reagent for (i) is illegible.]
+Question 28: NO ANSWER PROVIDED
+Question 29: a) High efficiency
+b) minimal pollution
+Question 30: (i) Aldehydes are more reactive than ketones because of steric and electronic factors.
+(ii) CH₃COOH < ClCH₂COOH < FCH₂COOH
+because Flourine is high electronegative and accepts electrons.
+Question 31: NO ANSWER PROVIDED
+Question 32: (a) Kohlrausch's Law:- This law states that the limitting molar conductivity of an electrolyte is represented as the sum of individual contributions of anions and cations.
+(b) Givent λ°m for acetic acid is 390.5 S cm² mol⁻¹
+Question 33: (a)
+When N is attached to two hydrogen atoms then it is primary amine.
+• When N is attached to one hydrogen atom then it is secondary amine.
+[A drawing of a hexagon with one vertex being an NH group.]
+• 3° amine Cannot be determined by this test.

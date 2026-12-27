@@ -1,0 +1,178 @@
+Question 1: (a) ✓
+Question 2: (b) ✓
+Question 3: (d) ✓
+Question 4: (b) ✓
+Question 5: (a) ✓
+Question 6: (a) ✓
+Question 7: (a) ✓
+Question 8: (a) ✓
+Question 9: (c) ✓
+Question 10: (a) ✓
+Question 11: dr/dt = 3cm/s
+dA/dt = ?
+A = πr²
+dA/dt = 2πr x dr/dt
+{r = 10cm}
+dA/dt = 2π x 10 x 3
+{dA/dt = 60π cm²/s} Ans
+Question 12: f(x) = 2x² - 3x
+f'(x) = 4x - 3
+f'(x) > 0
+4x - 3 > 0
+4x > 3
+x > 3/4
+(3/4, ∞) increasing
+f'(x) < 0
+4x - 3 < 0
+4x < 3
+x < 3/4
+(-∞, 3/4) decreasing
+Question 13: dV/dr = ?
+V = 4/3 πr³
+dV/dr = 4/3 π (3r²)
+r = 10cm
+dV/dr = 4πr²
+dV/dr = 4π x 10 x 10 = 400π cm³
+Question 14: f(x) = log(cos x)
+f'(x) = 1/cos x * -sin x
+f'(x) = -tanx
+f'(x) < 0
+-tanx < 0
+Multiply by -1
+tanx > 0
++
+Question 15: (x,y)
+Given:
+dy/dt = 8 dx/dt
+6y = x³ + 2
+d/dt (6y) = d/dt (x³ + 0)
+6 dy/dt = 3x² x dx/dt
+6 x 8 dx/dt = 3x² x dx/dt
+48 = 3x²
+16 = x²
+{x = ±4}
+6y = x³ + 2 (x=4)
+6y = (4)³ + 2
+6y = 64 + 6
+6y = 66
+(y=11)
+P(4, 11)
+6y = x³ + 2 (x=-4)
+6y = -64 + 2
+6y = -62
+y = -62/6 = -31/3
+P(-4, -31/3)
+{(4,11) and (-4, -31/3)}
+Question 16: f(x) = 2x³ - 3x² - 36x + 7
+f'(x) = 6x² - 6x - 36
+f'(x) = 6[x² - x - 6]
+f'(x) = 6[x² - 3x + 2x - 6]
+f'(x) = 6[x(x-3) + 2(x-3)]
+f'(x) = 6[(x+2)(x-3)]
+f'(x) > 0
+6[(x+2)(x-3)] > 0
+(-∞, -2) U (3, ∞)
+increasing
+f'(x) < 0
+6[(x+2)(x-3)] < 0
+(-2, 3) decreasing
+Question 17: dx/dt = -5 cm/min
+dy/dt = 4 cm/min
+(a) P = 2(x+y)
+P = 2x+2y
+dP/dt = d/dt(2x) + d/dt(2y)
+dP/dt = 2dx/dt + 2dy/dt
+dP/dt = 2x-5 + 2x4
+dP/dt = -10 + 8 = -2cm/min
+(b) A = xy
+dA/dt = x dy/dt + y dx/dt
+dA/dt = 8x4 + 6x-5
+dA/dt = 32-30
+dA/dt = 2cm²/min
+Question 18: dV/dt = 12cm³/s
+h = 1/6 r
+dh/dt = ?
+{r=6h}
+V = 1/3 πr²h
+V = 1/3 π(6h)² x h
+V = 1/3 π 36h² x h
+V = 12πh³
+dV/dt = 12π(3h²) x dh/dt
+{h=4cm}
+dV/dt = 36πh² x dh/dt
+12 = 36πh² x dh/dt
+:. {h=4cm}
+1 = 3π x 16 dh/dt
+1/48π = dh/dt
+→ {dh/dt = 1/4π cm/s} Ans
+Question 19: NO ANSWER PROVIDED
+Question 20: dx/dt = 2 m/s
+x = 4m
+dy/dt = ?
+(5)² = y² + x²
+y² = 25 - x²
+y = √(25 - x²)
+dy/dt = 1/(2√(25-x²)) * -2x * dx/dt
+dy/dt = 1/√(25-x²) * -x * dx/dt
+dy/dt = 1/√(25-(4)²) * -4 * 2
+dy/dt = -8/√9 = -8/3
+{dy/dt = 8/3 m/s} Ans
+Question 21: f(x) = (x+1)³(x-3)³
+f'(x) = (x+1)³ x d/dx(x-3)³ + (x-3)³ x d/dx(x+1)³
+f'(x) = (x+1)³ x 3(x-3)² + (x-3)³ x 3(x+1)²
+f'(x) = 3(x+1)²(x-3)² [(x+1)+(x-3)]
+f'(x) = 3(x+1)²(x-3)² [x+1+x-3]
+f'(x) = 3(x+1)²(x-3)²(2x-2)
+f'(x) = 6(x+1)²(x-3)²(x-1)
+f'(x) > 0
+6(x+1)²(x-3)²(x-1) > 0
+(1,3) U (3,∞) increasing
+f'(x) < 0
+6(x+1)²(x-3)²(x-1) < 0
+(-∞, -1) U (-1, 1) decreasing
+Question 22: f(x) = Sin 3x
+{f'(x) = Cos 3x x 3
+f'(x) = 3 Cos 3x}
+f'(x) > 0
+3 Cos 3x > 0
+x ∈ [0, π/2] Condition
+f'(x) < 0
+3 Cos 3x < 0
+Question 23: R(x) = 3x² + 36x + 5
+C(x) = 2x² + 15x + 10
+R'(x) = 6x + 36
+C'(x) = 4x + 15
+(i) Marginal R(x) = 6x + 36
+x = 5
+6x5+36 = 30+36 = 66 Units
+(ii) C'(x)
+4x+15
+x=5
+4x5+15 = 20+15 = 35 Units
+(iii) P'(x) = R'(x) - C'(x)
+= 6x+36 - 4x - 15
+= 2x - 21
+P'(x) > 0
+2x - 21 > 0
+2x > 21
+x > 21/2
+(21/2, ∞) increasing
+P'(x) < 0
+2x - 21 < 0
+2x < 21
+x < 21/2
+(-∞, 21/2) decreasing
+Question 24: P(t) = -t³ + 9t² - 15t + 20
+(i) P'(t) = -3t² + 18t - 15
+(iii) P'(t) = -3[t² - 6t + 5]
+P'(t) = -3[t² - 5t - t + 5]
+= -3[t(t-5) - 1(t-5)]
+P'(t) = -3[(t-1)(t-5)]
+P(t) > 0
+-3[(t-1)(t-5)] > 0
+3[(t-1)(t-5)] < 0
+(1, 5) increasing
+P(t) < 0
+-3[(t-1)(t-5)] < 0
+3[(t-1)(t-5)] > 0
+(-∞, 1) U (5, ∞) dec

@@ -1,0 +1,92 @@
+Question 1: (d)
+Question 2: (b)
+Question 3: (b)
+Question 4: (d)
+Question 5: (b)
+Question 6: (a)
+Question 7: (d)
+Question 8: (c)
+Question 9: (b)
+Question 10: (c)
+Question 11: (c)
+Question 12: (b)
+Question 13: (a)
+Question 14: (a)
+Question 15: (a)
+Question 16: (c)
+Question 17: Henry's Law: It states that the partial pressure of gas is directly proportional to mole fraction of its solution.
+p ∝ x
+p = KHx
+Application:-
+When scuba divers dives in deep sea, due to high atmospheric pressure the nitrogen gas becomes soluble in blood capillaries, which causes painful condition called bends. So, to prevent this helium gas is filled in their oxygen cylinders.
+Question 18: x solute = C₂H₆O₂ = 62
+x solvent = H₂O = 18
+x solute = n solute / n solvent + n solute
+n C₂H₆O₂ = 62 200 / 62
+n C₂H₆O₂ = 0.3
+n H₂O = 80 / 18
+n H₂O = 4.4
+x C₂H₆O₂ = n C₂H₆O₂ / n H₂O + n C₂H₆O₂ = 0.3 / 4.4 + 0.3 = 0.3 / 4.7
+x C₂H₆O₂ = 0.07
+Question 19: Molality: It is defined as the no. of moles of solute by no. of moles of solvent in Kg.
+Molality is preferred over molarity for expressing the concentration of a solution because molality don't depent depend on temperature where as molarity does.
+Question 20: Raoult's Law: According to this law, partial pressure of as non-volatile liquid is directly proportional to mole fraction of the particular liquid.
+PA(solvent) = P°A xA
+P(solute) = P°B xB
+P = PA + PA
+Ptotal = P°A xA + P°B xB
+= P°A (1-xB) + P°B xB
+= P°A - P°A xB + P°B xB
+Ptotal = P°A + (P°B - P°A) xB
+Question 21: NO ANSWER PROVIDED
+Question 22: Non-ideal soln are those solutions which doesn't obey raoult's law.
+Positive Deviation:- The solution in which A-B interactions are less than A-A or B-B interactions.
+ΔH mix > 0, ΔVmix > 0
+E.g.: Acetone + Benzene
+Negative Deviation:- The solution in which A-B interaction are less th more than A-A or B-B interactions.
+ΔHmix < 0, ΔVmix < 0.
+E.g: Water + Acetone
+Question 23: Three reasons why osmotic pressure is preferred over other colligative properties to determining the molar mass of macromolecules:-
+Question 24: C₆H₁₂O₆
+G.M=18g
+M.M=180g/moles
+no. of moles = 18 / 180 10 = 0.1 mol
+m= 0.1 X 1 = 0.1m
+ΔTb = Kb m
+ΔTb = 0.52 X 0.1
+ΔTb = 0.052K
+ΔT°b = 373.15K
+Tb = ΔT°b + ΔTb
+Tb = 373.15 + 0.052
+Tb = 373.202 K
+Question 25: Van't Hoff Factor(i): Observed value / Actual value
+C= 0.01 M
+π=0.293
+T= 25°C = 298 K
+R= 0.082
+π = iCRT
+0.293 = (i) (0.01) (0.082) (298)
+i = 0.293 / (0.01)(0.082)(298) = 29.3 X 10⁻² / 2343.6 X 10⁻⁴ = 29.3 X 10² / 2343.6
+i = 29.3 X 10² / 23.4 X 10² = 1.5
+α = i-1 / n-1
+α = 1.5 - 1 / 2-1
+α = 0.5 / 1
+α = 0.5
+Question 26: Azeotropes: Azeotropes are binary solutions which remains same at vapour phase and boiling boiling phase. As temperature increases they boils at constant temperature.
+Minimum boiling Azeotropes: The solutions which shows large positive deviation from from Raoult's Law are called minimum boiling azeotropes.
+E.g.: Ethanol [95%] + Water [5%]
+Maximum boiling Azeotropes: The solutions which shows large negative deviation from Raoult's Law are called maximum boiling azeotropes.
+E.g.: Acetone [68%] + Water [32%], H₂O [22.22%] + HCl [77.78]
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: Case Study:
+(i) CaCl₂ is a salt as spreading the salt on snow helps in the snow to melting of snow.
+(ii) NaCl will be more effective in clearing snow at lower temperature.
+(iii)
+Question 30: Case Study:
+(i) Henry's Law: It states the vapour pressure of gas is directly proportional to mole fraction of its solution.
+(ii) Because Helium is a least soluble gas and doesn't form bubbles in blood. Oxygen is tanks are filled with 11.7% He, 56.2% N₂ and 32.1% O₂ because taking pure oxygen will harm the body.
+(iii) As we move to high altitude the atomic pressure increases. That's why people living at high altitude suffers from anoxia.
+Question 31: NO ANSWER PROVIDED
+Question 32: (a) Raoult's Law: According to this law, partial pressure of two volatile liquids is directly proportional to mole fraction of the particular liquid.
+(b) [A graph is shown with 'Vapour Pressure' on the y-axis and 'Mole Fraction' on the x-axis. The x-axis begins at a point labeled 'xA=1, xB=0' and ends at a point labeled 'xA=0, xB=1'. From a point PA on the y-axis, a straight line labeled 'PA xA' slopes down to the endpoint of the x-axis. From the start point of the x-axis, a straight line labeled 'PB xB' slopes up to a point PB. A straight line labeled 'Ptotal' connects points PA and PB.]

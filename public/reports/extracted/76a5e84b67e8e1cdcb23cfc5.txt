@@ -1,0 +1,82 @@
+Question 1: Principal focal is the half of focal lengter.
+Question 2: -1
+Question 3: 10
+Question 4: Convex
+Question 5: Speed of light in any medium Speed of light in vacum.
+Question 6: C = 3 x 10⁸
+Question 7: -0.5
+Question 8: Sin i / Sin r = constant
+Question 9: Change in the medium
+Question 10: Concave
+Question 11: . The reflected ray, incident ray and the normal are lie on the same plane
+. Angle of Incident is equal to angle of reflection
+∠i = ∠r
+Question 12: Real image
+. Most of time real image is formed in concave mirror.
+Virtual image
+. Most of time Virtual image is formed in Convex mirror
+Question 13: Object at C
+[A ray diagram is drawn for a concave mirror with the object at C.]
+- Real
+- Inverted
+- Same in size.
+- Image form at C
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: f = +15 cm
+v = 10cm
+u = ?
+M = ?
+1/f = 1/v - 1/u
+1/15 = 1/10 - 1/u
+1/u = 1/10 + 1/15
+1/u = (3+2)/30 = 5/30 = 1/6
+u = 6
+Magnification
+M = v/u = 10/-6 = 5/-3
+M = 5/3
+Question 17: NO ANSWER PROVIDED
+Question 18: u = -20
+r = -30 cm
+f = ?
+v = ?
+f = r/2 = -30/2 = -15
+1/f = 1/v + 1/u
+1/-15 = 1/v + 1/-20 . Image is virtual
+1/v = 1/15 + 1/20
+1/v = (4-3)/60 = 1/60
+v = 60
+Question 19: The law of refraction of light
+. the angel of incident, the angel of refraktion and normal all die on same plane.
+. Snell's law
+refractive index of water = 4/3
+" " " glass = 3/2
+Question 20: NO ANSWER PROVIDED
+Question 21: a)
+. Concave Mirror: . object is always negitive.
+. Image is positive
+. focal length is negati
+. Convex mirror: . object is always negative
+. Image is positive
+. focal lengte is negative
+b)
+u = -25 cm
+f = 15 cm
+v = ?
+1/f = 1/v + 1/u
+1/15 = 1/v + 1/-25
+1/v = 1/15 + 1/25
+1/v = (5+3)/75 = 8/75
+v = -37.5
+Question 22: a)
+[A ray diagram for a convex mirror is drawn.]
+due to large surface area convex mirrors is preffered for rearview mirrors in motars Cars
+b)
+f = -20 cm
+u = -10 cm
+v = ?
+1/f = 1/v - 1/u
+1/-20 = 1/v - 1/-10
+1/v = 1/20 + 1/10
+(1+2)/20 = 3/20
+Question 23: NO ANSWER PROVIDED

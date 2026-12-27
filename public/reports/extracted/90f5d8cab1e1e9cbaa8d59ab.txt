@@ -1,0 +1,58 @@
+Question 1: B
+Question 2: A
+Question 3: A
+Question 4: C
+Question 5: D
+Question 6: C
+Question 7: C
+Question 8: B
+Question 9: A
+Question 10: A
+Question 11: A
+Question 12: A
+Question 13: Transition elements exhibit variable oxidation state due to presence of unfilled d-orbital. The element showing the maximum number of oxidation state in 3d series: Mangenese (Mn) from +2 to +7.
+Question 14: To calculate the Spin-only magnetic moment of an M2+ ion (Z=27) in an aqueous Solution:-
+M = √n(n+2)
+M = √5(5+2)
+M = √35 + 10
+M = √35
+M = 5.38 B.M.
+Question 15: Cu⁺ salts are colourless, whereas Cu²⁺ Salls are Coloured in aqueous Solution :-
++ Cu⁺ Salt is colourless because, there is no unpaired electron present in its d-orbital.
+- Cu²⁺ Salts are coloured due to presence of unpaired electrons.
+Question 16: Interstitial Compounds:-
+Transition elements exhibits partiall Space between the Compound. Same elements, atoms like, Hydrogen, Nitrogen, Carbon gets filled between those spaces forming the Interstitial Compounds.
+Question 17: Enthalpy of atomisation of zinc is the Lowest in the 3d Series: due to fullfiled d-orbitals.
+Transition metals and their many compound's acts as a good Catalyst due to d-d interaction, as the d-orbital is unfilled.
+Question 18: The E°(M²⁺/M) value for Copper is positive (+0.34V) due to its presence on oxidising position.
+ii, Cr²⁺ is a strong reducing agent whereas Mn³⁺ is a strong oxidising agent, even though both have a d⁴ electronic Configuration, because Cr²⁺: Loses electrons whereas Mn³⁺ gains electrons.
+b) Cr²⁺ is a strong reducing agent because by giving a small amount of energy 4s orbitals gets its electrons.
+Mn³⁺ is a highly stable metal with 4s²3d⁵. It requires high amount of energy to remove electrons, therefore it is a strong oxidising agent.
+Question 19: The highest oxidation state of a transition metal is usually exhibited in its oxides and oxoanions, due to the presence of unfilled d-orbitals. Therefore, they require higher amount of energy for the removal of electron. The ability of oxygen
+(b) - The ability of oxygen to stabilise higher oxidation states exceeds that of Fluorine because oxygen can form two bonds at a time. Whereas fluorine can form only one bond.
+(c) - CrO₄²⁻ is yellow while Cr₂O₇²⁻ is orange and they' are interconvertible because of the presence of no. of oxygen atoms.
+(a) Cu²⁺: [Ar] 4s⁰3d⁹ /
+Mn³⁺: [Ar] 4s⁰3d⁴
+Question 20: Balanced ionic equations for the reactions when potassium Dichromate permanganate (KMnO₄) is used as an oxidising agent in an acidic medium with:
+Question 21: NO ANSWER PROVIDED
+Question 22: The d-block elements exhibit characterstic properties due to the progressive filling of the d-orbitals. The atomic radii of transition metals decreases with an increase in atomic num; but this decrease becomes less pronounced in the middle of the Series. Furthermore, the first ionisation enthalpies generally increase along the Series, but the Second ionisation enthalpies show an unusual trend, particularly for Cr and Cu. Therefore the atomic radii of the 3d Series elements from Scandium (Sc) to zinc (Zn) increases with the increase in atomic number.
+Question 23: Case study 1: Trends in Properties of the 3d Series:-
+c) The decrease in atomic radii become Less pronounced in the middle of the 3d Series:
+aa. TItanium
+bb. The Second ionisation enthalpies of Cr and Cu unusually high as compared to their neighbours, the first ionisation enthalpies generally increases along the Series, but the Second ionisation enthalpies show an unusual trend.
+Question 24: Case Study : 2: Potassium Permanganate
+Question 25: (a) Due to the presence unfilled electrons in the d-orbitals.
+(b) Due to the absence of unpaired electrons.
+(c) Mn²⁺ is Half filled whereas Fe²⁺ is Less Filled
+(d) Due to its oxidising position.
+Question 26: MnO₂ + Na₂SO₄ ->
+① Manganate:
+[Drawing of a tetrahedral Manganate ion, MnO₄²⁻]
+Tetrahedral Shape
+Green Colour
+Paramanganate
+- Permanganate Ions: -
+[Drawing of a tetrahedral Permanganate ion, MnO₄⁻]
+Tetrahedral Shape
+Purple Colour
+Diamagnatic

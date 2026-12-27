@@ -1,0 +1,115 @@
+Question 1: Dimensional formula of the Universal law of Gravitation -> M⁻¹L³T⁻² [M⁻¹L³T⁻²]
+Value -> 6.67x10⁻¹¹ Nm² / Kg²
+
+Question 2: Acceleration due to gravity.
+Acceleration due to gravity is the uniform force through which the body attract towards the earth.
+
+Question 3: Escape Velocity is the minimum velocity, speed & unpowered object needs to break free from the gravitational force of a stellar body or a planet.
+
+Question 4: Kepler's First law of planetary motion
+A Kepler's first law is the law of orbitals in it. Every planet moves around the sun in an elliptical path.
+
+Question 5: universal law of Gravitation.
+It is the force through which the body is attracted towards the earth.
+F ∝ 1/r² --①
+F ∝ M₁M₂ --②
+from ① & ②
+F ∝ M₁M₂/r²
+F = G M₁M₂/r² Hence prooved!
+Here G is universal gravitational constant. ... 6.67x10⁻¹¹ Nm²/kg²
+
+Question 6: 
+Mass
+-> It is a scalar quantity.
+-> It's S.I unit is kg
+-> It doesnt changes from place to place
+-> It is the actual mass of the body
+
+Weight
+It is a vector quantity.
+It's S.I unit is Newton.
+It changes from place to place
+It is the force through the body towards the earth.
+
+Question 7: 
+Geostationery
+-> These satellites revolve around the earth.
+-> These can revolve at the height of 36000 km.
+
+Polar
+These satellites revolves around the poles of the earth.
+These will revolve as much lower as they can.
+
+Question 8: Graph Showing the variation of accⁿ due to gravity with distance.
+[A graph is drawn with the y-axis labeled 'accⁿ' and the x-axis labeled 'distance'. The curve starts at the origin, increases linearly to a peak, and then decreases, approaching the x-axis asymptotically.]
+
+Question 9: Orbital Velocity of Satellite
+F = GMm/r² = m V²/r
+F = GM/r = V²
+V² = GM/r
+V = √GM/r
+
+Question 10: Gravitational Potential Energy
+dW = F.dx (crossed out)
+dW = F.dx cos 180° (crossed out)
+dW = -F.dx (crossed out)
+cos 180° = -1
+dW = F⃗ ⋅ dx⃗
+dW = F dx cos 180°
+dW = -F ⋅ dx
+Cos 180° = -1
+F = GMm/r²
+Integration
+∫₀^u dW = ∫_∞^r +GMm/r² dx
+∫₀^u dW = GMm ∫_∞^r 1/r² dx
+dW = GMm ∫_∞^r dx r⁻²
+dW = GMm [x⁻²⁺¹ / -2+1]_∞^r
+dW = GMm [x⁻¹ / -1]_∞^r
+dW = GMm [-1/3]_∞^r
+dW = GMm [-1/r - 1/∞]
+
+Question 11: 
+[A diagram shows a large circle representing a celestial body with mass M and radius R. A smaller object of mass m is at a height h above the surface.]
+F = GMm / (R+h)²
+a = GM / R²(1+h/R)²
+a = GM/R² x (1+h/R)⁻²
+(1+x)ⁿ = 1+nx
+g = g₀(1 - 2h/R)
+g = GM/R²
+g -> accⁿ. height
+
+Question 12: 
+[A diagram shows two concentric circles, with the inner circle having a radius representing (R-d).]
+M / (4/3)πR³ = M' / (4/3)π(R-d)³
+M/R³ = M'/(R-d)³
+M' = M(R-d)³ / R³
+g' = (M(R-d)³ / R³) / (R-d)²
+g' = GM(R-d) / R³
+g' = GM(R-d) / R²R
+
+Question 13: Kepler's Law of Orbitals
+-> First law.
+Law of Orbitals - Every planet moves towards around the sun in an elliptical path.
+-> Second law.
+Law of Equilibrium - In it the equilibrius passes in equal area in the equal intervals of time.
+-> Third law.
+Law of periods - It is the square of the period directly proportional to the cube of the semi orbitals.
+
+Question a: E.A = P.E + K.E
+E.A = O + K.E
+E.A = 1/2 mv²
+[A sinusoidal wave diagram is shown with points A, B, A at the peaks.]
+E.A = P.E = A.
+E_A = E_B
+
+Question b: F = GMm / R²
+Net force towards the centre of Earth
+F_c = mrω²(90-λ)
+Net force towards the centre of Earth
+F_c = mrω²(90-λ) = mrω²cos²λ
+F_net = mg - F_c cosλ
+F = mg - mRω²cos²λ
+mg' = m(g - Rω²cos²λ)
+λ = cos 90° -> 0
+g' = g - 0
+(g' = g)

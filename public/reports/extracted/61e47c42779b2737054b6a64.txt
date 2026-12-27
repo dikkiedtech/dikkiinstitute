@@ -1,0 +1,11 @@
+Question 1: It is the term that used to escape the electron from metal surface is called a Work function. Its S.I unit is Joule (J) It is measured by (eV).
+Question 2: NO ANSWER PROVIDED
+Question 3: R.E => e. Vo K.E => 1.6x10⁻¹⁹x1.5 = 2.4X10⁻¹⁹ J
+Question 4: (a) Maximum Kinetic energy remain unchange. It depends on Frequency. (b) Photoelectric Current is double.
+Question 5: Microscopic object has large mass. A large mass makes de-brogle Wavelength Very Smooth
+Question 6: An Electron revolves only in orbit where its angular momentum is integral multiple of nh / 2π.
+Question 7: It indicates that the electron is bound to the nucleus. So energy must be supplied from outside to remove a electron from the atom.
+Question 8: The minimum energy required to remove an electron completely from it's ground state to infinity.
+Question 9: D = 1 / 4πε₀ x Ze²Cotθ/2 / K
+Question 10: 1:-1
+Question 11: [GRAPH] A graph with the Y-axis labeled "Photoelectric Current" and the X-axis labeled "Intensity of light". A straight line originates at the origin and slopes upwards to the right.

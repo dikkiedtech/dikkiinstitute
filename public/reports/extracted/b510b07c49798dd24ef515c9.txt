@@ -1,0 +1,25 @@
+Question 1: (b) 12π Ans
+Question 2: (b) Strictly decreasing On R
+Question 3: (a) 1.4 π cm/c.
+Question 4: F(x) => x² - 4x + 6 f'(x) => 2x - 4 (b) (2, ∞)
+Question 5: (c) 900 cm³/s
+Question 6: y => x² e⁻ˣ Ans 6 (a)
+Question 7: (d) 208
+Question 8: (C)
+Question 9: (d)
+Question 10: (d)
+Question 11: (A)
+Question 12: (A)
+Question 13: f(x) => 10 - 6x - 2x² f'(x) => 0 - 6 - 4x f'(x) => -6 - 4x f'(x) => -2(3 + 2x) Strictly increasing on :- x > -3/2 Strictly Decⁿ on :- x < -3/2
+Question 14: 6y => x³+2 y=8x 6(8x) => x³+2 48x => x³+2 f'(x) x³+2-48x=0
+Question 15: f(x) => e²ˣ f'(x) => 2e²ˣ Strictly increasing on (-∞, ∞)
+Question 16: Given :- Diameter => 3/2 (2x+1) radius => 3/4 (2x+1) Now, volume of Sphere => 4/3 πr³ v => 4/3 π (3/4 (2x+1))³ v => 4/3 π x 27/64 (2x+1)³ v => 9/16 π (2x+1)³ dv/dx => 9/16 π . 3(2x+1)² dv/dt => 27π/16 (4x²+1+4x)
+Question 17: Section-C Given:- dv/dt => 12 cm³/s h => 4 cm h => 1/6 r r => 6h Volume of cone => 1/3 πr²h v => 1/3 π (6h)² h v => 36/3 π h³ v => 12π h³ dv/dt => 36πh² dh/dt Now, 12 => 36π x 16 x dh/dt dh/dt => 12/(36π x 16) dh/dt => 1/48π ans
+Question 18: NO ANSWER PROVIDED
+Question 19: F(x) => Sinx + cosx f'(x) => cosx - Sinx f'(x) > 0 cosx - Sinx > 0 Strictly incⁿ on :- (0, π/2) U (5π/2, 2π) Strictly Decⁿ on :- (π/2, 5π/2)
+Question 20: F(x) => (x+1)³(x-3)³ f'(x) => (x+1)³ 3(x-3)² + (x-3)³ 3(x+1)² => 3(x-3)²(x+1)² [x+1+x-3] => 3(x-3)²(x+1)² (2x+2) Strictly incⁿ on :- x > 1 excluding 3 Strictly decreasing on x < 1 excluding -1.
+Question 21: section-D y => 4sinθ / (2+cosθ) dy/dθ => 4[ (2+cosθ) x cosθ + sinθ(0-sinθ) ] / ( (2+cosθ)² ) dy/dθ => 4 [ 2cosθ + cos²θ + sin²θ ] / ( (2+cosθ)² ) dy/dθ => 4 [ (2cosθ + 1) / ( (2+cosθ)² ) ] Here, cosθ is increasing function if θ ∈ (0, π/2) Ans
+Question 22: Section-D Given:- dx/dt => -5 cm/min dy/dt => +4 cm/min x => 8 cm , y => 6cm (i) Perimeter => 2(x+y) dP/dt => 2(dx/dt + dy/dt) => 2(-5+4) => -2 cm/min (ii) area => xy dA/dt => x dy/dt + y dx/dt => 8x4 + 6x-5 => 32 - 30 => 2 • Area increasing because dA/dt > 0.
+Question 23: R(x) => 100x - 2x² (i) x => 10 R'(x) => 100 - 4x => 100 - 40 => 60 Ans (ii) C(x) => 20x + 100 C'(x) => 20 + 0 => 20 Ans
+Question 24: N(t) => 10t³ - 15t² + 500 (i) N'(t)/dt => 30t² - 30t (ii) t => 2 => 30x4 - 30x2 => 120 - 60 => 60 Ans
+Question 25: Section-E Given dr/dt => 5 cm/s (i) dC/dt => 2π dr/dt => 2π x 5 => 10π Ans (ii) dA/dt => 2πr => 2π x 8 => 16π ans (iii) Given dA/dt => 200π 2πr dr/dt => 200π r => 100 cm Ans

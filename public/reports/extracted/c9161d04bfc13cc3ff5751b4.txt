@@ -1,0 +1,209 @@
+Question 1: sin⁻¹(-√3/2) = -π/3
+(a) -π/3
+Question 2: -1 ≤ 2x-1 ≤ 1
+-1+1 ≤ 2x-1+1 ≤ 1+1
+0 ≤ 2x ≤ 2
+0/2 ≤ 2x/2 ≤ 2/2
+0 ≤ x ≤ 1
+(a) [0,1]
+Question 3: d [-π/2, π/2]
+Question 4: (a) cos⁻¹(Cos 7π/6)
+Cos⁻¹ Cos (6π+π)/6
+Cos⁻¹ Cos (π+π/6)
+π - π/6 = 5π/6
+Question 5: tan⁻¹(√3) - sec⁻¹(-2)
+tan⁻¹ tan π/3 - sec⁻¹ sec(π - π/3)
+π/3 - 2π/3 = -π/3
+(b) -π/3
+Question 6: (b) (0, π)
+Question 7: (a) a linear function to be optimised.
+Question 8: (a) Corner points of feasible region.
+Question 9: (a) extends indefinitely in any direction
+Question 10: (d) 22
+Question 11: (c) no solution
+Question 12: (d) Bounded contrast
+Question 13: tan⁻¹(-1) + Cos⁻¹(-1/√2)
+-π/4 + π - π/4
+(-π+3π-π)/4
+-π+2π/4 = π/4
+Question 14: f(x) = sin⁻¹√x+1
+0 ≤ √x+1 ≤ 1
+Square on both side
+0² ≤ x+1 ≤ 1
+Subtract one on both side
+0-1 ≤ x+1-1 ≤ 1-1
+-1 ≤ x ≤ 0
+[-1,0] are domain of the function.
+Question 15: sin(π/3 - sin⁻¹(-1/2))
+sin(π/3 - sin⁻¹ sin(-π/6))
+sin(π/3 + π/6)
+sin((2π+π)/6)
+sin(3π/6₂)
+sin(π/2)
+=1
+Question 16: z = 11x+7y
+x ≤ 3
+y ≤ 2
+Graph with corner points (0,0), (0,2), (3,0).
+Table of corner points and values:
+(0,0) 0
+(3,0) 33
+(0,2) 14
+Maximise
+33 is maximise value
+Question 17: let the first model be=x
+let the second model be=y
+2x + 3y = 12
+Table of values: x: 0, 6; y: 4, 0
+Graph of line passing through (0,4) and (6,0).
+Question 18: Cos⁻¹(1/2) + 2sin⁻¹(1/2) + tan⁻¹(tan3π/4)
+I
+for the first Cos⁻¹(1/2)
+Cos⁻¹ Cos(π/3) = π/3 --- ①
+II
+for II 2sin⁻¹ 1/2
+2sin⁻¹ sin π/6 = π/3 --- ②
+III
+for III tan⁻¹(tan 3π/4)
+tan⁻¹ tan(4π-π)/4
+tan⁻¹ tan(π-π/4) = -π/4 --- ③
+π/3 + π/3 - π/4
+(4π+4π-3π)/12 = (8π-3π)/12 = 5π/12
+Question 19: f(x) = Cosec⁻¹x.
+domain = R - (-1,1)
+range = (-π/2, π/2) - {0}
+Cosec⁻¹(-√2).
+R - [-1 ≤ -√2 ≤ 1]
+Square both side
+R [1 ≤ 2 ≤ 1]
+Question 20: Z = 4x+y
+x+y ≤ 50 -- ①
+3x+y ≤ 90 -- ②
+for, x+y=50 Table: x:0,50; y:50,0
+for 3x+y=90 Table: x:0,0; y:90,30 (Error in table, should be x:0,30; y:90,0)
+Graph with feasible region.
+apply elimination on ① and ②
+3x+y=90
+x+y=50
+2x = 40
+x=20
+put value of x=20 in eq ①
+y=30
+Table of corner points and values:
+0,0 0
+0,50 50
+20,30 110
+0,30 30
+Maximise
+110 is the maximise value.
+Question 21: Z = 200x + 500y
+x+2y ≥ 10 ①
+3x+4y ≤ 24 ②
+for x+2y=10 Table: x:0,10; y:5,0
+for 3x+4y=24 Table: x:0,8; y:6,0
+Graph with feasible region.
+elimination on ① and ②
+3x+4y=24
+x+2y=10 x 2
+3x+4y=24
+2x+4y=20
+x=4
+put value of x=4 in ①
+4+2y=10, y=3
+Table of corner points and values:
+0,5 2500
+0,6 3000
+4,3 2300
+Minimise
+2300 is the minimise value
+Question 22: NO ANSWER PROVIDED
+Question 23: i) sin⁻¹(sin 2π/3)
+sin⁻¹ sin(3π-π)/3
+sin⁻¹ sin(π-π/3)
+-(-π/3) = π/3
+ii) Cos⁻¹(Cos 13π/6)
+Cos⁻¹{Cos(12π-π/6)}
+Cos⁻¹ Cos(2π+π/6)
+π-π/6 = 5π-π/6 = 5π/6
+iii) tan⁻¹(tan 7π/6)
+tan⁻¹ tan(6π+π)/6
+tan⁻¹ tan(π+π/6)
+=π/6
+iv) f(x) = sec⁻¹(2x+1)
+R - [-1 ≥ 2x+1 ≤ 1]
+sub one on both side
+R - [-1-1 ≥ 2x+1-1 ≤ 1-1]
+R - [-2 ≥ 2x ≤ 0]
+divide 2 on both side
+R - [-1 ≥ x ≤ 0]
+Hence domain is [∞, -1] U [0, ∞]
+Question 24: Model A
+required
+Let the ? labour hours = x
+Let the finishing Labour hours = ?
+labour hours = 9x+12y=180
+1x+3y=30
+for 9x+12y=180 Table: x:0,60; y:10,0
+for 1x+3y=30 Table: x:0,30; y:10,0
+Graph with feasible region.
+Z = 8000x + 12000y
+Table of corner points and values:
+0,10 120000
+0,0 0
+20,0 160000
+160000 is the maximise value
+Question 25: Vitamin A = 2x+ly=8 -- ①
+Vitamin B = 1x+2y=10 -- ②
+for 2x+ly=8 Table: x:0,4; y:8,0
+for 1x+2y=10 Table: x:0,10; y:5,0
+Graph with feasible region.
+elimination on ① and ②
+2x+ly=8 x 2
+1x+2y=10
+4x+2y=16
+1x+2y=10
+3x = 6
+x=2
+y=4
+Z=50x+70y
+Table of corner points and values:
+0,0 0
+2,4 380
+0,5 350
+4,0 200
+minimise
+200 is the minimise
+Question 26: i) θ = sin⁻¹(h/L)
+θ = sin⁻¹(5/10)
+θ = sin⁻¹ 1/2
+θ = sin⁻¹ sin π/6
+θ = π/6
+ii) domain: [-1,1]
+range: [-π/2, π/2]
+iii) α = Cos⁻¹(-1/2) + Sin⁻¹(-1/2)
+Cos⁻¹(cos(π-π/3)) + sin⁻¹(-sin π/6)
+(3π-π)/3 - π/6
+2π/3 - π/6 = (4π-π)/6 = 3π/6 = π/2
+in radians, π/2
+Question 27: i) 20x + 10y ≤ 400 Table: x:0,20; y:40,0
+15x + 15y ≤ 450 Table: x:0,30; y:30,0
+points are (0,40) and (20,0)
+ii) Graph with feasible region.
+elimination
+15x + 15y = 450 x 10
+20x + 10y = 400 x 15
+150x + 150y = 4500
+300x + 150y = 6000
+-150x = -1500
+x=10
+put x=10 in --①
+15(10) + 15y = 450
+15y = 450-150
+15y = 300
+y=20
+point of intersection is (10,20)
+iii) Table of corner points and values:
+0,30 7500
+10,20 5000
+0,40 10000
+(0,40) 10000 is maximise

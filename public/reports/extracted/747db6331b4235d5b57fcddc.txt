@@ -1,0 +1,65 @@
+Question 1: (A)= (n-1)d¹⁻¹⁰ns⁰⁻²
+Question 2: (c) = Sc³⁺
+Question 3: (A) = 5.92 BM
+Question 4: (c)=manganese (Mn)
+Question 5: (c) = Zr and Hf have almost identical atomic radii.
+Question 6: (A) = lanthanoid metals.
+Question 7: (B) = V₂O₅
+Question 8: (B)= +3
+Question 9: (A) = Both Assertion and Reason are true, and R is the correct explanation of A.
+Question 10: (D) = A is false, but R is true
+Question 11: (A) = Both Assertion and Reason are true and R is the correct explanation of A.
+Question 12: (A) = Both Assertion and Reason are true, and R is the correct explanation of A.
+Question 13: Transition metals and their Compound are excellent Catalyst because they can lower the activation energy of chemical rxn and provide an alternative pathway for the rxn to occur.
+Variable oxidation state-transition metals have partially filled d-orbitals allowing them to lose, gain or sharing varying no of electrons.
+They have vacant d-orbital or active surface sites that allow them to coordinate and losely bind reactant molecules.
+Question 14: μ = √n(n+2) BM
+μ = √3(3+2) = √3x5 = √15
+≈ 3.87BM
+Question 15: i) Transition elements exhibit Variable oxidation state because ns and (n-1) electron of transition metal have very little difference in energies. Hence both can participate in bonding which results in Variable oxidation state when 'ns' electron takes part in bonding.
+ii) It is due to the strong metallic bonding and additional covalent bonding b/w the atoms of the d-block element. metallic bonding is due to their small size while covalent bonding is due to d-d overlaping.
+Question 16: The overall decrease in atomic and ionic radii from lanthanum to lutetium is a unique feature in the chemistry of the lanthanoids. This steady decrease in atomic and ionic size with the increase in atomic number is called - lanthanoid Contraction.
+→ Consequence -
+It Causes the radii of the member of the third transition series to be very similar to those of the corresponding members of the second series. The almost identical radii of Zr (160pm) and Hf (159pm), have almost similar size.
+Difficulty in separation of lanthanoids.
+Question 17: a) Cu⁺ ions or upraves are unstable in aqueous solution and spontaneously undergo a disproportion rxn.
+2Cu⁺(aq) → Cu²⁺(aq) + Cu(s)
+→ Disproportion- A single Cu⁺ ion is oxidized to Cu²⁺ and reduced to solid copper metal.
+Hydration enthalpy vs ionisation enthalpy Although it takes extra energy to move one - from Cu⁺ to form Cu²⁺.
+Higher stability of Cu²⁺.
+b) Transition Metal show their highest oxidation state in oxides and flourides for the following key reasons -
+flourine (F) is the most electronegative element in the periodic table and oxygen is the second most electronegative. because of this electronegativity they passes strong oxidizing power, enabling them to pull the share min no of valance e⁻ from the transition metal.
+Transition metals readily form interstitial compound because they have large metallic crystal lattices with empty space called interstial sites or voids, which can easily trap the atom.
+Question 18: a) electric configuration
+• Lanthanoids - General electronic configuration [Xe] 4f¹⁻¹⁴ 5d⁰⁻¹ 6s². The 4f orbitals are deeply buried inside the atom and do not participate in bonding to a large extent.
+• Actinoids - General electronic configuration is [Rn] 5f¹⁻¹⁴ 6d⁰⁻¹ 7s². The 5f orbital extend further from the nucleus than 4f - orbitals.
+b) oxidation states
+• lanthanoids - The principal and most stable oxidation state is +3. They occasionally show +2 or +4 state. When doing so provides stable empty.
+• Actinoids - They exhibit a much greater and more variable range of oxidation states.
+c) chemical reactivity -
+• lanthanoids - They are electro-positive and reactive, though less so the actinoids.
+• Actinoids - They are deemed more electro-positive and chemically reactive.
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: i) Because the increase in nuclear charge is longer balanced by the sheilding effect of the added 3d electrons. Hence atomic radii remains almost constant
+ii) The enthalpy of hydration of is not sufficient to compensate for the high enthalpy of atomisation and ionisation of copper therefore reduction of Cu is favourable
+iii) Cr: que election, has a stable half-filled configuration Removing the seconde disturbs this stable configuration eromore enegy required
+cu: It electronic configuration is. After losing one electron it's a stable completely filled
+Question 23: a) Preparation of potassium permanganate is prepared by fusion of MnO₂ with an alkali metal hydroxide and oxidizing agent like KNO₃.
+2MnO₂ + 4KOH + O₂ → 2K₂MnO₄ + 2H₂O
+This produced the dark green K₂MnO₄ which dispropotinates in a neutral or acidic solution to give permanganate
+3MnO₄²⁻ + 4H⁺ → 2MnO₄⁻ + 2H₂O
+b) The structure of manganate-
+• Tetrahedral shape
+• Green in colour
+• The π-bonding takes place by overlap of p-orbitals of oxygen when d-orbitals of Manganese.
+• The green manganate is paramagnetic because of one unpaired electron.
+→ structure of permanganate-
+• Tetrahedral shape
+• purple in colour
+• The π-bonding takes place by overlap of p-orbitals of anxygen with-d-orbitals of Manganese.
+• The purple manganate is diamagnetic is due to absence of unpaired electrons.
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: Actinoids Contraction is greater from element to element than lanthanoid Contraction due to poor shilling by 5f-electron in actinoid than that 4f-electrons in the lanthanoide.

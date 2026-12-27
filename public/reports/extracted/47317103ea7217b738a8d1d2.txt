@@ -1,0 +1,123 @@
+Question 1: Im 1820, Hana christian observed that the electric circuits were persoducing magnetic field by giving them charge & a compass was near to it showing deflection.
+Question 2: Lorentz force =) q=(E + (v x B))
+Question 3: when the θ is stationary or θ is parallel or anit parallel.
+Question 4: Fwd cos 90' = where waledone = 0
+Question 5: a) amangle of 90' = circular shape
+b) helical shape
+Question 6: The magnetic force is perpendicular to the ad vector of I.
+Question 7: SI unit = Am²
+Question 8: Radial magnetic field in a moving coil galvanometer works parallel so that θ=90, co sin 90 = (1), keeping constant all all the method constant
+Question 9: moving coil galvanometer can be converted into ammotier, we have to attach a lower resistance called shut Shunt to it. in parallel.
+Question 10: voltameter is parallel to current constant, For this it must have a high electrical resistance to produce a negotiable current.
+Question 11: Sec-B
+Biot-savart, Law =) I
+In CBSL), The magnetic Field produced by an de length element is =) r
+Directly proportional to the (I).
+dB ∝ I -1)
+Directly proportional to the (dl).
+dB ∝ dl -2)
+Directly proportional to the (sinθ)
+inversely dB ∝ sinθ -3)
+Directly proportional to the (r²)
+dB ∝ 1/r² -4)
+By combining (-1, -2, -3, -4)
+=> dB ∝ I dl sinθ / r²
+=> dB = K I dl sinθ / r²
+K = μ₀/4π = 10⁻⁷ Am⁻¹
+dB = μ₀/4π . I dl sinθ / r² (μ₀ which is permeability)
+Question 12: Magnetic field =) It is a vector unit like (I l B).
+Electric field =) It is a scalar quantity like (qE).
+Question 13: Ampere's circuital Law =) It is the integral derivative which is equals to the force surrounding in a circular loop producted by M.
+∮B.dl = M.
+=> Proof..
+=> ∮B.dl (Ampere circuital law)
+B ∫dl
+M. (2πr)
+2πr
+=> M.I
+Question 14: Parallel wires carrying currents in the same direction attracts each other because there magnetic field's are touching each other wires by right hand thumb rule current is ⊥ to Magnetic field; Anti-parallel currents will repel each other because the all of the stops will get reversed
+Question 15: current sensitivity:-) It is the deflection per unit current.
+deflection -> α
+current -> I
+Current sensitivity = α/I = G
+where G is galvanometer constant
+where G = BNA/K
+α/I = G = BNA/K
+=> The current sensitivity can be increased by increasing the no of turns etc..
+Question 16: Increasing the current sensitivity means N=2N, R=2R, as length will get doubled
+voltage sensitivity..
+is equal to =) V/IR
+=> α/IR
+= α/I x 1/R
+= C.S. = G => BNA/KR
+=> B(2N)A/K(2R) = no change in voltage sensitivity
+Question 17: Shunt =) It is a low resistance attached parallely to galvanometer to convert it to ammeter.
+Shunt prevents high currents to a galvanometer from high current contact, if high current is contacted with galvanometer, it will get stop working & will destroy.
+Question 18: -> By Biot sevart's by biot svarts
+BY BIOT SVARTS LAW =)
+dB =) μ₀ I dl sinθ / 4πr²
+=> dB => μ₀ I dl sin 90 / 4πr²
+=> dB =) μ₀ I dl / 4πr²
+Integrating bothsides. -)
+=> ∫dB = μ₀I/4πr² ∫dl
+=> B = μ₀I/4πr² (2πr)
+= B = μ₀I / 2r
+Answer
+Question 19: ∮ B . dl = M.
+B∮dl = M.
+B(2πr) = M.I
+Question 20: for wire 1
+FMF = ILB sinθ
+FMF = ILB sin90'
+FMF = ILB
+B = M.I / 2πd
+Note: They are not intersecting but touching each other parallel wires
+Question 21: Construction of moving coil galvanometer
+Working Principle =)
+=> BINA sinθ = Kα
+BINA sin90 = Kα
+BINA = Kα
+α = BINA/K
+α = BNA/K (I)
+=> Role of soft iron core inside the coil.
+=> It gets demagnetize easily
+=> It is ferromagnetic.
+Question 22: a) an ammeter =)
+I = range of current
+Ig =) max current read by galvanometer
+Rg =) Resistance of galvanometer
+(S) =) Shunt (low resistance)
+R = Resitama
+=> I-Ig(S) - R(Rg) = 0
+=> I-Ig(S) = R(Rg)
+=> (S) = R-Rg / I-Ig
+b) an voltmeter =)
+v = voltage
+Ig = max voltage
+Question 23: => dB μ₀ = dB = μ₀ I dl sinθ / 4πr²
+=> μ₀ I dl sin 90' / 4π(r²+a²)
+=> μ₀ I dl / 4π (r²+a²)
+BINA
+Question 24: a) Solenoid =) It is like a electromagnet which acts like a magnet when current passes through it. In this copper coil is insulated on the soft metal so whenever current passed to it, it behaves like a magnet
+-> Magnetic field outside it becomes weaker & weaker, its value always near to 0 or tends to 0 as it gets weak.
+-> The field is strong & uniform inside the magnet (solenoid) because magnetic field lines are near to each other to make strong bonds while outside they are not near to each other that's why they get weak
+b) (A)
+n = no. of turns per unit length
+A = area of cross section
+(ABCD) =) It is an rectangular loop
+=> By Derivation
+Derivation
+By Ampere's circuital Law :-)
+∮ B.dl = M.
+=> ∫A to B B.dl + ∫B to C B.dl + ∫C to D B.dl + ∫D to A B.dl = M.
+=> ∫A to B Bcos90' + ∫B to C Bcos0' + ∫C to D Bcos90' + ∫D to A O = M.
+=> ∫B to C Bdl = M.
+=> answer
+Question 25: (B) Torque derivation =)
+=> (ABCD) =) Rectangular loop
+b = length
+I = current
+B =) uniform magnetic field
+F = ILB sinθ
+F = ILB sin90'
+F = ILB

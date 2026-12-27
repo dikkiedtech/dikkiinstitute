@@ -1,0 +1,101 @@
+Question 1: Glycine
+Question 2: Glycosidic linkage
+Question 3: Bear : foot
+Question 4: Zwitter ion is formed by reaction between (-COOH) when -COOH group loses proton and (-NH₂) group gains a proton.
+Question 5: Sucrose is classified as non-reducing sugar. as it does not have a free reducing groups, they are arranged in a linkage and hence aren't free to reduce.
+Question 6: Both DNA and RNA contain four bases, they have three in common!!! 1) Adenine 2) thiamine 3) cytosine. fourth one is in one of them is uracil and is different in them.
+Question 7: glycogen
+Question 8: Peptide linkage
+Question 9: Fibrous protein
+-> There are straight parallel chains of proteins and are non-branched.
+-> These are water-soluble components.
+-> eg: keratin
+Globular protein
+-> These are branched chains of proteins, a more complex form.
+-> These are non-water soluble components.
+-> eg:
+Question 10: Essential amino acids.
+-> These are the amino acids which cannot be synthesised in the body.
+-> eg: glycine.
+Non-essential amino acids
+-> These are those amino acids which can be synthesised in the body.
+-> eg: Asparectin
+Question 11: (i) CHO | (CHOH)₄ | CH₂OH D-glucose --(HI, Δ)--> CH₃-CH₂-CH₂-CH₂-CH₂-CH₃ n-hexane
+(ii) CHO | (CHOH)₄ | CH₂OH D-glucose --(Br₂ water)--> COOH | (CHOH)₄ | CH₂OH gluconic acid
+Question 12: Nucleoside
+Nucleotide
+Question 13: When we denaturate the protein in its native state by changing the pH or temperature is called the denaturation of proteins.
+Yes, denaturation may affect the primary structure of protein which can even change everything.
+Question 14: (i) Lactose on hydrolysis can give glucose and glucolactose.
+(ii) Maltose on hydroyeis can give two D-glucose.
+Question 15: Water-soluble vitamins: 1) Vitamin C 2) Vitamin B₆
+Fat-soluble vitamins: 1) Vitamin A 2) Vitamin D
+Question 16: The secondary structure of proteins is formed only by red regular folding of primary straight chain of proteins.
+It is of α-helix two types further on the basis of structure:
+1) α-helix structure 2) β-pleated structure.
+[Drawing of an alpha-helix structure] = secondary structure of protein
+α-helix Structure | β-pleated Structure
+1) It is a long straight in parallel chain of folded proteins in helical path. | 1) It is a little more folded Structure of secondary structu-ral form which makes it look like pleats.
+2) It is a simpler structure in secondary structures of proteins. | 2) It is a more complex structure in secondary structure of proteins.
+Question 17: (i) CHO | (CHOH)₄ | CH₂OH D-glucose --(NH₂OH)--> CH=N-OH | (CHOH)₄ | CH₂OH oxime
+This one reaction proves the presence of a carbonyl group in D-glucose. Hence, when D-glucose reacts with hydroxylamine, it forms an oxime.
+(ii) CHO | (CHOH)₄ | CH₂OH D-glucose --(acetic anhydride)--> CHO | (CH-O-C(=O)-CH₃)₄ | CH₂-O-C(=O)-CH₃ glucose pentaacetate
+This reaction! confirms the presence of five (-OH) groups and the product formed in this reaction is highly stable so (-OH) groups which are five are present on five different positions, this is proved by this reaction.
+Question 18: Starch is basically made of a no. of glucose monomers i.e when starch breaks down, it breaks down into a large number of starch d-glucose mole dules linked with each other in glycosidic linkage, as it is a polysaccharide.
+Starch is the storage component of and acts as food storage.
+Cellulose is basically an important component of plants walls. plant's cell wall.
+It is a polysaccharide and when it breaks down in hydrolysis, it gives a number of β-glucose as its monomers, which are linked in peptide linkage to each other.
+Question 19: (i) Anomers are the cyclic stereochemical structures components at C₁ carbon atom of the saccharides.
+examples D-(+)-glucose L-(+)-glucose D-glucose and L-glucose
+In D-glucose, D shows that at the least assymetrical carbon, the position of OH molecule is on the right side and the (+) - denotion shows that it is dextrorotatory.
+Whereas, in L-(+)-glucose, L shows that at the least asymetrical carbon, the position of OH molecule is on the left side and (-)-denotion shows that it is laevorotatory.
+(ii) α-D-glucopyranose.
+[A drawing of the Haworth projection for α-D-glucopyranose is shown.]
+Question 20: DNA
+-> This is deoxyribonucleic acid.
+-> This is composed of a no. of proteins.
+-> It's monomers are linked with glycosidic linkage with two oxygen atoms each.
+-> These are composed of four bases and adenine only combines with thiamine as they forming a double bond and guanine only combines with cytosine as they form a triple bond structure.
+RNA
+-> This is ribonucleic acid.
+-> This is also composed of a no. of proteins.
+-> It's monomers are linked with glycosidic linkage with only one Oxygen atom between.
+-> These are compared to four bases and f adenine only combines with thiamine as they form a double f bond and third one combines with uracil by making triple bond.
+Question 21: (i) Vitamin C is a must vitamin supplied daily in our diet as it is water soluble. vitamin containing citric acid which avoids the deficiency of citrics and it is important for growth and maintenance. It also avoids bloating which eventually keeps us fit and healthy.
+(ii) scurvy cause disease Goitre
+(iii) Enzymes are biocatalysts.
+Question 22: (i) CHO | (CHOH)₄ | CH₂OH D-glucose --(HCN)--> CH(OH)CN | (CHOH)₄ | CH₂OH
+(ii) CHO | (CHOH)₄ | CH₂OH D-glucose --(HNO₃ oxidation)--> COOH | (CHOH)₄ | COOH saccharic acid
+Question 23: a) [Drawing of a Fischer projection of D-glucose: CHO, H-C-OH, OH-C-H, H-C-OH, H-C-OH, CH₂OH] or [Condensed formula: CHO | (CHOH)₄ | CH₂OH]
+Here, D-glucose in the open chain structure has 5 five-OH groups connected at different positions. Here, 'D' represents the right position of -OH group on the least asymmetrical carbon.
+whereas, cyclic structure of D-glucose:
+[Drawing of a Haworth projection for β-D-glucopyranose is shown.]
+(i) through the reaction with HI, the product formed is n-hexane, it is a kind of hydrogenation done to of -OH groups so that hydrocarbon is formed. so, this shows the presence of -OH group in D-glucose.
+CHO | (CHOH)₄ | CH₂OH D-glucose --(HI)--> CH₃-CH₂-CH₂-CH₂-CH₂-CH₃ n-hexane
+(ii) When it reacts with HCN, it shows the presence of carbonyl group in the D-glucose and five OH groups.
+(iii) CH | (CHOH)₄ | CH₂OH --(NH₂OH)--> HC=N-OH | (CHOH)₄ | CH₂OH
+This reaction gives the proof of presence of carbonyl group in D-glucose and -OH groups.
+(iv) CHO | (CHOH)₄ | CH₂OH --(Br₂ water)--> -COOH | (CHOH)₄ | CH₂OH -gluconic acid
+This reaction proves the presence of carbonyl group and five -OH groups at different positions.
+b) This indicates that the structure made is not totally correct. or it can be that the aldehyde glucose is a non-reducing sugar.
+Question 24: a) Primary: This is the fundamental main core sequence of proteins, which if changed would change the whole protein. It is a long straight unbranched chain.
+[A drawing of a long, straight chain of circles is shown.]
+Secondary: This structure is formed by regular folding of primary protein, it is of two types further: 1) α-helix 2) β-pleated.
+[A drawing of an alpha-helix structure is shown.]
+Tertiary: This structure is formed by a little more complex folding and forms a 3-dimensional structure.
+[A drawing of a complex, folded tertiary structure is shown.]
+Quaternary: It is the most complex structure of proteins formed by for combining all the structures of proteins. complex folding of structures.
+[A drawing of a quaternary structure with multiple polypeptide chains is shown.]
+b) The attractive bonding forces stabilize the tertiary structure of proteins.
+c) The water molecules break down due in peptide linkage so water when boiled, the primary protein structure also changes?
+[A diagram shows a circular protein labeled 'SS' which, after being boiled over a fire, becomes a misshapen circle, representing denaturation.]
+Question 25: a) Nucleic acids are the acids present in our body which help to make us resemble to our parents. This acid is present in chromosomes and helps us to test if someone's someone's parent.
+1) It is present in chromosomes and is used for DNA test.
+2) It is the blocking unit for survival of species.
+b) There are four bases in DNA:
+1) Adenine 2) Thiamine 3) Cytosine 4) glycine
+'A' only bonds with 'T' as it forms double bond with each other so cannot combine with anybody else.
+'G'? only bonds with 'C' as it forms triple bond with each other so cannot combine with anybody else.
+c) The two types of secondary structures formed by RNA are:
+1) α-helix | 2) β-pleated
+-> straight simpler structure of regular foldings. in helical form. | -> complex one with complex foldings looking like a pleat.

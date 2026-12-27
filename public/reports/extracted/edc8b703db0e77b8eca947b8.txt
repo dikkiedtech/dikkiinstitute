@@ -1,0 +1,83 @@
+Question 1: a
+Question 2: b
+Question 3: a
+Question 4: d
+Question 5: c
+Question 6: b
+Question 7: d
+Question 8: d
+Question 9: b
+Question 10: d
+Question 11: c
+Question 12: c
+Question 13: a
+Question 14: a
+Question 15: c
+Question 16: a
+Question 17: At a constant temperature, the solubility of a gas in a liquid is ∝ to the partial pressure of the gas present above the surface of the liquid. Henry's law constant depends on the gas and temperature of nature. a higher KH value indicates lower solubility of the gas in the liquid.
+Question 18: A -> C₂H₆O₂ -> 20%.
+B -> H₂O -> 80%
+nA -> 20/62
+nB = 80/18
+xA -> nA /
+Question 19: defined as number of moles of solute present in 1kg of solvent. Molarity involves the volume of solution which expands or contracts with temperature changes, altering the molality. Molality depends solely on the mass of the solvent, which remains constant regardless of temperatures.
+Question 20: For a solution of two volatile liquids the vapour pressure of liquid is less than the partial vapour pressure of pure liquid and equilibrium partial vapour pressure is ∝ to its mole fraction.
+Mathematical form
+P ∝ x
+P = kx
+For sol'n A
+PA ∝ xA
+Here k -> P°A
+so PA = P°A xA
+PB = P°B xB
+Now
+P -> PA + PB
+PT -> P°A xA + P°B xB
+PT -> P°A (1-xB) + P°B xB
+PT -> P°A - P°A xB + P°B xB
+PT -> P°A - (P°A + P°B) xB
+Question 21: NO ANSWER PROVIDED
+Question 22: Feature
++ve deviation
+-ve deviation
+Intermolecular forces
+A-B interactions are
+B-B interaction
+A-B interactions are stronger than A-A or B-B interaction
+Vapour Pressure
+Higher than predicted by raoult's law
+Lower than predicted by raoult's law
+Δmix H and Δmix V
+ΔmixH > 0, ΔmixV > 0
+ΔmixH < 0, ΔmixV < 0
+Examples
+Ethanol + Acetone
+Chloroform + Acetone
+Question 23: i) Measurements are carried around at room temp. preventing thermal degradation of delicate biomolecules.
+ii) It uses molarity (c) instead of molality - which is easier to measure experimentally.
+iii) The magnitude of osmotic pressure is significantly larger and easily measurable even for an extremely dilute solution with high molar mass.
+Question 24: NO ANSWER PROVIDED
+Question 25: A factor introduced by van't hoff factor to account for the extent of dissociation or association of solute.
+Question 26: Binary liquid mixture having the same composition in both liquid and vapour phase and boiling at a constant temp. without undergoing fractional distillation.
+Minimum boiling azeotrope: Formed by solutions showing a large +ve deviation from raoult's law at a specific composition.
+Example - ethanol mixture water containing 95% ethanol by volume.
+Max boiling azeotrope: Formed by solutions showing very large -ve deviation from raoult's law.
+Example: Nitric acid water mixture containing 68% nitric acid and 32% water by mass.
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: i) Henry's law
+Question 31: i) The excess pressure must be applied to the solution side to prevent inward flow of solvent across the semipermeable membrane.
+ΔTf = i . Kf . m
+Question 32: a) The partial pressure in each component of the sol'n is direct ∝ to its mole fraction present in solution.
+Question 33: a) Molar mass determined by colligative properties and is lower or higher than the expected theoretical molar mass.
+i) Dissociation of solute
+ii) Association of solute
+b) π = 0.75 atm
+V = 2.5 L
+T = 27°C = 300 K
+i = 2.47
+M₂ = 111 g mol⁻¹
+R = 0.0821 L atm K⁻¹ mol⁻¹
+(0.75 x 111 x 2.5) / (2.47 x 0.0821 x 300 K)
+208.125 / 60.836 = 3.42 g

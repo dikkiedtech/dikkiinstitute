@@ -1,0 +1,108 @@
+Question 1: (a) 1 mol⁻¹ atm ✓
+Question 2: (b) Vapour Pressure of the solⁿ is less than that of Pure ✓
+Question 3: (b) Molality ✓
+Question 4: (d) osmotic Pressure ✓
+Question 5: (b) 2 ✓
+Question 6: (b) Positive deviation from Rolet Law ✓
+Question 7: (d) osmotic Pressure ✓
+Question 8: (c) equal to 1 ✓
+Question 9: (b) Large Positive deviation from Roult Law ✓
+Question 10: (a) Pressure greater than osmotic Pressure is applied on the sol ✓
+Question 11: (c) 0,0 ✓
+Question 12: (c) Nature of the solvent ✓
+Question 13: (A) ✓ Both A and R are correct and R is the correct expan of A ✓
+Question 14: (A) ✓ Both A and R are correct and R is the correct expan of A ✓
+Question 15: (C) ✓ A is True but R is False ✓
+Question 16: (A) ✓ Both A and R are Correct and R is the correct explanation of A. ✓
+Question 17: [Henry Law]
+It states that the Partial Pressure of a solution is directly Proportional to the Mole Fraction.
+P ∝ x
+{P = Kн x}
+Kн -> henry's Constant.
+Question 18: C₂H₆O₂
+Molar Mass -> 12x2 + 1x6 + 16x2 =
+= 24 + 6 + 32 = 62g
+Given Mass of C₂H₆O₂ = 20g
+Molar Mass of Water = 18g
+Given Mass of Water = 80g
+nC₂H₆O₂ = GM/MM = 20/62 = 10/31
+nH₂O = GM/MM = 80/18 = 40/9
+xC₂H₆O₂ = nC₂H₆O₂ / (nC₂H₆O₂ + nH₂O)
+xC₂H₆O₂ = (10/31) / (10/31 + 40/9) = (10/31) / ((90+1240)/279) = (10/31) / (1330/279)
+= 10/31 x 279/1330 = 0.07 Ans
+Question 19: [Molality]
+It is defined as me number of Moles of solute divided by Mass of Solvent in (kg).
+Molality = No of Moles of Solute / Mass of solvent (in kg).
+Molality is a "Mass dependent concentration term but Molarity is the Temperature dependent. Therefore Molality preffered over molarity."
+Question 20: [Roult's Law]
+When Non-Volatile solute is added to the solution its concentration decreases-Vapour does not comes out.
+P = P°ₐxₐ + P°ᵦxᵦ
+Also, xₐ + xᵦ = 1
+P = P°ₐP°ᵦ(xₐ + xᵦ)
+{P = P°ₐP°ᵦ}
+Question 21: ascorbic acid C₆H₈O₆
+Molar Mass =) 12x6 + 1x8 + 6x16
+= 72+8+96 = 80+96= (176g).
+CH₃COOH given Mass = 75g
+Freezing Point = 1.5°C
+Kբ = 3.9 K kg mol⁻¹
+ΔTբ = i Kբ x m
+1.5° = 3.9 x m
+m = 1.5/3.9 = 15/39 moral
+Molality = No of Moles of Solute / Mass of Solvent in g.
+15/39 = n / (75/1000)
+n = 15/39 x 75/1000 = 5/13 x 75/1000 = 375/(13x1000) = 29.1
+n = GM/MM
+176 x 29.1 / 1000 = GM, GM = 5.10g Ans
+Question 22: {Positive deviation of Roult's Law}
+When solute - solvent mixture is weaker than solvent-solvent and solute-solute mixture it show positive deviation
+{Negative deviation of Roult's Law}
+When solute - solvent mixture is stronger than solvent-solvent and solute-solute mixture it shows Negative deviation.
+Question 23: NO ANSWER PROVIDED
+Question 24: C₆H₁₂O₆ given Mass = 18g.
+Molar Mass of glucose => 12x6 + 12x1 + 16x6 = 180g
+n of C₆H₁₂O₆ = GM/MM = 18/180 = 1/10 = 0.1 mole
+Kᵦ for water = 0.52K kg mol⁻¹
+bp for Pure water = 373.15K
+Question 25: ΔT = Tբ - Tբ°, ΔT = iKբ x m
+{Van't hoff factor}
+It is the ratio of abnormal Molar Mass and Real molar Mass
+i = abnormal Molar Mass / Real Molar Mass.
+(i) π = iCRT (osmotic Pressure)
+π = 0.293 atm
+T = 25°C
+Molarity C = 0.01M
+0.293 = i x 0.01 x 0.0821 x 25
+i = 0.293 / (0.01 x 0.0821 x 25)
+i = 14.2 Ans.
+Question 26: [Azeotropes]
+These are the mixture having distinct state but boil out @ pure liquid
+Question 27: NO ANSWER PROVIDED
+Question 28: Freezing Point=
+ΔT = Tբ - Tᵦ
+C₁₂H₂₂O₁₁ Molar Mass = 12x6 + 22x1 + 11x16
+72 + 22 + 176 = 270g.
+Question 29: NO ANSWER PROVIDED
+Question 30: (i) Henry's Law
+(ii) People living at high altitude commonly suffer from a condition called anoxia. Because at high temperature the Oxygen level is very low and pressure is very high.
+(iv) P ∝ x
+P = Kн x
+Question 31: (a) osmotic pressure is equal to the product of concentration
+(a) π = iCRT
+Osmotic pressure is a pressure when gases & move from higher concentration to lower concentration.
+Question 32: (a) (Roult's Law)
+It states that the Partial Vapour pressure of a liquid is directly proportional to the Mole Fraction
+Psol = P°ₐXₐ + P°ᵦXᵦ.
+(b) [A graph is shown with two intersecting lines on axes labeled "Vapour Pressure" and "Mole Fraction". The lines are labeled P°ₐXₐ and P°ᵦXᵦ.]
+(i) Given Mass of CH₃OH = 32g
+Molar Mass of ,, = 12+1x3+16*1
+= 12+3+17 = 32g
+GM of C₂H₅OH = 23g
+MM ,, ,, = 12x2+5+16+1 = 46g
+Temperature = 300K
+(iii) 20x + 10y = 40
+n of CH₃OH = GM/MM = 32/32 = 1
+n of C₂H₅OH = GM/MM = 23/46 = 1/2
+P = P°ₐXₐ + P°ᵦXᵦ
+P = 90x1 + 1/2 x 51
+P = 90 + 51/2 = (180+51)/2 = 231/2 = 115.5 A

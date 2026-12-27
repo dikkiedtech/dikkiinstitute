@@ -1,0 +1,62 @@
+Question 1: osmotic pressure
+Question 2: 390.5 S cm² mol⁻¹
+Question 3: Independent of initial concentration
+Question 4: Sc³⁺
+Question 5: (a)
+Question 6: (b)
+Question 7: (c)
+Question 8: (a)
+Question 9: (c)
+Question 10: (b)
+Question 11: (d)
+Question 12: (c)
+Question 13: (A)
+Question 14: (A)
+Question 15: (A)
+Question 16: (A)
+Question 17: Henry's law states that at a constant temperature, the amount for solubility of a gas dissolved in a given volume of liquid is α to partial pressure of that gas in equilibrium with liquid.
+• Carbonated beverages: Soft drinks and soda water are sealed under high CO₂ pressure.
+Question 18: order of a rxn is the sum of the concentration of reactant on which the rate of rxn depends primarily
+Molecularity is the no. of reacting molecules such as atoms which collide and result in a chemical reaction.
+Question 19: Lanthanoid contraction is the steady dec in the atomic and ionic radii of lanthanoid elements as the atomic no. inc from (Z=57, Z=71)
+Question 20: NO ANSWER PROVIDED
+Question 21: A peptide bond is a covalent amide bond that links the carboxyl of the amino acid to the amino group of another amino acid through a dehydration reaction that relases a water molecule. Two common secondary structures are alpha (α) Helix and the beta (β) pleated sheet.
+Question 22: CH₃CHOHCOOH
+(3x12+5x1+1x35.5+2x16) = 108.5 g mol⁻¹
+(m) = 10 / 108.5 gmol⁻¹
+= 0.09217 mol in kg. The mass of water This gives molality = 0.3687 molkg⁻¹
+Dyrce of dissociation
+a = √Ka/m
+= √(1.4x10⁻³) / 0.3687 ≈ 0.0616
+Van't hoff factor = 1+a
+= 1+0.0616
+= 1.0616
+ΔTf = i . kf . m
+= 1.0616 x 1.86 x 0.3687
+= 0.728k
+Question 23: NO ANSWER PROVIDED
+Question 24: t99% = 2.303/k log [A]₀/[A]
+= 2.303/k log 100 / (100-99)
+= 2.303/k log 100
+= 2.303/k x 2
+t90% = 2.303/k log [A]₀/[A]
+= 2.303/k log 10
+= 2.303/k
+t99% / t90% = (2.303/k x 2) / (2.303/k)
+= 2 x t90%
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: b) Λm of CH₃COOH = k x 1000 / m
+= 4.95 x 10⁻⁵ x 1000 / 0.001028
+= 48.15 S cm² mol⁻¹
+Λ°m of CH₃COOH
+= 390.5 S cm² mol⁻¹
+a = 48.15 / 390.5 = 0.1233
+Now
+ka = cα² / (1-α)
+= 0.001028 x (0.1233)² / (1 - 0.1233)
+= 1.78 x 10⁻⁵

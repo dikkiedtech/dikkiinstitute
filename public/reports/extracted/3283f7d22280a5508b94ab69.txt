@@ -1,0 +1,53 @@
+Question 1: Cu = [Ar] 3d¹⁰ 4s¹
+Cu²⁺ [Ar] 3d⁹ 4s⁰
+Question 2: Significance -> It represent the probablity density
+Meaning -> It indicates the probability of finding an electron at a specific point around the nucleus
+Question 3: Mechanical expression states that the particle size Δx . Δp >= h/4π and the location will not be certain area less such in electron
+Question 4: 6 electrons
+Question 5: Balmer Series
+Question 6: l=1, angular node
+n-l-1 = 3-1-1 = 1 Radial node
+Question 7: No two electros in an atom can have the same set of four quantum number
+Question 8: for 'g' orbitals l=4 n=5
+Question 9: option a
+Question 10: option a
+Question 11: λ = h/mv
+λ = 6.626 x 10⁻³⁴ / (9.1 x 10⁻³¹ x 2.05 x 10⁷)
+= 6.626 x 10⁻³⁴ / (9.1 x 2.05 x 10⁻²⁴)
+= 3.55 / (9.1 x 2.05) x 10⁻¹⁰
+= 1/3 x 10⁻¹⁰
+= 0.33 x 10⁻¹⁰ approx
+Question 12: half filled and fully filled degenerate orbital exhibit extra stability because they make the electron stable and they suit the condition of octet so they are more stable than incomplete
+Question 13: de brogile states that a matter can posses both particle and wave nature. de brogile's relationship is not significant for macroscopic objecs as they do not posses wave nature. Its mathematical expression is λ=h/mv E=hν
+Question 14: (i) 3p⁶ 3d¹ (9 unpaired electron)
+(ii) 3p⁶ 3d⁶ (4 unpaired electron)
+Question 15: 3f is not allowed for principal quantum number n=3
+Question 16: Δx . Δp >= h/4π
+4π/ΔxΔp
+Question 17: (a) Hund's Rule of Maximum Multiplicity states that one electron first only single electron catches the sfore clockwise then the another-catcher the spare left fills the sfore anticlockwise in sequence
+(b) Ar 1s²2s²2p⁶3s²3p⁶3d⁴ - wrong
+1s²2s²2p⁶3s²3p⁶3d⁵ - correct
+Cu⁺ 1s²2s²2p⁶3s²3p⁶3d¹⁰4s⁰
+Question 18: NO ANSWER PROVIDED
+Question 19: (a) the process of ejection of electic electron from a metal surface when a beam of light falls on it is called photo electric effect
+(b) the frequency which helps in ejection of electros from one state to other is called threshold frequency
+work function is the energy required to move an electron from one state to other
+Question 20: (a) x z l=2 2xp
+(c) 45°
+(d) 5df
+Question 21: NO ANSWER PROVIDED
+Question 22: s-orbital s is also known as spherical shape - it has only one type. It can have only 2 orientation
+P is also known as dumbbell shape. it possit of 3 types it can have 6 orientation
+Question 23: (a) Atom consist of small heavily nut positively charges nudes
+(b) the electron revolves around the nucleus in a circular path called orbit
+(c) It could not explain zeeman effect
+(d) It violates Heisenleery' an uncertainty principle
+(e) wavenumber for the longest wavelength in the Balmer series 5th to 2nd
+Question 24: (b) de brogile law states that the matter or particle posses the both particle and wave nature E=hν
+(c) E=hν
+9.1 x 10⁻³¹ kg = 3.0 x 10²³ J x ν
+3.37 x 10⁻¹¹ = ν
+3.4 x 10⁻²⁵
+3.33 x 10⁻⁶ = ν
+Question 25: (b) 10 R electron
+(c) 2p and 3f are not possible because these values are not allowed values of the azimuthal quantum number (l) and magnetic quantum number (mₗ) for the principal quantum number.

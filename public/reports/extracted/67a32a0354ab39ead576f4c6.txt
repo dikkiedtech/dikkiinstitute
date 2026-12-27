@@ -1,0 +1,178 @@
+Question 1: F⃗ → 4î + 3ĵ
+Magnitude → √A² + B² → √(4)²+(3)² → √16+9 → √25 → 5 units Ans!
+
+Question 2: Two non-zero vectors will be parallel if their cross product will be zero.
+A⃗ x B⃗ = 0
+
+Question 3: velocity = v θ = 30°
+vy = vsinθ
+= V (sin30°) = V x 1/2 = V/2 ans.
+
+Question 4: Null Vector - Null vector states that the vector which is having zero values. It's magnitude is 1.
+
+Question 5: R = u²Sin2θ / g Ans.
+
+Question 6: A⃗ = î + 2ĵ & B⃗ = 2î - ĵ
+A⃗ ⋅ B⃗ = (1x2) + (2x-1)
+2 + (-2) → 0 Answer!
+
+Question 7: NO ANSWER PROVIDED
+
+Question 8: NO ANSWER PROVIDED
+
+Question 9: A⃗ = î+4ĵ-2k̂ B⃗ = 3î-5ĵ+k̂ (A⃗+B⃗)
+A⃗ → √(1)²+(4)²+(-2)²
+A⃗ → √1+16+4
+A⃗ = √21
+A⃗ → (î+4ĵ-2k̂)/√21
+B⃗ → √(3)²+(-5)²+(1)²
+B⃗ → √9+25+1
+B⃗ → √35
+B⃗ → (3î-5ĵ+k̂)/√35
+
+Question 10: u = 20m/s θ = 30° g = 10m/s² T = ?
+2uSinθ / g = (2x20xSin30°) / 10 = (2x20x(1/2)) / 10 = 2 sec Ans.
+
+Question 11: P⃗ = 2î + xĵ + k̂
+Q⃗ = 4î - 2ĵ - 2k̂
+
+Question 12: îxî=0
+î⋅î=1
+î x î = 0 (It refers to the cross product)
+∴ î x î = 0
+î x î = Sin0°
+& cross product = A⃗ x B⃗ = AB Sinθ
+& î ⋅ î = 1 (It refers to the dot product)
+& dot product = A⃗ ⋅ B⃗ = AB cosθ
+∴ î⋅î = 1
+îî = ii Sin90° 1.
+
+Question 13: θ=45° u=20m/s g=10m/s²
+Max. Dist
+R = u²sin2θ / g = (20x20xsin(2x45°)) / 10 = (20x20xSin90°)/10
+= (20x20x1)/10 = 40m
+
+Question 14: Polygon Law of Vector Addition
+If several vectors are represented by the sides of polygon taken in order, then closing side opposite side represent the resultant
+
+Question 15: NO ANSWER PROVIDED
+
+Question 16: [A diagram of a projectile's parabolic path is drawn with initial velocity u at angle θ]
+X-Axis
+ux = u cos θ ax=0
+Sx = x
+Sx = ux t
+x = u x t
+x = u cos θ x t
+x / (u cos θ) = t
+
+Y-Axis
+uy = u sinθ ay=-g t = x / ucosθ
+Sy = y
+Sy = ut + 1/2 at²
+Sy = usinθ t - 1/2 gt²
+Sy = usinθ x (x/ucosθ) - 1/2 g x (x²/u²cos²θ)
+Sy = u Tanx - (lgx²)/(2u²cos²θ)
+y = u Tanx - (lgx²)/(2u²cos²θ)
+
+Question 17: A⃗ = 3î+2ĵ+k̂
+B⃗ = î-ĵ+2k̂
+[A determinant table is shown with rows: î, ĵ, k̂; 3, 2, 1; 1, -1, +2]
+(-(-3-2))î - (6-1)ĵ + (-3-2)k̂
+-5î - 5ĵ - 5k̂, -5-5-5=-15
+
+Question 18: A = 8N B = 6N θ = 60°
+R = √A²+B²+2ABcosθ
+R = √8²+6²+2x8x6xcos60° = √64+36+2x8x6x(1/2)
+= √100+48 = √148 → 2√37 units Ans.
+
+Question 19: NO ANSWER PROVIDED
+
+Question 20: H→20m.
+S→15m/s. →u.
+g = 10m/s
+T → 2uSinθ / g
+(2x15xSinθ) / 10
+T → 3Sinθ
+
+Question 21: C⃗ = 2î-3ĵ+4k̂
+D⃗ = -4î+6ĵ-8k̂
+[A determinant table is shown with rows: î, ĵ, k̂; 2, -3, +4; -4, 6, -8]
+(Crossed out text: +84(24+16)k̂)
+(24-24)î - (-16 - (-16))ĵ + (12-12)k̂ = 0 Answer!
+
+Question 22: 5km-North
+[A diagram of a right triangle is drawn, with the vertical side labeled N and 5km]
+Magnitude → √A²+B²
+√(5)²+(12)²
+√25+144
+√169 → 13 units
+
+Question 23: velocity = u angle = θ
+a)
+X-Axis
+ux = u cos θ ax=0 sx=x
+sx = ux x t
+x = u cos θ x t
+x / ucosθ = t
+Y-Axis
+uy = u sinθ ax=-g sy=y
+sy = ut + 1/2 at²
+y = u sinθ t - 1/2 gt²
+y = u sinθ x (x/ucosθ) - 1/2 x g x (x²/u²cos²θ)
+y = u Tanθ x - (lgx²)/(2u²cos²θ)
+u) [A diagram of a projectile path is drawn]
+c) θ=45° u=25m/s g=10m/s²
+H = u²sin²θ / 2g = (25x25xsin²45°) / (2x10)
+= (25x25x(1/√2)x(1/√2)) / (2x10)
+= (25x25)/(2x10x2) = 625/40 = 15.625 m.
+
+Question 24: a) Parallelogram Law of Vector Addition
+In the parallelogram law if A⃗ & B⃗ are the two adjacent sides of each other so therefore it's resultant will equal to the diaghol of the parallelogram.
+
+Question 25: b) A⃗ & B⃗
+[A diagram illustrating vector addition using the parallelogram/triangle law.]
+In Δ BCD.
+Sinθ = P/H = x/B
+Cosθ = B/H = y/B
+(Crossed out: Hsinθ = P)
+Bsinθ = x
+Bcosθ = y
+In Δ ADB.
+(AB)² = (BD)² + (AD)²
+(AB)² = (a)²+(x)²+(y)²
+(AB)² = (a+Bsinθ)² + (Bcosθ)²
+(AB)² = a² + B²Sin²θ + 2ABSinθ + B²Cos²θ
+a² + 2ABSinθ + B²(Sin²θ+Cos²θ)
+(R)² = A² + 2ABSinθ + B²x1
+√A²+B²+2ABSinθ = R H.P
+c) A⃗=2î+3ĵ B⃗=î+ĵ
+(2x1)î + (3x1)ĵ
+2î+3ĵ = 5
+ux = ucosθ
+ax = 0
+t = 2usinθ/g
+X-Axis speed = dis/time
+speed x Time = dis
+ux x t = R
+ucosθ x t = R
+ucosθ x (2usinθ/g) = R
+(2u²sinθcosθ)/g = R
+(2u²sinθcosθ)/g = R Sin2θ = 2sinθcosθ
+(u²2sinθ)/g = R
+(a) Horizontal Range
+Dis = R
+ux = ucosθ
+t = 2usinθ/g
+Speed = Dis/Time
+Speed x Time = Dis
+ux x t = R
+ucosθ x (2usinθ/g) = R
+(2u²sinθcosθ)/g = R → (u²sin2θ)/g = R
+Bc2 2sinθcosθ + Sinθ
+(u²sin2θ)/g = R
+Put value of θ = 45°
+(u²sin2(45°))/g = R
+(u²sin90°)/g = R
+(u²x1)/g = R
+R = u²/g

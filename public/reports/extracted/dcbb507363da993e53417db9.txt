@@ -1,0 +1,56 @@
+Question 1: (c) Octant VI
+Question 2: NO ANSWER PROVIDED
+Question 3: (b) (0, -5, 0)
+Question 4: (b) x=0
+Question 5: (b) 7 Unib
+Question 6: NO ANSWER PROVIDED
+Question 7: A(2, 3, 5) & B(4, 3, 1)
+√(x²-x¹)² + (y²-y¹)² + (z²-z¹)²
+√(4-2)² + (3-3)² + (1-5)²
+√4 + 0 + 16
+√20 = 2√5
+Question 8: A(-2, 3, 5), B(1, 2, 3), C(7, 0, -1)
+AB = √(1-(-2))² + (2-3)² + (3-5)²
+AB = √9 + 1 + 4
+AB = √14
+BC = √(7-1)² + (0-2)² + (-1-3)²
+BC = √36 + 4 + 16
+= √56
+AC = √(-2-7)² + (3-0)² + (5+1)²
+= √81 + 9 + 36
+= √126
+Hence. AB + BC = AC
+So the points are colinear.
+Question 9: NO ANSWER PROVIDED
+Question 10: A(3, 4, -5) B(-2, 1, 4)
+(x¹+x²)/2 , (y¹+y²)/2 , (z¹+z²)/2
+(3-2)/2 , (4+1)/2 , (4-5)/2
+= 1/2 = 5/2 = -1/2
+(1/2, 5/2, -1/2)
+Question 11: S(2,-3,4) R(4,-7,8)
+P(-1,2,1) Q(1,-2,5)
+PQ = √(1+1)² + (-2-2)² + (5-1)²
+PQ = √4 + 16 + 16
+PQ = √36
+= 6
+RS = √(2-4)² + (-3+7)² + (4-8)²
+RS = √4 + 16 + 16
+RS = √36
+= 6
+RQ = √(1-4)² + (-2+7)² + (5-8)²
+RQ = √9 + 25 + 9
+RQ = √43
+PS = √(1-2)² + (2+3)² + (1-4)²
+= √1 + 25 + 9
+= √43
+Hence the distance of opposite sides are equal
+So it is a ||gm.
+Question 12: PA = √(3-x)² + (4-y)² + (5-z)²
+√9-x² + 16-y² + 25-z²
+= √50 - x² - y² - z²
+PB = √(-1-x)² + (3-y)² + (-7-z)²
+PB = √(-1-x)² + (3-y)²
+√1-x² + 9-y² + 49-z²
+√59 - x² - y² - z²
+Question 13: NO ANSWER PROVIDED
+Question 14: (a) (ii) (iii)

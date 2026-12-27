@@ -1,0 +1,77 @@
+Question 1: C
+Question 2: B
+Question 3: A
+Question 4: B
+Question 5: B
+Question 6: C
+Question 7: B
+Question 8: B
+Question 9: C
+Question 10: A
+Question 11: B
+Question 12: D
+Question 13: A
+Question 14: A
+Question 15: A
+Question 16: A
+Question 17: Sertoli cells
+- Support and nourish spermatogenesis: Act as 'nurse cells' inside the seminiferous tubules by supplying nutrients to developing sperm and phagocytosing excess cytoplasm.
+- Protect and regulate the tubule environment: Form tight junctions that create the blood-testis barrier and secrete regulatory factor.
+
+Leydig cells
+- Synthesize and secrete androgens: Produce testosterone in the interstitial spaces like tubules in response to luteinizing hormone (LH).
+- Maintain male traits and sperm production: Drive fetal male tract development, puberty and secondary sexual characteristics and high level local androgens needed for seminal.
+Question 18: NO ANSWER PROVIDED
+Question 19: $\beta$-galactosidase (coded by the *lac Z* gene): Hydrolysis of the disaccharides lactose into its monomeric units glucose and galactose.
+Permease (coded by the *lac Y* gene): Increases the permeability of the bacterial cell to $\beta$-galactosidase, allowing it to enter the cell.
+Question 20: The large holes in swiss cheese are caused by production of large amount of $CO_2$ gas due to fermentation by *Propionibacterium shermanii*.
+Question 21: In humans insulin is synthesized as a pro-hormone containing an extra C-peptide that is removed during maturation. Because bacteria can't process pro-hormone, Eli Lilly prepared two separate DNA sequences for human insulin and and B-chains of *E. coli* to produce the chains separately, then extracted them and combined by disulphide bridges to form mature.
+Question 22: 
+1) signal for parturition originates from the fully developed foetus and the placenta, which induce mild uterine contractions called the foetal ejection reflex.
+2) This reflex triggers the release of oxytocin from the maternal posterior pituitary gland.
+3) Oxytocin act on the uterine smooth muscle and causes stronger uterine contraction which in turn stimulates further secretion of oxytocin.
+4) This +ve feedback loop of stimulatory reflex $\Delta$/w uterine contraction and oxytocin secretion continues resulting in stronger contraction that soon lead to the expelling of the
+uterus through the birth canal.
+Question 23: Parents: Carrier female ($X^H X^h$) $\times$ Normal male ($X^H Y$).
+Gametes: Female produces $X^H, X^h$, Male produces $X^H, Y$.
+
+$$\begin{array}{c|c|c}
+\text{Gametes} & X^H \text{ (Egg)} & X^h \text{ (Egg)} \\
+\hline
+X^H \text{ (Sperm)} & X^H X^H \text{ (Normal daughter)} & X^H X^h \text{ (Carrier)} \\
+Y \text{ (Sperm)} & X^H Y \text{ (Normal Son)} & X^h Y \text{ (Haemophilic)}
+\end{array}$$
+
+a) Prob. of a haemophilic son: $25\%$
+b) Prob. of a carrier daughter: $25\%$
+Question 24: 
+1) Capping: addition of one unusual nucleotide to the $5'$-end of a hnRNA.
+2) Splicing: Removal of non-coding sequences and joining of coding sequences of a defined order.
+3) Tailing: Add of adenylate residue at the $3'$-end in a template-independent manner.
+Question 25: Mathematical equation:
+$p^2 + 2pq + q^2 = 1$ (and $p + q = 1$)
+Given $q^2 = 16\% = 0.16$
+a) Frequency of recessive allele
+$q = \sqrt{0.16} = 0.4$
+b) dominant allele
+$p = 1 - q = 1 - 0.4 = 0.6$
+c) heterozygous carrier
+$2pq = 2 \times 0.6 \times 0.4 = 0.48$
+Question 27: Gene therapy: A collection of methods that allow correction of a gene defect diagnosed in a child/embryo by inserting a normal functional gene in an individual's cells and tissue to takeover the function of the non-functional gene in compensate for the non-functional gene.
+Treatment procedure: lymphocytes from the blood of the patient were grown in a culture outside of body. ADA cDNA was introduced into these lymphocytes using retrovirus vector.
+Why it is not a permanent solution: Since these lymphocytes are not immortal, the patient requires periodic infusion of such genetically engineered lymphocytes.
+Question 28: During the transfer of energy from one trophic level to the next, to the higher trophic level only about 10% of the energy is stored as biomass and node available to the next level, while the 90% lost as heat.
+a) primary consumer: 10% of $10,000$ $= 1,000\text{ J}$
+b) Secondary consumer: 10% of $1000$ $= 100\text{ J}$
+c) Tertiary consumer: 10% of $100$ $= 10\text{ J}$
+Question 29: 
+a) The ori is the specific DNA sequence from where replication starts, to any piece of foreign to replicate within the host cells.
+b) The tetracycline resistance gene inactivates when foreign DNA is inserted at the Bam H1 restriction site.
+c) NO ANSWER PROVIDED
+Question 30: 
+a) S-shaped logistics growth curve
+b) Carrying capacity is the max. no. of individuals of a population a given environment/habitat can sustain indefinitely with its available sources.
+c) $\frac{dN}{dt} = rN\left(\frac{K-N}{n}\right)$
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED

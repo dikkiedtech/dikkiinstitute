@@ -1,0 +1,34 @@
+Question 1: (1) (a) V
+Question 2: (2) (a) 5.92BM
+Question 3: (3) (a) Sc
+Question 4: (4) (c) V₂O₅
+Question 5: (5) (d) Zn²⁺
+Question 6: (6) (b) +6
+Question 7: (7) (b)
+Question 8: (8) (b)
+Question 9: (9) (a) Cr²⁺
+Question 10: (10) (A)
+Question 11: (11) (d) A is false but R is true
+Question 12: (12) (B)
+Question 13: Transition elements are those elements in which there are un-filled d-orbitals in their ground state. They exhibit variable oxidation states, like 2+, 3+, 4+ states, as oxidation states occur, transition elements like for Zn, Mn. It has maximum no. of oxidation states in 3d series => Mn (Manganese) which has (+2 to +7) oxidation states.
+Question 14: M²⁺ ion (Z=27) (Electronic configuration -> 4s² 3d⁷ M²⁺=> Potal unpaired electrons => 3 formula => √n(n+2) n => unpaired electrons n=3 => √3(3+2) => √3(5) => √15 BM = 3.87BM Ans
+Question 15: Cu⁺ salts are colourless due to their fully-filled d-orbital in their ground state due to which it can't perform d-d transitions (4s¹3d¹⁰) but Cu²⁺ are coloured due to impaired/un-filled d-orbital in oxidation state due to this they can perform d-d transitions (3d⁹)
+Question 16: Interstitial compounds -> They are formed when small atoms are trapped inside the crystal lattice of metals in the place of voids. Properties :-) 1) They retain metallic conductivity. 2) They have high melting points.
+Question 17: a) This because it has atomic no. 30 & Electronic configuration 4s²3d¹⁰, which makes it fully-filled in its ground as well as oxidation state. (b) Transition metals like (Ni) Nickel or (Pd) Pladinum are good for working as a catalyst as they are un-filled.
+Question 18: a) Copper exhibits reduction so it acts as a oxidising agent as it is (Cu²⁺/Cu) => (Cu²⁺/Cu) => d⁹ to d¹⁰ (It is stable) thats why it is in +ve value + 0.34 V Cu²⁺=> 3d⁹ Cu => 4s¹3d¹⁰
+(b) Cr²⁺ oxidises itself to Cr³⁺ achieving a d³ orbital value & acts as a reducing agent while Mn³⁺ reduces itself to Mn²⁺ achieving a d⁵ orbital value & acts as a oxidising agent while both have d⁴ electronic configu- -ation
+Question 19: (b) oxo oxygen stabilises higher oxidation state compare to fluorine, because it can make many bonds while fluorine can make only one bond. Thats why it has higher oxidation state.
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: 4s¹3d⁵ 4s¹3d¹⁰ The atomic radii decreased from Scandium to Zinc (ie left to right) while the nuclear charge gets increases, volume gets decreased, so density gets increases. Ionisation enthalpy gets increased (Increase in atomic no.)
+Question 23: i) Due to (Mn) which is present in middle in 3d ii) zinc (Zn) iii) Cr (Chromium) -> (4s¹ 3d⁵) electronic configuration This is an exception case which makes them stable. Cu (copper) -> (4s¹3d¹⁰) electronic configuration This is an exception case which makes them a stable Cr =) (24) atomic no., Cu=) (29) atomic no.
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: 4s²3d⁶ 4s¹3d⁵ 1s²2s²2p⁶3s²3p⁶4s²3d¹
+(a) Transition metals readily form alloys for an example copper with gold (asa coating). The atomic radii of both substances of transition metals is 15% of each other.
+(b) Sc³⁺ will be a colourless because it doesn't contain d orbital which means it is not even transition.
+(C) Yes Mn²⁺ compounds are more stable the Fe compounds towards oxidation to the +3 state as Mn²⁺ will get stable (half stable) 3d⁴ to 3d⁵ while Fe²⁺ will not get stable (not fully filled) 3d⁵ to 3d⁶
+(D) E'(Mn³⁺/Mn²⁺) is highly stable as 3d⁴ to 3d⁵ (shifting is there) thats why it's highly positive

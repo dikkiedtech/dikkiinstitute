@@ -1,0 +1,98 @@
+Question 1: a) P
+Question 2: c) 4.3
+Question 3: b) 5
+Question 4: d) 65
+Question 5: a) c) 14
+Question 6: b) -22 a, 6th
+Question 7: b) -22
+Question 8: a) √112 b) 4
+Question 9: d) √112
+Question 10: a) 5
+Question 11: a)
+Question 12: c)
+Question 13: AP: 7, 13, 19, ..... 205
+an = a + (n-1)d
+7 + (n-1)6
+13 + (n-1)
+n=14
+Question 14: AP: 3, 15, 27, 39 will 120 More
+than its 21st term.
+a=3
+d=12
+an= a+(n-1)d
+a₂₁ = 3+(21-1)12
+a₂₁ = 3+20x12
+a₂₁ = 3+240
+a₂₁ = 243
+an = 243+120=363
+363=3+(n-1)12
+360/12=n-1
+30+1=n
+31=n
+Question 15: 12, 15, 18 --- .99
+a=12 d=3 l=99
+l = a+(n-1)d
+99 = 12+(n-1)3
+99 = 12+3n-3
+99-12=3(n-1)
+87/3 = 29 = n-1
+n=30
+Question 16: 8, 16, 24
+a=8, d=8, n=15
+Sn = n/2(2a+(n-1)d)
+Sn = 15/2(2x8 + (15-1)8)
+Sn = 15/2(16+14x8)
+Sn = 15/2(16+112)
+Sn = 15/2(128)
+Sn=960
+Question 17: 17 term AP
+a₁₇ - a₁₀ = 7
+(a+16d) - (a+9d) = 7
+a+16d-a-9d=7
+7d=7
+d=7/7
+d=1
+Question 18: S₁₄ = 1050, a=10, n=14
+Sn = n/2(2a+(n-1)d)
+1050=7(20+13d)
+1050/7 = (20+13d)
+150 = (20+13d)
+150-20=13d
+130=13d
+d=130/13
+Question 19: AP is 24
+6th term 10th term
+terms = 44
+an=a+(n-1)
+a=6
+a=44
+n=10
+Question 20: three digit Natural multiple of 11
+a=3
+a=11
+n=11-3
+n=a
+Question 21: (i) S₁ = 4(1)-(1)²
+S₁=3
+(ii) S₂ = 4(2)-(2)²
+8-4=4
+(iii) a₂ = S₂-S₁ = 4-3
+a₂ = 1
+Question 22: NO ANSWER PROVIDED
+Question 23: X
+Question 24: X
+Question 25: Total logs = 200
+Bottom Row = 20
+Next Row = 19
+a=20
+d=-1
+Sn=200
+Sn=n/2(2a+(n-1)d)
+200=n/2(40+(n-1)-1)
+400=n(41-n)
+n²-41n+400=0
+(n-16)(n-25)=0
+n=16
+n=25
+16 rows
+top row - 5 logs

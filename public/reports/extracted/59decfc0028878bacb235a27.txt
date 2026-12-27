@@ -1,0 +1,99 @@
+Question 1: (b) 4-Methyl Pentan-2-ol.
+Question 2: (d) Pentan-1-ol.
+Question 3: (a) Conc. HCl & anhydrous ZnCl₂.
+Question 4: (c) 2-Methyl propan-2-ol.
+Question 5: (d) 2, 4, 6 - Tribromophenol.
+Question 6: (c) Pyridinium Chlorochromate (PCC).
+Question 7: (b) Phenol & methyl iodide.
+Question 8: (b) P-cresol < Phenol < P-nitrophenol.
+Question 9: (c) 443K.
+Question 10: (c) nucleophilic substitution
+Question 11: (b) Acetone.
+Question 12: (a) Ethanol containing toxic substances like methanol, Pyridine or Copper sulphate.
+Question 13: (a) Both A & R are true and R is correct explanation of A.
+Question 14: (a) Both A & R are true and R is correct explanation of A.
+Question 15: (d) A is false but R is true.
+Question 16: (c) A is true, but R is false.
+Question 17: (i) Reimer - Tiemann Rxⁿ. [Phenol] --(CHCl₃, NaOH)--> [Intermediate with a dichloromethyl group at the ortho position] --(NaOH)--> [Sodium phenoxide with CHO at ortho position] --(H⁺)--> [Salicylaldehyde]
+(ii) Kolbe's rxⁿ. [Phenol] --(NaOH)--> [Sodium phenoxide] --(CO₂, H⁺)--> [Salicylic acid]
+Question 18: Methanol < Ethanol < Propan-1-ol < Butan-2-ol < Pentan-1-ol.
+Boiling point inc with in inc in no. of C-atom
+Dec with inc in Branching.
+Question 19: H₂O + H⁺ ⇌ H₃O⁺.
+(i) Protonation to form Carbocation.
+H₂C = CH₂ + H-O⁺H₂ -> H₃C-C⁺H₂ + H₂O
+(ii) Nucleophilic attack.
+H₃C-C⁺H₂ + H₂O: -> H₃C-CH₂-O⁺H₂
+(iii) Deprotonation.
+H₃C-CH₂-O⁺H₂ + H₂O: -> H₃C-CH₂-OH + H₃O⁺.
+Question 20: Propan-1-ol H-C(H₂)-C(H₂)-C(H₂)-OH (1°ol)
+propan-2-ol. H-C(H₃)-CH(OH)-C(H₃) (2°ol)
+2° Sec. alcohol form turbidity after some time with rxⁿ on Lucas reagent. (conc HCl, & anhydrous ZnCl₂)
+Whereas primary alcohols do not react with Lucas reagent.
+Question 21: williamson's synthesis can't be use to prepare di-tert-butyl ether as elimination rxⁿ dominates over nucleophilic substitution for tertiary halide.
+(CH₃)₃C-Br + NaO-C(CH₃)₃ -> NaBr + (CH₃)₂C=CH₂ + (CH₃)₃C-OH
+2-methylpropene, 2-methyl Propan-2-ol
+Question 22: (i) Alcohols are easily soluble in water because they form H-bonding whereas solubility dec as the size of alkyl grp inc because alkyl grp is hydrophobic in nature.
+(ii) [Phenyl alkyl ether] + HBr -> [Phenol] + R-Br [alkyl bromide]
+Cleavage of Phenyl alkyl ether with HBr always produce phenol and an alkyl bromide never bromobenzene and an alkanol because of partial double bond character b/w Oxygen and Benzene ring whereas bond b/w Oxygen and alkyl grp is weak & easy to break.
+(iii) P-nitrophenol is more acidic than phenol.
+nitro grp is an electron withdrawing grp & withdraws the lone pair of oxygen make dec its electron density. This inc polarity and ionisation. This make p-nitrophenol more acidic than phenol.
+Question 23: (i) Propene to Propan-2-ol.
+H₃C-CH=CH₂ --(H₂O / H⁺)--> CH₃-CH(OH)-CH₃
+Propene, Propan-2-ol
+(ii) Phenol to Benzoquinone.
+[Phenol] --(Na₂Cr₂O₇ / H₂SO₄)--> [Benzoquinone]
+(iii) Phenol to salicylic acid.
+[Phenol] --(NaOH)--> [Sodium Phenoxide] --(CO₂ / H⁺)--> [Salicylic acid]
+Question 24: (i) 3CH₃-CH₂-CH=CH₂ --(B₂H₆ / 3H₂O₂)--> 3 CH₃-CH₂-CH₂-CH₂-OH
+(ii) C₆H₅-O-CH₃ + HI --(Δ)--> CH₃I + C₆H₅OH. Phenol.
+(iii) C₆H₅OH + Br₂ -> [o-Bromophenol (Minor)] + [p-Bromophenol (Major)]
+Question 25: Dehydration of ethanol to yield ethene (443K)
+(i) Protonation
+H₃C-CH₂-OH + H⁺ -> H₃C-CH₂-O⁺H₂
+(ii) Formation of carbocation.
+H₃C-CH₂-O⁺H₂ -> H₃C-C⁺H₂ + H₂O
+(iii) Deprotonation.
+H-CH₂-C⁺H₂ -> H₂C=CH₂ + H⁺
+Question 26: A [C₃H₈O] --(O₂)--> B [C₃H₆O].
+B + I₂ + NaOH
+A -> H₃C-CH₂-CH₂-OH
+B: CH₃-CH₂-CH₂OH --(CrO₃)--> CH₃-CH₂-CHO
+CH₃-CH₂-CHO + I₂ + NaOH -> CHI₃ (Yellow Ppt) + CH₃-CH₂-COONa
+Question 27: (i) [Phenol] --(dil HNO₃)--> [o-nitrophenol (Minor)] + [p-nitrophenol (Major)]
+(ii) CH₃-CH₂-OH --(Cu / 573K)--> CH₃-CHO. Ethanol, ethanal.
+(iii) [Anisole] --(CH₃Cl / Anhy AlCl₃)--> [o-methyl anisole (Minor)] + [p-methyl anisole (Major)]
+Question 28: (i) [Phenol] + Zn -> [Benzene] + ZnO.
+(ii) 2CH₃-CH₂-OH + Na₂ -> H₂ + 2CH₃-CH₂-ONa
+(iii) [Salicylic acid] + CH₃OH --(conc H₂SO₄)--> [Methyl Salicylate]
+Question 29: (i) Due to Resonance.
+(ii) P-nitrophenol is more acidic because of the nitro grp is e⁻ w.g & it dec electrodensity on Oxygen & making it more acidic.
+(iii) 2,4-dinitrophenol > P-nitrophenol > Phenol > o-cresol.
+Question 30: (i) (CH₃)₃C-I + CH₃OH. tert-butyl Iodide.
+(ii) Because Oxygen- & benzene have partial double bond character, whereas O-CH₃ bond is weak & easy to break.
+(iii) (CH₃)₃C-OC₂H₅ + HI -> (CH₃)₃C-OH + C₂H₅I
+Mechanism.
+(CH₃)₃C-O-C₂H₅ + H⁺I⁻ -> (CH₃)₃C-O⁺(H)-C₂H₅ + I⁻ -> [(CH₃)₃C...O⁺(H)-C₂H₅...I] -> (CH₃)₃C-OH + C₂H₅I
+Question 31: (a) Dehydration of ethanol [413K].
+Step ① CH₃-CH₂-OH + H⁺ -> CH₃-CH₂-O⁺H₂
+Step ② CH₃-CH₂-O⁺H₂ + CH₃-CH₂-Ö-H -> CH₃-CH₂-O⁺(H)-CH₂-CH₃ + H₂O
+Step ③ CH₃-CH₂-O⁺(H)-CH₂-CH₃ -> CH₃-CH₂-O-CH₂-CH₃ + H⁺
+(b) (i) Primary alcohol.
+H-C(=O)-H + RMgX -> H-C(OMgX)(R)-H --(H₂O)--> H-C(OH)(R)-H (1° al) + Mg(OH)X
+(ii) Tertiary alcohol
+R'-C(=O)-R'' + R'''MgX -> R'-C(OMgX)(R''')-R'' --(H₂O)--> R'-C(OH)(R''')-R'' + Mg(OH)X
+Question 32: (a) [Cumene] --(O₂)--> [Cumene hydroperoxide] --(H⁺)--> [Phenol] + [Acetone]
+In this rxⁿ, acetone is imp by-product.
+(b) (i) [Anisole] --(Conc H₂SO₄, Conc HNO₃)--> [o-nitroanisole (minor)] + [p-nitroanisole (Major)]
+(ii) [Anisole] --(Br₂, ethanoic acid)--> [o-Bromo anisole (Minor)] + [p-Bromo anisole (Major)]
+Question 33: (i) Phenol to Anisole.
+[Phenol] --(NaOH)--> [Sodium Phenoxide] --(R-X)--> [Anisole with OR group] + NaX
+X: halogen, R-alkyl grp.
+(ii) Ethanol to Ethanoic acid.
+CH₃-CH₂-OH --(KMnO₄)--> CH₃-C(=O)-OH
+Ethanol, Ethanoic acid.
+(iii) Propan-2-ol to 2-Methylpropan-2-ol.
+CH₃-CH(OH)-CH₃ --(Cu, 573K)--> CH₃-C(=O)-CH₃
+CH₃-C(=O)-CH₃ + CH₃MgBr -> CH₃-C(OMgBr)(CH₃)-CH₃ --(H₂O)--> CH₃-C(OH)(CH₃)-CH₃ + Mg(OH)Br
+(b) (i) CH₃-O-CH(CH₃)-CH₃, Methoxy 2-methy Propane.
+(ii) C₆H₅-O-C₂H₅, Ethoxybenzene.

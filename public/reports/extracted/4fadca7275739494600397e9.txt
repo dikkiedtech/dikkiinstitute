@@ -1,0 +1,98 @@
+Question 1: There are minor variation during asexual reproduction because in this only one parent is involved which divide itself to form a new offspring. ware as in sexual reproduction two parents are involved causing a lot of variation take place.
+Question 2: trait A which is of 60% is most likely to have arisen earlier.
+Question 3: height, color of the flower, color of the seed (green or yellow), shape of the seed (wrinkled or round). are the characters of Pisum sativum that Gregor Mendel utilized.
+Question 4: DNA - DeoxyRiboNuclic acid is the cellular molecule that contains all the necessary instructions and acts as information source for making protein in a cell.
+Question 5: a) XX (Female sex chromosome)
+b) XY (male chromosome)
+Question 6: Jake a Pea plant their two specific alleles Determining height of plant.
+(T) for tall plant (t) for small plant
+lets take two homozygous alleles one for tall and one for dwarf.
+Now take pure tall pea plant (TT) and a pure short pea plant (tt)
+lets cross breed them in a tabular form:-
+Punnett Square:
+Top row: t, t
+Side column (T): Tt, Tt
+Side column (T): Tt, Tt
+These all four plant will be tall as T was a dominant trait where as t was an recessive trait. As dominant trait is present along with recessive trait, recessive trait will be suppressed th but it will be present as a gene in the plant showing its affects in next F2 Progency.
+Phenotype Ration = 4:0
+Tall / Dwarf
+- When both alleles are dominant it will express dominant trait.
+- When one allele is dominant, one allele is recessive, it will express dominant trait.
+- When both traits alleles are recessive then only it will show recessive trait.
+Question 7: As sugarcane reproduce asexually there are less variation whereas human reproduce sexually causing a lot of variation to occur as two parents are involved in sexual reproduction.
+Question 8: As when organisms reproduce certain variation occurs which are necessary for survival of an organism, these selected variation make them immune to certain climatic conditions like bacteria who is resistant to heat can survive a heat wave.
+Question 9: each male have 23 pair of chromosomes Similarly each female have 23 pair of chromosomes. So when they reproduce a half of each chromosomes is given from father A half of each chromosome is given from mother. ensuring they both contribute equal amount of genetic materic to the offspring. These chromosomes comes in pair inside the new offspring having half father's chromosome a having having half mother's chromosomes completing a pair. 23 chromosomes are given by father 23 are given by mother, restoring the normal count.
+Question 10: certain reptiles, the sex of offspring is determined by temp at which the egg is fertilised. whereas in snailes they can change their sex after birth.
+Question 11: a)
+Punnett Square:
+Top row: t, t
+Side column (T): Tt, Tt
+Side column (T): Tt, Tt
+a They all appeared to be tall
+Phenotype ratio :- 4:0 Tall Dwarf
+b) Second Progency (F2 generation)
+Punnett Square:
+Top row: T, t
+Side column (T): TT, Tt
+Side column (t): Tt, tt
+c) Only one plant was found to be short
+Phenotype Ratio :- 3:1 Tall Short
+Question 12: genes have specific information of the Protien distribution, controling characteristics inside the cell. as plant height depends on Allele like T as capital T determine it will be long. small t determine it will be dwarf.
+Question 13: i) X chromosome from XY pair
+ii) Y chromosome from XY pair
+iii) It is because mother have a perfect pair XX where as father have XY chromosomes, when X fertilises XX it will form a girl, if y fertilises XX it will form boy.
+(Female) XX -> (Male) XY
+Diagram showing gametes (X, X from female and X, Y from male) combining to form offspring (XX, XX, XY, XY).
+A father have mis-matched pair of sex chromosome father is responsible for sex of child.
+Question 14: a) No this information is not sufficient.
+b) Suppose the man have certain Allele i in his blood forming Ai and similarly his wife also have Allele i forming Oi. So when they are crossed only Oi can form blood group O but when crossed with A it will become AO. So through this we can't determine that O is dominant.
+Question 15: It is essential for gametes to contain single set of genes because when sperm they are crossed they become a pair which again become a single set. but when they will be in pair firstly when it will be crossed it will form 4 sets then again when crossed 8 sets causing genetic disorder and death of infant. half of each chromosome pair from father and half of each chromosome pair from mother is given to child forming normal chromosom count in next generation which is 46 chromosome are 23 Bairs of chromosomes.
+Question 16: a) F1
+Punnett Square:
+Top row: RY, Ry
+Side column (rY): RrYY, RrYy
+Side column (ry): rrYy, rrYy
+1:1:1:1
+Round Yellow, Round green, wrinkled Yellow, Wrinkled green.
+b)
+Punnett Square:
+Top row: RY, Ry, ry, rY
+Side column (RY): RRYY, RRYy, RrYy, RrYY
+Side column (Ry): RRYy, RRyy, Rryy, RrYy
+Side column (ry): RrYy, Rryy, rryy, rrYy
+Side column (rY): RrYY, RrYy, rrYy, rrYY
+c) 1:3:3:9
+9 are round yellow
+3 round green
+3 wrinkled yellow
+1 wrinkled green.
+Question 17: a) as they are independent as they can form different combinations like Wrinkled green.
+b) NO ANSWER PROVIDED
+c) 22 pairs
+Question 18: a) Female (xx) male (xy)
+Diagram showing gametes from female (X, X) and male (X, Y) combining to form offspring (XX and XY).
+b) as 50% y sperm and 50% of X sperm are released there fore there are 50% of chances of new born child being girld or boy.
+c) No women have perfect matched pair XX where as Boys have mismatched pair XY so when X fertilises X it will form girl, when Y fertilises X it will form boy. there father is responsible for sex of child.
+Question 19: a) Genotype Ratio:- 2:2 Tt tt
+b)
+Punnett Square:
+Top row: t, t
+Side column (T): Tt, Tt
+Side column (t): tt, tt
+c) total plant = 4
+Short (tt) = 2
+Percentage = 2/4 x 100 = 50%
+d) tallness is dominant trait.
+Question 20: a) as in asexual reproduction only one parent is involved, so when they reproduce, there are less variations.
+b) First generation:- TT a tt
+Second:-
+Punnett Square:
+Top row: t, t
+Side column (T): Tt, Tt
+Side column (T): Tt, TT
+Third:-
+Punnett Square:
+Top row: T, t
+Side column (T): TT, Tt
+Side column (t): Tt, tt
+c) No, all organisms do not survive the organism, who gain certain variation which make them immune to certain diseases A climatic condition only those survive. Other die due to adverse conditions.

@@ -1,0 +1,114 @@
+Question 1: V.
+Question 2: A non-linear region and a negative resistance region
+Question 3: 64 Ω
+Question 4: charge
+Question 5: m² V⁻¹ s⁻¹
+Question 6: Eτ/m
+Question 7: Decreases exponentially
+Question 8: All of the above
+Question 9: Current density
+Question 10: Remain unchanged
+Question 11: r = R(E/V - 1)
+Question 12: I²R
+Question 13: Both A and R are true and R is the correct explanation of A.
+Question 14: A is true but R is false.
+Question 15: Both A and R are true and R is the correct explanation of A.
+Question 16: A is false and R is also false
+Question 17: Relaxation time of free electrons are successive collision on the electron with atoms/ions in a metal change in an increase in temperature. Vd = eEτ/m
+Question 18: NO ANSWER PROVIDED
+Question 19: R = ρl/A
+R₁/R₂ = A₂/A₁ = 2/1
+2:1
+Question 20: - Junction rule (Current law) - The algebric sum of currents meeting at any junction in a closed circuit is zero
+(ΣI=0)
+* Conservation of charge
+- loop rule (voltage law) - The algebric sum of charges in potential around any closed loop is zero
+(ΣΔV=0)
+* Conservation of energy.
+Question 21: V=IR = (E/(R+r))R = E/(1+r/R)
+R=0, V=0
+R→∞, V→E
+Question 22: n x volume = nAl
+q = nAle
+t = l/Vd
+current = I = q/t = nAle/(l/Vd) = neAVd
+Question 23: Vd = eEτ/m E=V/l
+Vd into I = neAVd
+=V=IR
+Question 24: I = I₁ + I₂
+V = E₁ - I₁r₁ = I₁ = (E₁-V)/r₁
+I₂ = (E₂-V)/r₂
+I = ((E₁-V)/r₁) + ((E₂-V)/r₂)
+V = (E₁/r₁ + E₂/r₂) / (1/r₁ + 1/r₂) - I / (1/r₁ + 1/r₂)
+V = Eeq - Ireq
+Eeq = (E₁r₂ + E₂r₁) / (r₁ + r₂)
+req = r₁r₂ / (r₁ + r₂)
+Question 25: -I₁P - Ig G + (I-I₁)R = 0
+-(I₁-Ig)Q + (I-I₁ + Ig)S = 0
+Ig=0
+- I₁P + (I-I₁)R = 0
+- I₁Q + (I-I₁)S = 0
+P/Q = R/S
+Question 26: T₁ = 27°C
+R₁ = 230/3.2 = 71.875 Ω
+T₂
+R₂ = 230/2.8 = 82.143 Ω
+using R₂=R₁(1+α(T₂-T₁))
+T₂-T₁ = (R₂-R₁)/(αR₁) = (82.143-71.875)/((1.70x10⁻⁴)(71.875))
+=840.5 C
+T₂ = 840.5+27 = 867.5 C
+Question 27: Resistance
+I = E/(R+r) = 0.5 = 10/(R+3) = R+3=20 ⇒
+R=17Ω
+Voltage
+V = E - Ir = 10 - (0.5x3) = 8.5V
+Question 28: a) It is the reciprocal of electrical resistivity
+(σ = 1/ρ)
+* S.I Unit is siemens per meter.
+b) mobility is defined as
+μ = Vd/E = eτ/m
+Question 29: i) K⁻¹ or C⁻¹
+ii) As temperature increases, the no. of density of charges carriers increases exponentially due to the breaking of covalent bond, which dominates over the slight decreases in relaxation time.
+iii) α = (R₂-R₁)/(R₁(T₂-T₁)) = (2.7-2.1)/(2.1(100-27.5)) = 0.6/(2.1x72.5)
+= 0.0039 C⁻¹
+Question 30: i) Series Connection is prefered When the external resistance is significantly larger than the total internal resistance of the cells.
+ii) Eeq = 3x2V = 6V
+req = 3 x 0.5Ω = 1.5Ω
+iii) Eeq = (E₁/r₁ + E₂/r₂)/(1/r₁ + 1/r₂)
+= (1.5/0.2 + 2.0/0.3) / (1/0.2 + 1/0.3) = (7.5+6.67)/(5+3.33)
+= 14.17/8.33 ≈ 1.7V
+= 1.7V
+Question 31: NO ANSWER PROVIDED
+Question 32: a) P/Q = R/S
+b) Given
+P = 10Ω
+Q = 20Ω
+R = 15Ω
+S = 30Ω
+G = 50Ω
+V = 6V
+P/Q = 10/20 = 1/2
+R/S = 15/30 = 1/2
+Yes, It is a bridge
+* (G=50Ω)
+(P+Q)
+= 10+20=30Ω
+(R+S)
+= 15+30=45Ω
+Req
+1/Req = 1/30 + 1/45 = (3+2)/90 = 5/90
+Req = 90/5 = 18Ω
+I (current)
+I = V/Req = 6/18 = 1/3
+A = ≈ 0.33A
+Question 33: a) EMF = The potential differences across the terminals of a cell when no current is drawn from it.
+* Terminal potential difference - The potential difference across the terminals of a cell when current is flowing through the circuit.
+c) Formula = E = I(R+r)
+1) For I₁ = 0.5A and R₁ = 12Ω
+E = 0.5(12+r) = 6 + 0.5r
+2) For I₂ = 0.25A and R₂ = 25Ω
+E = 0.25(25+r) = 6.25 + 0.25r
+from eq 1. and eq 2
+6 + 0.5r = 6.25 + 0.25r
+0.25r = 0.25 ⇒ r=1Ω
+E = 6 + 0.5(1) = 6.5V

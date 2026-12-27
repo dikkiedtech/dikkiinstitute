@@ -1,0 +1,120 @@
+Question 1: 0, 0
+Question 2: 0,0
+Question 3: No Yes
+Question 4: Yes
+Question 5: O
+Question 6: -10
+Question 7: 5x-3 if x=-1
+5(-1)-3
+-5-3
+-8
+Question 8: total = 15
+15 x 12/2 = 90 Ingots
+Question 9: 11,13,17,19,23,29,31 These are prime numbers
+Question 10: a+B=C
+let B=-1
+aB=-a^2
+The product of aB is negative
+Question 11: (8,7)
+Question 12: R(-5,-1) B(-2,-5) C(4,-12)
+Collinear = (x1-x3)/(y1-y3) = (x1-x2)/(y2-y3)
+: No They are not lie on same line
+Question 13: x1+x2/2 = y1+y2/2 M(-7,1) A(3,-4) B(x,y)
+-7 = (3+x)/2
+-14 = 3+y
+y = 14+3
+y=17
+1 = (-4+y)/2
+2 = -4+y
+y = -y-2
+y=6
+Coordinates = (17,6)
+Question 14: 7s²-4s+6 s=-3
+7(-3)²-4(-3)+6
+-63+12+6
+-63+18
+-45 Ans
+Question 15: present age of Salil = x
+" " " mother = 3x
+after 5 years = x+5
+" " of Salil mother = 3x+5
+4x+10=70
+4x=70-10
+4x=60
+x=60/4=15 x=15
+Salil mother 15x3=45
+" age = 15
+Question 16: ratio=2:5 let ratio = 2x+5x=63
+2x+5x=63
+7x=63
+x=63/7=9 Ans
+Question 17: recorded = 4°C
+drop midnight = 15°C
+midnight 4-15 = -11
+Question 18: A(4,7) B(6,-2)
+formula = x=9 2x-y/2 = x-2y/2
+2(4)-7 = 4-2(7)
+8-7 = 4-14
+1 = -10
+: No They don't on Triction
+Coordinates = (1,-10)
+Question 19: d√(x2-x1)² + (y2-y1)²
+OA = (1-0)² + (-8-0)²
+OA = 1²+(-8)² = √1+64 = √65
+OB = (-4-0)²+(-7-0)²
+OB = (-4)²+7² = √16+49 = √63
+OC = (7-0)²+(-4-0)²
+OC = (-7)²+(-4)² = √49+16 = √65
+They lie on Circle
+Question 20: number of Coins of 2 = x
+" " " 5 = 3x
+3(2)+5 = 88
+6+5=88
+11=88
+x=88/11 = 8 : types of Coins She have
+Question 21: Size of Shorter piece = x
+" longer " = 4x
+4x+x=300
+5x=300
+x=300/5=60
+Size of Shorter piece = 60
+" longer " = 4x60=240
+Question 22: 5(x+3)/5 = 5x+1/2
+5x+3/5 = 5x+2/2
+Substracted Both.
+5x+1/2 - 5x+1/2
+x is any rational number,
+Question 23: A 1,7 B, -1,-1 C, 11,3 Ans
+Question 24: y=ax+B
+15a = 800+B
+-10a = 1100+B
+-5a = -300+B
+a = -300/+5 = 60+B
+10a=800+B
+15a=1100+B
+-5a = -300-B
+a = +300/+5 = 60+B
+a=60
+15(60) = 800+B
+10(60) = 800+B
+600=800+B
+B = 800-600
+B=200
+a=60
+B=200
+Question 25: √5
+let √5 is a rational number
+√5 = p/q B
+√5B = A
+Squaring Both Sides
+(√5B)² = A²
+5B = A²
+5 divides A²
+5 divides A
+let C is any integers
+(5c)² = 25s
+c²:5
+5 divides c²
+5 " c
+Both A and B have a Common factor National number have co prime
+hence √5 is a irrational number

@@ -1,0 +1,56 @@
+Question 1: (c)
+Question 2: (c)
+Question 3: (b)
+Question 4: (a)
+Question 5: (b)
+Question 6: (c)
+Question 7: (b)
+Question 8: (d)
+Question 9: (a)
+Question 10: (d)
+Question 11: (a)
+Question 12: (a)
+Question 13: Carbon is a insulator because Carbon has Strong covalent bond as compared to Silicon and the gap b/w the electron of carbon is more as compared to silicon.
+Question 14: At temp T > 0K
+the Valance bond is fully filled and Conduction band is empty.
+[A diagram shows two energy bands. The lower band is labeled "Valance bond" and the upper band is labeled "Conduction bond". An arrow points upwards from the Valance band to the Conduction band.]
+Question 15: Intrinsic Semiconductors
+Purity = Pure from si/Ge (no impurities)
+Carrier Ratio = Equal electrons and holes (ne = nh = ni)
+Conductivity = Very low at room temperature
+Extrinsic Conductors
+- Purity -> Doped with Pentavalent impurity.
+- Unequal Carriers (ne >> nh or nh >> ne)
+- High controllable by doping level.
+Question 16: (a) depletion region width -> Electrons cleaving the n-region & leave positive donor ions. Holes leaving the p-region and leave region negative acceptor ions. The space charged region devoid of free carriers is the depletion Layer.
+(b) The field strenghthens unit until drift Current = equal diffusion current. The resulting Potensional difference opposes further movement of Majority Carriers Forming the Potentional barriers Vb.
+Question 17: nh = 5 X 10²² m⁻³
+ne x nh = ni²
+ne = ni² / nh
+ne = (1.5 X 10¹⁶)² / 5 X 10²²
+ne = 4.5 x 10⁹ m⁻³
+Question 18: half wave rectifier only half wave is converted to alternating direct current.
+[A diagram shows a full sine wave as input, and below it, the output waveform showing only the positive half-cycles.]
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: [A V-I characteristic graph for a PN junction diode is drawn. The vertical axis is labeled "current" and the horizontal axis is "Voltage". The first quadrant shows the "Forward bias" curve, where current increases exponentially with voltage. The third quadrant shows the "reverse bias" curve, with a small reverse current until it sharply increases at the "Breakdown Voltage".]
+Question 22: NO ANSWER PROVIDED
+Question 23: Semiconductor = A small finite energy bond gap exists. (Eg < 3eV) for Silicon Eg = 1.1 eV, for germanium Ev = 0.7 eV
+- Insulator = A very large energy bond. exists. for diamond Eg = 5.4 eV
+- Metal = Valance & conduction bond overlap energy bond gap is zero (Eg = 0)
+Question 24: NO ANSWER PROVIDED
+Question 25: (i) A single P-n Junction diode gets as a half-wave rectifier because it conducts only during the forward-baised half cycle to get output for both half cycles and blocks reverse-baised half life cycle of AC.
+(ii) To get output for both half cycles; two diodes are used in a full wave rectifier configuration with centre-tapped transformer. The output of a rectifier is not pure DC but contains AC ripples so to remove these ripples filter circuit are used across the load resistor.
+(iii) f' = 2f
+= 2 x 60
+= 120 Hz
+(iv) Capacitor
+Question 26: (i) Doping is the process of adding a small amount of suitable impurity to a pure semiconductor so increase its electrical conductivity.
+(ii) Trivalent impurity = Boron
+Pentavalent " " = Phosphorous (P)
+(iii) At a very high temperature, thermally generated electron-hole pairs dominate over impurity charge carries, Hence, Its behaves like an intrinsic semiconductor.
+Question 27: (a) [A circuit diagram of a center-tapped full-wave rectifier is drawn. It shows a transformer with a primary coil and a center-tapped secondary coil. Two diodes are connected to the ends of the secondary coil, and their outputs are joined. A load resistor, Rₗ, is connected between the joined diode outputs and the center tap, with the output voltage measured across it.]
+(b) [Three waveform diagrams are shown vertically aligned.]
+(i) An input AC sine wave.
+(ii) A full-wave rectified output waveform, showing a series of positive half-sine waves.
+(iii) A diagram indicating which diode conducts for each half cycle of the output. It is labeled "due to D₁", "due to D₂", "due to D₁", "due to D₂" corresponding to each peak in the output waveform.

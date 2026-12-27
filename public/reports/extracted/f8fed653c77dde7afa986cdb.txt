@@ -1,0 +1,36 @@
+Question 1: (b) 8.85x10⁻¹²C²N⁻¹m⁻²
+Question 2: (c) Giving some electrons to it
+Question 3: (a) F/K
+Question 4: (b) Vm
+Question 5: (a) PE
+Question 6: (C) They form closed loops.
+Question 7: (a) q/E₀
+Question 8: (b) 1/r
+Question 9: (a) 6.25 X 10¹⁸
+Question 10: (a) It remains the same
+Question 11: (d) Remain the same
+Question 12: (a) [MLT⁻³A⁻¹]
+Question 13: (b) Zero
+Question 14: (c) Both a net force & a torque
+Question 15: (a) -q
+Question 16: (d) The field lines form Continuous closed loops.
+Question 17: (a) Both A & R are true & R is the Correct exp. of A.
+Question 18: (d) A is false but R is true.
+Question 19: (a) Both A & R are true & R is the correct exp. of A.
+Question 20: (c) A is true but R is false.
+Question 21: Quantization of Charge. Charge always exists in discrete integral multiples of elementary charge e. q = ±ne. Macroscopic scale. The amount of Charge involved is extremely large compared to e=1.6x10⁻¹⁹C making the discrete nature appear Continuous & practically negligible.
+Question 22: when brought in contact, identical spheres share total Charge equally, So each gets Charge q: F = kq²/r² = 0.025 = 9x10⁹ . q² / (0.90)² q² = 0.025 x 0.81 / 9x10⁹ = 2.25x10⁻¹² => q = 1.5x10⁻⁶C
+Question 23: Product of magnitude of charge & separation distance (2a), pointing from negative to positive charge (P = q.2a). It have a vector quantity. It's S.I unit is Cm.
+Question 24: E = λ / 2πε₀r = 2Kλ / r 9x10⁴ = 2 x (9x10⁹) x λ / 0.02 λ = 10⁻⁷C/m
+Question 25: Let distance from +q = x. kq/x² = k(4q)/(6a-x)² => 1/x = 2/(6a-x) => 6a-x = 2x x=2a
+Question 26: (i) [A diagram showing a positive point charge with electric field lines radiating outwards, and a negative point charge with electric field lines pointing inwards.] (ii) [A diagram showing two positive point charges with their electric field lines repelling each other.]
+Question 27: It states that charge on a body q is a product of 1/ε₀. enclosed body. Φ = q / ε₀. for a long straight line [Diagram of a cylindrical Gaussian surface with radius r around a line of charge]. Acc. to Gauss's law Φ E→⋅ds→ = q_en / ε₀. λ = q/l (q=λl). Φ E ds cos0° = q / ε₀. E Φ ds = q / ε₀. E x 2πrl = λl/ε₀ E = λ / 2πε₀r
+Question 28: [Diagram of an electric dipole on an equatorial line showing components of the electric field]. Eeq = E+q cosθ + E-q cosθ. Eeq = 2 E+q cosθ. Eeq = 2 x Kq / (√r²+a²)² x a / √r²+a². Eeq = 2Kqa / (r²+a²)³/². Eeq = Kp / (r²+a²)³/². For a very short dipole a <<< r Eeq = Kp/r³. On the side: Eeq = 2Kqa / (r²+a²). E = F/q₀. Eeq = 2Kqa / (r²+a²)³/².
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED
+Question 34: (i) Charges reside on outer surface, so enclosed Charge inside Cavity is zero. (ii) Zero. (iii) Electrostatic shielding. (iv) +q
+Question 35: (i) q = ±ne (ii) Negative (iii) qE = mg => q = mg/E (iv) No, because n = q/e = 0.32x10⁻¹⁹ / 1.6x10⁻¹⁹ = 0.2, which is not an integer.
+Question 36: (i) Zero (ii) U = -P⋅E = -PE cosθ (iii) θ=0 (iv) W = U(180°) - U(0°) = PE - (-PE) = 2PE

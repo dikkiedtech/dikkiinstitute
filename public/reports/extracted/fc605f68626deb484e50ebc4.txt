@@ -1,0 +1,174 @@
+Question 1: Coefficient of restitution is the ratio of relative velocity of separation to the relative velocity of approach.
+Coefficient of restitution = Relative velocity of separation / Relative velocity of approach
+e=0
+Question 2: The work done by a body is zero where when force acting on a body is perpendicular to displacement.
+Question 3: Shock absorbers are provided in vehicles to increase the time of the shock and reduce the impact.
+Principle:-
+Increase in time of impact less will be the impact of the shock.
+Question 4: NO ANSWER PROVIDED
+Question 5: Angle of repose is the angle which the body makes while moving downwards.
+Question 6: Newton's Second Law states :-
+F = dp/dt
+For constant mass,
+F=ma
+If F=0
+then a=0
+Therefore, velocity remains constant
+Hence a body at rest remains at rest and a body continues to move with uniform velocity
+Thus, Newton's first law is a special case
+Question 7: Conservative force
+- Mechanical energy is conserved.
+- Example: Gravitational force.
+Non - Conservative force
+- Mechanical energy is not conserved.
+- Example - Friction
+Question 8: Friction is a necessary evil because friction helps in walking and does not create a slippery surface.
+One practical example where friction is useful:
+- Walking
+One practical example where friction is harmful:
+- Friction between surfaces cause loss of energy
+Question 9: NO ANSWER PROVIDED
+Question 10: Suppose a force F is applied at an angle θ
+Pulling:
+The vertical component acts upwards:
+N + Fsinθ = mg
+Therefore,
+N = mg - Fsinθ
+Friction is
+f = µN
+So normal reaction & friction decreases.
+Pushing:
+The vertical component acts downward
+N = mg + Fsinθ
+Therefore normal reaction increases and hence friction increases.
+Thus,
+Pushing is easier than pulling
+Question 11: the work done by the net force on a body is equal to the change in its kinetic energy.
+W = ΔK
+Proof
+From Newton Second Law:
+F=ma
+Using
+v²-u²=2as
+We get:
+a = v²-u²/2as
+Therefore:-
+F = m(v²-u²)/2s
+Work done:-
+W = FS
+W = 1/2 m(v²-u²)
+W = 1/2 mv² - 1/2 mu²
+Therefore:-
+W = kf - ki
+Hence, Proved
+Question 12: Let two bodies of masses m₁ and m₂ have initial velocities u₁, u₂.
+After a perfectly inelastic collision, they move together with velocity v
+By conservation of momentum:-
+m₁u₁ + m₂u₂ = (m₁+m₂)v
+Therefore,
+v = (m₁u₁ + m₂u₂) / (m₁+m₂)
+Initial Kinetic energy:
+Ki = 1/2 m₁u₁² + 1/2 m₂u₂²
+Final Kinetic energy
+Kf = 1/2 (m₁+m₂)v²
+Substituting v:
+Kf = (m₁u₁ + m₂u₂)² / 2(m₁+m₂)
+The loss in kinetic energy is:-
+ΔK = Ki - Kf
+On Simplification:
+ΔK = 1/2 (m₁m₂ / (m₁+m₂)) (u₁-u₂)²
+Thus, the kinetic energy lost is
+ΔK = 1/2 µ(u₁-u₂)²
+where
+µ = m₁m₂ / (m₁+m₂)
+is the reduced mass
+Question 13: A body of mass m₁ moving with velocity u₁ collides elastically with a stationary body of mass m₂.
+After collision:
+- m₁ moves with velocity v₁ at angle θ₁
+- m₂ moves with velocity v₂ at angle θ₂
+a.) Initially, momentum along X-axis
+m₁u₁
+After collision:-
+m₁v₁cosθ₁ + m₂v₂cosθ₂
+Therefore,
+m₁u₁ = m₁v₁cosθ₁ + m₂v₂cosθ₂
+b.) Initially y-momentum is zero
+Therefore,
+m₁v₁sinθ₁ = m₂v₂sinθ₂
+c.) since the collision is perfectly elastic
+1/2 m₁u₁² = 1/2 m₁v₁² + 1/2 m₂v₂²
+m₁u₁² = m₁v₁² + m₂v₂²
+Question 14: a) Banking of roads means raising the outer edge of a curved road above the inner edge so that the road is inclined at an angle θ to the horizontal.
+Necessity:- It provides the required centripetal force and reduces dependence on friction, making turning safer.
+b) For a vehicle of mass m, radius r, banking angle θ, and coefficient of static friction µs
+At maximum speed, friction acts down the slope.
+Forces:
+- Weight mg vertically downwards
+- Normal reaction N
+- Friction F = µsN
+Resolving horizontally:
+Nsinθ + fcosθ = mv²/r
+Resolving vertically:-
+Ncosθ - fsinθ = mg
+Putting f = µsN:
+N(cosθ - µssinθ) = mg
+N = mg / (cosθ - µssinθ)
+Substituting in horizontal equation:
+m(v_max)²/r = N(sinθ + µscosθ)
+Therefore,
+Vmax = √[rg(sinθ + µscosθ) / (cosθ - µssinθ)]
+c) When friction is completely ignored,
+µs = 0
+Therefore,
+v² = rg sinθ / cosθ
+v₀ = √rgtanθ
+Question 15: a) The total mechanical energy of a body remains constant when only conservative forces act on it.
+K.E + P.E = constant
+b) Freely falling body
+Let a body of mass m be released from height h.
+i) Velocity:
+v=0
+Kinetic energy:-
+K.E=0
+Potential energy:-
+P.E = mgh
+Therefore,
+E = K.E + P.E = mgh
+ii) Suppose the body has fallen from a distance x.
+Its height above the ground is:
+h-x
+Using:
+v² = u² + 2gx
+Kinetic energy:-
+K.E = 1/2 mv² = 1/2 m(2gx)
+= mgx
+Potential energy:-
+PE = mg(h-x)
+Therefore:
+E = mgx + mg(h-x)
+E = mgh
+So total mechanical energy remains constant.
+iii) At ground:
+h=0
+Using:
+v² = 2gh
+Kinetic energy
+KE = 1/2 m(2gh)
+= mgh
+Therefore:
+PE = 0
+Therefore,
+E = mgh + 0
+E = mgh = constant
+Question 16: Put:
+m₁=m₂=m
+in the above equation.
+For v₁:
+v₁ = ((m-m)u₁ + 2mu₂) / 2m
+u₁ = u₂
+Similarly,
+v₂ = (2mu₁ + (m-m)u₂) / 2m
+v₂ = u₁
+Therefore:
+v₁ = u₂, v₂ = u₁
+For equal masses, in a perfectly elastic collision, the two bodies exchange their velocities.

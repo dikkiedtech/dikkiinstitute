@@ -1,0 +1,28 @@
+Question 1: (c)
+Question 2: (a)
+Question 3: (c)
+Question 4: (a)
+Question 5: (b)
+Question 6: (c)
+Question 7: (a)
+Question 8: (c)
+Question 9: (a)
+Question 10: (a)
+Question 11: (c)
+Question 12: (A)
+Question 13: Bco Because carbon have high Energy gap (Eg > 3) whereas silicon has low Energy gap (Eg < 3).
+Question 14: Energy band diagram [DIAGRAM of an ordered atomic lattice and a separate energy band diagram showing valence and conduction bands with some electrons in the conduction band]
+Question 15: [A two-column table] Intrinsic semiconductor | Extrinsic Semiconductor. 1. No impurity is added. | 1. some Impurities is added. 2. It has low temperature. | 2. Temperature is high. 3. It is pure semiconductor. | 3. It is impure semiconductor.
+Question 16: (a) Applied voltage reduces the depletion layer width. (b) Applied voltage decreases the barrier potential.
+Question 17: Given/- nh => 5x10²⁸ atoms/m³. ni => (5x10²⁸) / 10⁶ => 5x10²². Now, ni² = ne x nh. ne = ni² / nh. => (25 x 10⁴⁴) / (5 x 10²⁸) => 5 x 10¹⁶
+Question 18: Diagram of half wave rectifier. [DIAGRAM of a transformer with primary and secondary coils, connected to a single diode and a load resistor Rₗ]
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: ne = nh = 1.5 x 10¹⁶ m⁻³. (a) It is a np-type semiconductor. (b)
+Question 23: (a) Metals - Ev and Ec are overlap in metals. (Eg = 0) [DIAGRAM showing overlapping valence (Ev) and conduction (Ec) bands, labelled "overlapping"]. (b) Insulators - Energy gap is very high in Insulators. (Eg > 3) [DIAGRAM showing a large energy gap (Eg) between valence (Ev) and conduction (Ec) bands]. (c) Semiconductor/- Energy gap is low in semiconductors. (Eg < 3) [DIAGRAM showing a small energy gap (Eg) between valence (Ev) and conduction (Ec) bands].
+Question 24: NO ANSWER PROVIDED
+Question 25: (i) Because it conducts only during the forward bias half cycle. (ii) To get output for both half cycles, two diodes are used in a full wave rectifier configuration with a centre-tapped transformer. (iii) 2 x 60 Hz => 120 Hz (iv) Capacitor filter
+Question 26: i) We need some impurities or impurity atom (pentavalent) or trivalent for dopping a semiconductor. ii) Trivalent -> Indium, Alluminium. Pentavalent-> Actium, Phosphorus, Indium. iii) As the temperature is increased, the intrinsic carrier Concⁿ ni incr significantly, and at a very high temperature, the semiconductor behaves effectively as an intrinsic semiconductor, losing its extrinsic properties.
+Question 27: (a) Working :- During positive cycle /- 1. The Diode 1 is forward biased 2. The Diode 2 is reverced biased 3. Diode 1 conducts current. 4. Diode 2 does not conducts current. During negative cycle /- 1. The Diode 1 is reverse biased during negative cycle. 2. The Diode 2 is Forward biased during positive negative Cycle. 3. Diode 1 does not conducts current. 4. Diode 2 conducts current. (b) [DIAGRAM showing two sets of input and output waveforms for a rectifier. The top set appears to be a half-wave rectifier output. The bottom set appears to be a full-wave rectifier output.]
+Question 28: (a) forward biased p-n junction f. -> During forward biased junction the p-side is connected to the positive terminal of the battery and n-side is connected to the negative terminal of the battery. (b) [Two diagrams of a p-n junction. The first is labelled "Forward f" and shows a narrow depletion region with a forward biasing battery. The second is labelled "Reversed" and shows a wider depletion region with a reverse biasing battery.] (c) Reverse biased [DIAGRAM of a V-I characteristic curve for a reverse-biased diode, showing breakdown.]

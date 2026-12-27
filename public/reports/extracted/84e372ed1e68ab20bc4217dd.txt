@@ -1,0 +1,47 @@
+Question 1: Due To incomplete Combustion of Alkanes in sufficient Amount of Air or dioxygen, Carbon Black is formed
+Question 2: NO ANSWER PROVIDED
+Question 3: NO ANSWER PROVIDED
+Question 4: NO ANSWER PROVIDED
+Question 5: NO ANSWER PROVIDED
+Question 6: NO ANSWER PROVIDED
+Question 7: NO ANSWER PROVIDED
+Question 8: NO ANSWER PROVIDED
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: it can Be carried out in The Presence of strong oxidizg Agent like HIO₃, HNO₃.
+Question 12: Alkanes on Heating In The Presence of Air or dioxygen are completly oxidized To CO₂ & H₂O with Release of larg Amount of Heat
+CH₄ + 2O₂ -> CO₂ + 2H₂O + Heat
+C₄H₁₀ + 13O₂ -> 4CO₂ + 5H₂O + heat
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: Wurtz Reaction :-
+CH₃Br + 2Na + BrCH₃ --Dry ether--> 2NaBr + CH₃CH₃
+Two Differnt Alkyl Halides are Taken in The wurtz Reaction
+CH₃-Cl + 2Na + Cl-CH₂-CH₃ -> 2NaCl + CH₃CH₂CH₃
+Question 23: Markovnikov's Rule states That Negative Part of Adendum get Attached To That Carbon which Posses less No of Carbon.
+example) C³H₃-C²H=C¹H₂ + H-Br --H⁺-->
+CH₃-C⁺H-CH₃ + Br⁻
+(a)
+CH₃-CH₂-C⁺H₂ + Br⁻
+(b)
+(a) is More Stable Than (b)
+(a) -> Secondary
+(b) -> Primary
+Question 24: Products of controlled oxidation of Alkanes :-
+2CH₄ + O₂ --Cu/523k/100atm--> 2CH₃OH
+CH₄ + O₂ --Mo₂O₃--> HCHO + H₂O
+2CH₃CH₃ + 3O₂ --((CH₃COO)₂)--> 2CH₃COOH + H₂O
+Question 25: Resonating istructure of Phenol
+[A series of five resonance structures for phenol is drawn, showing the delocalization of the lone pair from the oxygen atom into the benzene ring, with negative charges appearing at the ortho and para positions.]
+we will Take The example of Phenol
+[The same five resonance structures for phenol are drawn again.]
+Negative charge in This Structure are Always on ortho & Para Postion -> ortho-para Directing group
+Question 26: (b) Sodium Salt of Butanoic Acid will Needed For the formation of Propan
+Reaction -> CH₃CH₂CH₂COO⁻Na⁺ -> CH₃CH₂CH₃ + Na₂(O₃

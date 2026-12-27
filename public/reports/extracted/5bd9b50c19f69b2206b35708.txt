@@ -1,0 +1,150 @@
+Question 1: (C) 1/2 e^(2x+3) + C.
+Question 2: √x + 1/√x
+x^(1/2) + x^(-1/2)
+x^(1/2+1)/(1/2+1) + x^(-1/2+1)/(-1/2+1) = 2/3 x^(3/2) + 2x^(1/2) + C.
+(C) 2/3 x^(3/2) + 2x^(1/2) + C
+Question 3: ∫ sec²x/cosec²x dx.
+∫ sin²x/cos²x dx..= ∫ tan²x dx
+∫ (sec²x - 1) dx
+(A) tanx - x + c.
+Question 4: ∫ 1/(x²-16) dx = ∫ 1/(x²-(4)²) dx
+1/(2x4) log |(x-4)/(x+4)| + C.
+(B) 1/8 log |(x-4)/(x+4)| + C.
+Question 5: ∫ 2x/(1+x²) dx.
+1+x² = t.
+dt = 2x dx.
+∫ dt/t = log t = log |1+x²| + C
+(A) log |1+x²| + C.
+Question 6: ∫ (x³ + 5x² - 4)/x² dx
+∫ (x³/x² + 5x²/x² - 4/x²) dx = ∫(x¹+5-4x⁻²)dx
+x²/2 + 5x - 4x⁻²⁺¹/(-2+1) = x²/2 + 5x + 4/x.
+Question 7: ∫ ((logx)²)/x dx.
+logx = t.
+dt = 1/x dx
+∫ t² dt = t³/3 = (logx)³/3
+Question 8: ∫ 1/(x+xlogx) dx
+∫ 1/(x(1+logx)) dx
+1+logx = t.
+dt = 1/x dx.
+∫ dt/t = logt
+log|1+logx|+C.
+Question 9: ∫ sin²(2x+5) dx
+Using sin²x = (1-cos2x)/2
+∫ (1-cos(2(2x+5)))/2 dx
+∫ 1/2 - cos(4x+10)/2 dx
+x/2 - sin(4x+10)/8 + C.
+Question 10: ∫ sec²x/√(tan²x+4) dx
+tanx=t.
+dt=sec²x dx.
+∫ dt/√(t²+4)
+= log|t+√(t²+4)|
+log|tanx + √(tan²x+4)| + C.
+Question 11: ∫ 1/√(1+4x²) dx
+Using.
+∫ dx/√(x²+a²) = log|x+√(x²+a²)| + C
+log|2x + √(1+4x²)| + C.
+Question 12: ∫ (sin2x - 4e^(3x)) dx
+-cos2x/2 - 4e^(3x)/3 + C.
+Question 13: ∫ sin3x cos4x dx.
+∫ (2sin3x cos4x)/2 dx
+∫ 1/2 [sin7x + sin(3x-4x)] dx
+∫ 1/2 [sin7x + sinx] dx
+1/2 [-cos7x/7 + cosx/1]
+-cos7x/14 + cosx/2 + C.
+Question 14: ∫ 1/(x-√x) dx
+∫ 1/(√x(√x-1)) dx
+√x-1=t.
+dt = 1/(2√x) dx.
+2dt = dx/√x
+∫ 2dt/t = 2log|t|+C.
+2log|√x-1|+C.
+Question 15: ∫ e^(tan⁻¹x)/(1+x²) dx.
+tan⁻¹x = t.
+dt = 1/(x²+1) dx.
+∫ e^t dt
+e^t = e^(tan⁻¹x).
+Question 16: ∫ (cos2x - cos2α)/(cosx - cosα) dx.
+Using cos2x = 2cos²x-1.
+(2cos²x-1 - (2cos²α-1))/(cosx-cosα)
+2(cos²x-cos²α)/(cosx-cosα)
+2(cosx-cosα)(cosx+cosα)/(cosx-cosα)
+∫ 2(cosx+cosα) dx
+2sinx + 2xcosα
+Question 17: ∫ (cosx-sinx)/(1+sin2x) dx.
+∫ (cosx-sinx)/(cos²x+sin²x+2sinxcosx) dx
+∫ (cosx-sinx)/(sinx+cosx)² dx
+sinx+cosx=t.
+dt = cosx-sinx dx.
+∫ dt/t² = ∫ t⁻² dt.
+t⁻²⁺¹/(-2+1) = -t⁻¹ = -1/t = -1/(sinx+cosx) + c.
+Question 18: ∫ 1/(x²-6x+13) dx
+x²-6x+13.
+x²-6x+9+4
+(x-3)²+4
+∫ dx/((x-3)²+4)
+Using ∫ dx/(x²+a²) = 1/a tan⁻¹(x/a)
+1/2 tan⁻¹((x-3)/2)
+Question 19: ∫ 1/√(7-6x-x²) dx
+-x²-6x+7.
+-(x²+6x-7).
+-(x²+6x+9-9-7)
+-[(x+3)²-16] = [16-(x+3)²]
+∫ dx/√(16-(x+3)²)
+Using ∫ dx/√(a²-x²) = sin⁻¹(x/a)
+sin⁻¹((x+3)/4) + C.
+Question 20: ∫ (cos2x + 2sin²x)/cos²x dx.
+∫ (cos²x-sin²x+2sin²x)/cos²x dx.
+∫ (cos²x+sin²x)/cos²x dx.
+∫ (1+tan²x) dx.
+∫ sec²x dx
+tanx+C.
+Question 21: I = ∫ 1/(1+tanx) dx.
+∫ 1/(1+sinx/cosx) dx = ∫ cosx/(cosx+sinx) dx
+∫ 2cosx/(2(cosx+sinx)) dx
+∫ (cosx+cosx-sinx+sinx)/(2(cosx+sinx)) dx
+1/2 ∫ ((cosx+sinx)/(cosx+sinx) + (cosx-sinx)/(cosx+sinx)) dx
+1/2 [∫ 1dx + ∫ (cosx-sinx)/(cosx+sinx) dx]
+a = ∫ 1dx = x
+b = ∫ (cosx-sinx)/(cosx+sinx) dx
+t = cosx+sinx
+dt = (-sinx+cosx)dx
+∫ dt/t = log|t| = log|cosx+sinx|.
+1/2 [x + log|cosx+sinx|] + C.
+Question 22: T = ∫ (x+2)/(2x²+6x+5) dx
+x+2 = A d/dx(2x²+6x+5) + B
+x+2 = A(4x+6) + B
+x+2 = 4Ax+6A+B
+4A=1, A=1/4. 6A+B=2, 6(1/4)+B=2, B=1/2
+1/4 ∫ (4x+6)/(2x²+6x+5) dx + 1/2 ∫ dx/(2x²+6x+5)
+a = 1/4 log|2x²+6x+5|
+b = 1/2 ∫ dx/(2(x²+3x+5/2)) = 1/4 ∫ dx/((x+3/2)²+(1/2)²) = 1/4 [1/(1/2) tan⁻¹((x+3/2)/(1/2))] = 1/2 tan⁻¹(2x+3)
+1/4 log|2x²+6x+5| + 1/2 tan⁻¹(2x+3) + C
+Question 23: ∫ (5x+3)/√(x²+4x+10) dx
+5x+3 = A d/dx(x²+4x+10)+B
+5x+3 = A(2x+4)+B
+2A=5, A=5/2. 4A+B=3, 4(5/2)+B=3, 10+B=3, B=-7.
+∫ (5/2(2x+4))/√(x²+4x+10) dx + ∫ (-7)/√(x²+4x+10) dx
+a = 5/2 ∫ (2x+4)/√(x²+4x+10) dx = 5√(x²+4x+10)
+b = -7 ∫ dx/√(x²+4x+10) = -7 ∫ dx/√((x+2)²+(√6)²) = -7log|x+2+√(x²+4x+10)|
+5√(x²+4x+10) - 7log|x+2+√(x²+4x+10)| + C
+Question 24: I = ∫ cos2x cos4x cos6x dx.
+∫ 1/2 (2cos2x cos4x) cos6x dx
+∫ 1/2 (cos6x+cos2x)cos6x dx
+∫ 1/2 (cos²6x + cos2xcos6x) dx
+∫ 1/4 (2cos²6x + 2cos2xcos6x) dx
+1/4 ∫ (1+cos12x + cos8x+cos4x) dx
+1/4 [sin12x/12 + x + sin8x/8 + sin4x/4]
+sin12x/48 + x/4 + sin8x/32 + sin4x/16 + C.
+Question 25: d/dx[f(x)] = 4x³ - 3/x⁴.
+f(2) = 0.
+f(x) = ∫ (4x³ - 3x⁻⁴) dx = 4x⁴/4 - 3x⁻³/(-3) + C
+f(x) = x⁴ + 1/x³ + C
+f(2) = 0.
+f(2) = (2)⁴ + 1/(2)³ + C
+(2)⁴ + 1/(2)³ + C = 0.
+16 + 1/8 + C = 0.
+128+1/8 + C = 0.
+C = -129/8.
+f(x) = x⁴ + 1/x³ - 129/8
+f(1) = (1)⁴ + 1/(1)³ + (-129/8)
+1+1 - 129/8 = 2-129/8 = (16-129)/8 = -113/8

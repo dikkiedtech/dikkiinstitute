@@ -1,0 +1,77 @@
+Question 1: B
+Question 2: a
+Question 3: a
+Question 4: C
+Question 5: a
+Question 6: b
+Question 7: d
+Question 8: C
+Question 9: a
+Question 10: C
+Question 11: a
+Question 12: C
+Question 13: C
+Question 14: a
+Question 15: C
+Question 16: C
+Question 17: Henry's Law:-
+Henry's Law state that the vapour pressure in gas form is directly proportional to the mole fraction.
+P ∝ x
+P = KHx
+= One practical application of Henry's Law:-
+Scuba divers carrying an oxygen cylinder filled with Helium gas.
+Question 18: Order of reaction:
+Order of reaction states the steps involved in the reaction. For example:- One step or two step reaction.
+-Molecularity of reaction:
+Molecularity of reaction states, the moles, bonds present in a reaction.
+Question 19: Lanthanoid Contraction:
+Lanthanoid Contraction shows a steady decrease in atomic and ionic radii across the 4f Series.
+- one major consequence of it is poor shielding by 4f electrons.
+Question 20: Kolbe's Reaction :-
+[A diagram of a chemical reaction shows a benzene ring with an ONa group reacting with CO₂. The product is a benzene ring with an OH group and a COONa group. This product then reacts with Dil. HCl to form Salicylic Acid, which is a benzene ring with an OH group and a COOH group.]
+Salicylic Acid
+Question 21: Peptide Bond :-
+A Bond between two proteins are called Peptide Bond.
+-Two type of Secondary Structure of proteins :-
+DNA and RNA.
+Question 22: CH₃CHClCOOH = 10g
+H₂O = 250g
+Given :-
+Ka = 1.4 x 10⁻³K
+Kf = 1.86 K Kg mol⁻¹
+Molar Mass CH₃CHClCOOH = 122.5 g mol⁻¹
+Question 23: Faraday's First Law of Electrolysis :-
+Faraday's First Law of Electrolysis states that the amount of chemical reaction occuring on an electrode is equals to the amount of electric current passed through it.
+Question 24: NO ANSWER PROVIDED
+Question 25: [Ni(CN)₄]²⁻
+: [Atomic number of Ni = 28]
+- Hybridisation = sp²
+- Geometry = Tetrahedral
+- Magnetic behaviour = Paramagnetic Behaviour.
+Question 26: Haloarenes are Less reactive towards nucleophilic Substitution reactions than haloalkanes as Haloarenes contains double bond whereas haloalkanes contains single bond.
+b) Phenol is more acidic than ethanol as it contains double bond and discharging Hydrogen.
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER
+Amines have higher boiling points than hydrocarbons of comparable molar molar mass, but Lower than alcohols.
+Question 29: Case Study 1: Electrochemistry and Fuel Cells :-
+i. Negative Electrode act as the anode and positive electrode act as the cathode.
+ii. Fuel cells are galvanic cells designed to convert the energy of combustion of fuels like hydrogen, methane or methanol directly into electrical energy with high efficiency and and minimal pollution.
+Question 30: Case Study 2 (Carbonyl Compounds and Carboxylic Acids)
+a) Aldehydes are more reactive than ketones towards nucleophilic addition reaction due to both steric and electronic factors.
+iii) CH₃COOH, ClCH₂COOH, FCH₂COOH.
+FCH₂COOH, ClCH₂COOH, CH₃COOH.
+Question 31: Kohlrausch's Law of Independent Migration of Ions:-
+Kohlraush's Law of Independent Migration of Ions states that in a Solution all the ions are independently assorted rather than are being dependent.
+Question 32: NO ANSWER PROVIDED
+Question 33: Primary Amine:-
+Primary Amine contains single carbon.
+- Secondary Amine:-
+Secondary Amine contains two carbon hence also known as 2° amine.
+- Tertiary Amine :
+Tertiary amine contains three Carbon hence also known as 3° amine.
+b) DNA :
+- Deoxyribosenucleic Acid.
+- Sugar content - Deoxyribose.
+:RNA :
+- Ribose nucleic Acid
+- Sugar content - Ribose.

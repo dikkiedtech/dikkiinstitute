@@ -1,0 +1,104 @@
+Question 1: Work Function: The minimum energy required by electron to escape from the surface is known as work function. It's SI unit is eV (electron-volt).
+Question 2: [A graph is drawn with "Current" on the y-axis and "Frequency" on the x-axis. A line starts from a point ν₀ on the x-axis and increases linearly. The y-axis has a label "Saturation Current" at the top. The x-axis also has labels "Collector Potential" and "Plate". The y-axis also has the label "Radiant Potential".]
+Question 3: Stopping Potential = 1.5V
+E = hv
+E = 6.63x10⁻³⁴x1.5
+E = 99.45x10⁻³⁴ V [This section is crossed out]
+Ans = 1.5 eV
+Question 4: a.) No effect on the kinetic energy of the emitted photoelectron.
+b.) Saturation photoelectric current does not depends on the intensity of light. It will remain unchanged.
+Question 5: We can not observe the wave-like properties of macroscopic everday objects such as moving cricket ball because they do not contain small sub-atomic particles that can be observed.
+Question 6: Bohr's second postiate State that the electrons moving in the orbit is a whole num multiple of h/2π. The angular momentum of the electron is equals to:-
+L=mvr=nh/2π
+Question 7: Impact Parameter is used to measure the distance from radius to the straight moving α-particle. It measures the angle between the α-particle and the radius.
+Question 8: Ionization energy:- It is the minimum energy required to remove an electron completely.
+Question 9: The negative sign of the total energy of an electron in a bohr orbit signifies the positive nucleus.
+Question 10: NO ANSWER PROVIDED
+Question 11: [A graph is drawn with "Kinetic Energy" on the y-axis and "Frequency (ν)" on the x-axis. Two parallel lines with positive slopes are shown. The line for "Metal B" intersects the x-axis at a higher frequency (ν₀) than the line for "Metal A".]
+E = h(ν-ν₀)
+y = c+mx
+The work function of B is greater than A. As the threshold energy of the metal A and B varies.
+Slope = m = h
+Question 12: de broglie Wavelength :-
+λ = h/mv
+λ = 6.63 x 10⁻³⁴ / 9.1 x 10³¹ x 100
+λ = 6.63 x 10⁻³⁴ / 9.1 x 10⁻³¹ x 10¹
+λ = 6.63 x 10⁻³⁴ / 9.1 x 10⁻³⁰
+λ = 6.63 x 10⁻³⁴ x 10³⁰ / 9.1
+λ = 6.63 x 10⁻⁴ / 9.1
+Question 13: In the electromagnetic wave theory, it stated that in the process of ejection, collision and out-ejection of the photon from the surface, the electrons take an hour or minutes for this process.
+Whereas, it is failed because of the instantaneous nature of Photoel- -etric effect which states that the when the light of suitable frequency is fallen on the surface it collides with the electron and photons are ejected out instantly without any time lag.
+Question 14: NO ANSWER PROVIDED
+Question 15: λ = 330 nm
+φ = 4.2 eV
+h = 6.63 x 10⁻³⁴
+c = 3x10⁸ m/s
+E = hc/λ
+E = 6.63 x 10⁻³⁴ x 3 x 10⁸ / 330
+E = 19.89 x 10⁻²⁶ / 330
+Question 16: Distance of closest approach :-
+Distance of closet approach, the minimum distance between the charged particle and the nucleus where the kinetic energy completely changes to the electrostatic potential.
+KE = 1/2 mv²
+PE = 1/4πε₀ x Ze(2e)/r
+1/2 mv² = 1/4πε₀ x Ze2e/r
+r = 1/4πε₀ x Ze2e/mv²
+Question 17: λ = RZ² [1/n₁² - 1/n₂²]
+λ = 1.1x10⁻⁷ Z² [1/(2)² - 1/(1)²]
+R = 1.1x10⁷ Z² [1/4 - 1/1]
+Rλ = 1.1x10⁷ Z² [1-4/4]
+λ = 1.1x10⁷ Z² [-3/4]
+Question 18: a. [A graph is drawn with "Photocurrent" on the y-axis and "Collector Plate Potential" on the x-axis. Three curves are shown for intensities I₃>I₂>I₁, all starting from the same negative stopping potential V₀ and reaching different saturation current levels. The y-axis is also labeled "Radiant energy".]
+Effects of Potential on Photocurrent if intensities are different but frequency is constant.
+| I₃ > I₂ > I₁ |
+Graph 1:-
+* It illustrates the graph of same and constant frequency but different intensity.
+* When the capacitor plate is positive it attracts more and more photoelectrons.
+* At a point the potential becomes negative and saturation current is perhaped.
+* In the graph Frequency is at different points and intensity at constant point.
+b. Effects of Potential on Photocurrent if frequency is different but intensity is constant.
+| V₃ > V₂ > V₁ |
+[A graph is drawn with "Photocurrent" on the y-axis and "Collector Plate Potential" on the x-axis. Three curves are shown for frequencies V₃ > V₂ > V₁, starting from different negative stopping potentials V₁, V₂, V₃ and all reaching the same "Saturation Current". The x-axis is also labeled "Radiant potential".]
+Graph 2:-
+* It illustrates the Graph of same and constant intensity but different frequency.
+* When the potential plate is positive it attracts more electrons and when the elect- -rons are emitted, the potential plate becomes negative and reaches the stopping potential.
+Question 19: de-Broglie Wavelength :-
+According to :-
+E = hν
+E = mc²
+E₁ = E₂
+hν = mc²
+hν/c = mc² [The ν and one c are cancelled to imply h/λ=mc]
+h/λ = mc
+h/mv = λ
+h/p = λ
+h/√2meV = λ
+h/√2mqv = λ
+Question 20: NO ANSWER PROVIDED
+Question 21: E = 13.6 eV.
+E = RZ² [1/n₁² - 1/n₂²]
+E = 1.1x10⁷ (1)² [1/(1)² - 1/(3)²]
+E = 1.1x10⁷ Z² [1/1 - 1/9]
+Question 22: De-broglie states that :-
+E₁ = hν
+E₂ = mc²
+E₁ = E₂
+hν = mc²
+hν = mc² [The ν is crossed out]
+h/v = mc
+hc/mv = λ
+h/p = λ
+Question 23: (a) Kmax = hν - φ
+b.) The existence of threshold freq- -uency matters as it cannot be zero. And the it is the minimum frequency required by an electron to eject from the surface.
+ii) As the maximum kinetic energy of Photoelectron is directly proportional to the frequency of incident radiation.
+iv) The electrons are emitted instantly without any time lag between emission of electrons and collision of photons.
+Question 24: c.) E = hν
+E = 6.63 x 10⁻³⁴ x 6.0 x 10¹⁴
+ii) Num of Photons emitted: =
+Question 25: a. [A diagram shows a box labeled "Metal Surface (Cs, K, Na)" and "Low ionization energy". Wavy arrows come in from the top, and an arrow labeled "e⁻" exits to the right.]
+When a light of suitable frequency strikes the metal surface, the electrons from the metals are ejected out. This is the phenomenan of photo- -electric effect.
+b. Stopping Potential:- It is minimum potential required applied in the opposite direction to stop the photoelectric effect.
+c. ν = 8.2x10¹⁴ Hz
+Threshold frequency = 3.3x10¹⁴ Hz
+d.) KE = hν
+E = 6.63x10⁻³⁴ x 3.3x10¹⁴
+ii. Stopping potential
