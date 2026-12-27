@@ -2268,20 +2268,47 @@ export default function App() {
 
                       {homeTab === 'performance' && (
                         <>
-                      {/* Phase 1: Score Trend Line Chart + Target Score Meter (Zero AI Cost) */}
+                      {/* 1. Score Trend Line Chart + Target Score Meter (Live, Zero AI Cost) */}
                       {(() => {
-                        const trendPts = (hubReport?.subjectiveTests || [])
+                        const graded = (hubReport?.subjectiveTests || [])
                           .filter((t) => !t.isAbsent && t.pct !== null && t.pct !== undefined && (catalogSubject === 'all' || normSubj(t.subject) === catalogSubject))
                           .slice()
-                          .sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')))
-                          .slice(-12);
-                        const avgPct = trendPts.length > 0
-                          ? Math.round((trendPts.reduce((acc, t) => acc + Number(t.pct || 0), 0) / trendPts.length) * 10) / 10
+                          .sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')));
+                        const trendPts = graded.slice(-12);
+                        const avgPct = graded.length > 0
+                          ? Math.round((graded.reduce((acc, t) => acc + Number(t.pct || 0), 0) / graded.length) * 10) / 10
                           : (hubReport?.analysis?.overallAvg ?? null);
-                        if (trendPts.length === 0 && avgPct === null) return null;
+                        const bestPct = graded.length > 0 ? Math.max(...graded.map((t) => Number(t.pct || 0))) : null;
+                        const cr = hubReport?.classRank || hubReport?.classRankPeriod?.overall || null;
+                        const crPct = cr ? (cr.pct ?? cr.cumulativePct ?? avgPct) : avgPct;
+                        const rp = hubReport?.classRankPeriod || {};
+
+                        // Live subject breakdown computed from ALL graded tests (always accurate!)
+                        const subjMap = new Map();
+                        (hubReport?.subjectiveTests || [])
+                          .filter((t) => !t.isAbsent && t.pct !== null && t.pct !== undefined)
+                          .sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')))
+                          .forEach((t) => {
+                            const s = normSubj(t.subject) || 'General';
+                            const cur = subjMap.get(s) || { subject: s, scores: [], best: 0, latest: 0 };
+                            const p = Number(t.pct || 0);
+                            cur.scores.push(p);
+                            cur.best = Math.max(cur.best, p);
+                            cur.latest = p;
+                            subjMap.set(s, cur);
+                          });
+                        const liveSubjects = Array.from(subjMap.values())
+                          .map((x) => ({
+                            subject: x.subject,
+                            count: x.scores.length,
+                            avg: Math.round((x.scores.reduce((a, b) => a + b, 0) / x.scores.length) * 10) / 10,
+                            best: Math.round(x.best * 10) / 10,
+                            latest: Math.round(x.latest * 10) / 10,
+                          }))
+                          .sort((a, b) => b.avg - a.avg);
 
                         const gap = avgPct !== null ? Math.max(0, Math.round((targetPct - avgPct) * 10) / 10) : 0;
-                        const W = 560, H = 150, padX = 28, padY = 18;
+                        const W = 560, H = 148, padX = 28, padY = 18;
                         const plotW = W - padX * 2, plotH = H - padY * 2;
                         const coords = trendPts.map((pt, idx) => {
                           const x = trendPts.length === 1 ? W / 2 : padX + (idx / (trendPts.length - 1)) * plotW;
@@ -2291,63 +2318,81 @@ export default function App() {
                         const polyline = coords.map((c) => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
                         const targetY = padY + plotH - (targetPct / 100) * plotH;
 
+                        const filteredIssues = (hubReport?.skillIssues || []).filter(
+                          (it) => catalogSubject === 'all' || normSubj(it.subject) === catalogSubject
+                        );
+
                         return (
-                          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-                            {trendPts.length >= 2 && (
-                              <div className="lg:col-span-2 rounded-2xl border border-slate-200 bg-white p-4 space-y-2">
+                          <div className="space-y-4">
+                            {/* Top Row: Score Trend + Target Score Meter */}
+                            <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+                              <div className="lg:col-span-2 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-2">
                                 <div className="flex flex-wrap items-center justify-between gap-2">
-                                  <div className="text-xs font-bold uppercase tracking-wider text-slate-600">
-                                    Score Trend ({catalogSubject === 'all' ? 'All Subjects' : catalogSubject})
+                                  <div className="text-xs font-extrabold uppercase tracking-wider text-slate-700">
+                                    Score Trend · {catalogSubject === 'all' ? 'All Subjects' : catalogSubject}
                                   </div>
-                                  <span className="text-[11px] font-semibold text-indigo-700">Last {trendPts.length} graded tests</span>
+                                  <span className="text-[11px] font-semibold text-indigo-700">
+                                    {trendPts.length > 0 ? `Last ${trendPts.length} graded tests` : 'No graded tests yet'}
+                                  </span>
                                 </div>
-                                <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto block" role="img" aria-label="Score trend chart">
-                                  {[25, 50, 75, 100].map((v) => {
-                                    const gy = padY + plotH - (v / 100) * plotH;
-                                    return (
-                                      <g key={v}>
-                                        <line x1={padX} y1={gy} x2={W - padX} y2={gy} stroke="#e2e8f0" strokeWidth="1" />
-                                        <text x="4" y={gy + 3} fontSize="9.5" fill="#64748b">{v}%</text>
+                                {trendPts.length >= 2 ? (
+                                  <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto block" role="img" aria-label="Score trend chart">
+                                    {[25, 50, 75, 100].map((v) => {
+                                      const gy = padY + plotH - (v / 100) * plotH;
+                                      return (
+                                        <g key={v}>
+                                          <line x1={padX} y1={gy} x2={W - padX} y2={gy} stroke="#e2e8f0" strokeWidth="1" />
+                                          <text x="4" y={gy + 3} fontSize="9.5" fill="#64748b">{v}%</text>
+                                        </g>
+                                      );
+                                    })}
+                                    <line x1={padX} y1={targetY} x2={W - padX} y2={targetY} stroke="#10b981" strokeWidth="1.2" strokeDasharray="4 4" />
+                                    <polyline points={polyline} fill="none" stroke="#4f46e5" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                                    {coords.map((c, idx) => (
+                                      <g key={idx}>
+                                        <circle cx={c.x} cy={c.y} r="3.6" fill="#ffffff" stroke="#4f46e5" strokeWidth="2.2" />
+                                        <text x={c.x} y={c.y - 7} fontSize="8.8" fontWeight="700" textAnchor="middle" fill="#1e293b">{Math.round(c.pct)}%</text>
+                                        <text x={c.x} y={H - 3} fontSize="8.2" textAnchor="middle" fill="#64748b">{c.label}</text>
                                       </g>
-                                    );
-                                  })}
-                                  <line x1={padX} y1={targetY} x2={W - padX} y2={targetY} stroke="#10b981" strokeWidth="1.2" strokeDasharray="4 4" />
-                                  <polyline points={polyline} fill="none" stroke="#4f46e5" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-                                  {coords.map((c, idx) => (
-                                    <g key={idx}>
-                                      <circle cx={c.x} cy={c.y} r="3.8" fill="#ffffff" stroke="#4f46e5" strokeWidth="2.2" />
-                                      <text x={c.x} y={c.y - 7} fontSize="9" fontWeight="700" textAnchor="middle" fill="#1e293b">{Math.round(c.pct)}%</text>
-                                      <text x={c.x} y={H - 3} fontSize="8.5" textAnchor="middle" fill="#64748b">{c.label}</text>
-                                    </g>
-                                  ))}
-                                </svg>
-                              </div>
-                            )}
-                            {avgPct !== null && (
-                              <div className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50/80 to-white p-4 flex flex-col justify-between space-y-3">
-                                <div>
-                                  <div className="text-[11px] font-bold uppercase tracking-wider text-indigo-700">Target Score Meter</div>
-                                  <div className="mt-1 flex items-baseline gap-2">
-                                    <span className="text-3xl font-black text-slate-900">{avgPct}%</span>
-                                    <span className="text-xs font-semibold text-slate-500">→ {targetPct}% target</span>
+                                    ))}
+                                  </svg>
+                                ) : (
+                                  <div className="py-10 text-center text-xs text-slate-400">
+                                    Attempt at least 2 graded tests to display the score trend chart.
                                   </div>
-                                  <div className="w-full h-3 rounded-full bg-slate-200/80 overflow-hidden mt-2.5">
+                                )}
+                              </div>
+
+                              <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs flex flex-col justify-between space-y-3">
+                                <div>
+                                  <div className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-700">Target Score Meter</div>
+                                  <div className="mt-1 flex items-baseline gap-2">
+                                    <span className="text-3xl font-black text-slate-900">{avgPct !== null ? `${avgPct}%` : '—'}</span>
+                                    <span className="text-xs font-semibold text-slate-500">→ {targetPct}% goal</span>
+                                  </div>
+                                  {bestPct !== null && (
+                                    <div className="text-[11px] text-slate-500 mt-0.5">
+                                      Best: <strong className="text-emerald-700">{bestPct}%</strong> · {graded.length} graded test{graded.length === 1 ? '' : 's'}
+                                    </div>
+                                  )}
+                                  <div className="w-full h-2.5 rounded-full bg-slate-100 overflow-hidden mt-3">
                                     <div
-                                      className={`h-full rounded-full transition-all ${avgPct >= targetPct ? 'bg-emerald-500' : 'bg-indigo-600'}`}
-                                      style={{ width: `${Math.min(100, (avgPct / targetPct) * 100)}%` }}
+                                      className={`h-full rounded-full transition-all ${avgPct !== null && avgPct >= targetPct ? 'bg-emerald-500' : 'bg-indigo-600'}`}
+                                      style={{ width: `${Math.min(100, avgPct !== null ? (avgPct / targetPct) * 100 : 0)}%` }}
                                     />
                                   </div>
-                                  <div className="mt-2 text-xs font-semibold text-slate-600">
-                                    {gap === 0 ? 'Goal achieved! Keep pushing!' : `${gap}% away from your ${targetPct}% target`}
+                                  <div className="mt-1.5 text-[11.5px] font-semibold text-slate-600">
+                                    {avgPct === null ? 'No scores yet.' : gap === 0 ? 'Goal achieved! Keep going!' : `${gap}% away from ${targetPct}% target`}
                                   </div>
                                 </div>
                                 <div className="flex flex-wrap gap-1.5">
                                   {[80, 85, 90, 95].map((tVal) => (
                                     <button
                                       key={tVal}
+                                      type="button"
                                       onClick={() => setTargetPct(tVal)}
                                       className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition cursor-pointer ${
-                                        targetPct === tVal ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
+                                        targetPct === tVal ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
                                       }`}
                                     >
                                       {tVal}%
@@ -2355,237 +2400,148 @@ export default function App() {
                                   ))}
                                 </div>
                               </div>
-                            )}
-                          </div>
-                        );
-                      })()}
+                            </div>
 
-                      {/* 0. Cumulative Class Rank Card (All Tests — Privacy-Safe) */}
-                      {hubReport?.classRank && (
-                        <div className="rounded-2xl border border-amber-200 bg-gradient-to-r from-amber-50 via-yellow-50/60 to-orange-50/50 p-4 sm:p-5 space-y-3">
-                          <div className="flex flex-wrap items-center justify-between gap-3">
-                            <div className="flex items-center gap-3">
-                              <div className="w-12 h-12 rounded-2xl bg-amber-500 text-white flex items-center justify-center shadow-sm shrink-0">
-                                <Award className="w-6 h-6" />
-                              </div>
-                              <div>
-                                <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800">
-                                  Cumulative Class Rank · {hubReport.classLevel}
+                            {/* Middle Row: Clean Cumulative Class Standing Strip (fixed pct field) */}
+                            {cr && (
+                              <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
+                                <div className="flex flex-wrap items-center justify-between gap-3">
+                                  <div className="flex items-center gap-3">
+                                    <div className="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 border border-amber-200 flex items-center justify-center shrink-0">
+                                      <Award className="w-5 h-5" />
+                                    </div>
+                                    <div>
+                                      <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-slate-500">
+                                        Cumulative Class Rank · {hubReport.classLevel}
+                                      </div>
+                                      <div className="flex items-baseline gap-2 flex-wrap">
+                                        <span className="text-xl font-extrabold text-slate-900">Rank #{cr.rank}</span>
+                                        <span className="text-xs font-semibold text-slate-500">of {cr.totalStudents} students</span>
+                                        {cr.rank === 1 && (
+                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500 text-white">Topper</span>
+                                        )}
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold">
+                                    <span className="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-800 border border-indigo-200">
+                                      Cumulative: {crPct !== null ? `${crPct}%` : '—'}
+                                    </span>
+                                    <span className="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 border border-slate-200">
+                                      {cr.totalScored} / {cr.totalMax}
+                                    </span>
+                                    <span className="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+                                      {cr.percentile}th %ile
+                                    </span>
+                                  </div>
                                 </div>
-                                <div className="flex items-baseline gap-2 flex-wrap">
-                                  <span className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-                                    Rank #{hubReport.classRank.rank}
+                                <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-600 pt-2 border-t border-slate-100">
+                                  <div className="flex flex-wrap gap-2 font-semibold">
+                                    <span className="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200">
+                                      Weekly: <strong className="text-slate-900">{rp.weekly ? `#${rp.weekly.rank}/${rp.weekly.totalStudents}` : '—'}</strong>
+                                    </span>
+                                    <span className="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200">
+                                      Monthly: <strong className="text-slate-900">{rp.monthly ? `#${rp.monthly.rank}/${rp.monthly.totalStudents}` : '—'}</strong>
+                                    </span>
+                                    <span className="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200">
+                                      Overall: <strong className="text-slate-900">#{cr.rank}/{cr.totalStudents}</strong>
+                                    </span>
+                                  </div>
+                                  <span className="text-slate-500">
+                                    {cr.gapToFirst === 0 ? 'Leading your class!' : `${cr.gapToFirst}% behind #1 (${cr.topPct}%)`}
                                   </span>
-                                  <span className="text-xs font-semibold text-slate-600">
-                                    of {hubReport.classRank.totalStudents} students
-                                  </span>
-                                  {hubReport.classRank.rank === 1 && (
-                                    <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500 text-white">
-                                      Class Topper
+                                </div>
+                              </div>
+                            )}
+
+                            {/* Bottom Row: Subject Breakdown + Priority Focus Areas */}
+                            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                              <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
+                                <div className="flex items-center justify-between">
+                                  <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-800">Subject Breakdown</h3>
+                                  <span className="text-[10.5px] font-semibold text-slate-400">Live from graded tests</span>
+                                </div>
+                                {liveSubjects.length === 0 ? (
+                                  <div className="text-xs text-slate-400 italic py-4 text-center">No graded tests recorded yet.</div>
+                                ) : (
+                                  <div className="space-y-3">
+                                    {liveSubjects.map((s) => {
+                                      const barCls = s.avg >= 80 ? 'bg-emerald-500' : s.avg >= 60 ? 'bg-indigo-500' : 'bg-rose-500';
+                                      return (
+                                        <div key={s.subject} className="space-y-1">
+                                          <div className="flex items-center justify-between text-xs">
+                                            <span className="font-bold text-slate-900">{s.subject} <span className="text-[10.5px] font-medium text-slate-400">({s.count} tests)</span></span>
+                                            <span className="tabular-nums text-slate-600">
+                                              <strong className="text-slate-900">{s.avg}%</strong>
+                                              <span className="text-slate-400"> · Best {s.best}% · Last {s.latest}%</span>
+                                            </span>
+                                          </div>
+                                          <div className="w-full h-1.5 rounded-full bg-slate-100 overflow-hidden">
+                                            <div className={`h-full rounded-full ${barCls}`} style={{ width: `${Math.min(100, s.avg)}%` }} />
+                                          </div>
+                                        </div>
+                                      );
+                                    })}
+                                  </div>
+                                )}
+                              </div>
+
+                              <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
+                                <div className="flex items-center justify-between">
+                                  <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-800">Priority Focus Areas</h3>
+                                  <span className="text-[10.5px] font-semibold text-rose-700">{filteredIssues.length} flagged</span>
+                                </div>
+                                {filteredIssues.length === 0 ? (
+                                  <div className="text-xs text-slate-500 italic py-4 text-center">No weak chapters or skills flagged right now.</div>
+                                ) : (
+                                  <div className="space-y-2">
+                                    {filteredIssues.slice(0, 6).map((sk, idx) => (
+                                      <div key={idx} className="rounded-xl border border-slate-200/80 bg-slate-50/70 px-3 py-2 flex items-start justify-between gap-2">
+                                        <div className="min-w-0">
+                                          <div className="text-[10px] font-bold text-indigo-700">{sk.subject} · {sk.kind}</div>
+                                          <div className="text-xs font-bold text-slate-900 truncate">{sk.name}</div>
+                                        </div>
+                                        <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold shrink-0 ${sk.status === 'weak' ? 'bg-rose-100 text-rose-800' : 'bg-amber-100 text-amber-800'}`}>
+                                          {sk.avgPct !== null ? `${Math.round(sk.avgPct)}%` : sk.status}
+                                        </span>
+                                      </div>
+                                    ))}
+                                  </div>
+                                )}
+                              </div>
+                            </div>
+
+                            {/* Compact Weekly Study Focus (only if assigned) */}
+                            {hubReport?.weeklyFunnels?.[0]?.focusTopic && (
+                              <div className="rounded-2xl border border-indigo-200/80 bg-indigo-50/50 px-4 py-3.5 space-y-2">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                  <div className="text-xs font-extrabold uppercase tracking-wider text-indigo-900 flex items-center gap-1.5">
+                                    <Sparkles className="w-3.5 h-3.5 text-indigo-600" />
+                                    Weekly Focus · {hubReport.weeklyFunnels[0].weekLabel}
+                                  </div>
+                                  {hubReport.weeklyFunnels[0].priority && (
+                                    <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white text-amber-800 border border-amber-200">
+                                      Priority: {hubReport.weeklyFunnels[0].priority}
                                     </span>
                                   )}
                                 </div>
+                                <div className="text-xs font-bold text-slate-900">{hubReport.weeklyFunnels[0].focusTopic}</div>
+                                {Array.isArray(hubReport.weeklyFunnels[0].tasks) && hubReport.weeklyFunnels[0].tasks.length > 0 && (
+                                  <ul className="space-y-1 text-xs text-slate-700 pt-0.5">
+                                    {hubReport.weeklyFunnels[0].tasks.slice(0, 4).map((tk, idx) => {
+                                      const label = tk && typeof tk === 'object' ? (tk.label || tk.task || tk.title || '') : String(tk || '');
+                                      if (!label) return null;
+                                      return (
+                                        <li key={idx} className="flex items-start gap-2">
+                                          <CheckCircle2 className="w-3.5 h-3.5 text-indigo-500 shrink-0 mt-0.5" />
+                                          <span>{label}</span>
+                                        </li>
+                                      );
+                                    })}
+                                  </ul>
+                                )}
                               </div>
-                            </div>
-                            <div className="flex items-center gap-2 sm:gap-3 flex-wrap">
-                              <div className="rounded-xl bg-white border border-amber-200 px-3 py-1.5 text-center">
-                                <div className="text-[10px] uppercase font-bold text-slate-500">Cumulative</div>
-                                <div className="text-sm font-extrabold text-indigo-700">
-                                  {hubReport.classRank.cumulativePct}%
-                                </div>
-                              </div>
-                              <div className="rounded-xl bg-white border border-amber-200 px-3 py-1.5 text-center">
-                                <div className="text-[10px] uppercase font-bold text-slate-500">Total Marks</div>
-                                <div className="text-sm font-extrabold text-slate-800">
-                                  {hubReport.classRank.totalScored} / {hubReport.classRank.totalMax}
-                                </div>
-                              </div>
-                              <div className="rounded-xl bg-white border border-amber-200 px-3 py-1.5 text-center">
-                                <div className="text-[10px] uppercase font-bold text-slate-500">Percentile</div>
-                                <div className="text-sm font-extrabold text-emerald-700">
-                                  {hubReport.classRank.percentile}th
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div className="space-y-1">
-                            <div className="flex items-center justify-between text-[11px] font-medium text-slate-600">
-                              <span>Based on {hubReport.classRank.testsCount} attempted test(s) across all subjects</span>
-                              <span>
-                                {hubReport.classRank.gapToFirst === 0
-                                  ? 'Leading your class!'
-                                  : `${hubReport.classRank.gapToFirst}% behind Class Topper (${hubReport.classRank.topPct}%)`}
-                              </span>
-                            </div>
-                            <div className="relative h-2.5 rounded-full bg-white border border-amber-200 overflow-hidden">
-                              <div
-                                className="h-full bg-gradient-to-r from-indigo-500 to-emerald-500 rounded-full transition-all duration-500"
-                                style={{ width: `${Math.min(100, Math.max(0, hubReport.classRank.cumulativePct))}%` }}
-                              />
-                            </div>
-                          </div>
-                          {hubReport.classRank.subjectRanks && Object.keys(hubReport.classRank.subjectRanks).length > 0 && (
-                            <div className="flex flex-wrap gap-2 pt-1">
-                              {Object.entries(hubReport.classRank.subjectRanks).map(([subjName, sr]) => (
-                                <span
-                                  key={subjName}
-                                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white border border-amber-200 text-slate-700"
-                                >
-                                  <span className="text-slate-900">{subjName}:</span>
-                                  <span className="text-amber-700 font-extrabold">#{sr.rank}</span>
-                                  <span className="text-slate-400">/{sr.totalStudents}</span>
-                                  <span className="text-indigo-600">({sr.pct}%)</span>
-                                </span>
-                              ))}
-                            </div>
-                          )}
-                        </div>
-                      )}
-
-                      {/* 1. Complete Coaching Hub Analysis */}
-                      {loadingHubReport ? (
-                        <div className="py-4 text-center text-xs text-slate-500">Loading your Coaching Hub analysis...</div>
-                      ) : hubReport?.analysis && (
-                        <div className="rounded-2xl bg-gradient-to-br from-slate-900 via-blue-950 to-indigo-900 text-white p-5 space-y-4">
-                          <div className="flex flex-wrap items-center justify-between gap-2">
-                            <span className="text-xs font-bold uppercase tracking-wider text-indigo-200 flex items-center gap-1.5">
-                              <TrendingUp className="w-4 h-4 text-emerald-300" />
-                              Complete Coaching Hub Analysis
-                            </span>
-                            <span className="text-[11px] text-slate-300">Updated: {hubReport.updatedAt}</span>
-                          </div>
-                          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                            <div className="rounded-xl bg-white/10 border border-white/15 p-3">
-                              <div className="text-[10px] uppercase text-indigo-200 font-semibold">Overall Avg</div>
-                              <div className="text-xl font-extrabold">{hubReport.analysis.overallAvg ?? '—'}%</div>
-                            </div>
-                            <div className="rounded-xl bg-white/10 border border-white/15 p-3">
-                              <div className="text-[10px] uppercase text-indigo-200 font-semibold">Tests Analyzed</div>
-                              <div className="text-xl font-extrabold">{hubReport.analysis.testsAnalyzed}</div>
-                            </div>
-                            <div className="rounded-xl bg-white/10 border border-white/15 p-3">
-                              <div className="text-[10px] uppercase text-emerald-300 font-semibold">Strongest</div>
-                              <div className="text-sm font-bold truncate mt-1">{hubReport.analysis.strongestSubject || '—'}</div>
-                            </div>
-                            <div className="rounded-xl bg-white/10 border border-white/15 p-3">
-                              <div className="text-[10px] uppercase text-rose-300 font-semibold">Needs Focus</div>
-                              <div className="text-sm font-bold truncate mt-1">{hubReport.analysis.weakestSubject || '—'}</div>
-                            </div>
-                          </div>
-                          {hubReport.analysis.executiveSummary && (
-                            <p className="text-xs leading-relaxed text-slate-200 bg-white/10 rounded-xl p-3 border border-white/10">
-                              <MathText text={hubReport.analysis.executiveSummary} />
-                            </p>
-                          )}
-                        </div>
-                      )}
-
-                      {/* 2. Weekly Plan & Funnel */}
-                      {hubReport?.weeklyFunnels?.length > 0 && (
-                        <div className="rounded-2xl border border-indigo-200 bg-indigo-50/50 p-5 space-y-3">
-                          <div className="flex flex-wrap items-center justify-between gap-2">
-                            <h3 className="text-sm font-bold text-indigo-950 flex items-center gap-1.5">
-                              <Sparkles className="w-4 h-4 text-indigo-600" />
-                              Weekly Plan &amp; Study Funnel
-                            </h3>
-                            <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white text-indigo-700 border border-indigo-200">
-                              {hubReport.weeklyFunnels[0].weekLabel}
-                            </span>
-                          </div>
-                          <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
-                            {hubReport.weeklyFunnels[0].stage && (
-                              <span className="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white">
-                                Stage: {hubReport.weeklyFunnels[0].stage}
-                              </span>
                             )}
-                            {hubReport.weeklyFunnels[0].priority && (
-                              <span className="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200">
-                                Priority: {hubReport.weeklyFunnels[0].priority}
-                              </span>
-                            )}
-                            {hubReport.weeklyFunnels[0].worksheetTitle && (
-                              <span className="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
-                                Worksheet: {hubReport.weeklyFunnels[0].worksheetTitle}
-                              </span>
-                            )}
-                          </div>
-                          {hubReport.weeklyFunnels[0].focusTopic && (
-                            <p className="text-xs font-bold text-slate-900">
-                              Focus This Week: {hubReport.weeklyFunnels[0].focusTopic}
-                            </p>
-                          )}
-                          {hubReport.weeklyFunnels[0].planSummary && (
-                            <p className="text-xs text-slate-700 leading-relaxed">
-                              <MathText text={hubReport.weeklyFunnels[0].planSummary} />
-                            </p>
-                          )}
-                          {Array.isArray(hubReport.weeklyFunnels[0].tasks) && hubReport.weeklyFunnels[0].tasks.length > 0 && (
-                            <ul className="space-y-2 pt-1">
-                              {hubReport.weeklyFunnels[0].tasks.slice(0, 8).map((tk, idx) => {
-                                const isObj = tk && typeof tk === 'object';
-                                const label = isObj ? (tk.label || tk.task || tk.title || tk.action || '') : String(tk || '');
-                                const detail = isObj ? (tk.detail || tk.description || '') : '';
-                                const phase = isObj && tk.phase ? String(tk.phase).toUpperCase() : '';
-                                const done = isObj && Boolean(tk.done);
-                                const phaseCls = phase === 'REVISION'
-                                  ? 'bg-amber-100 text-amber-800 border-amber-200'
-                                  : phase === 'PRACTICE'
-                                  ? 'bg-indigo-100 text-indigo-800 border-indigo-200'
-                                  : phase === 'DOUBT'
-                                  ? 'bg-rose-100 text-rose-800 border-rose-200'
-                                  : 'bg-emerald-100 text-emerald-800 border-emerald-200';
-                                return (
-                                  <li key={idx} className="bg-white rounded-xl border border-indigo-100 px-3.5 py-2.5 flex items-start gap-2.5 shadow-xs">
-                                    <CheckCircle2 className={`w-4 h-4 shrink-0 mt-0.5 ${done ? 'text-emerald-600' : 'text-indigo-500'}`} />
-                                    <div className="min-w-0 flex-1 space-y-0.5">
-                                      <div className="flex flex-wrap items-center gap-1.5">
-                                        <span className={`text-xs font-bold text-slate-900 ${done ? 'line-through text-slate-400' : ''}`}>
-                                          {label}
-                                        </span>
-                                        {phase && (
-                                          <span className={`px-1.5 py-0.5 rounded-full text-[9.5px] font-bold border ${phaseCls}`}>
-                                            {phase}
-                                          </span>
-                                        )}
-                                      </div>
-                                      {detail && (
-                                        <p className="text-[11.5px] text-slate-600 leading-relaxed"><MathText text={detail} /></p>
-                                      )}
-                                    </div>
-                                  </li>
-                                );
-                              })}
-                            </ul>
-                          )}
-                        </div>
-                      )}
-
-                      {/* 3. Issues to Fix: Weak Chapters & Skills */}
-                      {hubReport?.skillIssues?.length > 0 && (() => {
-                        const filteredIssues = hubReport.skillIssues.filter(
-                          (it) => catalogSubject === 'all' || normSubj(it.subject) === catalogSubject
-                        );
-                        if (filteredIssues.length === 0) return null;
-                        return (
-                          <div className="rounded-2xl border border-rose-200 bg-rose-50/40 p-5 space-y-3">
-                            <h3 className="text-sm font-bold text-rose-900 flex items-center gap-1.5">
-                              <AlertTriangle className="w-4 h-4 text-rose-600" />
-                              Issues to Improve ({filteredIssues.length})
-                            </h3>
-                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                              {filteredIssues.slice(0, 12).map((sk, idx) => (
-                                <div key={idx} className="rounded-xl bg-white border border-rose-100 p-3 space-y-1">
-                                  <div className="flex items-center justify-between gap-2 text-[10px] font-bold">
-                                    <span className="text-indigo-700">{sk.subject} · {sk.kind}</span>
-                                    <span className={`px-2 py-0.5 rounded-full ${sk.status === 'weak' ? 'bg-rose-100 text-rose-800' : 'bg-amber-100 text-amber-800'}`}>
-                                      {sk.avgPct !== null ? `${Math.round(sk.avgPct)}%` : sk.status}
-                                    </span>
-                                  </div>
-                                  <div className="text-xs font-bold text-slate-900">{sk.name}</div>
-                                  {sk.task && <div className="text-[11px] text-slate-500">{sk.task}</div>}
-                                </div>
-                              ))}
-                            </div>
                           </div>
                         );
                       })()}
@@ -2808,120 +2764,7 @@ export default function App() {
                         </>
                       )}
 
-                      {homeTab === 'performance' && (
-                        <>
-                      {/* 5. Online MCQ Test Reports Summary (inside Performance) */}
-                      <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5 pt-2">
-                        <Award className="w-4 h-4 text-indigo-600" />
-                        Online MCQ Test Reports
-                      </h3>
-                      {/* Subject-wise Summary Cards for All Opted Subjects */}
-                      <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                        {verifiedStudent.subjects.map((sub) => {
-                          const subReps = studentReports.filter((r) => normSubj(r.subject) === sub);
-                          const avg = subReps.length
-                            ? Math.round(subReps.reduce((acc, r) => acc + Number(r.percentage || 0), 0) / subReps.length)
-                            : null;
-                          return (
-                            <div key={sub} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4">
-                              <div className="text-xs font-bold text-slate-500 uppercase tracking-wide">{sub}</div>
-                              <div className="text-2xl font-extrabold text-slate-900 mt-1">
-                                {avg !== null ? `${avg}%` : '—'}
-                              </div>
-                              <div className="text-[11px] text-slate-500 mt-0.5">
-                                {subReps.length} test{subReps.length === 1 ? '' : 's'} attempted
-                              </div>
-                            </div>
-                          );
-                        })}
-                      </div>
 
-                      {loadingReports ? (
-                        <div className="py-8 text-center text-xs text-slate-500">Syncing your latest reports...</div>
-                      ) : (() => {
-                        const filteredReps = studentReports.filter(
-                          (r) => catalogSubject === 'all' || normSubj(r.subject) === catalogSubject
-                        );
-                        if (filteredReps.length === 0) {
-                          return (
-                            <div className="py-10 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
-                              No completed test reports yet
-                              {catalogSubject !== 'all' ? ` for ${catalogSubject}` : ''}. Attempt a test from <strong>My Tests</strong>!
-                            </div>
-                          );
-                        }
-                        return (
-                          <div className="space-y-3">
-                            {filteredReps.map((r, idx) => {
-                              const weak = Array.isArray(r.topicStats)
-                                ? r.topicStats.filter((t) => t.accuracy < 60 && (t.wrong > 0 || t.skipped > 0))
-                                : [];
-                              return (
-                                <div key={`${r.testId}-${idx}`} className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2.5">
-                                  <div className="flex flex-wrap items-start justify-between gap-2">
-                                    <div>
-                                      <div className="flex flex-wrap items-center gap-1.5 mb-1">
-                                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">
-                                          {r.subject}
-                                        </span>
-                                        {r.examType && (
-                                          <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 text-slate-600">
-                                            {r.examType}
-                                          </span>
-                                        )}
-                                        <span className="text-[11px] text-slate-400">
-                                          {String(r.submittedAt || '').slice(0, 10)}
-                                        </span>
-                                      </div>
-                                      <h3 className="text-sm font-bold text-slate-900">{r.testTitle || r.testId}</h3>
-                                    </div>
-                                    <div className="text-right">
-                                      <div className="text-lg font-extrabold text-indigo-700">
-                                        {r.score} / {r.max}
-                                      </div>
-                                      <div className="text-[11px] font-semibold text-slate-500">
-                                        {r.percentage}% · Acc {r.accuracy}%
-                                      </div>
-                                    </div>
-                                  </div>
-                                  <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
-                                    <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
-                                      Correct: {r.correct}
-                                    </span>
-                                    <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200">
-                                      Wrong: {r.wrong}
-                                    </span>
-                                    <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
-                                      Skipped: {r.unanswered}
-                                    </span>
-                                  </div>
-                                  {weak.length > 0 && (
-                                    <div className="text-[11px] text-rose-700 bg-rose-50/70 border border-rose-100 rounded-lg px-3 py-1.5">
-                                      <strong>Focus Topics:</strong> {weak.map((t) => `${t.topic} (${t.accuracy}%)`).join(', ')}
-                                    </div>
-                                  )}
-                                  <div className="flex flex-wrap items-center gap-2 pt-1">
-                                    <button
-                                      onClick={() => openPastReport(r)}
-                                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition cursor-pointer"
-                                    >
-                                      <BookOpen className="w-3.5 h-3.5" /> Review Mistakes &amp; Solutions
-                                    </button>
-                                    <button
-                                      onClick={() => loadTest(r.testId)}
-                                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold transition cursor-pointer"
-                                    >
-                                      <RotateCcw className="w-3.5 h-3.5" /> Retake Test
-                                    </button>
-                                  </div>
-                                </div>
-                              );
-                            })}
-                          </div>
-                        );
-                      })()}
-                        </>
-                      )}
                     </div>
                   )}
                 </>
