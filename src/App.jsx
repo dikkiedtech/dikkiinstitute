@@ -871,7 +871,7 @@ export default function App() {
                             </div>
                             <div className="text-[10.5px] font-semibold text-teal-800 mt-1.5 truncate">
                               {thisWeek && thisWeek.total > 0
-                                ? `A: ${thisWeek.absent || 0} · Late: ${thisWeek.late || 0} · Early: ${thisWeek.leftEarly || 0}`
+                                ? `A: ${thisWeek.absent || 0} · Late: ${thisWeek.late || 0} · Left Early: ${thisWeek.leftEarly || 0}`
                                 : 'No records yet'}
                             </div>
                           </button>
