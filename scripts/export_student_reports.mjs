@@ -640,7 +640,7 @@ function buildAttendanceSummary(rows, enrolledSubjects = []) {
 
 // Pre-compute privacy-safe cumulative Class Rank, Subject-wise Class Ranks, AND per-test Ranks across ALL tests (offline + online_mcq)
 const rankRows = db.prepare(`
-  SELECT tr.test_id, tr.student_id, b.name AS cls, t.subject,
+  SELECT tr.test_id, tr.student_id, b.name AS cls, t.subject, t.date,
          tr.marks, tr.is_absent, tr.max_marks_override, t.max_marks
   FROM test_results tr
   JOIN tests t ON t.id = tr.test_id
@@ -649,9 +649,29 @@ const rankRows = db.prepare(`
   WHERE tr.is_absent = 0 AND tr.marks IS NOT NULL
 `).all();
 
+const nowRankMs = Date.now();
+const rankCut7 = new Date(nowRankMs - 7 * 86400000).toISOString().slice(0, 10);
+const rankCut14 = new Date(nowRankMs - 14 * 86400000).toISOString().slice(0, 10);
+const rankCut30 = new Date(nowRankMs - 30 * 86400000).toISOString().slice(0, 10);
+const rankCut60 = new Date(nowRankMs - 60 * 86400000).toISOString().slice(0, 10);
+
 const classOverallTotals = new Map(); // cls -> Map(student_id -> { scored, max, count })
+const classMonthlyTotals = new Map(); // last 30 days
+const classPrevMonthlyTotals = new Map(); // days 31-60
+const classWeeklyTotals = new Map(); // last 7 days
+const classPrevWeeklyTotals = new Map(); // days 8-14
 const classSubjectTotals = new Map(); // `${cls}||${subj}` -> Map(student_id -> { scored, max, count })
 const perTestScores = new Map(); // test_id -> Array({ sid, pct, scored })
+
+const addToTotals = (mapByCls, cls, sid, scored, maxM) => {
+  if (!mapByCls.has(cls)) mapByCls.set(cls, new Map());
+  const cmap = mapByCls.get(cls);
+  const cur = cmap.get(sid) || { scored: 0, max: 0, count: 0 };
+  cur.scored += scored;
+  cur.max += maxM;
+  cur.count += 1;
+  cmap.set(sid, cur);
+};
 
 for (const r of rankRows) {
   const maxM = Number(r.max_marks_override || r.max_marks || 0);
@@ -666,13 +686,12 @@ for (const r of rankRows) {
     pct: Math.round((scored / maxM) * 1000) / 10,
   });
 
-  if (!classOverallTotals.has(r.cls)) classOverallTotals.set(r.cls, new Map());
-  const cmap = classOverallTotals.get(r.cls);
-  const cur = cmap.get(r.student_id) || { scored: 0, max: 0, count: 0 };
-  cur.scored += scored;
-  cur.max += maxM;
-  cur.count += 1;
-  cmap.set(r.student_id, cur);
+  addToTotals(classOverallTotals, r.cls, r.student_id, scored, maxM);
+  const dStr = String(r.date || '').slice(0, 10);
+  if (dStr >= rankCut30) addToTotals(classMonthlyTotals, r.cls, r.student_id, scored, maxM);
+  else if (dStr >= rankCut60) addToTotals(classPrevMonthlyTotals, r.cls, r.student_id, scored, maxM);
+  if (dStr >= rankCut7) addToTotals(classWeeklyTotals, r.cls, r.student_id, scored, maxM);
+  else if (dStr >= rankCut14) addToTotals(classPrevWeeklyTotals, r.cls, r.student_id, scored, maxM);
 
   const subj = normSubj(r.subject);
   if (subj) {
@@ -1064,11 +1083,24 @@ for (const s of students) {
     )
     .all(s.id);
 
+  const weeklyRank = classWeeklyTotals.has(s.cls) ? (buildRankingMap(classWeeklyTotals.get(s.cls)).get(s.id) || null) : null;
+  const prevWeeklyRank = classPrevWeeklyTotals.has(s.cls) ? (buildRankingMap(classPrevWeeklyTotals.get(s.cls)).get(s.id) || null) : null;
+  const monthlyRank = classMonthlyTotals.has(s.cls) ? (buildRankingMap(classMonthlyTotals.get(s.cls)).get(s.id) || null) : null;
+  const prevMonthlyRank = classPrevMonthlyTotals.has(s.cls) ? (buildRankingMap(classPrevMonthlyTotals.get(s.cls)).get(s.id) || null) : null;
+  const classRankPeriod = {
+    weekly: weeklyRank,
+    prevWeekly: prevWeeklyRank,
+    monthly: monthlyRank,
+    prevMonthly: prevMonthlyRank,
+    overall: classRank || null,
+  };
+
   const payload = {
     classLevel: s.cls,
     subjects: subjList,
     updatedAt: new Date().toISOString().slice(0, 10),
     classRank,
+    classRankPeriod,
     feeSummary,
     assignedSubjectiveTests,
     recentTopics,

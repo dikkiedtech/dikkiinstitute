@@ -1977,16 +1977,44 @@ export default function App() {
                                         </div>
 
                                         <div className="rounded-xl border border-slate-200/80 bg-slate-50/70 p-3.5 space-y-1">
-                                          <div className="text-[10.5px] font-bold uppercase tracking-wide text-slate-500">Class Standing</div>
-                                          <div className="text-2xl font-extrabold text-slate-900 leading-none">
-                                            {hubReport?.classRank ? `#${hubReport.classRank.rank}` : '—'}
-                                          </div>
-                                          <div className="text-[11px] text-slate-600">
-                                            {hubReport?.classRank ? `of ${hubReport.classRank.totalStudents} students` : 'Cumulative ranking'}
-                                          </div>
-                                          <div className="text-[10.5px] font-medium text-indigo-700">
-                                            {hubReport?.analysis?.overallAvg ? `Overall avg: ${hubReport.analysis.overallAvg}%` : 'Based on all tests'}
-                                          </div>
+                                          {(() => {
+                                            const rp = hubReport?.classRankPeriod || {};
+                                            const activeRank = parentRange === 'weekly'
+                                              ? rp.weekly
+                                              : parentRange === 'monthly'
+                                                ? rp.monthly
+                                                : (rp.overall || hubReport?.classRank);
+                                            const prevRank = parentRange === 'weekly'
+                                              ? rp.prevWeekly
+                                              : parentRange === 'monthly'
+                                                ? rp.prevMonthly
+                                                : null;
+                                            const moved = activeRank && prevRank ? prevRank.rank - activeRank.rank : null;
+                                            return (
+                                              <>
+                                                <div className="text-[10.5px] font-bold uppercase tracking-wide text-slate-500">
+                                                  Class Rank ({periodShort})
+                                                </div>
+                                                <div className="text-2xl font-extrabold text-slate-900 leading-none">
+                                                  {activeRank ? `#${activeRank.rank}` : '—'}
+                                                </div>
+                                                <div className="text-[11px] text-slate-600">
+                                                  {activeRank
+                                                    ? `of ${activeRank.totalStudents} students · ${activeRank.pct}%`
+                                                    : 'No ranked tests in period'}
+                                                </div>
+                                                {moved !== null ? (
+                                                  <div className={`text-[10.5px] font-bold ${moved > 0 ? 'text-emerald-700' : moved < 0 ? 'text-rose-700' : 'text-slate-500'}`}>
+                                                    {moved > 0 ? `↑ Up ${moved} ${prevLabel}` : moved < 0 ? `↓ Down ${Math.abs(moved)} ${prevLabel}` : `→ Same rank ${prevLabel}`}
+                                                  </div>
+                                                ) : (
+                                                  <div className="text-[10.5px] font-medium text-indigo-700">
+                                                    {rp.weekly ? `W: #${rp.weekly.rank}` : 'W: —'} · {rp.monthly ? `M: #${rp.monthly.rank}` : 'M: —'} · {(rp.overall || hubReport?.classRank) ? `All: #${(rp.overall || hubReport?.classRank).rank}` : 'All: —'}
+                                                  </div>
+                                                )}
+                                              </>
+                                            );
+                                          })()}
                                         </div>
                                       </div>
                                     </div>
