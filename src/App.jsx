@@ -1079,7 +1079,7 @@ export default function App() {
                   })()}
 
                   {/* Unified Filter Bar: Test Reports (Online/Offline + Subject + Status) */}
-                  {isTestReportsTab ? (() => {
+                  {(homeTab === 'tests' || homeTab === 'reports') ? (() => {
                     const onlineCount = visibleTests.length + studentReports.filter((r) => !visibleTests.some((t) => t.id === r.testId) && (catalogSubject === 'all' || normSubj(r.subject) === catalogSubject)).length;
                     const offlineCount = (hubReport?.subjectiveTests || []).filter((t) => catalogSubject === 'all' || normSubj(t.subject) === catalogSubject).length + (hubReport?.assignedSubjectiveTests || []).filter((a) => {
                       const st = String(a.status || '').toLowerCase();
