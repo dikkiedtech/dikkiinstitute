@@ -538,13 +538,39 @@ function getWeekStart(dateStr) {
   return d.toISOString().slice(0, 10);
 }
 
-function buildAttendanceSummary(rows) {
+function resolveLectureSubject(raw, enrolledSubjects = []) {
+  const s = String(raw || '').trim();
+  if (!s) return '';
+  const low = s.toLowerCase();
+  const detected = [];
+  if (low.includes('phys')) detected.push('Physics');
+  if (low.includes('chem')) detected.push('Chemistry');
+  if (low.includes('bio')) detected.push('Biology');
+  if (low.includes('math')) detected.push('Mathematics');
+  if (low.includes('social') || low.includes('sst')) detected.push('Social Science');
+  else if (low.includes('sci')) detected.push('Science');
+  if (low.includes('eng')) detected.push('English');
+
+  if (detected.length === 0) return normSubj(s);
+  if (detected.length === 1) return detected[0];
+
+  // Multi-subject combined lecture (e.g., "Biology Maths"): show only what THIS student actually studies
+  if (Array.isArray(enrolledSubjects) && enrolledSubjects.length > 0) {
+    const enrolledSet = new Set(enrolledSubjects.map(normSubj));
+    const matched = detected.filter((d) => enrolledSet.has(d));
+    if (matched.length === 1) return matched[0];
+    if (matched.length > 1) return matched.join(' & ');
+  }
+  return detected.join(' & ');
+}
+
+function buildAttendanceSummary(rows, enrolledSubjects = []) {
   const records = rows.map((r) => ({
     date: r.date,
     status: String(r.status || 'present').toLowerCase(),
     leftEarly: Boolean(r.left_early),
     note: String(r.note || '').trim(),
-    subject: r.lecture_subject ? normSubj(r.lecture_subject) : '',
+    subject: r.lecture_subject ? resolveLectureSubject(r.lecture_subject, enrolledSubjects) : '',
     topic: String(r.lecture_topic || '').trim(),
     summary: String(r.lecture_summary || '').trim(),
   }));
@@ -1031,7 +1057,12 @@ for (const s of students) {
     nextDueDate: feeItems[0]?.dueDate || '',
   };
 
-  const attendance = buildAttendanceSummary(attRows);
+  const attendance = buildAttendanceSummary(attRows, subjList);
+  const recentTopics = db
+    .prepare(
+      "SELECT date, subject, topic FROM lectures WHERE batch_id = (SELECT batch_id FROM students WHERE id = ?) AND TRIM(topic) != '' ORDER BY date DESC, subject ASC LIMIT 12"
+    )
+    .all(s.id);
 
   const payload = {
     classLevel: s.cls,
@@ -1040,6 +1071,7 @@ for (const s of students) {
     classRank,
     feeSummary,
     assignedSubjectiveTests,
+    recentTopics,
     attendance,
     attendanceSummary,
     attendanceLog,
