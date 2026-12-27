@@ -957,12 +957,7 @@ export default function App() {
                             <div className={`text-2xl font-black leading-none mt-1.5 ${pendingFee > 0 ? 'text-rose-900' : 'text-emerald-900'}`}>
                               ₹{pendingFee.toLocaleString('en-IN')}
                             </div>
-                            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 mt-2">
-                              <span className={`text-[10.5px] font-semibold truncate ${pendingFee > 0 ? 'text-rose-800' : 'text-emerald-800'}`}>
-                                {pendingFee > 0
-                                  ? (fee?.nextDueDate ? `Due: ${fmtShortDate(fee.nextDueDate)}` : `${fee?.pendingCount || 1} installment(s)`)
-                                  : 'All fees cleared'}
-                              </span>
+                            <div className="mt-2.5 space-y-2">
                               {pendingFee > 0 && (
                                 <button
                                   type="button"
@@ -970,11 +965,16 @@ export default function App() {
                                     copyUpiId();
                                     setShowPayModal(true);
                                   }}
-                                  className="w-full sm:w-auto px-2.5 py-1.5 sm:py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-extrabold shadow-xs transition cursor-pointer shrink-0 text-center"
+                                  className="w-full px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold shadow-xs transition cursor-pointer text-center"
                                 >
                                   Pay Now
                                 </button>
                               )}
+                              <div className={`text-xs sm:text-sm font-black leading-tight ${pendingFee > 0 ? 'text-rose-900' : 'text-emerald-800'}`}>
+                                {pendingFee > 0
+                                  ? (fee?.nextDueDate ? `Due: ${fmtShortDate(fee.nextDueDate)}` : `${fee?.pendingCount || 1} installment(s) due`)
+                                  : 'All fees cleared'}
+                              </div>
                             </div>
                           </div>
                         </div>
