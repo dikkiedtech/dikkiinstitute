@@ -979,6 +979,101 @@ export default function App() {
                           </div>
                         </div>
 
+                        {/* Pay Fee via UPI / GPay Modal (rendered inside dashboard view) */}
+                        {showPayModal && verifiedStudent && (() => {
+                          const amt = Number(hubReport?.feeSummary?.pendingAmount || 0);
+                          const amtStr = amt > 0 ? String(amt) : '';
+                          const roll = String(verifiedStudent.rollNo || '').trim();
+                          const note = `Fee ${roll}`.trim();
+                          const upiUrl = `upi://pay?pa=${encodeURIComponent(UPI_ID)}&pn=${encodeURIComponent(UPI_PAYEE)}${amtStr ? `&am=${encodeURIComponent(amtStr)}` : ''}&cu=INR&tn=${encodeURIComponent(note)}`;
+                          const waText = `Hello Dikki Institute, I have paid ₹${amt.toLocaleString('en-IN')} fee for ${verifiedStudent.name} (${roll}, ${verifiedStudent.classLevel}) via UPI (${UPI_ID}). Sharing payment screenshot for confirmation.`;
+                          const waUrl = `https://wa.me/919466436046?text=${encodeURIComponent(waText)}`;
+                          const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(upiUrl)}`;
+
+                          return (
+                            <div
+                              className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4"
+                              onClick={() => setShowPayModal(false)}
+                            >
+                              <div
+                                className="bg-white rounded-2xl max-w-sm w-full shadow-2xl border border-slate-200 p-5 space-y-4"
+                                onClick={(e) => e.stopPropagation()}
+                              >
+                                <div className="flex items-start justify-between gap-2">
+                                  <div>
+                                    <h3 className="text-base font-extrabold text-slate-900">Pay Fees via UPI / GPay</h3>
+                                    <p className="text-[11.5px] text-slate-500 mt-0.5">
+                                      {verifiedStudent.name} · {verifiedStudent.classLevel} ({roll})
+                                    </p>
+                                  </div>
+                                  <button
+                                    type="button"
+                                    onClick={() => setShowPayModal(false)}
+                                    className="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center cursor-pointer"
+                                    aria-label="Close"
+                                  >
+                                    <X className="w-4 h-4" />
+                                  </button>
+                                </div>
+
+                                <div className="rounded-xl bg-rose-50 border border-rose-200 px-4 py-3 flex items-center justify-between">
+                                  <span className="text-xs font-bold text-rose-800 uppercase tracking-wide">Amount Due</span>
+                                  <span className="text-2xl font-black text-rose-900">₹{amt.toLocaleString('en-IN')}</span>
+                                </div>
+
+                                <div className="flex flex-col items-center gap-2 rounded-xl border border-slate-200 bg-slate-50/70 p-3">
+                                  <img
+                                    src={qrUrl}
+                                    alt="UPI QR Code for Dikki Institute"
+                                    className="w-36 h-36 rounded-lg bg-white p-1.5 border border-slate-200"
+                                  />
+                                  <span className="text-[10.5px] font-semibold text-slate-500">Scan with GPay / PhonePe / Paytm</span>
+                                </div>
+
+                                <div className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 flex items-center justify-between gap-2">
+                                  <div className="min-w-0">
+                                    <div className="text-[10px] font-bold uppercase tracking-wide text-slate-400">UPI ID (Auto-copied)</div>
+                                    <div className="text-xs font-extrabold text-slate-900 truncate">{UPI_ID}</div>
+                                  </div>
+                                  <button
+                                    type="button"
+                                    onClick={copyUpiId}
+                                    className={`px-3 py-1.5 rounded-lg text-[11px] font-bold border transition cursor-pointer shrink-0 ${
+                                      upiCopied
+                                        ? 'bg-emerald-600 text-white border-emerald-600'
+                                        : 'bg-white text-indigo-700 border-indigo-200 hover:bg-indigo-50'
+                                    }`}
+                                  >
+                                    {upiCopied ? '✓ Copied' : 'Copy'}
+                                  </button>
+                                </div>
+
+                                <div className="space-y-2">
+                                  <a
+                                    href={upiUrl}
+                                    onClick={copyUpiId}
+                                    className="w-full inline-flex items-center justify-center gap-2 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-xs transition"
+                                  >
+                                    Open Google Pay / UPI App
+                                  </a>
+                                  <a
+                                    href={waUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="w-full inline-flex items-center justify-center gap-2 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition"
+                                  >
+                                    Send Payment Screenshot on WhatsApp
+                                  </a>
+                                </div>
+
+                                <p className="text-[10.5px] text-slate-500 text-center leading-relaxed">
+                                  UPI ID is copied automatically. After paying, share the screenshot on WhatsApp — your dashboard updates to <strong>PAID</strong> once verified.
+                                </p>
+                              </div>
+                            </div>
+                          );
+                        })()}
+
                         {/* Daily Live Card: Topic Discussed · Attendance (Present / Absent / Arrived Late / Left Early) · Teacher Comment */}
                         {todayEntry && (
                           <button
@@ -3820,94 +3915,6 @@ export default function App() {
           </div>
         </div>
       )}
-      {/* Pay Fee via UPI / GPay Modal */}
-      {showPayModal && verifiedStudent && (() => {
-        const amt = Number(hubReport?.feeSummary?.pendingAmount || 0);
-        const amtStr = amt > 0 ? String(amt) : '';
-        const roll = String(verifiedStudent.rollNo || '').trim();
-        const note = `Fee ${roll}`.trim();
-        const upiUrl = `upi://pay?pa=${encodeURIComponent(UPI_ID)}&pn=${encodeURIComponent(UPI_PAYEE)}${amtStr ? `&am=${encodeURIComponent(amtStr)}` : ''}&cu=INR&tn=${encodeURIComponent(note)}`;
-        const waText = `Hello Dikki Institute, I have paid ₹${amt.toLocaleString('en-IN')} fee for ${verifiedStudent.name} (${roll}, ${verifiedStudent.classLevel}) via UPI (${UPI_ID}). Sharing payment screenshot for confirmation.`;
-        const waUrl = `https://wa.me/919466436046?text=${encodeURIComponent(waText)}`;
-        const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(upiUrl)}`;
-
-        return (
-          <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
-            <div className="bg-white rounded-2xl max-w-sm w-full shadow-2xl border border-slate-200 p-5 space-y-4">
-              <div className="flex items-start justify-between gap-2">
-                <div>
-                  <h3 className="text-base font-extrabold text-slate-900">Pay Fees via UPI / GPay</h3>
-                  <p className="text-[11.5px] text-slate-500 mt-0.5">
-                    {verifiedStudent.name} · {verifiedStudent.classLevel} ({roll})
-                  </p>
-                </div>
-                <button
-                  type="button"
-                  onClick={() => setShowPayModal(false)}
-                  className="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center cursor-pointer"
-                  aria-label="Close"
-                >
-                  <X className="w-4 h-4" />
-                </button>
-              </div>
-
-              <div className="rounded-xl bg-rose-50 border border-rose-200 px-4 py-3 flex items-center justify-between">
-                <span className="text-xs font-bold text-rose-800 uppercase tracking-wide">Amount Due</span>
-                <span className="text-2xl font-black text-rose-900">₹{amt.toLocaleString('en-IN')}</span>
-              </div>
-
-              <div className="flex flex-col items-center gap-2 rounded-xl border border-slate-200 bg-slate-50/70 p-3">
-                <img
-                  src={qrUrl}
-                  alt="UPI QR Code for Dikki Institute"
-                  className="w-36 h-36 rounded-lg bg-white p-1.5 border border-slate-200"
-                />
-                <span className="text-[10.5px] font-semibold text-slate-500">Scan with GPay / PhonePe / Paytm</span>
-              </div>
-
-              <div className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 flex items-center justify-between gap-2">
-                <div className="min-w-0">
-                  <div className="text-[10px] font-bold uppercase tracking-wide text-slate-400">UPI ID (Auto-copied)</div>
-                  <div className="text-xs font-extrabold text-slate-900 truncate">{UPI_ID}</div>
-                </div>
-                <button
-                  type="button"
-                  onClick={copyUpiId}
-                  className={`px-3 py-1.5 rounded-lg text-[11px] font-bold border transition cursor-pointer shrink-0 ${
-                    upiCopied
-                      ? 'bg-emerald-600 text-white border-emerald-600'
-                      : 'bg-white text-indigo-700 border-indigo-200 hover:bg-indigo-50'
-                  }`}
-                >
-                  {upiCopied ? '✓ Copied' : 'Copy'}
-                </button>
-              </div>
-
-              <div className="space-y-2">
-                <a
-                  href={upiUrl}
-                  onClick={copyUpiId}
-                  className="w-full inline-flex items-center justify-center gap-2 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-extrabold shadow-xs transition"
-                >
-                  Open Google Pay / UPI App
-                </a>
-                <a
-                  href={waUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition"
-                >
-                  Send Payment Screenshot on WhatsApp
-                </a>
-              </div>
-
-              <p className="text-[10.5px] text-slate-500 text-center leading-relaxed">
-                UPI ID is copied automatically. After paying, share the screenshot on WhatsApp — your dashboard updates to <strong>PAID</strong> once verified.
-              </p>
-            </div>
-          </div>
-        );
-      })()}
     </div>
   );
 }
