@@ -1713,11 +1713,16 @@ export default function App() {
                                 const nowMs = Date.now();
                                 const cutoff7 = new Date(nowMs - 7 * 86400000).toISOString().slice(0, 10);
                                 const cutoff30 = new Date(nowMs - 30 * 86400000).toISOString().slice(0, 10);
+                                const cutoff60 = new Date(nowMs - 60 * 86400000).toISOString().slice(0, 10);
                                 const allSubjTests = (hubReport?.subjectiveTests || [])
                                   .slice()
                                   .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
                                 const tests7 = allSubjTests.filter((t) => String(t.date || '').slice(0, 10) >= cutoff7);
                                 const tests30 = allSubjTests.filter((t) => String(t.date || '').slice(0, 10) >= cutoff30);
+                                const testsPrev30 = allSubjTests.filter((t) => {
+                                  const d = String(t.date || '').slice(0, 10);
+                                  return d >= cutoff60 && d < cutoff30;
+                                });
                                 const avgOf = (list) => {
                                   const scored = list.filter((t) => !t.isAbsent && t.pct !== null && t.pct !== undefined);
                                   if (!scored.length) return null;
@@ -1725,8 +1730,15 @@ export default function App() {
                                 };
                                 const avg7 = avgOf(tests7);
                                 const avg30 = avgOf(tests30);
+                                const avgPrev30 = avgOf(testsPrev30);
+                                const testDelta = avg30 !== null && avgPrev30 !== null ? Math.round((avg30 - avgPrev30) * 10) / 10 : null;
+
                                 const att7 = records.filter((r) => String(r.date || '').slice(0, 10) >= cutoff7);
                                 const att30 = records.filter((r) => String(r.date || '').slice(0, 10) >= cutoff30);
+                                const attPrev30 = records.filter((r) => {
+                                  const d = String(r.date || '').slice(0, 10);
+                                  return d >= cutoff60 && d < cutoff30;
+                                });
                                 const attRate = (list) => {
                                   if (!list.length) return null;
                                   const ok = list.filter((r) => r.status === 'present' || r.status === 'late').length;
@@ -1734,6 +1746,103 @@ export default function App() {
                                 };
                                 const r7 = attRate(att7);
                                 const r30 = attRate(att30);
+                                const rPrev30 = attRate(attPrev30);
+                                const attDelta = r30 && rPrev30 ? r30.pct - rPrev30.pct : null;
+
+                                // Remark pattern tally (last 30 days, fallback to all records if none in 30d)
+                                const remarkPool = att30.some((r) => r.note && String(r.note).trim()) ? att30 : records;
+                                const remarkScopeLabel = att30.some((r) => r.note && String(r.note).trim()) ? 'Last 30 days' : 'All recorded';
+                                let posTags = 0;
+                                let warnTags = 0;
+                                let urgTags = 0;
+                                const tagFreq = new Map();
+                                remarkPool.forEach((r) => {
+                                  if (!r.note || !String(r.note).trim()) return;
+                                  String(r.note).split(';').map((s) => s.trim()).filter(Boolean).forEach((p) => {
+                                    const low = p.toLowerCase();
+                                    let kind = 'neutral';
+                                    if (/ok\s*report|focused|active|improvement|good|excellent|well\s*done/.test(low)) {
+                                      posTags += 1;
+                                      kind = 'pos';
+                                    } else if (/cheat|zero\s*attention|disturb|phone|misbehav|absent/.test(low)) {
+                                      urgTags += 1;
+                                      kind = 'urg';
+                                    } else if (/homework|incomplete|unprepared|no\s*notebook|concentrat|talk|late/.test(low)) {
+                                      warnTags += 1;
+                                      kind = 'warn';
+                                    }
+                                    if (kind !== 'neutral') {
+                                      const prev = tagFreq.get(p) || { label: p, count: 0, kind };
+                                      prev.count += 1;
+                                      tagFreq.set(p, prev);
+                                    }
+                                  });
+                                });
+                                const totalRemarkTags = posTags + warnTags + urgTags;
+                                const topConcernTags = Array.from(tagFreq.values())
+                                  .filter((t) => t.kind === 'urg' || t.kind === 'warn')
+                                  .sort((a, b) => (a.kind === 'urg' ? -1 : 0) - (b.kind === 'urg' ? -1 : 0) || b.count - a.count)
+                                  .slice(0, 3);
+
+                                // Test discipline metrics (last 30 days)
+                                const attempted30 = tests30.filter((t) => !t.isAbsent).length;
+                                const skipped30 = tests30.filter((t) => t.isAbsent).length;
+                                const unattemptedQs30 = tests30.reduce((sum, t) => sum + (t.isAbsent ? 0 : Number(t.unattempted || 0)), 0);
+
+                                // Subject pulse (use precomputed subjectStats, fallback to subjectiveTests)
+                                const subjectStats = Array.isArray(hubReport?.analysis?.subjectStats) && hubReport.analysis.subjectStats.length > 0
+                                  ? hubReport.analysis.subjectStats
+                                  : (() => {
+                                      const map = new Map();
+                                      allSubjTests.filter((t) => !t.isAbsent && t.pct !== null && t.pct !== undefined).forEach((t) => {
+                                        const s = t.subject || 'General';
+                                        const cur = map.get(s) || { subject: s, scores: [], latest: t.pct };
+                                        cur.scores.push(Number(t.pct));
+                                        map.set(s, cur);
+                                      });
+                                      return Array.from(map.values()).map((x) => {
+                                        const avg = Math.round(x.scores.reduce((a, b) => a + b, 0) / x.scores.length);
+                                        return { subject: x.subject, tests: x.scores.length, avgPct: avg, lastPct: x.latest, trend: 'steady', status: avg >= 80 ? 'Strong' : avg >= 60 ? 'Steady' : 'Focus' };
+                                      });
+                                    })();
+
+                                // Overall Verdict Badge
+                                const attPctCheck = r30 ? r30.pct : summary.pct ?? 100;
+                                let verdict = { label: 'On Track', tone: 'bg-emerald-50 text-emerald-800 border-emerald-200', dot: 'bg-emerald-500' };
+                                if (attPctCheck < 75 || urgTags >= 2 || (avg30 !== null && avg30 < 50) || skipped30 >= 2) {
+                                  verdict = { label: 'Action Required', tone: 'bg-rose-50 text-rose-800 border-rose-200', dot: 'bg-rose-500' };
+                                } else if (attPctCheck < 85 || warnTags >= 2 || urgTags >= 1 || skipped30 >= 1 || (testDelta !== null && testDelta <= -5) || (avg30 !== null && avg30 < 65)) {
+                                  verdict = { label: 'Needs Attention', tone: 'bg-amber-50 text-amber-800 border-amber-200', dot: 'bg-amber-500' };
+                                }
+
+                                // Auto-generated 7-day parent action plan (max 3 concise items)
+                                const actionItems = [];
+                                const focusTopic = hubReport?.weeklyFunnels?.[0]?.focusTopic;
+                                const weakestSubj = hubReport?.analysis?.weakestSubject;
+                                if (focusTopic) {
+                                  actionItems.push(`Revise this week's priority topic: ${focusTopic}.`);
+                                } else if (weakestSubj) {
+                                  actionItems.push(`Give extra practice time to ${weakestSubj} (lowest subject average).`);
+                                }
+                                if (unattemptedQs30 > 0) {
+                                  actionItems.push(`Practice full-paper timing — ${unattemptedQs30} question(s) left unattempted in the last 30 days.`);
+                                } else if (skipped30 > 0) {
+                                  actionItems.push(`Ensure no missed tests — ${skipped30} test(s) skipped in the last 30 days.`);
+                                }
+                                if (topConcernTags.length > 0) {
+                                  actionItems.push(`Monitor daily habit at home: ${topConcernTags.slice(0, 2).map((t) => `${t.label}${t.count > 1 ? ` (${t.count}×)` : ''}`).join(', ')}.`);
+                                }
+                                if (actionItems.length === 0) {
+                                  actionItems.push('Maintain current attendance and revision consistency for the upcoming tests.');
+                                }
+
+                                const deltaPill = (val, suffix = '%') => {
+                                  if (val === null || val === undefined) return <span className="text-[10.5px] font-medium text-slate-400">vs prev 30d: —</span>;
+                                  if (val > 0) return <span className="text-[10.5px] font-bold text-emerald-700">↑ +{val}{suffix} vs prev 30d</span>;
+                                  if (val < 0) return <span className="text-[10.5px] font-bold text-rose-700">↓ {val}{suffix} vs prev 30d</span>;
+                                  return <span className="text-[10.5px] font-medium text-slate-500">→ 0{suffix} vs prev 30d</span>;
+                                };
+
                                 const allTimeline = records.filter((r) => (r.note && String(r.note).trim()) || (r.topic && String(r.topic).trim()) || (r.summary && String(r.summary).trim()));
                                 const remarksOnlyCount = records.filter((r) => r.note && String(r.note).trim()).length;
                                 const timeline = onlyWithRemarks
@@ -1784,38 +1893,186 @@ export default function App() {
 
                                 return (
                                   <div className="space-y-4">
-                                    {/* Collective Parent Summary Card (Last 7 Days vs Last 30 Days) */}
-                                    <div className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 via-white to-teal-50/50 p-4 sm:p-5 space-y-3">
+                                    {/* CARD 1: Executive Health Verdict + Direction Strip */}
+                                    <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 shadow-xs space-y-4">
+                                      <div className="flex flex-wrap items-center justify-between gap-2">
+                                        <div>
+                                          <div className="text-xs font-extrabold uppercase tracking-wider text-slate-800">
+                                            Collective Report for Parents
+                                          </div>
+                                          <div className="text-[11px] text-slate-500 mt-0.5">
+                                            30-day progress snapshot for {verifiedStudent?.name || 'your child'}
+                                          </div>
+                                        </div>
+                                        <span className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold border ${verdict.tone}`}>
+                                          <span className={`w-2 h-2 rounded-full ${verdict.dot}`} />
+                                          {verdict.label}
+                                        </span>
+                                      </div>
+
+                                      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                        <div className="rounded-xl border border-slate-200/80 bg-slate-50/70 p-3.5 space-y-1">
+                                          <div className="text-[10.5px] font-bold uppercase tracking-wide text-slate-500">Attendance (30 Days)</div>
+                                          <div className="text-2xl font-extrabold text-slate-900 leading-none">
+                                            {r30 ? `${r30.pct}%` : '—'}
+                                          </div>
+                                          <div className="text-[11px] text-slate-600">
+                                            {r30 ? `${r30.ok}/${r30.total} classes` : 'No data yet'}
+                                            {r7 ? <span className="text-slate-400"> · 7d: {r7.ok}/{r7.total}</span> : null}
+                                          </div>
+                                          <div>{deltaPill(attDelta)}</div>
+                                        </div>
+
+                                        <div className="rounded-xl border border-slate-200/80 bg-slate-50/70 p-3.5 space-y-1">
+                                          <div className="text-[10.5px] font-bold uppercase tracking-wide text-slate-500">Test Average (30 Days)</div>
+                                          <div className="text-2xl font-extrabold text-slate-900 leading-none">
+                                            {avg30 !== null ? `${avg30}%` : '—'}
+                                          </div>
+                                          <div className="text-[11px] text-slate-600">
+                                            {attempted30}/{tests30.length} attempted
+                                            {avg7 !== null ? <span className="text-slate-400"> · 7d avg: {avg7}%</span> : null}
+                                          </div>
+                                          <div>{deltaPill(testDelta)}</div>
+                                        </div>
+
+                                        <div className="rounded-xl border border-slate-200/80 bg-slate-50/70 p-3.5 space-y-1">
+                                          <div className="text-[10.5px] font-bold uppercase tracking-wide text-slate-500">Class Standing</div>
+                                          <div className="text-2xl font-extrabold text-slate-900 leading-none">
+                                            {hubReport?.classRank ? `#${hubReport.classRank.rank}` : '—'}
+                                          </div>
+                                          <div className="text-[11px] text-slate-600">
+                                            {hubReport?.classRank ? `of ${hubReport.classRank.totalStudents} students` : 'Cumulative ranking'}
+                                          </div>
+                                          <div className="text-[10.5px] font-medium text-indigo-700">
+                                            {hubReport?.analysis?.overallAvg ? `Overall avg: ${hubReport.analysis.overallAvg}%` : 'Based on all tests'}
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+
+                                    {/* CARD 2: Subject Pulse + Behaviour & Test Discipline (2 clean columns) */}
+                                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                                      {/* Subject Pulse */}
+                                      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
+                                        <div className="flex items-center justify-between gap-2">
+                                          <div className="text-xs font-extrabold uppercase tracking-wider text-slate-800">Subject Pulse</div>
+                                          <span className="text-[10.5px] font-semibold text-slate-400">Avg · Latest</span>
+                                        </div>
+                                        {subjectStats.length === 0 ? (
+                                          <div className="text-xs text-slate-500 italic py-2">No graded subject tests yet.</div>
+                                        ) : (
+                                          <div className="space-y-3">
+                                            {subjectStats.map((s) => {
+                                              const pct = Math.max(0, Math.min(100, Number(s.avgPct || 0)));
+                                              const barTone = pct >= 80 ? 'bg-emerald-500' : pct >= 60 ? 'bg-indigo-500' : 'bg-rose-500';
+                                              const trendArrow = s.trend === 'improving'
+                                                ? <span className="text-emerald-700 font-bold">↑</span>
+                                                : s.trend === 'declining'
+                                                  ? <span className="text-rose-700 font-bold">↓</span>
+                                                  : <span className="text-slate-400">→</span>;
+                                              return (
+                                                <div key={s.subject} className="space-y-1">
+                                                  <div className="flex items-center justify-between text-xs">
+                                                    <span className="font-bold text-slate-800 flex items-center gap-1.5">
+                                                      {s.subject} {trendArrow}
+                                                      {pct < 60 && (
+                                                        <span className="px-1.5 py-0.2 rounded bg-rose-50 text-rose-700 border border-rose-200 text-[9.5px] font-extrabold">Focus</span>
+                                                      )}
+                                                    </span>
+                                                    <span className="text-slate-600 tabular-nums">
+                                                      <strong className="text-slate-900">{pct}%</strong>
+                                                      {s.lastPct !== undefined && s.lastPct !== null ? <span className="text-slate-400"> · Last {s.lastPct}%</span> : null}
+                                                    </span>
+                                                  </div>
+                                                  <div className="w-full h-1.5 rounded-full bg-slate-100 overflow-hidden">
+                                                    <div className={`h-full rounded-full ${barTone}`} style={{ width: `${pct}%` }} />
+                                                  </div>
+                                                </div>
+                                              );
+                                            })}
+                                          </div>
+                                        )}
+                                      </div>
+
+                                      {/* Behaviour & Test Discipline */}
+                                      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
+                                        <div className="flex items-center justify-between gap-2">
+                                          <div className="text-xs font-extrabold uppercase tracking-wider text-slate-800">Behaviour &amp; Test Discipline</div>
+                                          <span className="text-[10.5px] font-semibold text-slate-400">{remarkScopeLabel}</span>
+                                        </div>
+
+                                        {/* Remark chip tally */}
+                                        {totalRemarkTags > 0 ? (
+                                          <div className="space-y-2">
+                                            <div className="grid grid-cols-3 gap-2 text-center">
+                                              <div className="rounded-xl bg-emerald-50 border border-emerald-200/80 py-2">
+                                                <div className="text-lg font-extrabold text-emerald-800 leading-none">{posTags}</div>
+                                                <div className="text-[10px] font-bold text-emerald-700 mt-1">Positive</div>
+                                              </div>
+                                              <div className="rounded-xl bg-amber-50 border border-amber-200/80 py-2">
+                                                <div className="text-lg font-extrabold text-amber-800 leading-none">{warnTags}</div>
+                                                <div className="text-[10px] font-bold text-amber-700 mt-1">Warnings</div>
+                                              </div>
+                                              <div className="rounded-xl bg-rose-50 border border-rose-200/80 py-2">
+                                                <div className="text-lg font-extrabold text-rose-800 leading-none">{urgTags}</div>
+                                                <div className="text-[10px] font-bold text-rose-700 mt-1">Urgent</div>
+                                              </div>
+                                            </div>
+                                            {topConcernTags.length > 0 && (
+                                              <div className="flex flex-wrap gap-1.5">
+                                                {topConcernTags.map((t) => (
+                                                  <span
+                                                    key={t.label}
+                                                    className={`px-2 py-0.5 rounded-full text-[10px] font-bold border ${
+                                                      t.kind === 'urg'
+                                                        ? 'bg-rose-50 text-rose-800 border-rose-200'
+                                                        : 'bg-amber-50 text-amber-800 border-amber-200'
+                                                    }`}
+                                                  >
+                                                    {t.label}{t.count > 1 ? ` ×${t.count}` : ''}
+                                                  </span>
+                                                ))}
+                                              </div>
+                                            )}
+                                          </div>
+                                        ) : (
+                                          <div className="text-xs text-slate-500 italic">No teacher remark tags logged in this period.</div>
+                                        )}
+
+                                        {/* Test discipline row */}
+                                        <div className="pt-2 border-t border-slate-100 flex flex-wrap gap-2 text-[11px] font-semibold">
+                                          <span className="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 border border-slate-200">
+                                            Tests: <strong className="text-slate-900">{attempted30}/{tests30.length}</strong>
+                                          </span>
+                                          {skipped30 > 0 && (
+                                            <span className="px-2.5 py-1 rounded-full bg-rose-50 text-rose-800 border border-rose-200">
+                                              Skipped: {skipped30}
+                                            </span>
+                                          )}
+                                          <span className={`px-2.5 py-1 rounded-full border ${
+                                            unattemptedQs30 > 0
+                                              ? 'bg-amber-50 text-amber-800 border-amber-200'
+                                              : 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                                          }`}>
+                                            {unattemptedQs30 > 0 ? `Blank Qs: ${unattemptedQs30}` : 'No blank Qs'}
+                                          </span>
+                                        </div>
+                                      </div>
+                                    </div>
+
+                                    {/* CARD 3: Action Plan for Next 7 Days */}
+                                    <div className="rounded-2xl border border-indigo-200/80 bg-indigo-50/50 px-4 py-3.5 space-y-2">
                                       <div className="text-xs font-extrabold uppercase tracking-wider text-indigo-900">
-                                        Collective Report for Parents
+                                        Action Plan · Next 7 Days
                                       </div>
-                                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                        <div className="rounded-xl bg-white border border-slate-200/80 p-3 space-y-1">
-                                          <div className="text-[10.5px] font-extrabold uppercase text-teal-700">Last 1 Week (7 Days)</div>
-                                          <div className="text-xs text-slate-700">
-                                            Attendance: <strong>{r7 ? `${r7.ok}/${r7.total} (${r7.pct}%)` : '—'}</strong>
-                                          </div>
-                                          <div className="text-xs text-slate-700">
-                                            Class Tests: <strong>{tests7.length}</strong>{avg7 !== null ? <> · Avg <strong>{avg7}%</strong></> : ''}
-                                          </div>
-                                        </div>
-                                        <div className="rounded-xl bg-white border border-slate-200/80 p-3 space-y-1">
-                                          <div className="text-[10.5px] font-extrabold uppercase text-indigo-700">Last 1 Month (30 Days)</div>
-                                          <div className="text-xs text-slate-700">
-                                            Attendance: <strong>{r30 ? `${r30.ok}/${r30.total} (${r30.pct}%)` : '—'}</strong>
-                                          </div>
-                                          <div className="text-xs text-slate-700">
-                                            Class Tests: <strong>{tests30.length}</strong>{avg30 !== null ? <> · Avg <strong>{avg30}%</strong></> : ''}
-                                          </div>
-                                        </div>
-                                      </div>
-                                      <p className="text-xs text-slate-700 leading-relaxed">
-                                        {verifiedStudent?.name || 'Your child'} attended{' '}
-                                        <strong>{r30 ? `${r30.ok}/${r30.total} classes (${r30.pct}%)` : `${summary.present + summary.late}/${summary.total} classes`}</strong>{' '}
-                                        over the last month
-                                        {avg30 !== null ? <> with an average test score of <strong>{avg30}%</strong> across {tests30.length} test(s)</> : ''}.
-                                        {hubReport?.classRank ? <> Current overall standing: <strong>Rank #{hubReport.classRank.rank} of {hubReport.classRank.totalStudents}</strong>.</> : ''}
-                                      </p>
+                                      <ul className="space-y-1.5 text-xs text-slate-800">
+                                        {actionItems.slice(0, 3).map((item, idx) => (
+                                          <li key={idx} className="flex items-start gap-2">
+                                            <span className="w-1.5 h-1.5 rounded-full bg-indigo-600 mt-1.5 shrink-0" />
+                                            <span className="leading-snug">{item}</span>
+                                          </li>
+                                        ))}
+                                      </ul>
                                     </div>
 
                                     {/* Tests Happened in Last 1 Week & Last 1 Month */}
