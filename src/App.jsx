@@ -2144,10 +2144,13 @@ export default function App() {
                                       </ul>
                                     </div>
 
-                                    {/* Tests Happened in Last 1 Week & Last 1 Month */}
-                                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
-                                      {renderMiniTests('Tests in Last 1 Week', tests7)}
-                                      {renderMiniTests('Tests in Last 1 Month', tests30)}
+                                    {/* Tests filtered strictly by selected period (Weekly / Monthly / Overall) */}
+                                    <div>
+                                      {parentRange === 'weekly'
+                                        ? renderMiniTests('Tests in Last 1 Week', tests7)
+                                        : parentRange === 'monthly'
+                                          ? renderMiniTests('Tests in Last 1 Month', tests30)
+                                          : renderMiniTests('All Tests (Overall / Yearly)', allSubjTests)}
                                     </div>
 
                                     {/* Link to unified Attendance, Classwork & Teacher Remarks log (zero duplication) */}
