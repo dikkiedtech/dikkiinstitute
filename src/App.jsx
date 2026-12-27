@@ -1716,8 +1716,34 @@ export default function App() {
                                 const cutoff14 = new Date(nowMs - 14 * 86400000).toISOString().slice(0, 10);
                                 const cutoff30 = new Date(nowMs - 30 * 86400000).toISOString().slice(0, 10);
                                 const cutoff60 = new Date(nowMs - 60 * 86400000).toISOString().slice(0, 10);
-                                const allSubjTests = (hubReport?.subjectiveTests || [])
-                                  .slice()
+                                const seenTestKeys = new Set();
+                                const normKey = (title, date) => `${String(title || '').toLowerCase().replace(/[^a-z0-9]+/g, '')}|${String(date || '').slice(0, 10)}`;
+                                const offlineItems = (hubReport?.subjectiveTests || []).map((t) => {
+                                  const isOnline = /online|mcq|cbt/i.test(String(t.source || ''));
+                                  seenTestKeys.add(normKey(t.title, t.date));
+                                  return { ...t, mode: isOnline ? 'Online' : 'Offline' };
+                                });
+                                const onlineItems = (studentReports || []).reduce((acc, r) => {
+                                  const d = String(r.submittedAt || '').slice(0, 10);
+                                  const title = r.testTitle || r.testId || 'Online Test';
+                                  const k = normKey(title, d);
+                                  if (seenTestKeys.has(k)) return acc;
+                                  seenTestKeys.add(k);
+                                  acc.push({
+                                    testId: r.testId,
+                                    title,
+                                    subject: normSubj(r.subject) || r.subject || 'General',
+                                    date: d,
+                                    marks: r.score,
+                                    maxMarks: r.max,
+                                    pct: r.percentage !== undefined && r.percentage !== null ? Math.round(Number(r.percentage) * 10) / 10 : null,
+                                    isAbsent: false,
+                                    unattempted: Number(r.unanswered || 0),
+                                    mode: 'Online',
+                                  });
+                                  return acc;
+                                }, []);
+                                const allSubjTests = [...offlineItems, ...onlineItems]
                                   .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
                                 const tests7 = allSubjTests.filter((t) => String(t.date || '').slice(0, 10) >= cutoff7);
                                 const testsPrev7 = allSubjTests.filter((t) => {
@@ -1886,6 +1912,11 @@ export default function App() {
                                           <div key={`${t.testId || t.title}-${i}`} className="rounded-xl border border-slate-200/80 bg-slate-50/60 px-3 py-2 flex flex-wrap items-center justify-between gap-2">
                                             <div className="min-w-0">
                                               <div className="flex flex-wrap items-center gap-1.5 text-[10px] font-bold">
+                                                <span className={`px-2 py-0.5 rounded-full border ${
+                                                  t.mode === 'Online'
+                                                    ? 'bg-teal-50 text-teal-800 border-teal-200'
+                                                    : 'bg-slate-100 text-slate-700 border-slate-200'
+                                                }`}>{t.mode || 'Offline'}</span>
                                                 <span className="px-2 py-0.5 rounded-full bg-white text-indigo-700 border border-indigo-200">{t.subject}</span>
                                                 <span className="text-slate-400">{fmtDMY(t.date)}</span>
                                                 {t.testRank && !t.isAbsent && (
