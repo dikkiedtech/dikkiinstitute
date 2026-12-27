@@ -1309,38 +1309,96 @@ export default function App() {
                     <div className="space-y-5">
                       {homeTab === 'mistakes' && (() => {
                         const onlineMistakes = studentReports
-                          .filter((r) => catalogSubject === 'all' || normSubj(r.subject) === catalogSubject)
-                          .filter((r) => Number(r.wrong || 0) > 0 || Number(r.unattempted ?? r.unanswered ?? 0) > 0);
+                          .filter((r) => catalogSubject === 'all' || normSubj(r.subject) === catalogSubject);
                         const offlineMistakes = (hubReport?.subjectiveTests || [])
-                          .filter((t) => catalogSubject === 'all' || normSubj(t.subject) === catalogSubject)
-                          .filter((t) => !t.isAbsent && (t.wrong > 0 || t.unattempted > 0 || (Array.isArray(t.improvements) && t.improvements.length > 0)));
+                          .filter((t) => !t.isAbsent && (catalogSubject === 'all' || normSubj(t.subject) === catalogSubject));
+
                         const totalWrong =
                           onlineMistakes.reduce((a, r) => a + Number(r.wrong || 0), 0) +
                           offlineMistakes.reduce((a, t) => a + Number(t.wrong || 0), 0);
                         const totalSkipped =
                           onlineMistakes.reduce((a, r) => a + Number(r.unattempted ?? r.unanswered ?? 0), 0) +
                           offlineMistakes.reduce((a, t) => a + Number(t.unattempted || 0), 0);
+                        const testsAnalyzed = onlineMistakes.length + offlineMistakes.length;
 
-                        // Zero-cost Error-Type Breakdown directly from existing improvement notes & counts
+                        // Error-type buckets + recurring habit clustering (zero AI cost)
                         let errConcept = 0, errCalc = 0, errKeyword = 0;
+                        const habitCounts = new Map();
+                        const bumpHabit = (label, category) => {
+                          const cur = habitCounts.get(label) || { label, category, count: 0 };
+                          cur.count += 1;
+                          habitCounts.set(label, cur);
+                        };
+
                         for (const t of offlineMistakes) {
                           const imps = Array.isArray(t.improvements) ? t.improvements : [];
+                          const seenInTest = new Set();
                           for (const imp of imps) {
                             const low = String(imp).toLowerCase();
-                            if (/calc|sign|arith|formula|substitut|error\s+in\s+value|algebra/.test(low)) errCalc++;
-                            else if (/keyword|unit|state\s+symbol|condition|step|label|diagram|incomplete|present/.test(low)) errKeyword++;
-                            else errConcept++;
+                            if (/calc|sign|arith|substitut|algebra|integer|decimal/.test(low)) {
+                              errCalc++;
+                              if (!seenInTest.has('calc')) { bumpHabit('Calculation & sign convention slips', 'calc'); seenInTest.add('calc'); }
+                            } else if (/unit|si\s*unit|state\s*symbol/.test(low)) {
+                              errKeyword++;
+                              if (!seenInTest.has('unit')) { bumpHabit('Missing SI units or state symbols', 'keyword'); seenInTest.add('unit'); }
+                            } else if (/diagram|label|sketch|figure|graph/.test(low)) {
+                              errKeyword++;
+                              if (!seenInTest.has('diag')) { bumpHabit('Missing or incomplete diagrams / labels', 'keyword'); seenInTest.add('diag'); }
+                            } else if (/keyword|term|phrasing|definition|condition/.test(low)) {
+                              errKeyword++;
+                              if (!seenInTest.has('kw')) { bumpHabit('Missing textbook / CBSE marking keywords', 'keyword'); seenInTest.add('kw'); }
+                            } else if (/step|derivation|incomplete|present|balanced|equation/.test(low)) {
+                              errKeyword++;
+                              if (!seenInTest.has('step')) { bumpHabit('Incomplete steps or unbalanced equations', 'keyword'); seenInTest.add('step'); }
+                            } else if (/unattempt|time|leave|blank|incomplete\s*paper/.test(low)) {
+                              if (!seenInTest.has('time')) { bumpHabit('Running out of time / leaving questions skipped', 'skip'); seenInTest.add('time'); }
+                            } else {
+                              errConcept++;
+                              if (!seenInTest.has('concept')) { bumpHabit('Conceptual or formula application gaps', 'concept'); seenInTest.add('concept'); }
+                            }
+                          }
+                          if (Number(t.unattempted || 0) > 0 && !seenInTest.has('time')) {
+                            bumpHabit('Questions left skipped on papers', 'skip');
                           }
                         }
+
+                        const habits = Array.from(habitCounts.values())
+                          .sort((a, b) => b.count - a.count)
+                          .slice(0, 6);
+
                         const errTotal = errConcept + errCalc + errKeyword + totalSkipped;
-                        const allCards = [
-                          ...onlineMistakes.map((r) => `on:${r.testId}`),
-                          ...offlineMistakes.map((t) => `off:${t.testId || t.title}:${t.date}`),
-                        ];
-                        const revisedCount = allCards.filter((k) => Boolean(revisedKeys[k])).length;
+                        const biggestBucket = [
+                          { key: 'Concept', label: 'Conceptual Gaps', val: errConcept, tip: 'Revise core formulas & NCERT concepts before practicing new papers.' },
+                          { key: 'Calc', label: 'Calculation / Sign Slips', val: errCalc, tip: 'Double-check signs, substitutions, and final arithmetic before moving on.' },
+                          { key: 'Keyword', label: 'Keywords / Units / Steps', val: errKeyword, tip: 'Easiest marks to recover: write given data, steps, SI units, and CBSE keywords.' },
+                          { key: 'Skip', label: 'Skipped Questions', val: totalSkipped, tip: 'Practice timed full-syllabus papers so no easy questions are left skipped.' },
+                        ].sort((a, b) => b.val - a.val)[0];
+
+                        // Subject-wise mistake split (combined Online + Offline)
+                        const subjMistakes = new Map();
+                        const addSubjMistake = (subj, wrong, skipped) => {
+                          const s = normSubj(subj) || 'General';
+                          const cur = subjMistakes.get(s) || { subject: s, wrong: 0, skipped: 0, tests: 0 };
+                          cur.wrong += Number(wrong || 0);
+                          cur.skipped += Number(skipped || 0);
+                          cur.tests += 1;
+                          subjMistakes.set(s, cur);
+                        };
+                        onlineMistakes.forEach((r) => addSubjMistake(r.subject, r.wrong, r.unattempted ?? r.unanswered));
+                        offlineMistakes.forEach((t) => addSubjMistake(t.subject, t.wrong, t.unattempted));
+                        const subjRows = Array.from(subjMistakes.values())
+                          .filter((x) => x.wrong > 0 || x.skipped > 0)
+                          .sort((a, b) => (b.wrong + b.skipped) - (a.wrong + a.skipped));
+                        const maxSubjErr = Math.max(1, ...subjRows.map((x) => x.wrong + x.skipped));
+
+                        // Problem chapters/topics (from skillIssues — grouped, never per-test spam)
+                        const problemTopics = (hubReport?.skillIssues || [])
+                          .filter((sk) => catalogSubject === 'all' || normSubj(sk.subject) === catalogSubject)
+                          .slice(0, 8);
 
                         return (
                           <div className="space-y-4">
+                            {/* Row 1: 4 Summary KPIs */}
                             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                               <div className="rounded-2xl bg-rose-50 border border-rose-200 p-4">
                                 <div className="text-[10.5px] font-bold uppercase text-rose-700">Total Wrong Qs</div>
@@ -1351,19 +1409,23 @@ export default function App() {
                                 <div className="text-2xl font-extrabold text-amber-900 mt-0.5">{totalSkipped}</div>
                               </div>
                               <div className="rounded-2xl bg-slate-50 border border-slate-200 p-4">
-                                <div className="text-[10.5px] font-bold uppercase text-slate-600">Tests With Mistakes</div>
-                                <div className="text-2xl font-extrabold text-slate-900 mt-0.5">{allCards.length}</div>
+                                <div className="text-[10.5px] font-bold uppercase text-slate-600">Tests Analyzed</div>
+                                <div className="text-2xl font-extrabold text-slate-900 mt-0.5">{testsAnalyzed}</div>
                               </div>
-                              <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-4">
-                                <div className="text-[10.5px] font-bold uppercase text-emerald-700">Revised</div>
-                                <div className="text-2xl font-extrabold text-emerald-900 mt-0.5">{revisedCount}/{allCards.length}</div>
+                              <div className="rounded-2xl bg-indigo-50 border border-indigo-200 p-4">
+                                <div className="text-[10.5px] font-bold uppercase text-indigo-700">Recurring Habits</div>
+                                <div className="text-2xl font-extrabold text-indigo-900 mt-0.5">{habits.length}</div>
                               </div>
                             </div>
 
-                            {errTotal > 0 && (
-                              <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-2.5">
-                                <div className="text-xs font-bold uppercase tracking-wider text-slate-600">
-                                  Error-Type Breakdown (How Marks Were Lost)
+                            {/* Row 2: Error-Type Breakdown + Quick-Win Tip */}
+                            {errTotal > 0 ? (
+                              <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                  <div className="text-xs font-extrabold uppercase tracking-wider text-slate-800">
+                                    How Marks Were Lost (Overall Pattern)
+                                  </div>
+                                  <span className="text-[10.5px] font-semibold text-slate-400">Across {testsAnalyzed} test(s)</span>
                                 </div>
                                 <div className="w-full h-3 rounded-full bg-slate-100 overflow-hidden flex">
                                   {errConcept > 0 && <div className="bg-rose-500 h-full" style={{ width: `${(errConcept / errTotal) * 100}%` }} title="Conceptual Gaps" />}
@@ -1377,110 +1439,122 @@ export default function App() {
                                   <span className="inline-flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-indigo-500" />Keywords/Units/Steps: {errKeyword}</span>
                                   <span className="inline-flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-slate-400" />Skipped: {totalSkipped}</span>
                                 </div>
-                              </div>
-                            )}
-
-                            {onlineMistakes.length > 0 && (
-                              <div className="space-y-2.5">
-                                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                                  Online MCQ Mistakes ({onlineMistakes.length})
-                                </h3>
-                                {onlineMistakes.map((r, idx) => {
-                                  const rKey = `on:${r.testId}`;
-                                  const isRev = Boolean(revisedKeys[rKey]);
-                                  return (
-                                  <div key={`mk-on-${r.testId}-${idx}`} className={`rounded-2xl border p-4 flex flex-wrap items-center justify-between gap-3 transition ${isRev ? 'border-emerald-200 bg-emerald-50/40' : 'border-rose-200 bg-white'}`}>
-                                    <div className="min-w-0 space-y-1">
-                                      <div className="flex flex-wrap items-center gap-1.5 text-[10.5px] font-semibold">
-                                        <span className="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-100">{r.subject}</span>
-                                        <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700">Wrong: {r.wrong || 0}</span>
-                                        <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">Skipped: {Number(r.unattempted ?? r.unanswered ?? 0)}</span>
-                                        {isRev && <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">Revised</span>}
-                                      </div>
-                                      <div className={`text-sm font-bold ${isRev ? 'text-slate-600 line-through decoration-emerald-500/60' : 'text-slate-900'}`}>{r.testTitle || r.testId}</div>
-                                    </div>
-                                    <div className="flex flex-wrap items-center gap-2">
-                                      <button
-                                        onClick={() => toggleRevised(rKey)}
-                                        className={`px-2.5 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${isRev ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white text-emerald-700 border-emerald-300 hover:bg-emerald-50'}`}
-                                      >
-                                        {isRev ? 'Revised' : 'Mark Revised'}
-                                      </button>
-                                      <button
-                                        onClick={() => openPastReport(r)}
-                                        className="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold cursor-pointer"
-                                      >
-                                        Review Mistakes
-                                      </button>
-                                    </div>
+                                {biggestBucket && biggestBucket.val > 0 && (
+                                  <div className="rounded-xl bg-indigo-50/70 border border-indigo-200/80 px-3 py-2 text-xs text-indigo-950">
+                                    <strong>Biggest Quick Win ({biggestBucket.label}):</strong> {biggestBucket.tip}
                                   </div>
-                                  );
-                                })}
+                                )}
                               </div>
-                            )}
-
-                            {offlineMistakes.length > 0 && (
-                              <div className="space-y-2.5">
-                                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                                  Offline Test Mistakes &amp; Revisions ({offlineMistakes.length})
-                                </h3>
-                                {offlineMistakes.map((t, idx) => {
-                                  const rKey = `off:${t.testId || t.title}:${t.date}`;
-                                  const isRev = Boolean(revisedKeys[rKey]);
-                                  return (
-                                  <div key={`mk-off-${idx}`} className={`rounded-2xl border p-4 space-y-2.5 transition ${isRev ? 'border-emerald-200 bg-emerald-50/40' : 'border-slate-200 bg-white'}`}>
-                                    <div className="flex flex-wrap items-start justify-between gap-2">
-                                      <div className="min-w-0 space-y-1">
-                                        <div className="flex flex-wrap items-center gap-1.5 text-[10.5px] font-semibold">
-                                          <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">{t.subject}</span>
-                                          <span className="text-slate-400">{t.date}</span>
-                                          {t.wrong > 0 && <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-700">Wrong: {t.wrong}</span>}
-                                          {t.unattempted > 0 && <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800">Skipped: {t.unattempted}</span>}
-                                          {isRev && <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">Revised</span>}
-                                        </div>
-                                        <div className={`text-sm font-bold ${isRev ? 'text-slate-600 line-through decoration-emerald-500/60' : 'text-slate-900'}`}>{t.title}</div>
-                                      </div>
-                                      <div className="text-sm font-extrabold text-slate-800">{t.marks ?? '—'} / {t.maxMarks || '—'}</div>
-                                    </div>
-                                    {Array.isArray(t.improvements) && t.improvements.length > 0 && (
-                                      <ul className="space-y-1 text-xs text-rose-900 bg-rose-50/60 border border-rose-100 rounded-xl p-3 list-disc pl-6">
-                                        {t.improvements.map((imp, i) => (
-                                          <li key={i}><MathText text={imp} /></li>
-                                        ))}
-                                      </ul>
-                                    )}
-                                    <div className="flex flex-wrap gap-2">
-                                      <button
-                                        onClick={() => toggleRevised(rKey)}
-                                        className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition cursor-pointer ${isRev ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white text-emerald-700 border-emerald-300 hover:bg-emerald-50'}`}
-                                      >
-                                        {isRev ? 'Revised' : 'Mark Revised'}
-                                      </button>
-                                      {t.reportDetailKey && (
-                                        <button onClick={() => openOfflineReport(t, 'report')} className="px-2.5 py-1 rounded-lg bg-slate-900 text-white text-[11px] font-bold cursor-pointer">
-                                          Detailed Report
-                                        </button>
-                                      )}
-                                      {t.extractedTextPath && (
-                                        <button onClick={() => openOfflineReport(t, 'extracted')} className="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-800 border border-teal-200 text-[11px] font-bold cursor-pointer">
-                                          My Written Answers
-                                        </button>
-                                      )}
-                                      {t.answerKeyPath && (
-                                        <button onClick={() => openOfflineReport(t, 'key')} className="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 text-[11px] font-bold cursor-pointer">
-                                          Marking Scheme
-                                        </button>
-                                      )}
-                                    </div>
-                                  </div>
-                                  );
-                                })}
-                              </div>
-                            )}
-
-                            {onlineMistakes.length === 0 && offlineMistakes.length === 0 && (
+                            ) : (
                               <div className="py-10 text-center rounded-2xl border border-dashed border-slate-300 bg-slate-50 text-slate-500 text-sm">
-                                No mistakes recorded{catalogSubject !== 'all' ? ` for ${catalogSubject}` : ''} yet!
+                                No mistake patterns found{catalogSubject !== 'all' ? ` for ${catalogSubject}` : ''} yet!
+                              </div>
+                            )}
+
+                            {/* Row 3: Recurring Habits + Repeat Problem Chapters */}
+                            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                              <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
+                                <div className="flex items-center justify-between gap-2">
+                                  <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-800">Recurring Mistake Habits</h3>
+                                  <span className="text-[10.5px] font-semibold text-slate-400">Grouped across tests</span>
+                                </div>
+                                {habits.length === 0 ? (
+                                  <div className="text-xs text-slate-400 italic py-4 text-center">No repeated habits detected yet.</div>
+                                ) : (
+                                  <div className="space-y-2">
+                                    {habits.map((h) => {
+                                      const pillTone = h.category === 'concept'
+                                        ? 'bg-rose-50 text-rose-800 border-rose-200'
+                                        : h.category === 'calc'
+                                          ? 'bg-amber-50 text-amber-800 border-amber-200'
+                                          : h.category === 'skip'
+                                            ? 'bg-slate-100 text-slate-700 border-slate-200'
+                                            : 'bg-indigo-50 text-indigo-800 border-indigo-200';
+                                      return (
+                                        <div key={h.label} className="rounded-xl border border-slate-200/80 bg-slate-50/70 px-3 py-2.5 flex items-center justify-between gap-2">
+                                          <span className="text-xs font-bold text-slate-800">{h.label}</span>
+                                          <span className={`px-2 py-0.5 rounded-full text-[10.5px] font-extrabold border shrink-0 ${pillTone}`}>
+                                            {h.count} test{h.count === 1 ? '' : 's'}
+                                          </span>
+                                        </div>
+                                      );
+                                    })}
+                                  </div>
+                                )}
+                              </div>
+
+                              <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
+                                <div className="flex items-center justify-between gap-2">
+                                  <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-800">Problem Chapters &amp; Skills</h3>
+                                  <span className="text-[10.5px] font-semibold text-slate-400">Check off once revised</span>
+                                </div>
+                                {problemTopics.length === 0 ? (
+                                  <div className="text-xs text-slate-400 italic py-4 text-center">No weak chapters or skills flagged right now.</div>
+                                ) : (
+                                  <div className="space-y-2">
+                                    {problemTopics.map((sk, idx) => {
+                                      const tKey = `topic:${sk.subject}:${sk.name}`;
+                                      const isRev = Boolean(revisedKeys[tKey]);
+                                      return (
+                                        <div key={idx} className={`rounded-xl border px-3 py-2 flex items-center justify-between gap-2 transition ${isRev ? 'border-emerald-200 bg-emerald-50/40' : 'border-slate-200/80 bg-slate-50/70'}`}>
+                                          <div className="min-w-0">
+                                            <div className="text-[10px] font-bold text-indigo-700">{sk.subject} · {sk.kind}</div>
+                                            <div className={`text-xs font-bold truncate ${isRev ? 'text-slate-500 line-through' : 'text-slate-900'}`}>{sk.name}</div>
+                                          </div>
+                                          <div className="flex items-center gap-1.5 shrink-0">
+                                            <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold ${sk.status === 'weak' ? 'bg-rose-100 text-rose-800' : 'bg-amber-100 text-amber-800'}`}>
+                                              {sk.avgPct !== null ? `${Math.round(sk.avgPct)}%` : sk.status}
+                                            </span>
+                                            <button
+                                              type="button"
+                                              onClick={() => toggleRevised(tKey)}
+                                              className={`px-2 py-0.5 rounded-lg text-[10px] font-bold border transition cursor-pointer ${isRev ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white text-emerald-700 border-emerald-300 hover:bg-emerald-50'}`}
+                                            >
+                                              {isRev ? 'Done' : 'Revise'}
+                                            </button>
+                                          </div>
+                                        </div>
+                                      );
+                                    })}
+                                  </div>
+                                )}
+                              </div>
+                            </div>
+
+                            {/* Row 4: Subject-Wise Mistake Split + clean link to individual papers */}
+                            {subjRows.length > 0 && (
+                              <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                  <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-800">Mistakes by Subject</h3>
+                                  <button
+                                    type="button"
+                                    onClick={() => setHomeTab('reports')}
+                                    className="text-[11px] font-bold text-indigo-700 hover:text-indigo-900 cursor-pointer"
+                                  >
+                                    Inspect individual papers in Test Reports →
+                                  </button>
+                                </div>
+                                <div className="space-y-2.5">
+                                  {subjRows.map((s) => {
+                                    const total = s.wrong + s.skipped;
+                                    const wPct = (s.wrong / maxSubjErr) * 100;
+                                    const skPct = (s.skipped / maxSubjErr) * 100;
+                                    return (
+                                      <div key={s.subject} className="space-y-1">
+                                        <div className="flex items-center justify-between text-xs">
+                                          <span className="font-bold text-slate-900">{s.subject}</span>
+                                          <span className="text-[11px] font-semibold text-slate-600 tabular-nums">
+                                            <span className="text-rose-700">{s.wrong} wrong</span> · <span className="text-amber-700">{s.skipped} skipped</span> ({total})
+                                          </span>
+                                        </div>
+                                        <div className="w-full h-2 rounded-full bg-slate-100 overflow-hidden flex">
+                                          <div className="bg-rose-500 h-full" style={{ width: `${wPct}%` }} />
+                                          <div className="bg-amber-400 h-full" style={{ width: `${skPct}%` }} />
+                                        </div>
+                                      </div>
+                                    );
+                                  })}
+                                </div>
                               </div>
                             )}
                           </div>
