@@ -1160,7 +1160,7 @@ export default function App() {
 
                           if (schedList.length === 0) return null;
                           const todaysTests = schedList.filter((t) => t.date === todayKey);
-                          const upcomingTests = schedList.filter((t) => t.date > todayKey).slice(0, 4);
+                          const upcomingTests = schedList.filter((t) => t.date > todayKey);
 
                           const openScheduledOnlineTest = (t) => {
                             if (verifiedStudent) {
