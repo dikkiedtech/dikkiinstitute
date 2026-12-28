@@ -497,6 +497,17 @@ const skillsStmt = db.prepare(`
 `);
 
 const hasTestsKeyCol = db.prepare('PRAGMA table_info(tests)').all().some((c) => c.name === 'answer_key_path');
+const hasScheduledTestsTbl = Boolean(
+  db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name='scheduled_tests'").get()
+);
+const scheduledTestsStmt = hasScheduledTestsTbl
+  ? db.prepare(`
+      SELECT id, class_tab, subject, chapters_json, title, test_date, test_time, max_marks, test_mode, notes, status
+      FROM scheduled_tests
+      WHERE batch_id = ? AND status = 'scheduled'
+      ORDER BY test_date ASC, id DESC
+    `)
+  : null;
 const hasTestsKeyNameCol = db.prepare('PRAGMA table_info(tests)').all().some((c) => c.name === 'answer_key_name');
 const testsStmt = db.prepare(`
   SELECT t.id AS test_id, t.title, t.subject, t.date, t.max_marks, t.source,
@@ -1095,6 +1106,23 @@ for (const s of students) {
     overall: classRank || null,
   };
 
+  const scheduledTests = scheduledTestsStmt
+    ? scheduledTestsStmt.all(s.batch_id).map((st) => ({
+        id: st.id,
+        linkedTestId: st.linked_test_id || null,
+        classTab: st.class_tab,
+        subject: st.subject,
+        chapters: safeJson(st.chapters_json, []),
+        title: st.title,
+        date: st.test_date,
+        time: st.test_time || '',
+        maxMarks: st.max_marks,
+        mode: st.test_mode === 'online_mcq' ? 'Online MCQ' : 'Offline',
+        notes: st.notes || '',
+        status: st.status,
+      }))
+    : [];
+
   const payload = {
     classLevel: s.cls,
     subjects: subjList,
@@ -1102,6 +1130,7 @@ for (const s of students) {
     classRank,
     classRankPeriod,
     feeSummary,
+    scheduledTests,
     assignedSubjectiveTests,
     recentTopics,
     attendance,

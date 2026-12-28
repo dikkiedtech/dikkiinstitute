@@ -1150,7 +1150,8 @@ export default function App() {
                               if (!t.date || t.date < todayKey) return false;
                               if (enrolled.length > 0 && t.subject) {
                                 const tSub = String(t.subject).toLowerCase();
-                                const matches = enrolled.some((es) => es === tSub || es.includes(tSub) || tSub.includes(es));
+                                const isGenericSubj = /all|mixed|full|combined|general|online/.test(tSub);
+                                const matches = isGenericSubj || enrolled.some((es) => es === tSub || es.includes(tSub) || tSub.includes(es));
                                 if (!matches) return false;
                               }
                               return true;
@@ -1161,52 +1162,93 @@ export default function App() {
                           const todaysTests = schedList.filter((t) => t.date === todayKey);
                           const upcomingTests = schedList.filter((t) => t.date > todayKey).slice(0, 4);
 
-                          const renderSchedCard = (t, isToday) => (
-                            <div
-                              key={`st-${t.id || `${t.date}-${t.title}`}`}
-                              className={`rounded-2xl border p-3 sm:p-3.5 space-y-1.5 ${
-                                isToday
-                                  ? 'bg-gradient-to-br from-amber-50 to-orange-50/60 border-amber-300 shadow-xs'
-                                  : 'bg-white border-indigo-200/80'
-                              }`}
-                            >
-                              <div className="flex flex-wrap items-center justify-between gap-1.5">
-                                <div className="flex flex-wrap items-center gap-1.5">
-                                  <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wide ${
-                                    isToday ? 'bg-amber-600 text-white' : 'bg-indigo-100 text-indigo-800'
-                                  }`}>
-                                    {isToday ? "Today's Test" : fmtShortDate(t.date)}
+                          const openScheduledOnlineTest = (t) => {
+                            if (verifiedStudent) {
+                              setStudentName(verifiedStudent.name || '');
+                              setRollNo(verifiedStudent.rollNo || '');
+                            }
+                            const tTitle = String(t.title || '').toLowerCase();
+                            const tSub = String(t.subject || '').toLowerCase();
+                            const matched = (studentTests || []).find((st) => {
+                              const sTitle = String(st.title || '').toLowerCase();
+                              const sSub = String(st.subject || '').toLowerCase();
+                              const idMatch = st.id && (String(st.id) === String(t.linkedTestId || '') || sTitle === tTitle);
+                              const subMatch = tSub && sSub && (sSub.includes(tSub) || tSub.includes(sSub));
+                              return idMatch || (subMatch && tTitle.split(/\s+/).some((w) => w.length > 3 && sTitle.includes(w)));
+                            });
+                            if (matched) {
+                              loadTest(matched.id);
+                            } else {
+                              setHomeTab('tests');
+                            }
+                          };
+
+                          const renderSchedCard = (t, isToday) => {
+                            const isOnline = String(t.mode || '').toLowerCase().includes('online');
+                            return (
+                              <div
+                                key={`st-${t.id || `${t.date}-${t.title}`}`}
+                                onClick={isOnline ? () => openScheduledOnlineTest(t) : undefined}
+                                role={isOnline ? 'button' : undefined}
+                                tabIndex={isOnline ? 0 : undefined}
+                                onKeyDown={isOnline ? (e) => { if (e.key === 'Enter' || e.key === ' ') openScheduledOnlineTest(t); } : undefined}
+                                className={`rounded-2xl border p-3 sm:p-3.5 space-y-1.5 transition ${
+                                  isOnline ? 'cursor-pointer hover:shadow-md hover:border-indigo-400 active:scale-[0.99]' : ''
+                                } ${
+                                  isToday
+                                    ? 'bg-gradient-to-br from-amber-50 to-orange-50/60 border-amber-300 shadow-xs'
+                                    : isOnline
+                                      ? 'bg-gradient-to-br from-white to-indigo-50/40 border-indigo-200'
+                                      : 'bg-white border-indigo-200/80'
+                                }`}
+                              >
+                                <div className="flex flex-wrap items-center justify-between gap-1.5">
+                                  <div className="flex flex-wrap items-center gap-1.5">
+                                    <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wide ${
+                                      isToday ? 'bg-amber-600 text-white' : 'bg-indigo-100 text-indigo-800'
+                                    }`}>
+                                      {isToday ? "Today's Test" : fmtShortDate(t.date)}
+                                    </span>
+                                    {t.subject && (
+                                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white border border-slate-200 text-slate-700">
+                                        {t.subject}
+                                      </span>
+                                    )}
+                                    {t.mode && (
+                                      <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
+                                        isOnline ? 'bg-emerald-100 text-emerald-800 border border-emerald-200' : 'bg-slate-100 text-slate-600'
+                                      }`}>
+                                        {t.mode}
+                                      </span>
+                                    )}
+                                  </div>
+                                  <span className="text-[10.5px] font-extrabold text-slate-700 tabular-nums">
+                                    {t.time ? `${t.time} · ` : ''}{t.maxMarks ? `${t.maxMarks} Marks` : ''}
                                   </span>
-                                  {t.subject && (
-                                    <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white border border-slate-200 text-slate-700">
-                                      {t.subject}
+                                </div>
+                                <div className="text-xs sm:text-sm font-extrabold text-slate-900 leading-snug">
+                                  {t.title}
+                                </div>
+                                {Array.isArray(t.chapters) && t.chapters.length > 0 && (
+                                  <div className="text-[11px] text-slate-600 leading-snug">
+                                    <strong className="text-slate-800">Chapters:</strong> {t.chapters.join(', ')}
+                                  </div>
+                                )}
+                                {t.notes && (
+                                  <div className="text-[11px] text-indigo-900 bg-indigo-50/70 border border-indigo-100 rounded-lg px-2.5 py-1 leading-snug">
+                                    {t.notes}
+                                  </div>
+                                )}
+                                {isOnline && (
+                                  <div className="pt-1 flex items-center justify-end">
+                                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-[10.5px] font-extrabold">
+                                      Attempt Online &rarr;
                                     </span>
-                                  )}
-                                  {t.mode && (
-                                    <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-600">
-                                      {t.mode}
-                                    </span>
-                                  )}
-                                </div>
-                                <span className="text-[10.5px] font-extrabold text-slate-700 tabular-nums">
-                                  {t.time ? `${t.time} · ` : ''}{t.maxMarks ? `${t.maxMarks} Marks` : ''}
-                                </span>
+                                  </div>
+                                )}
                               </div>
-                              <div className="text-xs sm:text-sm font-extrabold text-slate-900 leading-snug">
-                                {t.title}
-                              </div>
-                              {Array.isArray(t.chapters) && t.chapters.length > 0 && (
-                                <div className="text-[11px] text-slate-600 leading-snug">
-                                  <strong className="text-slate-800">Chapters:</strong> {t.chapters.join(', ')}
-                                </div>
-                              )}
-                              {t.notes && (
-                                <div className="text-[11px] text-indigo-900 bg-indigo-50/70 border border-indigo-100 rounded-lg px-2.5 py-1 leading-snug">
-                                  {t.notes}
-                                </div>
-                              )}
-                            </div>
-                          );
+                            );
+                          };
 
                           return (
                             <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-3 sm:p-4 space-y-2.5">
