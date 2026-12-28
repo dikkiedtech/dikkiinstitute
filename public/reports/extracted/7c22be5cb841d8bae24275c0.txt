@@ -1,0 +1,140 @@
+Question 1: (b) 12π
+Question 2: (b) Strictly decreasing on R
+Question 3: (b) 1.4π cm/s
+Question 4: (b) 2, ∞
+Question 5: (c) 900 cm³/s
+Question 6: (b) -2, 0
+Question 7: (d) 208
+Question 8: (c) -π/2, π/2
+Question 9: (b) 2cm
+Question 10: (c) (0, π)
+Question 11: (a) Both A and R are true R is correct explanation of A
+Question 12: (a) Both A and R are true and R is correct explanation of A
+Question 13: f(x) = 10-6x-2x²
+f'(x) = -6-4x ---②
+equate eq ② with 0
+-6-4x = 0
+-4x = 6
+x = 6/-4
+x = -3/2
+Strickly increasing (-3/2, ∞)
+Strickly decreasing (-∞, -3/2)
+Question 14: 6y = x³ + 2
+differiciate both side
+6 dy/dt = 3x² dx/dt
+6(8) = 3x² dx/dt
+48/3x² = dx/dt
+16/x² = dx/dt
+Question 15: f(x) = x³ - 3x² + 3x - 100
+3x² - 6x + 3
+3(x² - 2x + 1) ---②
+equate eq ② with zero
+x² - 2x + 1
+x² - 1x - 1x + 1
+x(x-1) - 1(x-1)
+(x-1) (x-1)
+as f'(x) > 0
+there this function is strickly decreasing on (1, ∞)
+Question 16: diameter of ballon = 3/2 (2x+1)
+∴ radius(R) = (3/2 (2x+1))/2 {as radius is always half of diameter}
+R = 3/4 (2x+1)
+Volume of sphere = 4/3 πr³
+dv/dt = 4/3 π 3x² dx/dt
+dv/dx = 4/3 π * 3 (2x+1)²
+dv/dt = 12π((2x)²+1) 2x + 2(2x)(1)
+dv/dt = 12π(4x²+1+4x)
+12π (4x² + 4x + 1) = 0
+(4x² + 2x + 2x + 1)
+{4x(2x+1) 1(2x+1)}
+(4x+1) (2x+1)
+x = -1/4
+x = -1/2
+Question 17: dr/dt = 12 cm³/s
+radius = 1/6 x 4 = 2/3 {as radius is 1/6th of height}
+h = 4 cm
+Volume of cone = 1/3 πr²h
+1/3 x 2r x dr/dt x h
+1/3 x 2 x 2/3 x 12 x 4
+16x4π/3
+= 64π/3
+Question 18: x = 5m (Hypotneous)
+y = 4m Base = ?
+(5)² = (4)² + (y)²
+25 - 16 = y²
+√9 = y
+3 = y
+x² + y² = 25
+differenciation
+2x dx/dt + 2y dy/dt = 25
+2(5)(-2) + 2(3) dy/dt = 25
+20 + 6 dy/dt = 25
+dy/dt = 8/3 cm
+Question 19: f(x) = Sinx + Cosx
+f'(x) = Cosx - Sinx
+at π/4, 5π/2 it's increasing
+and π/4, 3π/2 decreasing
+Question 20: f(x) = (x+1)³(x-3)³
+(x+1)³ dy/dx(x-3)³ + dy/dx(x+1)³(x-3)³
+(x+1)³ 3(x-3)² + 3(x+1)²(x-3)³
+a³+b³+3a²b+3ab²
+(x+1)³ 3(x+3²-3x) + 3(x²+1²+1x)(x-3)³
+(x³+1³+3x²+3x)(3x+27-18x) + (3x²+1²+3x)
+(x³+1³+9x²-9x)
+Question 21: Section - D
+y' = [(4Cosθ)(2+Cosθ) - (4Sinθ)(-Sinθ)] / (2+Cosθ)² - 1
+[4sinθ(-sinθ) - 4cos²θ(2+cosθ)] / (2+cosθ)² - 1
+[-4sin²θ - 4cos²θ] / (2+cosθ)² - 1
+-4(sin²θ + cos²θ) / (2+cosθ)² - 1
+-4 / (2+cosθ)² - 1
+= -4-1 / (2+cosθ) = -5 / (2+cosθ)
+if increasing function of [0, π/2]
+Question 22: dx/dt = -5cm/min
+dy/dt = 4cm/min
+y=8cm
+x=6cm
+a) area of perimeter
+2(x+y)
+2(dx/dt + dy/dt)
+2(-5+4)
+2(-1) = -2 cm
+b) A = x * y
+x dy/dt + y dx/dt
+8(4) + 6(-5)
+40-30
+= 10 cm²
+Area is increasing (10 cm²)
+Question 23: section - E
+R(x) = 100x - 2x²
+R'(x) = 100 - 4x
+C(x) = 20x + 100
+C'(x) = 20
+i) Alex Marginal revenue
+100 - 4(10)
+100 - 40 = 60
+ii) 20
+iii) P(x) = 20/10 = 2
+iv) profit strickly increasing = 100x
+profit strickly decreasing = -4x
+Question 24: N(t) = 10t³ - 15t² + 500
+N'(t) = 3(10)t² - 2(15)t
+N'(t) = 30t² - 30t
+30t(t-1)
+t=1, t=0 strickt
+(1, ∞) strickly increasing
+i) 30(2)² - 30(2)
+30(4) - 60
+120 - 60
+= 60
+ii) strickly increasing (1, ∞)
+dececreasing - (None) - 0
+Question 25: dr/dt = 5cm/s
+i) circumference of circle = 2πr
+d/dt = 2πr dr/dt
+2π x 5 = 10π
+ii) Area of circle = πr²
+π 2r . dr/dt
+π 2(8) x 5
+16 x 5 π
+80π
+iii) 100π = r
+1s = time elapsed.

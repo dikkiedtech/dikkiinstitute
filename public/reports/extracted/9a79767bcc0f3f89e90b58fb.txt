@@ -1,0 +1,212 @@
+Question 1: (a) 1.
+
+Question 2: $\sin^{-1} \left(\sin \frac{3\pi}{5}\right)$
+$\sin^{-1}\left(\sin\left(\pi - \frac{2\pi}{5}\right)\right) = \sin^{-1}\left(\sin\left(\frac{2\pi}{5}\right)\right) = \frac{2\pi}{5}$.
+
+Question 3: (d) 0
+
+Question 4: (a) $\frac{1}{2}\begin{vmatrix} 2 & 7 & 1 \\ 1 & 1 & 1 \\ 10 & 8 & 1 \end{vmatrix}$
+$\frac{1}{2}[2(1-8) - 7(1-10) + 1(8-10)]$
+$\frac{1}{2}[2(-7) - 7(-9) + (-2)]$
+$\frac{1}{2}[-14 + 63 - 2] = \frac{63-16}{2} = \frac{47}{2}\text{ sq unit}$
+
+Question 5: $f(x) = \frac{(\sin 3x)3}{3x} = 3$
+(b) $k = 3$.
+
+Question 6: (b). $y = e^{\sin x} \quad \frac{dy}{dx} = e^{\sin x}(\cos x)$
+
+Question 7: (a) $f(x) = 2x^3 - 3x^2 - 36x + 7$.
+$f'(x) = 6x^2 - 6x - 36$.
+$6(x^2 - x - 6) = 0$
+$x^2 - 3x + 2x - 6 = 0$
+$x(x-3) + 2(x-3) = 0$.
+$x = -2 \quad x = 3$
+$\text{Dec } (-2, 3)$.
+
+Question 8: (b) $\int \frac{1}{x+x\log x}\,dx = \int \frac{1}{x(1+\log x)}\,dx$.
+$1 + \log x = t \quad dt = \frac{1}{x}\,dx$.
+$\int \frac{dt}{t} = \log t = \log |1+\log x| + c$.
+
+Question 9: (d) 0
+
+Question 10: (d) Not defined.
+
+Question 11: (b) $\frac{dy}{dx} + y\tan x = \sec x$.
+$I\cdot F = e^{\int \tan x\,dx} = e^{\log|\sec x|} = \sec x$.
+
+Question 12: (b) $|\vec{a}| = 3 \quad |\vec{b}| = \frac{\sqrt{2}}{3}$
+$\vec{a}\times\vec{b} = \vec{a}\,\vec{b}\sin\theta$.
+$\frac{3}{3\times\sqrt{2}} = \sin\theta$
+$\frac{1}{\sqrt{2}} = \sin\theta \quad \theta = 45^\circ$.
+
+Question 13: (b) $(\hat{i}\times\hat{j})\cdot\hat{k} + \hat{i}\cdot\hat{j}$
+$\hat{k}\cdot\hat{k} + \hat{i}\cdot\hat{j} = 1 + 0$.
+
+Question 14: $\frac{x-1}{2} = \frac{y-1/2}{2} = \frac{z-1}{-3}$
+(c) $2, 2, -3$.
+
+Question 15: $(2, -1, 1) \quad (1, 1, -1)$. (d) $90^\circ$
+$2 - 1 - 1 = 0$
+
+Question 16: $z = 3x + 4y$.
+$(0, 0) = 0$
+$(0, 5) = 20$.
+$(4, 3) = 12 + 12 = 24. \quad -\text{Max}$
+$(6, 0) = 18$
+(c) 24.
+
+Question 17: $P(A) = 0.4 \quad P(B) = 0.8 \quad P(B|A) = 0.6$
+$\frac{P(B\cap A)}{P(A)} = 0.6$
+$P(B\cap A) = 0.6 \times 0.4 = 0.24$.
+$P(A|B) = \frac{P(A\cap B)}{P(B)} = \frac{0.24}{0.8} = 0.3$.
+(b) 0.30.
+
+Question 18: (d) 0.8.
+
+Question 19: (a)
+
+Question 20: (a) Both A & R are true & A is correct explanation of A
+
+Question 21: $\cos^{-1}\left(\frac{1}{2}\right) + 2\sin^{-1}\left(\frac{1}{2}\right)$
+$\frac{\pi}{3} + 2 \times \frac{\pi}{6} = \frac{2\pi}{3}$.
+
+Question 22: $r = 10\text{ cm}$.
+$V = \frac{4}{3}\pi r^3$.
+$\frac{dV}{dr} = \frac{4}{3}\times 3\pi r^2 = 4\pi (10)^2 = 400\pi\text{ cm}^3/\text{sec}$.
+
+Question 23: $\int \frac{e^{\tan^{-1}x}}{1+x^2}\,dx$.
+$\tan^{-1}x = t$.
+$dt = \frac{1}{1+x^2}\,dx$.
+$\int e^t\,dt = e^t = e^{\tan^{-1}x} + c$.
+
+Question 24: $\vec{a} = 2\hat{i} + \lambda\hat{j} + \hat{k} \quad \vec{b} = \hat{i} - 2\hat{j} + 3\hat{k}$.
+$\theta = 90^\circ$
+$\vec{a}\cdot\vec{b} = 0$.
+$2 - 2\lambda + 3 = 0$.
+$-2\lambda + 5 = 0$
+$-2\lambda = -5$
+$\lambda = \frac{5}{2}$
+
+Question 25: $E = \{1, 3, 5\} \quad F = \{2, 3\}$
+$P(E) = 3/6 = 1/2 \quad P(F) = 2/6 = 1/3$.
+$E\cap F = \{3\}$
+$P(E\cap F) = \frac{1}{6}$.
+$P(E|F) = \frac{P(E\cap F)}{P(F)} = \frac{1}{6}\times\frac{3}{1} = \frac{1}{2}$
+$P(F|E) = \frac{P(F\cap E)}{P(E)} = \frac{1/6}{1/2} = \frac{1}{6}\times\frac{2}{1} = \frac{1}{3}$.
+
+Question 26: $x = a(\theta - \sin\theta) \quad y = a(1+\cos\theta)$.
+$\frac{dx}{d\theta} = a(1-\cos\theta) \quad \frac{dy}{d\theta} = a(-\sin\theta)$.
+$\frac{dy}{d\theta} \times \frac{d\theta}{dx} = \frac{a(-\sin\theta)}{a(1-\cos\theta)} = \frac{-\sin\theta}{1-\cos\theta}$.
+$\frac{dy}{dx} = \frac{-\sin\theta}{1-\cos\theta}$.
+
+Question 27: $\int x\tan^{-1}x\,dx$.
+ILATE.
+$f(x) = \tan^{-1}x \quad g(x) = x$.
+$f'(x) = \frac{1}{1+x^2} \quad \int g(x)\,dx = \frac{x^2}{2}$.
+$\frac{x^2\tan^{-1}x}{2} - \int \frac{x^2}{1+x^2}\,dx$.
+$\frac{x^2\tan^{-1}x}{2} - \int 1\,dx + \int \frac{1}{1+x^2}\,dx$.
+$= \frac{x^2\tan^{-1}x}{2} - x + \tan^{-1}x + c$.
+
+Question 28: $\int_0^{\pi/4} \log(1+\tan x)\,dx$ [crossed out]
+
+Question 29: $(x-y)\frac{dy}{dx} = x+2y$.
+$\frac{dy}{dx} = \frac{x+2y}{x-y}$.
+$\frac{dy}{dx} = \frac{x(1+2y/x)}{x(1-y/x)}$. --- (1)
+$\frac{y}{x} = v, \quad y = vx$.
+$\frac{dy}{dx} = v + x\frac{dv}{dx}$ --- (2)
+From (1) & (2)
+$v + x\frac{dv}{dx} = \frac{1+2v}{1-v}$
+$x\frac{dv}{dx} = \frac{1+2v-v(1-v)}{1-v} = \frac{1+2v-v+v^2}{1-v}$
+$x\frac{dv}{dx} = \frac{v^2-v+1}{1-v}$
+$\int \frac{1-v}{v^2-v+1}\,dv = \int \frac{dx}{x}$
+$\log x = \int \frac{1-v}{v^2-v+1}\,dv$
+$1-v = A\frac{d(v^2-v+1)}{dv} + B$
+$1-v = A(2v-1) + B$
+$1-v = 2Av - A + B$
+$2Av = -v \implies A = -\frac{1}{2}$
+$B - A = 1 \implies B + \frac{1}{2} = 1 \implies B = 1 - \frac{1}{2} = \frac{1}{2}$.
+$\log x = -\frac{1}{2}\int \frac{2v-1}{v^2-v+1}\,dv + \frac{1}{2}\int dv$
+$\log x + c = -\frac{1}{2}\log|v^2-v+1| + \frac{v}{2}$
+$\log x + C = -\frac{1}{2}\log\left|\frac{y^2}{x^2} - \frac{y}{x} + 1\right| + \frac{y}{2x}$
+
+Question 30: $x+2y \ge 10 \quad 3x+4y \le 24 \quad x \ge 0, y \ge 0$
+Table for $x+2y = 10$:
+| x | 0 | 10 |
+| y | 5 | 0 |
+At (0,0) $0 \ge 10$ False
+Table for $3x+4y = 24$:
+| x | 0 | 8 |
+| y | 6 | 0 |
+At (0,0) $0 \le 24$ T.
+$2x + 4y = 20$
+$3x + 4y = 24$
+$-x = -4 \implies x = 4$
+$4 + 2y = 10 \implies 2y = 6 \implies y = 3$.
+$Z = 200x + 500y$.
+$(0, 6) = 3000$.
+$(0, 5) = 2500$.
+$(4, 3) = 800 + 1500 = 2300 - \text{Min}$.
+
+Question 31: $P(A) = \frac{1}{2} \quad P(B) = \frac{1}{3}$.
+$P(A\cap B) = \frac{1}{6}$.
+(i) $P(A\cup B) = \frac{1}{2} + \frac{1}{3} - \frac{1}{6} = \frac{3+2-1}{6} = \frac{4}{6} = \frac{2}{3}$.
+
+Question 32: NO ANSWER PROVIDED
+
+Question 33: $A = \begin{bmatrix} 2 & -3 & 5 \\ 3 & 2 & -4 \\ 1 & 1 & -2 \end{bmatrix}$
+$A_{11} = 0 \quad A_{12} = +2 \quad A_{13} = 1$
+$A_{21} = -1 \quad A_{22} = -9 \quad A_{23} = -5$
+$A_{31} = 2 \quad A_{32} = +23 \quad A_{33} = 13$.
+$|A| = 2(0) + 3(-2) + 5(1) = -6 + 5 = -1$.
+$A^{-1} = -1 \begin{bmatrix} 0 & -1 & 2 \\ 2 & -9 & 23 \\ 1 & -5 & 13 \end{bmatrix}$.
+$2x - 3y + 5z = 11 \quad 3x + 2y - 4z = -5 \quad x + y - 2z = -3$
+$\begin{bmatrix} 2 & -3 & 5 \\ 3 & 2 & -4 \\ 1 & 1 & -2 \end{bmatrix} \begin{bmatrix} x \\ y \\ z \end{bmatrix} = \begin{bmatrix} 11 \\ -5 \\ -3 \end{bmatrix}$
+$A B = C \implies B = A^{-1}C$
+$\begin{bmatrix} x \\ y \\ z \end{bmatrix} = -1 \begin{bmatrix} 0 & -1 & 2 \\ 2 & -9 & 23 \\ 1 & -5 & 13 \end{bmatrix} \begin{bmatrix} 11 \\ -5 \\ -3 \end{bmatrix}$
+$\begin{bmatrix} x \\ y \\ z \end{bmatrix} = -1 \begin{bmatrix} 0 + 5 - 6 \\ 22 + 45 - 69 \\ 11 + 25 - 39 \end{bmatrix} = -1 \begin{bmatrix} -1 \\ -2 \\ -3 \end{bmatrix} \implies \begin{aligned} x &= 1 \\ y &= 2 \\ z &= 3. \end{aligned}$
+
+Question 34: NO ANSWER PROVIDED
+
+Question 35: $\vec{r} = (\hat{i} + 2\hat{j} - 4\hat{k}) + \lambda(2\hat{i} + 3\hat{j} + 6\hat{k})$
+$\vec{a_1} = \hat{i} + 2\hat{j} - 4\hat{k}$
+$\vec{b_1} = 2\hat{i} + 3\hat{j} + 6\hat{k}$.
+$\vec{r} = (3\hat{i} + 3\hat{j} - 5\hat{k}) + \mu(2\hat{i} + 3\hat{j} + 6\hat{k})$
+$\vec{a_2} = 3\hat{i} + 3\hat{j} - 5\hat{k}$
+$\vec{b_2} = 2\hat{i} + 3\hat{j} + 6\hat{k}$.
+$\text{As } \vec{b_1} = \vec{b_2}$
+$D = \left|\frac{\vec{b}\cdot(\vec{a_2} - \vec{a_1})}{|\vec{b}|}\right|$
+$\vec{a_2} - \vec{a_1} = 2\hat{i} + \hat{j} - \hat{k}$
+$|\vec{b}| = \sqrt{4 + 9 + 36} = \sqrt{49} = 7$.
+$D = \frac{(2\hat{i} + 3\hat{j} + 6\hat{k})\cdot(2\hat{i} + \hat{j} - \hat{k})}{7}$
+$= \frac{4 + 3 - 6}{7} = \frac{7-6}{7}$
+$D = \frac{1}{7}$
+
+Question 36: (i) $V = 128\pi\text{ m}^3$.
+$\pi r^2 h = 128\pi$
+$r^2 h = 128$.
+$h = \frac{128}{r^2}\text{ m}$.
+(ii) $2\pi rh + 2\pi r^2$.
+$S(r) = 2\pi r(h+r)$.
+$S = 2\pi r\left(\frac{128}{r^2} + r\right)$
+$= 2\pi r\left(\frac{128 + r^3}{r^2}\right)$
+$S = \frac{2\pi(128 + r^3)}{r}$
+$S'(r) = 2\pi\left(\frac{128+r^2}{r}\right)$ [crossed out]
+$S'(r) =$
+
+Question 37: (i) $P(E_1) = \frac{0.1}{100} = 0.001$.
+$P(E_2) = 1 - 0.001 = 0.999$.
+(ii) $P(A|E_1) = \frac{99}{100} = 0.99$.
+$P(A|E_2) = \frac{0.5}{100} = 0.005$.
+(iii) $P(E_1|A) = \frac{0.99 \times 0.001}{0.99 \times 0.001 + 0.999 \times 0.005}$
+$= \frac{\frac{99}{100000}}{\frac{99}{100000} + \frac{4995}{100000}} = \frac{\frac{99}{100000}}{\frac{5094}{100000}} = \frac{99}{5094}$
+
+Question 38: $\vec{F_1} = 2\hat{i} - \hat{j} + \hat{k}$
+$\vec{F_2} = \hat{i} + 3\hat{j} - 2\hat{k}$
+$\vec{F_3} = -2\hat{i} + \hat{j} - 3\hat{k}$.
+(i) $\vec{F} = 1\hat{i} + 3\hat{j} - 4\hat{k}$.
+(ii) $\vec{d} = \vec{PQ}$.
+$P(1, 2, 3) \quad Q(5, 4, 1)$.
+$d = \vec{PQ} = 4\hat{i} + 2\hat{j} - 2\hat{k}$
+(iii) $W = \vec{F}\cdot\vec{d}$
+$= (1\hat{i} + 3\hat{j} - 4\hat{k})\cdot(4\hat{i} + 2\hat{j} - 2\hat{k})$
+$= 4 + 6 + 8 = 18$.

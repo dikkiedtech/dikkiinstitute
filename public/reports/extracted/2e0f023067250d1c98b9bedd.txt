@@ -1,0 +1,72 @@
+Question 1: (b) dN/dt = rN (K-N)/K
+Question 2: (c) An expeneling population
+Question 3: (b) Commensalism
+Question 4: (a) Two closely related species competing for the same resource cannot coexist indefinitely.
+Question 5: (b) Commensalism.
+Question 6: (c) Cuscuta growing on hedge plants
+Question 7: (c) Carrying Capacity.
+Question 8: (a) fungi & roots of higher plants.
+Question 9: (a) Both A & R are true & R is the correct exp. of A
+Question 10: (a) Both A & R are true & R is the correct exp. of A.
+Question 11: (c) A is true, but R is false.
+Question 12: (a) Both A & R are true & R is the correct exp. of A
+Question 13: A Phenomenon where a species whose distribution is restricted to a small geographical area due to a Competitively superior species expands its distribution range dramatically when the competing species is experimentally removed.
+Question 14: Exponential Growth
+☆ Resources (food & space) are unlimited.
+☆ Results in a J-shaped growth Curve.
+☆ M.E dN/dt = rN
+☆ unrealistic in nature as resources are rarely infinit.
+Logistic Growth
+☆ Resources are finite & limiting
+☆ Resulting in a sigmoid (S-shaped) growth Curve
+☆ dN/dt = rN (K-N)/K
+☆ Highly realistic mode for animal population
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: Amensalism (-,0)
+One species is harmed, while the other is unaffected.
+Eg: Penicillium secreting penicillin antibiotic, sea anemone & clown fish.
+Question 18: Age pyramids plot the percent individuals of diff. age groups (pre-reproductive, reproductive, & post-reproductive) for males & females:
+① Expanding (Growing) Population
+Has a broad base with a very high proportion of pre-reproductive individuals compared to reproductive & post-reproductive groups, forming a triangular pyramid shape
+② Stable Population
+Pre-reproductive & reproductive age groups are almost equal in proportion, producing a bell-shaped pyramid with zero or negligible growth.
+③ Declining population
+The Pre-reproductive group is smaller than the reproductive group, resulting in an urn-shaped pyramid reflecting a shrinking population size.
+Question 19: One-to-one specificity
+A given species of fig tree can be pollinated only by its partner wasp species & no other insect.
+☆ Benefits to the Wasp
+The female wasp uses the fig fruit as an ovi-position (egg-laying) site & uses the developing seeds within the fruit to nourish its growing larvae.
+☆ Benefits to the fig tree
+The wasp pollinates the fig inflorescence while searching for suitable egg laying sites.
+☆ Co-evolution
+The evolution of the flower & its pollinator species are tightly linked to safeguard against "cheaters" (nectar-stealers).
+Question 20: It is a mechanism where species competing for the same limiting resource avoid competition and co-exist by choosing diff feeding times or diff. foraging patterns.
+Question 21: ☆ Natality (B)
+No. of births added to the initial population density during a given period
+☆ Mortality (D)
+No. of deaths in the population during a given period
+☆ Immigration (I)
+no of individuals of the same species that entered the habitat from elsewhere.
+☆ Emigration (E)
+no. of individuals who left the habitat during the time period.
+* Mathematical Derivation
+If Nt is the population density at time t, then its density at time t+1 is given by,
+Nt+1 = Nt + [(B+I) - (D+E)]
+population density increases if (B+I) > (D+E) & decreases if (B+I) < (D+E)
+Question 22: Predators play crucial roles beyond feeding:
+① Conduits For Energy Transfer
+They act as energy conduits transferring solar energy fixed by autotrophs/plants to higher trophic levels.
+② Regulation of Prey population
+They keep prey species under control, preventing them from reaching abnormally high population densities that cause ecosystem instability.
+③ Maintaining species diversity
+They reduce the intensity of interspecific competition among competing prey species, by removing the starfish Pisaster from American Pacific intertidal zones led to the extinction of over 10 invertebrate species.
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: (a) Gause's Competitive Exclusion principle states that two closely related species competing for the exact same limiting resources cannot co-exist indefinitely & the competitively inferior species will eventually be eliminated.
+(b)
+Question 26: (a) Both species benefit. E.g. Lichens (association b/w fungus & algae) or Fig tree pollinated exclusively by its partner wasp.
+(b) • Sexual Deceit
+A mechanism where a plant tricks a male insect into pseudocopulation by mimicking a female insects appearance to ensure pollination.
+• Mechanism in *Ophrys*
+One petal of the orchid flower Ophrys bears an uncanny resemblance to the female of a specific bee species in size, color & markings. The male bee is attracted, pseudocopulates with the flower, gets dusted with pollen, & transfers it to another flower during subsequent pseudocopulation.

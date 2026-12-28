@@ -1,0 +1,57 @@
+Question 1: (b)
+Question 2: (d)
+Question 3: (c) 2.
+Question 4: (b) Balmer Series
+Question 5: (c) Fluorine
+Question 6: (b) Atomic No
+Question 7: (a) sp
+Question 8: (c)
+Question 9: (a)
+Question 10: NO ANSWER PROVIDED
+Question 11: (c)
+Question 12: (c)
+Question 13: (a)
+Question 14: (a)
+Question 15: (a)
+Question 16: (c) (c) (c)
+Question 17: NO ANSWER PROVIDED
+Question 18: Pauli's exclusion principle states That. No Two electron can not Have Same set of Four Quantum Numbers.
+Question 19: Be [1s² 2s²] (s) orbital (Full filled)
+B [1s² 2s² 2p¹] (p) orbital (Unfilled)
+I·E = 2s² > 2p¹
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: V = 2.05 x 10⁷ m/s
+λ = ?
+λ = h / mv = 6.626 x 10⁻³⁴ / (9.1 x 10⁻³¹ x 2.05 x 10⁷)
+λ = 6.626 / (9.1 x 2.05) x 10⁻¹⁰
+λ = 3.6 x 10⁻¹¹ An
+Question 24: Define The Following Periodic properties?
+(I) Isoelectronic species = Atoms/ions Having Same No of. electron
+(II) Atomic Radius = Distance of Nucleus of one Atom To Another Atom
+[Drawing of two overlapping circles connected by a double-headed arrow labeled "Atomic Radii"]
+(III) electronegativity of an element is Tendency of an Atom To gain The e⁻ of Other Atom in a Covalend Bond
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (I) lyman
+(II) ν̅ = 1/λ = RH x z² x [ 1/n₁² - 1/n₂² ]
+(III) (n=3 To 2)
+1/λ = 109677 x 1 x [ 1/4 - 1/9 ]
+346.58
+1/λ = 109677 x 5 / 36 = 346.5 x 5 = 1732.5 cm.
+Question 30: NO ANSWER PROVIDED
+Question 31: (I) Because of The Poor sheilding of The 'd' orbital
+(II) Na [1s² 2s² 2p⁶ 3s¹]
+Na⁺ [1s² 2s² 2p⁶]
+Na → Na⁺ + e⁻   Δ₁H
+Na⁺ → Na²⁺ + e⁻   Δ₂H
+• After loosing First e⁻ [Na]. Positive Nuclear charge on The Atom Increases Also it is Difficult To Remove e⁻ From Fully Filled (p) orbital
+(b)
+Sigma (σ) | Pi (π)
+•) overlapping Take place In Molecular Axis | •) overlapping Take place ⊥ To Molecular Axis
+•) one lobe of each arbital Require To Form σ Bond | •) 2 lobe of each orbital Require To Form (π) Bond
+For ex)
+[Drawing of a sigma bond] [Drawing of a pi bond]

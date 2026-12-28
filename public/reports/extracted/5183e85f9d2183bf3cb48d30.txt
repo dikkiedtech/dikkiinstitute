@@ -1,0 +1,87 @@
+Question 1: (b) - p
+Question 2: (a) 47
+Question 3: (b) 88
+Question 4: (b) 55
+Question 5: (c) 14
+Question 6: (c) 8th
+Question 7: (a) -32
+Question 8: (d) 8
+Question 9: (b) √112
+Question 10: (c) 25
+Question 11: (b) Both a & b are true but R is not the correct explanation of A
+Question 12: (d) A is false but R is false
+Question 13: 7, 13, 19, --- 205.
+a=7
+d=6
+n=?
+a+(n-1)xd = 205
+7+(n-1)x6=205
+(n-1)x6 = 205-7
+(n-1)x6 = 198
+(n-1) = 198/6
+(n-1) = 33
+n = 33-1 = 32
+Question 14: 3, 15, 27, 39
+a=3
+d=12
+n=21
+a+(n-1)xd
+3+(21-1)x12
+3+(20)x12 = 243
+243+120 = 360
+31st Term will be 360
+Question 15: 3, 6, 9 ----- 99
+a=3
+d=3
+a+(n-1)xd = 99
+3+(n-1)x3 = 99
+(n-1)x3 = 99-3
+(n-1)x3 = 96
+(n-1) = 96/3 = 32
+(n-1)=32
+32+1=31
+
+12, 15, 18 ----- 99
+a+(n-1)xd=99
+12+(n-1)x3=99
+(n-1)x3=99-12
+n-1 = 87/3
+n-1=29
+n=29+1
+n=30
+Question 16: 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120
+The sum of first 15 multiples of 8 are = 960
+Question 17: a=5
+a₂ = a₁ + d = 5+7=12
+toth an+d = (5)9+7=52
+an = a+(n-1)xd
+a₁₇ = a+(17-1)xd
+a+16d
+a₁₀ = a+(10-1)xd
+a₁₀ = a+9d
+a+16d = a+9d+7
+a+16d - a - 9d = 7
+7d=7
+d=7/7
+d=1
+a₂₀ = a+(n-1)d
+5+(20-1)1
+5+19=24
+Question 18: a₁₄ = 1050
+a = 10
+14/2 x (10+l) = 1050
+140+14l = 1050
+14l = 1050-140
+14l = 910
+l = 910/14
+Question 19: NO ANSWER PROVIDED
+Question 20: 110, 121 ---- 990
+a = 110
+d = 11
+a+(n-1)xd=990
+110+(n-1)*11 = 990
+(n-1)x11 = 990-110
+(n-1)x11 = 880
+(n-1) = 880/11
+n=80+1
+n=81

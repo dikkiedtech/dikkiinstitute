@@ -1,0 +1,227 @@
+Question 1: √14 = pî + 2ĵ + 3k̂
+= √p²+2²+3²
+√p²+13
+√14 = √p² + 13
+p = 1
+
+Question 2: λ => 4
+
+Question 3: R = u²sin2θ / 2g
+u = 10, θ = 15°, g = 10 m/s²
+R = 10² sin2(15°) / 2x10
+=> 10x10xsin30 / 2x10
+=> 5 x 1/2 = 5/2 = 2.5
+
+Question 4: H(max) = u²sin²θ / g
+t => 2 sec, g = 10 m/s²
+
+Question 5: |A'| => √3²+4²+(-5)²
+= √9+16+25 => √50 => 5√2 unit
+
+Question 6: P' = 2î + ĵ . Q' 3î - ĵ
+P'.Q' = (2x3)î + (1x-1)ĵ -> 6î-1ĵ
+
+Question 7: unit vector r̂ = A / |A|
+|A'| = √1²+1² = √2
+r̂ = î/√2 + ĵ/√2 => (î+ĵ)/√2
+
+Question 8: 2ĵ x 3k̂
+=> 6î
+
+Question 9: r̂ (unit vector) => P' / |P'|
+r̂ = P' / |P'|
+|P'| = √2²+(-1)²+2²
+|P'| = √4+1+4
+|P'| = √9 = 3
+So, r̂ = 2î/3 - ĵ/3 + 2k̂/3
+= (2î-ĵ+2k̂)/3
+
+Question 10: A'.B' = 6 (Given)
+A' has 3 and B' has 4 magnitudo.
+A'.B' = 3x4xcosθ
+6 = 12 x cosθ
+6/12 = cosθ
+cosθ = 1/2 (So θ = 60°)
+θ = 60°
+
+Question 11: θ = 45°, Prove - R = 4H
+Rmax = u²sin2θ / 2g
+Rmax = u²sin90 / 2g = u²/g
+Now Hmax =) u²sin²θ / 2g
+=> u²sin²45° / 2g
+= u² x (1/√2)² / 2g = u² x 1/2 / 2g = u²/4g
+u²/g , u²/4g { R = 4H }
+
+Question 12: 3 km to east and 4 km to North.
+a*b =
+magnitude = √3²+4²
+= √9+16 = √25 = 5
+magnitude = 5 unit
+R = √a²+b²+abcosθ
+√5+3x4xcosθ
+√5+12cosθ
+√5+12cos90 = √5
+
+Question 13: A' = 2î+3ĵ, B' = 6î-4ĵ
+|A'| = √2²+3² |B'| = √36+16
+= √13 = √52
+Now A'.B' = |A'| |B'| cosθ
+= √13x√52xcosθ [let θ=90°]
+0 . zero.
+It means A' and B' are perpendicular to each other and the resultant is zero it means it is orthogonal.
+Taking θ=90° [∴ Orthogonal means A' ⊥ B' and this made angle of 90°]
+
+Question 14: θ = 30°, u = 20, g = 10 m/s²
+H(max) = u²sin²θ / 2g => 20x20xsin²30 / 2x10
+= 20x20xsin²30° = 20x(1/2)x(1/2)
+= 5
+H(max) = 5m
+
+Question 15: wrong
+A' = 2î-3ĵ-k̂, B'=î-ĵ+2k̂
+= (2-3-2)/3 = -3
+Using => (a₂b₃-a₃b₂)î - (a₁b₃-a₃b₁)ĵ + (a₁b₂-a₂b₁)k̂
+A'xB' = (3x2-(-1x-1))î - (2x2-(-1x1))ĵ + (2x(-1)-3x1)k̂
+=> (6-1)î - (4+1)ĵ + (-2-3)k̂
+A'xB' = 5î - 5ĵ - 5k̂
+
+Derivation of Horizontal range :=)
+As we know ux = ucosθ
+ax = 0
+Speed = distance / Time
+distance = ux x t
+Range = ucosθ x 2usinθ / g
+=> u²2sinθcosθ / g
+R = u²sin2θ/g (∵ 2sinθcosθ = sin2θ)
+R = u²sin2θ/g
+=> Now, Range is max at θ = 45°
+Let Proof
+R(max) = u²sin2θ/g
+R(max) = u²sin2(45°)/g
+= u²sin90/g
+R(max) = u²/g { It means at θ = 45° Range is maximum }
+
+Question 16: P' = î+2ĵ+3k̂, Q' = 2î-3ĵ+k̂
+î ĵ k̂
+1 2 3
+2 -3 1
+(2x1)î-(3x-3) (1x1)-(2x3) (1x-3)-(2x2)
+2+9 1-6 -3-4
+=11î = -5ĵ = -7k̂
+= 11î + 5ĵ - 7k̂
+= √11²+5²+(-7)²
+= √195
+
+Question 17: NO ANSWER PROVIDED
+
+Question 18: Magnitude of Resultant :=)
+[Diagram showing vectors A, B, and resultant R=A+B forming a triangle ADC, with a perpendicular dropped from C to the line extending from A at point D.]
+In ΔCBD
+Ist cosθ = BD/B B is a magnitude of B'
+cosθ = y/B so y = Bcosθ
+Now sinθ = CD/B
+sinθ = x/B so x = Bsinθ
+AD = AB+BD
+= A+y
+AD => A+Bcosθ
+In Δ.ACD
+H² = P²+B²
+A'+B'² = CD² + AD²
+R² = (Bsinθ)² + (A+Bcosθ)²
+R² = (B²sin²θ) + A²+B²cos²θ+abcosθ
+= A²+B²(sin²θ+cos²θ)+abcosθ
+R² = A²+B²+abcosθ
+R = √A²+B²+abcosθ
+tanθ = P/B => x/AD
+=> Bsinθ / A+Bcosθ
+tanθ = Bsinθ / A+Bcosθ
+
+Question 19: u = 28 m/s, θ = 30°
+a) Max. height => u²sin²θ / 2g
+= 28x28xsin²30° / 2x9.8
+= 14x28x(1/4) / 9.8 => 392 / 39.2
+=> 392x10/392
+= 10
+H(max) = 10 units of 10m
+b) T = usinθ/g {for Time of decent}
+= 28x1/2 / 9.8 = 14x10/98.7 = 10/7
+Time of return is = 0.7 seconds
+
+Question 20: [Diagram showing projectile trajectory]
+x axis
+ux = ucosθ
+ax = 0
+y axis
+uy = usinθ
+ay = -g (-9.8)
+vy = 0, sy = y
+Position: ux x t
+Sx = ux x t
+Sx = x
+x = ucosθ x t
+t = x / ucosθ
+Sy => uyt + 1/2 gt²
+y = usinθ x x/ucosθ + 1/2(-g) x x²/u²cos²θ
+y = utanθ x + (-g) x x²/2u²cos²θ
+y = utanθx - gx²/2u²cos²θ
+General equation of projectile {y = utanθx - gx²/2u²cos²θ}
+
+Question 21: NO ANSWER PROVIDED
+
+Question 22: R = u²sin2θ/g
+At θ R₁ =) u²sin2xθ/g = u²sin2θ/g
+At (90-θ) R₂ = u²sin2(90-θ)/g
+R₂ = u²sin(180-2θ)/g
+R₂ = u²sin2θ/g [∵ sin180° = 0]
+
+Question 23: given
+i) Time to reach H(Max) =>
+H = u²sin²θ/g
+uy = usinθ, ay = -g, vy = 0
+v = u + at
+0 = usinθ + -g x t
+g x t = usinθ
+t = usinθ/g
+ii) Total time of flight
+=> Time = usinθ/g {v=0, g=0, x=0} so, this is Time of accent
+To find Total time =) Time of accent + Time of deccat
+= usinθ/g + usinθ/g
+Total time = 2usinθ/g
+iii) Maximum height =>
+v² = u² + 2as
+0² = (usinθ)² + 2 x -g x H
+. = u²sin²θ - 2g x H
++u²sin²θ/+2g = H
+H = u²sin²θ/2g
+
+Question 24: b) A' = 3î-4ĵ+5k̂
+B' = -2î+ĵ-3k̂
+c) |A'| =
+d) |A'xB'|² + (A'.B')² = A²B²
+=> |A| |B| sinθ| + (AxBxcosθ)²
+|AxBxsinθ| + AxBxcosθ
+√A²+B²+absinθ + (A²xB²+cosθ
+e) u=100m/s, θ=60
+T = 2usinθ/g => 2x100xsin60 / 10
+= 200 x √3/2 / 10
+= 100√3
+
+Question 25: b) Speed = 360km/h, ax=0=g
+height = 490 m.
+Speed = 360x5/18 = 100m/s =) u
+i) Time =) 2usinθ/g
+= 2x100xsinθ / 10
+= 200xsin90 / 10
+= 200x1
+Time = 200 sec
+(i) R = u²sin2θ/g
+= 100x100xsin2(90°)/0
+= 10000xsin180°/10000
+a) uy=usinθ
+acc=-g
+vy=0
+t=x/ucosθ sy=y
+sy=uyt + 1/2at²
+=usinθx x/ucosθ + 1/2(-g)x x²/u²cos²θ
+y=utanθx - g/2 x x²/u²cos²θ
+=> utanθx - gx²/2u²cos²θ

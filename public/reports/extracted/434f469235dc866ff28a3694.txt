@@ -1,0 +1,51 @@
+Question 1: (a) Atm⁻¹
+Question 2: (b) 2mB
+Question 3: (b) Aluminium
+Question 4: (d) q / Eo
+Question 5: (b) µr < 1
+Question 6: (a) weaker to stronger part of the field.
+Question 7: (d) µ = µoχ
+Question 8: (c) Superconductor
+Question 9: (c) Meissner effect
+Question 10: (d) low permeability
+Question 11: (b) n²
+Question 12: (b) 2B
+Question 13: (a) Both A and R are true and R is the correct explanation of A.
+Question 14: (A) Both and R are true and R is the correct explanation of A.
+Question 15: (c) A is true but R is false
+Question 16: (B) Both A and R are true but R is not the correct explanation of A.
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: Relation b/w magnetic susceptibility (χ) and relative permeability (µr)
+χ -> M/H
+µ -> µ₀(H+M)
+µ -> µ₀(H+χH)
+µr -> µ/µ₀ = 1+χ
+Question 25: NO ANSWER PROVIDED
+Question 26: M.M -> √n(n+2) B.M
+Bohr Magneton
+Question 27: Diamagnetic
+1. These substances which are weakly magnetised in Opposite dirⁿ of magnetising field in which they are placed.
+2. It has further no other types.
+Ferromagnetic
+1. These substances which are strongly magnetised in the dirⁿ of magnetic field in which they are placed.
+2. It has further two other types.
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: (i) U -> -mB cosθ
+(ii) if (θ->0°)
+-> Minimum
+U -> -mB
+if (θ->180°)
+Max.
+U -> +mB
+(iii) U -> +mB for unstable equilibrium
+θ -> 180°
+U -> -mB (cos180°)
+-> -mB (-1)
+-> +mB

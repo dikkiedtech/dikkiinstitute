@@ -1,0 +1,157 @@
+Question 1: (A) - π/3
+Question 2: (A)
+Question 3: (B) [0, π] - [π/2]
+Question 4: (C) π/6
+Question 5: (b) -π/3
+Question 6: (b) (0, π)
+Question 7: (c) a set of linear inequalities
+Question 8: (b) corner points
+Question 9: (d)
+Question 10: (d) 22
+Question 11: (d)
+Question 12: (d)
+Question 13: tan⁻¹(-1) + cos⁻¹(-1/√2)
+=> -tan⁻¹(tan π/4) + π - cos⁻¹(cos π/4)
+=> -π/4 + π - π/4
+=> -π/4 + 4π - π / 4
+=> -π/4 + 3π/4
+=> π/2 answer
+Question 14: NO ANSWER PROVIDED
+Question 15: sin(π/3 - sin⁻¹(-1/2))
+=> sin(π/3 - (-sin⁻¹(1/2)))
+=> sin(π/3 - (-sin⁻¹(sin π/6)))
+=> sin(π/3 - (-π/6))
+=> sin(π/3 + π/6) => sin((6π+3π)/18) => sin(9π/18) = 1 Answer
+as sin90=1
+Question 16: x ≤ 3, y ≤ 2
+x=3, y=2
+(Y axis)
+[A graph is drawn showing the feasible region for x ≤ 3, y ≤ 2 in the first quadrant. The corner points are (0,0), (3,0), (3,2), and (0,2). The point (3,2) is explicitly labeled.]
+(X axis)
+(shading)
+Point originated
+(3,2), (0,2), (3,0)
+Z = 11x + 7y
+Z => 11(3) + 7(2)
+Z => 33+14
+Z => 47
+Z = 11(0) + 7(2)
+Z = 14
+Z = 11(3) + 7(0)
+Z = 33
+Question 17: Model A
+Model A requires 2 hrs => x
+Model B requires 3 hrs => y
+maximum assembly time => 12 hrs
+eq -> 2x + 3y = 12
+x | 6 | 0
+y | 0 | 4
+[A graph is drawn with axes. The line 2x+3y=12 is plotted using the points (6,0) and (0,4). The region in the first quadrant below this line is shaded.]
+Shading
+Answer
+Question 18: cos⁻¹(1/2) + 2sin⁻¹(1/2) + tan⁻¹(tan 3π/4)
+cos⁻¹(cos π/3) + 2sin⁻¹(sin π/6) + tan⁻¹(tan π/4 + tan π/2)
+π/3 + π/3 + tan⁻¹((π/4 + π/2)/(1-π/4 * π/2))
+2π/3 + tan⁻¹(tan 6π/8 / 6π/8)
+=> 2π/3 + π/4
+=> (8π+3π)/12 => 11π/12 Answers
+Question 19: NO ANSWER PROVIDED
+Question 20: x + y ≤ 50
+3x + y ≤ 90
+x + y = 50
+x | 50 | 0
+y | 0 | 50
+3x + y = 90
+x | 30 | 0
+y | 0 | 90
+Points (0,50) (30,0)
+[A graph is drawn showing the lines x+y=50 and 3x+y=90. The feasible region in the first quadrant is shaded.]
+By elemenation method
+x + y = 50 -1)
+3x + y = 90 -2)
+-2x = -40
+x => 20
+Putting this value again in -2)
+3(20) + y = 90
+60 + y = 90
+y = 30
+Z = 200x + 500y
+=> 200(20) + 500(30)
+=> 4000 + 15000 = 19000
+for minimize
+Z = 200(30) + 500(0)
+Z => 6000
+ans
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: i) sin⁻¹(sin 2π/3)
+=> sin⁻¹(sin π/2 + sin π/6)
+=> sin⁻¹(sin(π/2 + π/6))
+=> sin⁻¹(sin((6π+2π)/12))
+=> sin⁻¹(sin(8π/12))
+=> -8π/12
+ii) cos⁻¹(cos 13π/6)
+=>
+iii) tan⁻¹(tan 7π/6)
+tan⁻¹(tan π/2 + tan π/2 + tan π/6)
+π/2 + π/2 + π/6 / 2
+=> 2π+2π => 4π/2 , 4π/2 + π/6
+=> (24π+2π)/12
+=> 28π/12
+=> -13π/6
+Ans
+Question 24: For model A => Each piece = x hrs
+maximum labour hrs = y
+Profit 8000 rs
+9, 180
+9x + 180y = 8000 -1)
+For model B => Each piece = x hrs
+maximum labour hrs = y
+Profit = 12000 rs
+12, 30
+12x + 30y = 12000 -2)
+12x + 30y = 12000
+x | 1000 | 0
+y | 0 | 400
+[A graph is drawn with axes from 0 to 900 for x and 0 to 400 for y. The line 12x+30y=12000 is plotted.]
+Question 25: (i) O=? sin⁻¹(h/L)
+L = 10
+h = 5
+O = sin⁻¹(5/10)
+O = sin⁻¹(1/2)
+O => sin⁻¹(sin π/6)
+O => π/6 Ans
+(iii) α => cos⁻¹(-1/2) + sin⁻¹(-1/2)
+α => π - cos⁻¹(1/2) + (-sin⁻¹(1/2))
+α => π - cos⁻¹(cos π/3) + (-sin⁻¹(sin π/6))
+α => π - π/3 + (-sin⁻¹ π/6)
+α => 2π/3 - π/6 => (12π - 3π)/18 => -π/2
+Question 26: (i) co-ordinates:-)
+20x + 10y = 400
+x | 20 | 0
+y | 0 | 40
+Answer
+-> 20x + 10y = 400 -1)
+ii) [A graph is drawn. The y-axis is labeled from 10 to 80. The x-axis is labeled from 20 to 90.]
+iii) [The graph shows two intersecting lines, one labeled '15x+15y=450 -2)'. The point of intersection is marked with an arrow and labeled 'Point of intersection'.]
+Answer
+Question 27: wood constraint: 20x + 10y ≤ 400
+Labour constraint: 15x + 15y ≤ 450
+20x + 10y = 400 -1)
+x | 20 | 0
+y | 0 | 40
+15x + 15y = 450 -2)
+x | 30 | 0
+y | 0 | 30
+elemenation method:-)
+20x + 10y = 400 -1)
+15x + 15y = 450 -2)
+---
+5x - 5y = -50
+5x => -50 + 5y
+x = (-50 + 5y)/5
+x => -25 + 5y
+Put value of x in eq-1)
+20(-25 + 5y) + 10y = 400
+-500 + 100y + 10y = 400
+110y =

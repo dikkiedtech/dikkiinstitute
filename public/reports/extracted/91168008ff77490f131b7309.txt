@@ -1,0 +1,168 @@
+Question 1: (b) 1/3 sin(3x)+C.
+Question 2: (a) 1/2a log |(x-a)/(x+a)| +C.
+Question 3: (c) e^x tanx +C
+Question 4: (c) tanx + secx+c.
+Question 5: (c) 2√x +c.
+Question 6: (c) tan⁻¹x +C.
+Question 7: (b) 3^x/log3 +C.
+Question 8: (a) -cot x + tanx+C.
+Question 9: (a) (2x^(3/2))/3 - (2x^(5/2))/5 + C.
+Question 10: (b) e^tan⁻¹x +C
+Question 11: (a) Both (a) & R are true, and R is correct expl of A.
+Question 12: (a) A is false but R is true.
+Question 13: ∫(1-cosx)/(1+cosx) dx
+∫(2sin²x/2)/(2cos²x/2) dx = ∫tan²x/2 dx.
+∫sec²x/2 - 1 dx.
+(2tan(x/2))/2 - x + C
+Question 14: ∫x e^(x²) dx
+x²=t.
+dt = 2xdx.
+xdx = dt/2.
+1/2 ∫e^t dt = e^t/2
+e^(x²)/2 +C.
+Question 15: ∫logx dx.
+1/x + C
+Question 16: ∫dx/√(9-25x²) = ∫dx/√((3)²-(5x)²)
+Using dx/√(a²-x²) = sin⁻¹(x/a)+c.
+1/5 sin⁻¹(5x/3) + C.
+Question 17: ∫x²/(1-x⁶) dx.
+∫x²/(1-(x³)²) dx
+x³ = t.
+dt = 3x²dx.
+dt/3 = x²dx.
+1/3 ∫dt/(1-t²) = 1/3 x 1/(2(1)) log|(1+t)/(1-t)| + C.
+1/6 log|(1+x³)/(1-x³)| + C.
+Question 18: ∫e^x ((1+sinx)/(1+cosx)) dx.
+∫e^x ((1+2sinx/2 cosx/2)/(2cos²x/2)) dx
+∫e^x (1/2 sec²x/2 + tan(x/2)) dx
+f(x) = tan(x/2) f'(x) = 1/2 sec²(x/2)
+using e^x [f(x) + f'(x)] = e^x f(x)+c.
+e^x tan(x/2) +C.
+Question 19: ∫x/((x-1)(x-2)) dx.
+x/((x-1)(x-2)) = A/(x-1) + B/(x-2)
+x/((x-1)(x-2)) = (A(x-2)+B(x-1))/((x-1)(x-2))
+x = A(x-2) + B(x-1).
+Let x=2.
+2 = A(2-2) + B(2-1)
+2 = B
+Let x=1.
+1 = A(1-2)+B(1-1).
+1 = -A
+A = -1.
+∫-1/(x-1) dx + ∫2/(x-2) dx.
+-log|x-1| + 2log|x-2| + C
+log(1/|x-1|) + log|(x-2)²| + C
+log|(x-2)²/(x-1)| + C
+Question 20: ∫√(x²+4x+1) dx.
+∫√(x²+4x+1+4-4) dx.
+∫√(x²+4x+4-3) dx.
+∫√((x+2)²-(√3)²) dx
+Using
+∫√(x²-a²) = x/2 √(x²-a²) - a²/2 log|x+√(x²-a²)| +C.
+(x+2)/2 √(x²+4x+1) - 3/2 log|(x+2)+√(x²+4x+1)| +C
+Question 21: ∫(x+2)/(2x²+6x+5) dx
+x+2 = A d/dx (2x²+6x+5) + B.
+x+2 = A(4x+6) + B.
+x+2 = 4Ax + 6A + B.
+4A=1 A=1/4
+6A+B=2
+6(1/4)+B=2
+3/2+B=2
+B=2-3/2
+B= (4-3)/2 = 1/2
+I = 1/4 ∫(4x+6)/(2x²+6x+5) dx + 1/2 ∫1/(2x²+6x+5) dx
+---
+2x²+6x+5=t
+dt=4x+6dx.
+1/4 ∫dt/t
+1/4 log|t|.
+1/4 log|2x²+6x+5|
+---
+2x²+6x+5
+2(x²+3x+5/2)
+2(x²+3x+9/4 - 9/4 + 5/2)
+2[(x+3/2)² + (1/4)]
+∫1/2 dx/((x+3/2)²+(1/2)²)
+---
+2tan⁻¹((x+3/2)/(1/2)) +C = 2tan⁻¹(2x+3)+C.
+I = 1/4 log|2x²+6x+5| + 1/2 tan⁻¹(2x+3)+C,
+Question 22: ∫(3x-1)/((x-1)(x-2)(x-3)) dx
+(3x-1)/((x-1)(x-2)(x-3)) = A/(x-1) + B/(x-2) + C/(x-3)
+3x-1 = A(x-2)(x-3) + B(x-1)(x-3) + C(x-1)(x-2)
+Let x=1
+3(1)-1 = A(1-2)(1-3)
+2 = -A(-2) = +2A
+A=1
+Let x=3
+9-1 = C(3-1)(3-2)
+8 = 2C
+C=4.
+Let x=2.
+6-1 = B(2-1)(2-3)
+5 = -B
+B = -5.
+∫1/(x-1) dx + ∫-5/(x-2) dx + ∫4/(x-3) dx.
+log|x-1| - 5log|x-2| + 4log|x-3|+C.
+Question 23: ∫x tan⁻¹x dx.
+ILATE.
+f(x) = tan⁻¹x g(x)=x
+f'(x) = 1/(1+x²) ∫g(x) = x²/2
+(x²/2)tan⁻¹x - ∫(x²/2)(1/(1+x²)).
+(x²/2)tan⁻¹x - 1/2 ∫x²/(1+x²).
+(x²/2)tan⁻¹x - 1/2 [∫(x²+1-1)/(1+x²) dx]
+(x²/2)tan⁻¹x - 1/2 [∫(1+x²)/(1+x²) dx - ∫1/(1+x²) dx]
+(x²/2)tan⁻¹x - x/2 + 1/2 tan⁻¹x + C.
+Question 24: ∫(x²+1)/(x²-5x+6) dx
+(x²+1)/(x²-5x+6) -> 1 + (5x-5)/(x²-5x+6)
+∫1dx + ∫(5x-5)/(x²-5x+6) dx
+I = x + I₁.
+I₁ = ∫(5x-5)/(x²-5x+6) dx.
+5x-5 = A d/dx (x²-5x+6) + B
+5x-5 = A(2x-5)+B.
+5x-5 = 2xA - 5A + B.
+2A=5 A=5/2
+-5A+B = -5
+-5(5/2)+B = -5
+-25/2+B = -5
+B = -5+25/2
+B = (-10+25)/2 = 15/2.
+5/2 ∫(2x-5)/(x²-5x+6) dx + 15/2 ∫1/(x²-5x+6) dx.
+x²-5x+6=t.
+dt = 2x-5dx.
+5/2 ∫dt/t
+5/2 log|t|.
+5/2 log|x²-5x+6|
+---
+x²-5x+6
+x²-5x+6+25/4-25/4
+(x-5/2)² - (1/4)
+(x-5/2)² - (1/2)²
+15/2 ∫1/((x-5/2)²-(1/2)²) dx
+15/2 [1/(2(1/2)) log |(2x-5-1)/(2x-5+1)|]
+15/2 log|(2x-6)/(2x-4)|
+I₁ = 5/2 log|x²-5x+6| + 15/2 log|(2x-6)/(2x-4)|
+I = x + 5/2 log|x²-5x+6| + 15/2 log|(2x-6)/(2x-4)| + C.
+Question 25: (i) Substitution Method.
+(ii) ∫2x/√(x²+1) dx
+x²+1=t.
+dt = 2xdx
+∫dt/√t = t^(-1/2+1)/(-1/2+1)
+2t^(1/2) = 2√t = 2√(x²+1)+C.
+(iii) At x=0 C(x)=10.
+2√(0+1)+C=10.
+C = 10-2=8.
+C(x) = 2√(x²+1)+8.
+Question 26: (i) R(t) = te^t.
+UV method.
+ILATE.
+f(x)=t g(x)=e^t.
+(ii) ∫te^t dt.
+f(x)=t g(x)=e^t.
+f'(x)=1 ∫g(x)=e^t.
+te^t - ∫e^t.
+te^t - e^t + C.
+(iii) t=0.
+0e⁰ - e⁰ + C=0.
+0-1+C=0
+C=1.
+te^t - e^t + 1.

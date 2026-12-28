@@ -1,0 +1,180 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: A.B = 0
+(2x4)+(-2xλ)+(-2x1)=0
+8 - 2λ - 2 = 0
+6 - 2λ = 0
+6 = 2λ
+6/2 = λ
+3 = λ
+Question 3: R = u²sin(2θ) / g
+R = (10)² x sin(2x15°) / 10
+R = 100 x sin 30° / 10
+R = (100 x 1/2) / 10
+R = 50 / 10
+R = 5
+Question 4: NO ANSWER PROVIDED
+Question 5: Magnitude = 3+4-5
+= 7-5
+= 2
+Question 6: NO ANSWER PROVIDED
+Question 7: NO ANSWER PROVIDED
+Question 8: NO ANSWER PROVIDED
+Question 9: Z = 2-1+2
+Z = 4-1
+Z = 3
+Question 10: √14 = p+2+3
+√14 = p+5
+√14 - 5 = p
+4x3=12
+▲ Dot Product = 6
+6/12 = 1/2 = sin 30°
+∴ Angle = 30°
+Question 11: R = H
+u²sin²θ / g = u²sin(2θ) / g
+sin²45° = sin(2x45°)
+(1/√2)² = sin 90°
+1/2 = 1
+Squaring both sides
+(1/2)² = (1)²
+1/4 = 1
+∴ R=4H
+Hence Proved
+Question 12: Magnitude = 4+3
+= 7 units
+North-East Direction
+Question 13: A x B
+î ĵ
+2 3
+6 -4
+(2x(-4))î + (6x3)ĵ
+-8î + 18ĵ
+Question 14: H = u²sin²θ / 2g
+H = (20)² x sin²30 / 2x10
+H = 400 x (1/2)² / 20
+H = 400 x 1/4 / 20
+H = 100 / 20
+H = 5m
+Question 15: NO ANSWER PROVIDED
+Question 16: A = 2î + 3ĵ - k̂
+B = -î -ĵ + 2k̂
+A x B
+î(6+1) + ĵ(4-1) + k̂(-2+3)
+A x B = 7î + 3ĵ + k̂
+Question 17: i) H = u²sinθ / 2g
+H = (28)² sin²30 / 2x9.8
+H = 28x28x(1/2)² / 2x9.8
+H = 28x28x(1/4) / 2x9.8
+H = 28x7x10 / 2x98x1
+H = 10m
+ii) T = 2usin²θ / g
+T = 2x28xsin²30 / 9.8
+T = 2x28x(1/2)² / 9.8
+T = 2x28x(1/4) / 9.8
+T = 14x10 / 9.8
+T = 10s / 7
+T = 1.42s
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: P x Q
+Area = î(2-9) + ĵ(1+6) + k̂(-3+4)
+= -7î + 7ĵ + k̂
+Question 22: Range = u²sin²θ / g
+Range = u²sin²(90-θ) / g = u²cos²θ / g
+Question 23: a) i) T = u²sin(2θ) / g
+ii) H = 2usin²θ / 2g
+b) T = u²sin(2θ) / g
+T = (100)²sin(2x60°) / 9.8
+T = 100x100xsin(60+30°) / 9.8
+T = 100x100x(√3/2+1/2) / 9.8x2
+T = 100x100xsin120° / 9.8
+T = 100x100x√3/2 / 9.8x2
+T = 100x100x√3x10 / 98x2
+T = 25000√3 / 49 s
+Question 24: b) A.B = -6-4-15=0
+= -10-15 = 0
+= -25=0
+= 25
+Question 25: a) i) H = 2u²sin²(2θ) / 2g
+490 = 2x360xsin²(θ) / 2x9.8
+√(490x9.8) / 360 = sin2θ
+√(49x98 / 36x10) = sin2θ
+49 / 6√5 = sin2θ
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: NO ANSWER PROVIDED
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED
+Question 34: NO ANSWER PROVIDED
+Question 35: NO ANSWER PROVIDED
+Question 36: NO ANSWER PROVIDED
+Question 37: NO ANSWER PROVIDED
+Question 38: NO ANSWER PROVIDED
+Question 39: NO ANSWER PROVIDED
+Question 40: NO ANSWER PROVIDED
+Question 41: NO ANSWER PROVIDED
+Question 42: NO ANSWER PROVIDED
+Question 43: NO ANSWER PROVIDED
+Question 44: NO ANSWER PROVIDED
+Question 45: NO ANSWER PROVIDED
+Question 46: NO ANSWER PROVIDED
+Question 47: NO ANSWER PROVIDED
+Question 48: NO ANSWER PROVIDED
+Question 49: NO ANSWER PROVIDED
+Question 50: NO ANSWER PROVIDED
+Question 51: NO ANSWER PROVIDED
+Question 52: NO ANSWER PROVIDED
+Question 53: NO ANSWER PROVIDED
+Question 54: NO ANSWER PROVIDED
+Question 55: NO ANSWER PROVIDED
+Question 56: NO ANSWER PROVIDED
+Question 57: NO ANSWER PROVIDED
+Question 58: NO ANSWER PROVIDED
+Question 59: NO ANSWER PROVIDED
+Question 60: NO ANSWER PROVIDED
+Question 61: NO ANSWER PROVIDED
+Question 62: NO ANSWER PROVIDED
+Question 63: NO ANSWER PROVIDED
+Question 64: NO ANSWER PROVIDED
+Question 65: NO ANSWER PROVIDED
+Question 66: NO ANSWER PROVIDED
+Question 67: NO ANSWER PROVIDED
+Question 68: NO ANSWER PROVIDED
+Question 69: NO ANSWER PROVIDED
+Question 70: NO ANSWER PROVIDED
+Question 71: NO ANSWER PROVIDED
+Question 72: NO ANSWER PROVIDED
+Question 73: NO ANSWER PROVIDED
+Question 74: NO ANSWER PROVIDED
+Question 75: NO ANSWER PROVIDED
+Question 76: NO ANSWER PROVIDED
+Question 77: NO ANSWER PROVIDED
+Question 78: NO ANSWER PROVIDED
+Question 79: NO ANSWER PROVIDED
+Question 80: NO ANSWER PROVIDED
+Question 81: NO ANSWER PROVIDED
+Question 82: NO ANSWER PROVIDED
+Question 83: NO ANSWER PROVIDED
+Question 84: H = T² / g
+H = √(2)² / 10
+H = √4 / 10
+H = √0.4
+H = 0.2 m
+Question 85: NO ANSWER PROVIDED
+Question 86: NO ANSWER PROVIDED
+Question 87: NO ANSWER PROVIDED
+Question 88: NO ANSWER PROVIDED
+Question 89: NO ANSWER PROVIDED
+Question 90: NO ANSWER PROVIDED
+Question 91: NO ANSWER PROVIDED
+Question 92: NO ANSWER PROVIDED
+Question 93: NO ANSWER PROVIDED
+Question 94: NO ANSWER PROVIDED
+Question 95: NO ANSWER PROVIDED
+Question 96: P.Q
+(2x3)+(-1x1)
+6-1
+5 units

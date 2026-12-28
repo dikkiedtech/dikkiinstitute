@@ -1,0 +1,84 @@
+Question 1: @ (n-1)d¹⁻¹⁰ ns⁰⁻²
+Question 2: ⓒ Sc³⁺
+Question 3: @ 5.92 BM
+Question 4: © Manganese (Mn)
+Question 5: ©. Zr and Hf have almost identical atomic radii
+Question 6: ©. Transition metals like Fe and Ni
+Question 7: ⓑ V₂O₅
+Question 8: ⓑ 4.3
+Question 9: @
+Question 10: @
+Question 11: a
+Question 12: ⓒ
+Question 13: Due to variable oxidation state intermediate compounds are formed in reactions. This are the reasons why transitions metals and their compound consider as good catayst.
+Question 14: Mn²⁺
+n = 5
+M= √n(n+1) B.M
+√5(5+1) B.M
+√5(6) B.M
+√30 BM
+5.92 B.M
+atomic mass = 27
++2 oxidation state
+∴ atomic mass = 25
+|↑|↑|↑|↑|↑|
+Question 15: @ Because there is small energy difference between ns and (n-1)d orbit so electrons from both orbits can participate in reaction.
+ⓑ Due to presence of free electrons, electrons can participate in metallic bonding and greater the/m/
+ⓒ Transition elements has unfilled d- orbital which means there is presence of unpaired electrons and this unpaired electrons participate in metallic bonding and greater the metallic bonding i greater will be enthapy of atomisation.
+Question 16: Lanthanoid contraction :- rapid decrease in atomic and ionic raddi from La to lu is known of is called Lanthanoid contraction.
+Consequence: Zr and Hf has almost identical atomic radii
+poor sheilding effect due to 4f.
+Question 17: @ Because Cu⁺ undergoes dispo dispropnation reaction and Cu²⁺ has
+... 2Cu⁺ → Cu²⁺ + Cu⁺
+ⓑ Because oxygen can for multiple bond with transition metal whereas fluroni fluoride only form single bond.
+ⓒ due to small atomic size, high current density and availibility of vacant orbitals. Transition elements radily form interstial compound.
+Question 18: @ electronic configurations
+lathanoids: - 4f
+actionids: - 5f
+ⓑ Oxidation state
+Lathanoids:- mostly +3 oxidation state
+actinoids:- variable oxidation state +2, +4, +3, +5, +6, +7
+ⓒ chemical reactivity
+Lathanoids:- non radio active
+actinoids:- radioactive
+Question 19: @ 5C₂O₄²⁻ + 2MnO₄⁻ + 8H⁺ → 2Mn + 10CO₂ + 4H₂O
+ⓑ 5Fe²⁺ + MnO₄⁻ + 6H⁺ → 2Mn + 5Fe³⁺ + 3H₂O
+ⓒ 10I⁻ + MnO₄⁻ + 16H⁺ → 2Mn + 5I₂ + 8H₂O
+Question 20: @ Mn³⁺ can convert into Mn²⁺ by lossing the electrons and this means they are oxidisizing agent and whereas Cr²⁺ to Mn²⁺ is halfly stable.
+ⓑ Cr²⁺ can change in Cr³⁺ by gaining the electron whereas Mn³⁺ can convert into Mn²⁺ by lossing the electron. this is the reason that even both has 3d⁴ configuration they act as Cr²⁺ act as reducing agent and Mn²⁺ act as Oxidizating agent.
+Question 21: i) becomes become purple, because colour change depend on PH (ie positive or negative)
+ii) MnO₄²⁻ → MnO₄⁻ + e⁻
+iii) MnO₄²⁻ + H₂S + 8H⁺ → MnO₂ + S + 14H₂O
+Question 22: i) This is due to there is no gap b/w the ns and (n-1)d orbitals and elements from both orbitals can participate.
+ii) Because Cu²⁺ udergoes dispoppnation reaction.
+iii) Because it has more unpaired electrons and which means it has greater metallic bonding.
+Question 23: @ Step I: 2MnO₂ + 4KOH → K₂MnO₄ + H₂O
+step 2: - MnO₄²⁻ → MnO₄⁻ + e⁻
+K₂MnO₄ → KMnO₄
+ⓑ manganate
+• paramagnetic
+• purple in colour
+• tetrahydral shape
+permagnate ions
+• dimagnetic
+• green in colour
+• Tetrahedral shape
+Question 24: @ Sc³⁺ has no electrons in d-orbit
+Sc³⁺ → [Ar] 3d⁰
+∴ there is no d-d transition and Sc³⁺ is colourless
+Whereas Ti³⁺ has one electron in d-orbit.
+Ti³⁺ → [Ar] 3d¹
+so there is d-d transition and one electrons absorve light
+⇒ Ti³⁺ is coloured.
+ⓑ Because of small atomic size, high charge density and avability of vacant electrons orbits Transition metals form large number of complex compounds.
+ⓒ Because the have same atomic size and due to which one transition element can replace another element in crystal lattice this is the reason behind Transition elemen form alloy.
+ⓓ This depends on the PH level.
+Question 25: @ Mn²⁺ becomes half filled in 3d⁵ orbit which field in +3 state is more stable. whereas In Fe²⁺ has in this +3 state electronic configuration 3d⁶ and half filled is more stable than any therefore Mn²⁺ is more stabl in +3 oxidation state.
+@ Mischmetall:- It is the alloy made up of transition metals and Mischmetally alloy mainly consist of metals like Fe and Ni. (Iron and Nickel).
+ⓑ Ce³⁺ atomic no - Ce=58
+1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s² 4d¹⁰ 6s² 4f⁸
+ⓒ ① Cr₂O₇²⁻ + 3Sn²⁺ + H⁺ → Cr₂ + 3Sn⁴⁺ + 7H₂O + 6e⁻
+② 2MnO₄⁻ + H₂O + I⁻ → MnO₂⁻ + IO₃⁻
+Question 26: @ Actinord contraction is greater form element to element than lanthanoid contraction because There is smaller energy gap b/w 5f, 6d and 7s orbitals compared to the 4f, 5d and 6s orbitals.
+ⓑ Because H₂SO₄ is strong oxidizing agend and it will replace Hce from the solution and liberate cl gas this is reason behind Hcl is not used to acidify a permaglinate solution in volmetric estimation.
+ⓒ Fe²⁺ is stronger reducing agent because Fe²⁺ has greater enthapy of atomisation that that of Cr²⁺.

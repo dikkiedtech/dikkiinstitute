@@ -1,0 +1,132 @@
+Question 1: ⑥ 1/3 sin(3x) + C
+Question 2: @ 1/2a Log |(x-a)/(x+a)| + C
+Question 3: @ e^x sec²x + C
+Question 4: © tan x + sec x + C
+Question 5: © 2√x + C
+Question 6: © tan⁻¹x + C
+Question 7: © 3^(x+1)/(x+1) + C
+Question 8: @ tan x + Cot x + C
+Question 9: @ 2/3 x^(3/2) - 2/5 x^(5/2) + C
+Question 10: @ e^(tan⁻¹x) . (1+x²) + C
+Question 11: @
+Question 12: @
+Question 13: ∫ (1-cos x)/(1+cos x) . dx
+∫ (2 sin²x/2)/(2 Cos²x/2) dx
+∫ (sin²x/2)/(Cos²x/2) . dx
+∫ Tan²x/2 . dx
+=> Sec x/2 + C
+Question 14: x e^(x²)
+Let x²=t
+2x . dx = dt
+x . dx = dt/2
+∫ dt/2 . e^t
+1/2 ∫ e^t
+1/2 e^t
+1/2 e^(x²)
+Question 15: ∫ Log x dx
+Log |1/x| + C
+Question 16: ∫ dx / √(9-25x²)
+dx / √(3²-(5x)²)
+using identity,
+dx / √(a²-x²) = sin⁻¹ x/a + C
+sin⁻¹ 5x/3 + C
+Question 17: ∫ x² . dx / (1-x⁶)
+∫ x² dx / (1²-(x³)² )
+Using Identity
+dx / (a²-x²) = 1/2a Log |(x+a)/(x-a)| + C
+x²/2(1) Log |(1+x³)/(1-x³)| + C
+x²/2 Log |(1+x³)/(1-x³)| + C
+Question 18: ∫ e^x (1+sinx)/(1+cosx)
+rationalise with 1-cos x in ①
+(1+sin x)/(1+cos x) X (1-cos x)/(1-cos x)
+(1+sin x)(1-cos x) / (1² - Cos²x)
+(1+sin x)(1-cos x) / (1-cos²x)
+(1+sin x)(1-cos x) / sin²x
+[1/sin²x + sinx/sin²x] [1/sin²x - cosx/sin²x]
+[Cosec x + Cosec x] [Cosec²x - Cotx Cosecx]
+-Cot x + Log
+Question 19: ∫ x/((x-1)(x-2))
+x/((x-1)(x-2)) = A/(x-1) + B/(x-2)
+x = A(x-2) + B(x-1)
+Let x = +2
+2 = A(+2-2) + B(2-1)
+2 = A(0) + B(1)
+2 = B
+Let x = +1
+1 = A(1-2) + B(1-1)
+1 = A(-1)
+-1 = A
+∴ value of B=2
+value of A = -1
+Question 20: ∫ √(3x²+4x+1)
+∫ (x²+4x+1)^(1/2)
+(2/3) (3x²+4x+1)^(3/2) / (2x+4)
+(2(3x²+4x+1)^(3/2)) / (3(6x+12))
+(3x²+4x+1)^(3/2) / (3x+12)
+Question 21: ∫ (x+2)/(2x²+6x+5) ①
+using Completing square method in ①
+2x² + 6x + 5
+2(x² + 3x + 5/2)
+x² + 3x + (3/2)² - (3/2)² + 5/2
+(x+3/2)² - 9/4 + 5/2
+(x+3/2)² - (9+10)/4
+(x+3/2)² + 1/4
+(x+3/2)² + (1/2)²
+∫ (x+2)/((x+3/2)²+(1/2)²) . dx
+using formula
+using formula dx/(x²+a²) = 1/a tan⁻¹ x/a
+using formula
+dx/(x²+a²) = 1/a tan⁻¹ x
+x+2 ∫ dx/((x+3/2)²+(1/2)²)
+2x+4 tan⁻¹ (2x+3)/2 + C
+Question 22: ∫ (3x-1)/((x-1)(x-2)(x-3)) . dx
+sloving
+(3x-1)/((x-1)(x-2))
+(3x-1)/((x-1)(x-2)) = A/(x-1) + B/(x-2)
+(3x-1)/((x-1)(x-2)) = (A(x-2)+B(x-1))/((x-1)(x-2))
+(3x-1) = A(x-2)+B(x-1) -①
+putt value sloving
+3x-1/((x-2)(x-3))
+(3x-1)/((x-2)(x-3)) = A/(x-2) + B/(x-3)
+(A(x-3)+B(x-2))/((x-2)(x-3))
+3x-1 = A(x-3) + B(x-2) -②
+subtract ① and ②
+3x-1 = A(x-2) + B(x-1)
+3x-1 = A(x-3) + B(x-2)
+A(x-1) - B(x-3)
+A(x-p) + B(x-3)
+put value of x=1
+B(1-3)=-2
+put value +3
+A(3-1)
+2A=2
+Question 23: NO ANSWER PROVIDED
+Question 24: ∫ (x²+1)/(x²-5x+6) dx ① ②
+Completing square method in ①
+x²-5x+6
+x²-5x+(5/2)²-(5/2)²+6
+(x²-5x/2)² - 25/4 + 6
+(x-5/2)² - (25+24)/4
+(x-5/2)² - 1/4
+(x-5/2)² - (1/2)²
+putting in eq ②
+∫ (x²+1)/((x-5/2)²-(1/2)²)
+Using formula
+∫ dx/(x²-a²) = 1/2a Log |(x-a)/(x+a)| + C
+(1/(2*1/2)) Log |((x-5/2)-1/2)/((x-5/2)+1/2)| + C
+Log |((x-5/2)-1/2)/((x-5/2)+1/2)| + C
+Log |((2x-5-1)/2)/((2x-5+1)/2)| + C
+Log |((2x-6)/2)/((2x-4)/2)| + C
+x²+1 Log |(2x-6)/2 / (2x-4)/2| + C
+Question 25: Section - E
+(i) integration by suitable formula's Subsitution method
+formula; ∫ dx/√(x²+a²) = Log |x-√(x²+a²)| + C
+(ii) mc = 2x/√(x²+1)
+(iii) using formula ∫ dx/√(x²+a²) = Log |x-√(x²+a²)| + C
+Log |x-√(x-1)| + C
+(iv) 2
+Question 26: (i) substitution
+Let the y e^x = t
+e^x = -t
+(ii) ∫ t e^t dt
+Let e^t =

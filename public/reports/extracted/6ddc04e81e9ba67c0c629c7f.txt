@@ -1,0 +1,26 @@
+Question 1: (b)
+Question 2: (a)
+Question 3: d (a)
+Question 4: c (c)
+Question 5: d (d)
+Question 6: (c)
+Question 7: (c)
+Question 8: (b)
+Question 9: a (a)
+Question 10: a (a)
+Question 11: a c (c)
+Question 12: a c (a)
+Question 13: ns and (n-1)d has same energy and ns it has love ionization energy (n-1) d along with ns It showes variable oxidation estate. eg - Mn (+7 oxidation state)
+Question 14: µ = √n(n+1) Z=27 Mn -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵ Mn²⁺ -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁵ No. Valance electrons = 3 [↑|↑|↑|↑|↑] µ = √3(3+1) = √3(4) = 1.12 = 3.78 BM
+Question 15: Cu¹⁺ is Colourless because of completely filled d-orbitals but in case of Cu²⁺ d-orbitals is not completely filled as in case of Cu²⁺ electronic configuration is 4d⁹. Cu²⁺ salts are coloured.
+Question 16: Interstitial Compound- In Crystal lattice there is a space between the metals and in that space atoms of C, H, N, etc. and this is called Interstitial Compound. eg - TiC They have higher boiling point than that of pure metal due to strong metallic bond.
+Question 17: a) The enthapy of atomization depends on the metallic bond the enthapy of atomization decreases as move from right to left. b) The Catalytic activity of transition metals and their compound is described mainly to the unfilled d-orbitals and ability to adopt multiple oxidation states.
+Question 18: b): In case of Mn²⁺ it can become Mn³⁺ by easily lossing one electron and in half-filled.
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: It is generally prepared from the ore called chromate ore. FeO.Cr₂O₃ or FeCr₂O₄. chromate ore -> chromates -> dichromate Step-1 fusion of chromate ore (FeCr₂O₄) with sodium or potassium carbonate in free access of air. 4 FeCr₂O₄ + 8Na₂CO₃ + 7O₂ -> 8 Na₂CrO₄ + 2Fe₂O₃ + 8CO₂ The yellow solution of sodium chromate Na₂CrO₄ is filtered Step-2 Na₂CrO₄ is acidified with sulphuric acid which give a solution from orange sodium dichromate, Na₂Cr₂O₇ . 2H₂O can be crystalised step-3 2Na₂CrO₄ + 2H₂SO₄ -> 2Na₂SO₄ + H₂Cr₂O₇ sodium dichromate is more soluble than potassium dichromate Na₂Cr₂O₇ + 2KCl -> K₂Cr₂O₇ + 2NaCl
+Question 22: NO ANSWER PROVIDED
+Question 23: i) due to the less nuclear effect and sheilding effect (diff in atomic no. of 14) ii) Cr iii) because there is of diff in three atomic no. of 14
+Question 24: i) 2MnO₂ + 4KOH + O₂ -> 2K₂MnO₄ + 2H₂O 2K₂MnO₄ + Cl₂ -> 2KMnO₄ + HCl ii) MnO₄²⁻ + H⁺ -> Mn²⁺ + H₂O
+Question 25: a) Transition elements readily form alloys because in crystal lattice the atoms which are able to form alloys can replace each other. b) SC - Electronic configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹. Electronic config of ion 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁰ orbit is not fully filled. d orbital is not present c) Mn²⁺ -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁵ - More Stable [half filled] Fe²⁺ -> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁶ - Less Stable [unfilled] d) Mn - 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵. Mn²⁺ 1s² 2s² 2p⁶ 3s² 3p⁶ 4s⁰ 3d⁵ only Mn have unpaired delectrons.
+Question 26: Manganate ion b) • Tetrahedral shape • Green in colour • The π bonding takes place by overlap of p-orbitals of oxygen with d-orbital of manganese • The green manganate is paramagnetic because of one unpaired electron. a) Potassium permanganate is prepared by fusion of MnO₂ with an alkali metal hydroxide and an oxidizing agent like KNO₃ 2MnO₂ + 4KOH + O₂ -> 2K₂MnO₄ + 2H₂O This produced the dark green K₂MnO₄ which disproportionates in a neutral or acidic solution to give permanganate 3MnO₄²⁻ + 4H⁺ -> 2MnO₄⁻ + MnO₂ + 2H₂O permanganate ion - • Tetrahedral shape • purple in colour • The π-bonding takes place in overlap of p-orbitals of oxygen with d-orbitals of manganese. • permanganate is diamagnetic due to absence of unpaired electrons.

@@ -1,0 +1,67 @@
+Question 1: (n-1)d¹⁻¹⁰ns⁰⁻²
+Question 2: Sc³⁺
+Question 3: 5.92BM
+Question 4: Manganese
+Question 5: Zr and Hf have almost identical radii
+Question 6: Lanthanoid metals
+Question 7: V₂O₅
+Question 8: +3
+Question 9: (a)
+Question 10: (d)
+Question 11: (a)
+Question 12: (a)
+Question 13: Transition metals and their compounds are excellent catalysts because they can lower the activation energy of chemical reaction and provide an alternative pathway for the reaction to occur...
+• Variable oxidation states:
+Transition metals have partially filled d-orbitals allowing them to lose, gain or share varying no. of electrons.
+• Tendency to form coordination complexes and adsorb reactants. They have vacant d-orbitals or active surface sites that allows them to coordinate and loosely bind reactant molecules.
+Question 14: μ = √n(n+2) BM
+μ = √3(3+2) = √3x5 = √15 ≈ 3.87BM
+Question 15: a) Transition elements exhibit variable oxidation states primarily because their valence electrons reside in two different suborbitals: the (n-1)d orbitals and ns orbitals.
+b) The enthalpies of atomization of a transition metals are high because they have a large number of unpaired electrons and hence have strong metallic bonding.
+Question 16: Lanthanoid contraction is the steady, gradual dec. in the atomic and ionic radii of the lanthanoid elements as the number increases.
+One major consequence is the similarity in atomic and ionic radii of elements in the second (4d) and third (5d) transition series belonging to the same group.
+Question 17: a) Cu⁺ ion or cuprous are unstable in an aqueous solution and spontaneously undergo a disproportionation reaction.
+2Cu⁺(aq) → Cu²⁺(aq) + Cu(s)
+Disproportionation: A Cu⁺ ion is oxidized to Cu²⁺ and reduced to solid copper metal.
+Hydration enthalpy vs ionisation enthalpy: Although it takes extra energy to remove an e⁻ from Cu⁺ to form Cu²⁺.
+Higher stability of Cu²⁺.
+b) Transition metals show their highest oxidation states in oxides and fluorides for the following key reason.
+Fluorine (F) is the most electronegative element in the periodic table and oxygen (O) is the second most electronegative. Because of this electronegativity they possess strong oxidising power, enabling them to pull or share maximum no. of valence e⁻ from the transition metal.
+c) Transition metals readily form interstitial compounds because they have large metalic crystal lattices with empty spaces called interstitial sites or voids, which can easily trap the atom.
+Question 18: a) Electric configuration
+• Lanthanoids: General electronic configuration is [Xe]4f¹⁻¹⁴5d⁰⁻¹6s². The 4f orbitals are deeply buried inside the atom and do not participate in bonding to a large extent.
+• Actinoids: General electronic configuration is [Rn]5f¹⁻¹⁴6d⁰⁻¹7s². The 5f orbital extend further from the nucleus than 4f orbitals.
+b) Oxidation states
+• Lanthanoids: The principal and most stable oxidation state is +3. They occasionally show +2 or +4 states when doing so provides a stable empty.
+• Actinoids: They exhibit a much greater and more variable range of oxidation states.
+c) Chemical reactivity:
+• Lanthanoids: They are electropositive and reactive though less so than actinoids.
+• Actinoids: They are far more electropositive and chemically reactive.
+Question 19: i) Oxidation half reaction
+C₂O₄²⁻ → 2CO₂ + 2e⁻
+ii) Balanced ionic eqn
+Question 20: NO ANSWER PROVIDED
+Question 21: i) The colour of an aqueous solution of potassium dichromate changes from orange to yellow.
+ii)
+Question 22: NO ANSWER PROVIDED
+Question 23: a) Potassium permanganate is prepared by fusion of MnO₂ with an alkali metal hydroxide and an oxidising agent like KNO₃.
+2MnO₂ + 4KOH + O₂ → 2K₂MnO₄ + 2H₂O
+This produces the dark green K₂MnO₄ which disproportionates in a neutral or acidic solution to give permanganate.
+3MnO₄²⁻ + 4H⁺ → 2MnO₄⁻ + MnO₂ + 2H₂O
+b) Manganate ion
+• Tetrahedral shape
+• Green in colour
+• The π-bonding takes place by overlap of p orbitals of O with d orbitals of manganese.
+• The green manganate is paramagnetic because of one unpaired electron.
+permanganate ion
+Tetrahedral shape
+purplish in colour
+permanganate is diamagnetic due to the absence of unpaired e⁻.
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: a) They have lower ionisation energy and less effective nuclear charge therefore more no. of valence e⁻ can take part in formation.
+c) Cerium or terbium
+Question 27: i) Because the increase in nuclear charge is largely balanced by the shielding effect of the added 3d electrons. Hence atomic radii remains almost constant.
+ii) The enthalpy of hydration of is not sufficient to compensate for the high enthalpy of atomisation and ionisation of copper. therefore reduction of Cu⁺ is favorable.
+iii) Cu: has one electron, has a stable d¹⁰-filled configuration Removing the second e⁻ disturbs this stable configuration so more energy required.
+Cu⁺: Its electronic configuration is. After losing one electron has a stable completely filled.

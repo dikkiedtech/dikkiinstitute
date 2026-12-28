@@ -1,0 +1,87 @@
+Question 1: Spherical.
+Question 2: Because of change in wavelength = λ to rand frequency.
+Question 3: Δx = nλ. Where: [n = 0,1,2,3...]
+Question 4: [Diagram showing parallel rays of light passing through a convex lens and converging at the focal point F.]
+Question 5: Coherent source can be defined as the rays has same phase difference. Two independent monachramtic sources not produce a sustained interference patterns because they have radom and independent photon are they are in coherent not source.
+Question 6: Huygens principle can be defined as the. Every point on a wavefront act as source for secondary let. They move with the speed of. The common envolepe is source of the new wavefront.
+Question 7: a₁/a₂ = 1/3
+Intensity ⋅ [A]²
+[a₁/a₂]² = 1/9
+Imax/Imin = [a₁ + a₂ / a₁ - a₂]²
+Imax./Imin = [1/a + 1/9 / a - a/9] = 2/a
+4:9
+Question 8: 
+| features | interfernce of Light | Diffraction of light |
+|---|---|---|
+| superposition | The superpositions of slit is represented by s₁ and s₂ | NO ANSWER PROVIDED |
+| Fringe Width | The fringe width for the central maximum is same. | The fridge width of the central maximum is twice as the edge. |
+Question 9: [Diagram of reflection from a plane surface.]
+In Δ ABC and ADC
+AC = AC [Comman]
+∠B = ∠D [Both 90°]
+BC = AD
+By RHS ΔABC ≅ ΔADC
+By CPCT
+∠i = ∠r
+Question 10: [Diagram illustrating refraction at an interface.]
+Sin i = V₁τ / AC ---①
+Sin r = V₂τ / AC ---②
+Diving ① and ②
+Sini / Sinr = V₁ / V₂
+As we know,
+V₁ / V₂ = n₂ / n₁
+=> Sini / Sinr = n₂ / n₁
+n₁ Sini = n₂ Sin r -> Shell Law
+Question 11: d = 0.28 mm
+λ = 1.4 m
+D = 1.2 m
+xd / D = nλ
+1.4 (0.28) = nλ
+1.2 x 4
+(14 x 0.28) / (12 x 4 x 100) = 49 / (6x100) = 0.49 / 6 = 0.81
+Question 12: a) the angular width of the central maximum change with the width is decrease in the single slit
+b) If the monochromatic light is replaced by the white light the interference pattern is YDSE also become white as the path difference blue them is zero and the light white light combine to form the other white light.
+Question 13: I_T = I₁ + I₂ + 2√I₁I₂ Cosφ
+Max Cosφ = 1
+I_max = I₁ + I₂ + 2√I₁I₂
+Squaring and rooting both sides
+I_max² = (√I₁)² + (√I₂)² + 2(√I₁I₂)
+I_max = (I₁ + I₂)²
+Min Cosφ = -1
+I_min = I₁ + I₂ - 2√I₁I₂
+Similary I_min = (I₁ - I₂)²
+I_min / I_max = (I₁ + I₂)² / (I₁ - I₂)²
+Energy is conserved in this because according to YDSE experiment energy is Only redistributed there is no change in the total energy it remain conserved.
+Question 14: [Diagram for Young's Double Slit experiment.]
+(S₁P)² = D² + (x - d/2)²
+(S₂P)² = D² + (x + d/2)²
+(S₂P)² - (S₁P)² = D² + x² + d²/4 - xd - D² - x² - d²/4 - xd
+(S₂P)² - (S₁P)² = 2xd {light ray far}
+S₂P - S₁P = 2xd / (S₂P + S₁P)
+S₂P - S₁P = xd / D
+Dark fringe = Δx = nλ
+xd / D = nλ
+x_n = (nλ/d) D
+white fringe = Δx₁ = (1/2 + n) d
+xd / D = (1/2 + n) d
+x = (1/2 + n)λD / d
+Δx' - Δx'
+(nλ/d) - 1/2 + n Dλ/d
+λ/d = Dλ/d
+b) It will remain unchanged.
+Question 15: Diffraction of Light due to single slit:- when a parallel beam of light passes through a single slit it deflects in geometrical optics.
+a sinθ > 5λ/3 > 7λ/3
+a) [Graph of Intensity vs. position for single-slit diffraction.]
+c) In central maxima all the rays hits the screen in same phase result in bright white screen
+in case of secondary maxima: There are total 5 path out of which 4 path Cancel out rest 1/5 part reaches the screen
+This is the reason why secondary is less intense than the central maxima
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: a). The angular width of centre maxima change as decrease in a single slit diffraction experiment because the rays hit the screen in same phase result in bright white light. In single slit the waveenght is decrease and it acts as the Dcoheret source.

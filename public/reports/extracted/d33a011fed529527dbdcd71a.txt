@@ -1,0 +1,100 @@
+Question 1: D
+Question 2: D
+Question 3: A
+Question 4: A
+Question 5: D
+Question 6: B
+Question 7: C
+Question 8: B
+Question 9: C
+Question 10: B
+Question 11: C
+Question 12: C
+Question 13: B
+Question 14: D
+Question 15: C
+Question 16: A
+Question 17: Magnetic field lines emerges from north pole and get into South pole.
+Magnetic field Lines do not intersect each other. They are Stronger from the region of closness, where field lines are closer.
+Magnetic field lines are continous and forms a closed Loop, whereas electric field lines are not continuous and do not form a closed loop.
+Question 18: Axis = 30°
+Magnetic Field (B) = 0.2
+Torque (τ) = 0.06Nm
+M = ?
+τ = MB Sinθ
+0.06 = M x 0.2 x Sin 30°
+0.06 = M x 0.2 x 1/2
+6x10⁻² = M x 2/10 x 1/2
+6x10⁻² = M x 10⁻¹ x 1
+(6 x 10⁻²) / 10¹ = M
+6 x 10⁻² x 10⁻¹ = M
+[6 x 10⁻¹ = M]
+Question 19: Magnetic Intensity (H):
+Magnetic Intensity is the ability of a magnet to magnetise other material.
+S. I unit =
+Magnetization (M):
+Magnetisation is the capability of a material to get magnetised.
+S. I unit =
+Question 20: Paramagnetic Substances are inversely Proportional to Temperature :-
+χ ∝ 1/T
+χ = Cμ₀ / T
+χ = I / H
+I/H = Cμ₀ / T
+I = H Cμ₀ / T
+I ∝ 1/T
+A graph is drawn with χ on the y-axis and T on the x-axis, showing a curve that decreases as T increases. The curve is labeled "C = Curie's Constant".
+Question 21: Permanent Magnets:
+Permanent magnets are the magnets, that at room temperature retain its ferromagnetic properties for a long times are called Permanent magnets.
+Alloys used to make permanent magnets includes
+Question 22: Gauss's Law in magnetism:
+Gauss Law in magnetism states that the total number of magnetic flux entering the Surface is equals to the no. of field lines exit the Surface. The net flux of the surface is zero.
+b) Physical Significance of this law: No. of magnetic field lines entering is equals to the no. of field lines exiting. i.e the net magnetic flux is zero.
+c) If a
+c) If a magnetic monopole were to exist, there it would not enherit the property of magnet.
+Question 23: NO ANSWER PROVIDED
+Question 24: Relation between magnetic Susceptibility (χ) and permeability (μr) :-
+χ = I/H
+B₀ = μ₀H
+B = μ₀I
+Bnet = B₀ + B
+μmH = μ₀H + μ₀I
+μm = μ₀H/H + μ₀I/H
+μm = μ₀ + μ₀χ
+μm = μ₀(1+χ)
+μm/μ₀ = 1+χ
+μr = 1+χ
+Question 25: Magnetic field lines when a diamagnetic and a paramagnetic substance placed in an external uniform magnetic field:-
+DIAMAGNETIC:
+A diagram shows a rectangular material with magnetic field lines bending away from it, indicating repulsion.
+PARAMAGNETIC:
+A diagram shows a rectangular material with magnetic field lines bending towards and concentrating inside it, indicating attraction.
+Question 26: NO ANSWER PROVIDED
+Question 27: Difference between Diamagnetic and Ferromagnetic materials:-
+DIAMAGNETIC
+- These are weakly repelled
+- χ < 1
+- These are negative
+FERROMAGNETIC
+- These are strongly attracted.
+- χ >>> 1
+- These are positive
+Question 28: Equivalent of a bar magnet as a current carrying Solenoid:
+When a current carrying magnets are brought close together they acquire the tendency to attract or repel each other.
+Magnetic field on the axis of a finite Solenoid = μ₀ m / 4π r³
+Question 29: Case Study 1: Superconductivity and Magnetism
+i. value of magnetic susceptibility (χ) for a perfect Superconductor:-
+χ < 1
+ii. Value of relative permeability (μr) for a Superconductor:- μr < 0
+iii. Superconductors also exhibit perfect diamagnetism. when a material transitions into the Superconducting state, it completely expels all magnetic field lines from its interior. This phenomenon is known as Meissner effect. Because of this perfect diamagnetism, a magnet placed over a Superconductor will Leviate.
+Question 30: CASE-STUDY 2: Dipole in Magnetic Field
+i. τ = MB Sinθ
+ii. maximum: 0 minimum: 1
+iii. Work Done = zero
+Question 31: Magnetic field at a point on its axial Line: μ₀ M / 4π r³
+Question 32: Curie's Law state a point that marks the transitions of ferromagnetic Substances to paramagnetic Substance at curie's temperature.
+i. When a ferromagnetic substance is heated above Curie's temperature, it behaves Like a paramagnetic Substance
+ii. μr = 1+χ
+400 = 1+χ
+400-1 = χ
+399 = χ
+Question 33: NO ANSWER PROVIDED

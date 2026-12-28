@@ -1,0 +1,109 @@
+Question 1: CH₃-NH-CH(CH₃)₂
+n-methyl-2-propanamine
+n-methyl ethanamine
+n-methyl amine
+
+Question 2: CH₃NH₂, (CH₃)₃N, (CH₃)₂NH
+(CH₃)₃N < CH₃NH₂ < (CH₃)₂NH
+
+Question 3: Reagent used in hinsberg's test is Benzene sulphonamide to identify primary, secondary and tertiary amines. (C₆H₅SO₂Cl)
+
+Question 4: R-NH₂ + CHCl₃ + 3KOH -> R-NC + 3KCl + 3H₂O
+The offensive foul smell is due to the compound formed isocyanide.
+
+Question 5: A diagram shows aniline reacting with Br₂. The product shown is a benzene ring with an NH₂ group and Br atoms at positions 2, 4, and 6.
+2,4,6-tribromoaniline is formed.
+
+Question 6: Primary amines have higher boiling points due to stronger bond strength and lone pair of electrons on nitrogen. It also has a number of hydrogen bonds linked.
+
+Question 7: A diagram shows a reaction of nitrobenzene with Sn+HCl to form aniline.
+chemical formula is C₆H₅NH₂, which is formed by the reduction of nitro compounds.
+
+Question 8: The no. of carbon atoms in the product formed in the Hoffmann bromamide reaction is one less than the reactant amide.
+
+Question 9: a)
+
+Question 10: a)
+
+Question 11: (1) Carbylamine test can method can be used to distinguish between primary and secondary amines. Both will react in this chemical reaction. The reagents here would be chloroform and ethanolic potassium hydroxide.
+In case of methylamine: offensive smelling compound is formed called isocyanide.
+In case of dimethylamine: There is no foul smelling compound formed.
+CH₃-NH₂ + CHCl₃ + 3KOH -> CH₃-NC + 3KCl + 3H₂O
+↓
+isocyanide
+
+(II) Aniline and N-methylaniline:
+Here, also carbylamine test is useful. Reagents will be Chloroform (CHCl₃) and (potassium hydroxide) reagent and
+(I) Aniline will react with, foul smelling substance is formed
+(II) In case of N-methylaniline, no foul smelling substance can be formed.
+
+Question 12: (I) Amines are basic in nature due to the fact that nitrogen is present in it and it has lone pairs on it.
+(II) Aromatic primary amines cannot be prepared by gabriel phthalimide reaction as it cannot participate in nucleophilic substitution reaction due to lone pair & and resonance effect.
+
+Question 13: Benzene into aniline:
+A reaction diagram shows Benzene reacting with HNO₃, H₂SO₄ to form Nitrobenzene. Nitrobenzene then reacts with Sn+HCl to form Aniline.
+Benzene -> Nitrobenzene -> aniline
+
+Question 14: C₆H₅NH₂ < (C₂H₅)₂NH < C₂H₅NH₂
+
+Question 15: (I) Carbylamine reaction: This is also called as isocyanide test and is also a test for primary amines as when they are formed reacting with chloroform and potassium hydroxide, a foul smelling substance is formed, (isocyanide).
+for example:
+C₆H₅NH₂ + CHCl₃ + 3KOH -> C₆H₅NC + 3KCl + 3H₂O
+(II) Diazotisation: When a nitrous acid reacts with primary aliphatic amine aniline the the product formed will be diazonium chloride and by products are R-OH and hydrochloric acid is produced. When reaction with primary aromatic amine then product obtained will be Benzene diazonium chloride and the by products are sodium hydroxide (NaOH) and hydrochloric acid (HCl).
+
+Question 16: (I) C₆H₅NH₂ + CHCl₃ + 3KOH(alc) -> C₆H₅N≡C + 3KCl + 3H₂O (isocyanide)
+(II) C₆H₅N₂⁺Cl⁻ + H₃PO₂ + H₂O -> C₆H₅-H + H₃PO₄ + N₂ + HCl
+(III) CH₃CONH₂ + Br₂ + 4NaOH -> CH₃-NH₂ + Na₂CO₃ + 2NaBr + 2H₂O (1° amine)
+
+Question 17: (II) Aceto aliphatic
+(III) CH₃NH₂ is B amine (primary amine) whereas C₆H₅NH₂ is aromatic amine and mainly the basic nature of an amine depends on the lone pair of nitrogen and nitrogen itself but in aromatic amine, due to resonance basicity is not en more than aliphatic amines.
+(II) Acetylation of aniline reduces its activation effect as in this reaction the effect of nitrogen's lone pair slows down due to attached acyl group.
+(I) Direct nitration of aniline yields a significant amount of m-nitroaniline.
+
+Question 18: C₆H₅NO₂ --(Fe/HCl)--> A --(NaNO₂/HCl, 273K)--> B --(H₂O, Δ)--> C
+A = C₆H₅NH₂ = aniline
+B = Diazonium chloride = C₆H₅N₂⁺Cl⁻
+C = Benzene hydroxide (main product)
+chemical eq:
+C₆H₅NO₂ --(Fe/HCl)--> C₆H₅NH₂ --(NaNO₂/HCl, 273K)--> C₆H₅N₂⁺Cl⁻ --(H₂O, Δ)--> C₆H₅OH + N₂ + Cl⁻
+
+Question 19: (I) A diagram shows aniline reacting with CH₃CO. No product is shown.
+(II) A diagram shows aniline reacting with NaNO₂ + HCl at 273-278K to form benzenediazonium chloride, NaCl, and H₂O.
+(III) A diagram shows aniline reacting with 3Br₂ to form 2,4,6-tribromoaniline. The product is labeled 2,4,6-tribromoaniline.
+
+Question 20: (I) NH₃ > C₆H₅NH₂ > (C₂H₅)₂NH > (C₂H₅)₃N
+(II) C₂H₅OH > C₆H₅NH₂ > (CH₃)₂NH
+(III) C₆H₅NH₂ > C₆H₅NHCH₃ > (C₆H₅)₂NH
+
+Question 21: (I) Ethanoic acid to
+CH₃COOH --(NH₃, excess)--> CH₃CONH₂ --(Br₂/NaOH)--> CH₃NH₂
+(II) NO ANSWER PROVIDED
+(III) CH₃Cl
+
+Question 22: Following are the methods for detection of primary, secondary and tertiary amines?
+1) Primary amines: They can be identified by two methods which are Hinsberg test and carbylamine or isocyanide test. In carbylamine reaction, primary amine reacts with potassium hydroxide and chloroform to form an isocyanide having a foul smell, Here 2° and 3° amines don't participate. In hinsberg test, primary amines react with benzene sulphonamide (C₆H₅SO₂Cl) and forms a product soluble in alkali.
+2) Secondary amines:
+Carbylamine test:
+CH₃-NH₂ + CHCl₃ + 3KOH -> CH₃-NC + 3KCl + 3H₂O isocyanide
+Hinsberg's test:
+A diagram shows benzenesulfonyl chloride reacting with diethylamine to form N,N-diethylbenzenesulfonamide. The product is labeled N-ethyl sulphonamide (Soluble in alkali).
+2) Secondary amira Identified by hinsberg test when it reacts with benzene sulphonamide, it forms a product insoluble in alkali as the ab hydrogen is not present in the reaction.
+A diagram shows benzenesulfonyl chloride reacting with diethylamine (HN(C₂H₅)₂) to form N,N-diethylbenzenesulfonamide.
+3) Tertiary amines! These do not participate in these reactions as they have no hydrogen atoms present in 3° amines. It has no intermolecular hydrogen bonding because of absence of hydrogen.
+
+Question 23: a) A reaction scheme shows: (A) Benzoic acid reacts with NH₃(excess) to form (B) Benzamide. Benzamide reacts with Br₂, KOH to form (C) aniline. The structures and labels (A), (B), (C) are provided.
+b) In acylation reaction, an acyl group is attached to the amine. It is because it has no intermolecular hydrogen bonding in amines, so it doesn't undergo acylation reaction.
+
+Question 24: a) (I) Gabriel phthalimide reaction:
+A diagram shows phthalimide reacting with KOH to form potassium phthalimide, which reacts with a generic alkyl halide (labeled NR+RX) to form N-alkylphthalimide. The N-alkylphthalimide then reacts with NaOH to form the sodium salt of phthalic acid and a primary amine (H₂N-R).
+Here, potassium hydroxide is added to phthalimide and water is released
+(II) Hoffmann reaction:
+R-C(=O)-NH₂ + Br₂ + 4NaOH -> R-NH₂ + Na₂CO₃ + 2NaBr + 2H₂O
+Reactant reacts with Bromine and sodium hydroxide to form aniline, sodium bicarbonate, Sodium Bromide and water.
+b) (II) It is because they are linked in a straight chain whereas ammonia is attached to benzene ring and lone pair are delocalised on benzene ring.
+
+Question 25: a) (I) A reaction diagram shows benzenediazonium ion reacting with CuCN/KCN to produce cyanobenzene (labeled Benzenecyanide) and N₂ gas.
+(II) ArN₂⁺Cl⁻ + KI -> Ar-I + N₂ + KCl
+Iodobenzene
+b) (I) A multi-step reaction diagram shows: Aniline reacts with (CH₃CO)₂O and Pyridine to form acetanilide. Acetanilide reacts with Br₂ to form p-bromoacetanilide (labeled Br (major)). This product reacts with OH⁻ or H⁺ to form p-bromoaniline.
+(II) A reaction diagram shows Nitrobenzene reacting with Sn+HCl to form aniline.

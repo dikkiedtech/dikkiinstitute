@@ -1,0 +1,87 @@
+Question 1: V
+Question 2: A non-linear region and a negative resistance region
+Question 3: 64 Ω
+Question 4: Charge
+Question 5: m⁻¹V⁻¹s⁻¹
+Question 6: E, r/n
+Question 7: Decrease exponentially
+Question 8: all of the above
+Question 9: Current Density
+Question 10: Remain Unchanged
+Question 11: r = R(ε/V - 1)
+Question 12: I²R
+Question 13: Both A and R are true and R is the Correct Explanation of A
+Question 14: A is true but R is false
+Question 15: Both A and R are true and R is the correct explanation of A.
+Question 16: A is false and R is also false
+Question 17: Relaxation Time to for free electrons are on successive collision of the electrons with atoms/ions were known in a metal change with an increase in Temperature known as Drift Velocity, relaxation of time.
+Drift Velocity.
+Vd = eEτ/m
+Question 18: (i) Copper
+Question 19: Two wires A and B of the same material and same length have their AA:AB = 1:2
+Same Material and Same length
+R = R_L/A
+∴ RA:RB = 1:1
+RA:RB = 2:1
+Question 20: Kirchhoff's two rules of electrical networks.
+(i) Junction Rule
+ΣI=0
+Based on conservation of Charge
+(ii) Loop Rule
+ΣV=0
+Based on conservation of Energy.
+Question 21: V = IR = (E/(R+r))R = E/(1+r/R)
+R=0, V=0
+R=∞, V=E
+Question 22: The relation I = neAvd.
+n x Volume = nAl
+Q = nAle
+T = L/Vd
+Current = I = Q/T = neAl/ (L/Vd) = neAVd
+Question 23: Vd = eEτ/m. E=V/L
+Vd Into I = neAVd
+=V=IR
+Question 24: I = I₁ + I₂
+V = E₁ - I₁r₁ I₁ = E₁-V/r₁
+I₂ = E₂-V/r₂
+I = (E₁-V/r₁) + (E₂-V/r₂)
+V = E₁ + E₂
+1+1
+r₁ r₂ - I(1/r₁ + 1/r₂)
+V = Eeq - Ireq
+Eeq = E₁r₂ + E₂r₁ / r₁ + r₂
+req = r₁r₂ / r₁+r₂
+Question 25: -I₁P - Ig G + (I - I₁)R = 0
+-(I₁-Ig)Q + (I-I₁+Ig)S
+Ig = 0
+-I₁P + (I-I₁)R = 0
+-I₁Q + (I-I₁)S = 0
+P/Q = R/S
+Question 26: T₁ = 27°C
+R₁ = 230V/3.2A = 71.875 Ω
+T₂ =
+R₂ = 230V/2.8A = 82.143 Ω
+Using R₂ = R₁(1+α)(T₂-T₁)
+T₂ - T₁ = R₂ - R₁ / αR₁
+82.143 - 71.875 / (1.70x10⁻⁴)(71.875)
+= 840.5°C
+T₂ = 840.5 + 27 = 867.5°C
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) S.I Unit of (α) = K⁻¹
+(ii) Temperature increases -> free Charge Carries increases -> conductivity increases. (Resistivity decreases)
+(iii) for copper
+RT = R₀(1+αT)
+for double
+2R₀ = R₀(1+αT)
+2 = 1+αT
+T = 1/α
+T = 1 / 3.9x10⁻³
+T = 256°C
+Question 30: (i) Series = High Voltage
+Parallel = High Current
+(ii) Series Cell
+Eeq = 2+2+2 = 6V
+req = 0.5+0.5+0.5 = 1.5 Ω
+(iii) Parallel
+Eeq = ((1.5x0.3)+(2.0x0.2)) / (0.2+0.3) = 0.85/0.5 = 1.7V

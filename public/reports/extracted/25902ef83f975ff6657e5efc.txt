@@ -1,0 +1,316 @@
+All questions are already correctly numbered and accurately map to the questions in the question paper and marking scheme. Below are the student's transcribed answers with all original text, steps, and question numbering preserved:
+
+Question 1: c) 16
+
+Question 2: b) 30
+
+Question 3: c) 4π/3
+
+Question 4: b) √3/2
+
+Question 5: d) -i
+
+Question 6: b) 5
+
+Question 7: a) (-∞, 2)
+
+Question 8: -4x ≥ 12
+x ≤ -12/4
+b) x ≤ -3
+(-∞, -3)
+
+Question 9: 6P2
+[Crossed out: 6!/2! = 6×5×4×3 = 360]
+c) 30
+
+Question 10: Scratch work:
+7C3 = 7! / (7! × 4!)
+= 7! / (7(7-3)!)
+= 7! / (7(4!))
+= (7×6×5×4!) / (7 × 4!)
+= 30
+3C1 = 3! / (3(4)!) = (3×2×1) / (3×4×3×2×1)
+
+c) 42
+
+Question 11: c) 9
+
+Question 12: a = 3
+r = 2
+a5 = ar^4
+= (3)(2)^4
+= 3 × 16 = 48
+c) 48
+
+Question 13: (2, -1)  (5, 8)
+(y2 - y1) / (x2 - x1)
+= (8 - 5) / (-1 - 2)
+= -3/3 = -1
+b) 8
+
+Question 14: b) -2/3
+
+Question 15: (x - 2)^2 + (y + 3)^2 = 16
+x^2 + y^2 + 2gx + 2fy + c = 0
+(-g, -f)
+(2, -3) 4
+a) (2, -3) and 4
+
+Question 16: y^2 = 12x
+y^2 = 4ax
+12 = 4a
+12/4 = a
+a = 3
+b) (3, 0)
+
+Question 17: c) Octant VII
+
+Question 18: c) 0.65
+
+Question 19: a)
+
+Question 20: a)
+
+Question 21: U = {1, 2, 3, 4, 5, 6, 7, 8}
+A = {2, 4, 6, 8}   B = {1, 2, 3, 4}
+(A ∪ B) = {1, 2, 3, 4, 6, 8}
+(A ∪ B)' = {5, 7}
+
+A' = {1, 3, 5, 7}
+B' = {5, 6, 7, 8}
+
+A' ∩ B' = {5, 7}
+
+∴ (A ∪ B)' = A' ∩ B' = {5, 7} Ans.
+
+Question 22: (5π/6) × (180/π) = 150°
+
+tan 15°
+tan(A - B) = (tan A - tan B) / (1 + tan A tan B)
+tan(45 - 30) = (tan 45 - tan 30) / (1 + tan 45 tan 30)
+= (1 - 1/√3) / (1 + 1 × 1/√3)
+= (1 - 1/√3) / (1 + 1/√3)
+= (√3 - 1) / (√3 + 1)
+= 2 - √3 Ans.
+
+Question 23: z = 4 - 3i
+z = 1 / (4 - 3i) × (4 + 3i) / (4 + 3i)
+= (4 + 3i) / (4 - 3i)^2
+= (4 + 3i) / (16 - 9(-1))
+= 4/25 + (3/25)i Ans.
+
+Question 24: P(2, -1, 3)
+Q(-2, 1, 3)
+
+PQ = √((2 + 2)^2 + (1 + 1)^2 + (3 - 3)^2)
+PQ = √(16 + 4 + 0)
+PQ = √20 = 2√5
+
+Yes, it is parallel to x-y plane
+
+Question 25: {1, 2, 3, 4, 5, 6}
+i) {2, 3, 5}
+= 3/6 = 1/2 Ans.
+
+ii) {5, 6}
+= 2/6 = 1/3 Ans.
+
+OR
+i) 0.9
+ii) 0.4 + 0.5 - 0.2
+= 0.9 - 0.2 = 0.7 Ans.
+
+Question 26: a) A = {a, b, c}
+= {a}, {b}, {c}, {a, b}, {b, c}, {a, c}, {a, b, c}, ϕ.
+There are total 8 subsets => 2^n = 2^3 = 8 Ans.
+
+b) X = {1, 3, 5, 7}   Y = {2, 3, 5, 8}
+X ∪ Y => {1, 2, 3, 5, 7, 8}
+X ∩ Y => {3, 5}
+X - Y => {1, 7}
+
+Question 27: cos x = -3/5
+cosec x = -5/3
+
+sin^2 x + cos^2 x = 1
+sin^2 x = 1 - cos^2 x
+= 1 - (-3/5)^2
+= 1 - (9/25)
+= 1/1 - 9/25 = (25 - 9)/25 = 16/25
+sin^2 x = 16/25
+sin x = 4/5
+sin x = -4/5
+
+tan x = sin x / cos x
+= (-4/5) / (-3/5) = 4/3
+
+sec x = -5/3
+Ans.
+
+OR
+(sin 5x + sin 3x) / (cos 5x + cos 3x) = tan 4x
+(2 sin((5x + 3x)/2) cos((5x - 3x)/2)) / (2 cos((5x + 3x)/2) cos((5x - 3x)/2)) = tan 4x
+(2 sin 4x cos x) / (2 cos 4x cos x) = tan 4x
+sin 4x / cos 4x = tan 4x
+tan 4x = tan 4x
+LHS = RHS
+
+Question 28: 3(x - 2)/5 ≤ 5(2 - x)/3
+(3x - 6)/5 ≤ (10 - 5x)/3
+3(3x - 6) ≤ 5(10 - 5x)
+9x - 18 ≤ 50 - 25x
+9x + 25x ≤ 50 + 18
+34x ≤ 68
+x ≤ 68/34
+x ≤ 2
+
+(-∞, 2]
+
+[Number line representation: A line extending from -∞ to ∞ with tick marks from -6 to 6, a solid closed circle at 2, and the line shaded continuously towards the left to -∞.]
+
+Question 29: OR
+5C3 + 5C2
+= 5! / (5(2)!) + 5! / (5(3)!)
+[Crossed out: (5×4×3×2!) / (5×2!)] = 12 + 4 [Crossed out: (5×4×3!) / (5×3!)]
+= 16 ways Ans.
+
+Question 30: (100 - 1)^4
+= 4C0 (100)^4 + 4C1 (100)^3 (-1)^1 + 4C2 (100)^2 (-1)^2 + 4C3 (100)^1 (-1)^3 + 4C4 (100)^0 (1)^4
+[Crossed out: 100000000 - 1000000 + 10000 - 100 + 1]
+= 100000000 - 4000000 + 120000 - 400 + 1
+100000000 + 120000 + 1 = 100120001
+-4000000 - 400 = -4000400
+[Crossed out: = 96059601]
+100120001 - 4000400 = 96119601
+= 96119601 Ans.
+
+Question 31: (2, 3)
+i) [Crossed out:
+3x - 2y + 5 = 0
+3(2) - 2(3) + 5 = 0
+6 - 6 + 5
+0 + 5]
+
+3x - 2y + k = 0
+3(2) - 2(3) + k = 0
+6 - 6 + k = 0
+0 + k = 0
+k = 0
+∴ Eq^n -> 3x - 2y + 0 = 0
+3x - 2y + 0 = 0
+
+ii) 3x - 2y + k = -1
+3(2) - 2(3) + k = -1
+6 - 6 + k = -1
+0 + k = -1
+k = -1
+
+∴ 3x - 2y - 1 = 0 Ans.
+
+Question 32: i) a3 = 24
+a6 = 192
+ar^2 = 24 — (1)
+ar^5 = 192 — (2)
+divide (2) by (1)
+1/r^3 = 1/8
+1/r^3 = 1/8
+r = 2
+
+ar^2 = 24
+a(2)^2 = 24
+4a = 24
+a = 6
+
+ii) a10 = ar^9
+= (6)(2)^9
+= 6 × 512
+=> 3072 Ans.
+
+iii) Sn = (a(r^n - 1)) / (r - 1)
+= (6(2^6 - 1)) / (2 - 1)
+= 6(63) / 1
+Sn => 378 Ans.
+
+Question 33: x^2/25 + y^2/9 = 1
+The major axis is x-axis
+a^2 = 25 => a = 5
+b = 3
+c^2 = a^2 - b^2
+c^2 = 25 - 9
+c = √16 = ±4
+
+i) foci = (±c, 0)
+(±4, 0)
+
+ii) (±a, 0) - Vertices
+(±5, 0)
+
+iii) length of the major axis = 2a = 2 × 5 = 10.
+length of the minor axis = 2b = 2 × 3 = 6.
+[10, 6] Ans.
+
+iv) e = c/a = 4/5
+
+v) length of the latus rectum = 2b^2 / a = (2 × 3 × 3) / 5 = 18/5 Ans.
+
+Question 34: 4, 7, 8, 9, 10, 12, 13, 17
+= (4 + 7 + 8 + 9 + 10 + 12 + 13 + 17) / 8
+=> 80/8 = 10
+
+4 - 10 = 6  | 6
+7 - 10 = 3  | 3
+8 - 10 = 2  | 2
+9 - 10 = 1  | 1
+10 - 10 = 0 | 0
+10 - 12 = 2 | 2
+10 - 13 = 3 | 3
+10 - 17 = 7 | 7
+
+(6 + 3 + 2 + 1 + 0 + 2 + 3 + 7) / 8 = 24/8 = 3 Ans.
+
+σ^2 = (36 + 9 + 4 + 1 + 0 + 4 + 9 + 49) / 8
+=> 112 / 8 = 14 Ans.
+
+Question 35: NO ANSWER PROVIDED
+
+Question 36: i) 6 × 6 × 6 × 6 = [Crossed out: 1220] 6^4 = 1296
+ii) 6 × 5 × 4 × 3 = 360
+iii) [Crossed out: 2C1 + 2C1
+2! / (2(2-1)!) = 2! / (2(1)!) = 1 + 1 = 2 ways]
+5C1 + 4C1
+5 × 4 = 20
+
+Question 37: a1 = 500
+a2 = 1000
+a3 = 2000
+r => 1000/500 = 2
+i) r = 2
+
+ii) [Crossed out: an - an = a + (n-1)d
+an = 500 + (n-1)2
+an = 500 + 2n - 2]
+an = a + (n - 1)d
+ar^n = an
+
+iii) a6 = ar^5
+a6 = (500)(2)^5
+= 16000 Ans.
+
+Question 38: Total students = 100
+Physics = 60
+Maths = 50
+Physics / Mathematics = 30
+
+i) [Crossed out: P(A) = 60]
+Physics = 60
+Maths = 50
+P(P ∪ M) = 60 + 50 - 30
+[Crossed out: 60 + 50 = 110]
+110 - 30 = 80 students
+
+ii) (P ∩ M)'
+Zero
+
+iii) P - M
+60 - 50
+10 students

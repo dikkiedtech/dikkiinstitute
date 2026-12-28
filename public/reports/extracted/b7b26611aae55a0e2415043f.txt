@@ -1,0 +1,175 @@
+Question 1: (a)
+Question 2: (b)
+Question 3: (d)
+Question 4: (b)
+Question 5: (a)
+Question 6: (b)
+Question 7: (a)
+Question 8: (a)
+Question 9: (C)
+Question 10: (A)
+Question 11: Given :- dr/dt => 3cm/s
+r => 10cm
+A => πr²
+dA/dt => 2πr dr/dt
+=> 2π x 10x3
+=> 60π Cm²/s Ans
+Question 12: f(x) => 2x²-3x
+f'(x) => 4x-3
+f'(x) > 0 | f'(x) < 0
+4x-3 > 0 | 4x-3 < 0
+4x > 3 | 4x < 3
+x > 3/4 | x < 3/4
+Number line from -∞ to +∞, with a point at 3/4. Interval (-∞, 3/4) is marked with '-', interval (3/4, +∞) is marked with '+'.
+Inc^n on (3/4, ∞)
+Dec^n on (-∞, 3/4)
+Question 13: Volume of a sphere => 4/3 πr³
+r => 10cm
+dA/dr => (4/3) x 3 πr²
+dA/dr => 4πr²
+dA/dr => 4π x 100
+dA/dr => 400π cm²
+Question 14: f(x) => log(cosx)
+f'(x) => (1/cosx) * -sinx
+f'(x) => -tanx
+Now, x ∈ (0, π/2)
+f'(x) => -ve
+So, f'(x) < 0
+And, In Ist Quadrant tanx is +ve but f'(x) => -ve
+So, Function is decreasing on x ∈ (0, π/2)
+Question 15: 6y => x³ + 2
+Given:- dy/dt => 8 dx/dt
+Now,
+6 dy/dt => 3x² dx/dt
+6(8 dx/dt) => 3x² dx/dt
+48/3 => x²
+x² => 16
+x => ±4
+Case 1 => +4 | Case 2 => -4
+x = 4 | x = -4
+y => 11 | y => -62/6 => -32/3
+Coordinates => (4, 11) | Coordinates => (-4, -32/3)
+Question 16: f(x) = 2x³ - 3x² - 36x + 7
+f'(x) => 6x² - 6x - 36
+For strictly inc^g f'(x) > 0
+6x² - 6x - 36 > 0
+6(x² - x - 6) > 0
+6[x² - 3x + 2x - 6] > 0
+6[x(x-3)+2(x-3)] > 0
+6[(x+2)(x-3)] > 0
+x+2 > 0 => x > -2.
+x-3 > 0 => x > 3
+for strictly dec^g f'(x) < 0
+6[(x+2)(x-3)] < 0
+x+2 < 0 => x < -2
+x-3 < 0 => x < 3
+Number line from -∞ to +∞, with points at -2, 3. Intervals are marked with signs: +, -, +.
+Inc^n on :- (-∞, -2) U (3, ∞)
+Dec^n on :- (-2, 3)
+Question 17: Given:-
+dx/dt => -5 cm/min
+dy/dt => +4 cm/min
+x => 8cm, y => 6cm
+(a) Perimeter => 2(x+y)
+dP/dt => 2(dx/dt + dy/dt)
+dP/dt => 2(-5+4)
+dP/dt => -2 cm/min Ans
+(b) area of rectangle => xy
+dA/dt => x dy/dt + y dx/dt
+=> 8x4 + 6(-5)
+=> 32-30
+=> 2 cm²/min
+Question 18: volume of cone => 1/3 πr²h
+dv/dt => 12 cm³/s
+Given :- h => 1/6 r or r=6h
+V => 1/3 π(6h)²h
+V => (36 πh³)/3
+dv/dt => 12π x 3h² dh/dt
+12 => 36 πh² dh/dt
+=> π(4)² dh/dt
+1/48 π => dh/dt
+dh/dt => 1/48 π cm/s
+Question 19: f(x) => x³ - 3x² + 4x
+f'(x) => 3x² - 6x + 4
+for inc^g
+f'(x) > 0
+3x² - 6x + 4 > 0
+x² - 2x + 4/3 > 0
+x² - 2x + 4/3 + 1 - 1 > 0
+x² - 2x + 1 + (4/3 - 1) > 0
+(x-1)² + 1/3 > 0
+Hence, f'(x) => +ve
+f'(x) > 0
+So, it is strictly inc^g on R
+Question 20: Section-D
+[Diagram of a right-angled triangle with hypotenuse 5m, vertical side y, horizontal side x]
+Given dx/dt => 2m/s
+Now, x² + y² => 5²
+x² + y² => 25
+25-x² => y²
+y => √25-x²
+dy/dt => (1/(2√25-x²)) * (-2x) * dx/dt
+=> (-2(4))/(√25-4²) * dx/dt
+=> -4/3 x 2
+=> -8/3 m/s
+Question 21: f(x) => (x+1)³(x-3)³
+f'(x) => (x-3)³ 3(x+1)² + (x+1)³ 3(x-3)²
+f'(x) => 3(x+1)²(x-3)³ + 3(x+1)³(x-3)²
+f'(x) => 3(x+1)²(x-3)² [x-3+x+1]
+f'(x) => 3(x+1)²(x-3)² [2x-2]
+f'(x) => 6(x+1)²(x-3)²(x-1)
+for strictly inc^n f'(x) > 0
+(x+1)² > 0 | (x-3)² > 0 | x-1 > 0
+x+1 > 0 | x-3 > 0 | x > 1
+x > -1
+for strictly dec^n f'(x) < 0
+(x+1)² < 0 | (x-3)² < 0 | x-1 < 0
+x < -1 | x < 3 | x < 1
+Number line from -∞ to +∞, with points at -1, 1, 3. Intervals are marked with signs: -, +, -, +.
+Inc^n on (-1, 1) U (3, ∞)
+Dec^n on (-∞, -1) U (1, 3)
+Question 22: f(x) => sin 3x
+f'(x) => 3 cos 3x
+Here, x ∈ [0, π/2]
+Here x is in Ist Quadrant where cos x is +ve. and f'(x) is also +ve value
+So, Function is strictly increasing in the interval (0, π/2) U (2π/3, π)
+and
+Strictly Decreasing on the Interval (π/2, π) U (π, 2π/3)
+because in these quadrants cos x is always negative.
+Question 23: Section-E
+R(x) => 3x² + 36x + 5
+C(x) => 2x² + 15x + 10
+P(x) => R(x) - C(x)
+i) x => 5 units
+R'(x) => 6x + 36
+=> 6(5) + 36
+=> 30 + 36
+=> 66 Ans
+ii) C'(x) => 4x + 15
+=> 4(5) + 15
+=> 20 + 15
+=> 35 Ans
+iii) x => 10 units
+R'(x) => 60 + 36
+=> 96
+C'(x) => 40 + 15
+=> 55 Ans
+P'(x) => R'(x) - C'(x)
+=> 96 - 55
+=> 41 Ans
+Profit is inc^g.
+Question 24: P(t) => -t³ + 9t² - 15t + 20
+i) P'(t) => -3t² + 18t - 15
+ii) 0 < t <= 10
+iii) t > 10
+P'(t) => -15
+t > 10
+P'(t) => -3x100 + 180 - 15
+=> -315 + 180
+=> -135
+Question 25: dV/dt = -3cm³/min
+θ => 30°
+i) V => 1/3 πr²h
+ii) r => √((3V)/(πh))
+iii) dV/dt => (2πrh/3) dh/dt
+=>

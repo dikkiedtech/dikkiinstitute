@@ -1,0 +1,102 @@
+Question 1: (b)✓
+Question 2: (c)✓
+Question 3: (a)✓
+Question 4: (b)✓
+Question 5: (a)✓
+Question 6: (c)✓
+Question 7: (a)✓
+Question 8: (b)✓
+Question 9: (a)✓
+Question 10: (a)✓
+Question 11: (d)✓
+Question 12: (a)✓
+Question 13: (b)✓
+Question 14: (c)✓
+Question 15: (a)✓
+Question 16: (d)✓
+Question 17: (a)✓
+Question 18: (d)✓
+Question 19: (a)✓
+Question 20: (c)✓
+Question 21: Quantization of charge states that charge on a body is always an integral multiple of 'e'. q = ne
+Question 22: NO ANSWER PROVIDED
+Question 23: [Electric Dipole moment]
+Electric dipole moment is a product of any charge and its distance 2a.
+P = q(2a)
+It is a Vector Quantity
+S.I Unit = C-m.
+Question 24: E = λ/2πε₀r = 2Kλ/r
+9x10⁴ = (2 x 9x10⁹ x λ) / 0.02
+λ = 10⁻⁷ C/m
+Question 25: NO ANSWER PROVIDED
+Question 26: (ii) A diagram of a single negative point charge with electric field lines pointing radially inward.
+(i) Two diagrams of single positive point charges, each with electric field lines pointing radially outward.
+Question 27: [Gauss Law-]
+It states that charge on a body q is a product of 1/ε₀ of an enclosed body.
+Φ = q/ε₀
+For a long straight wire.
+ACC To Gauss law ->
+Φ = ∫ E⃗ ⋅ ds⃗ = q_en / ε₀
+λ = q/l
+(q=λl)
+∫ E ds cos 0° = q/ε₀
+E ∫ ds = q/ε₀
+E x 2πrl = λl/ε₀
+E = λ / 2πε₀r
+Question 28: A diagram shows an electric dipole and a point on the equatorial line.
+E_eq = E_+q cos θ + E_-q cos θ
+E_eq = 2 E_+q cos θ
+E_eq = 2 x Kq/(√r²+a²)² x a/√r²+a²
+E_eq = 2 x Kq a / (r²+a²)(r²+a²)¹/²
+(2a x q = P)
+E_eq = 2 x Kqa / (r²+a²)³/²
+E_eq = PK/(r²+a²)³/²
+for a very short dipole.
+a >>> r
+E_eq = KP/r³
+Also, a boxed formula: E = F/q₀
+Question 29: A diagram of a square with charges at the corners. Top-left: 2μC, top-right: -5μC, bottom-left: 2μC, bottom-right: -5μC. The sides are 10cm long. A charge of qμc is at the center.
+Question 30: NO ANSWER PROVIDED
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED
+Question 34: (i) charges reside on outer surface, so enclosed Charge inside Cavity zero (E=0)
+(ii) zero.
+(iii) Electrostatic shielding
+(iv) +q
+Question 35: (i) Q=±ne
+(ii) negative
+(iii) qE = mg = q
+(iv) No because n = q/e = 0.32x10⁻¹⁹ / 1.6x10⁻¹⁹ = 0.2
+Which is not an integer
+Question 36: (i) zero
+(ii) μ = -P⃗ ⋅ E⃗ = -PE cos θ
+(iii) θ=0°
+(iv) W = μ(180°) - μ(0°) = PE - (-PE) = 2PE
+Question 37: (a) Gauss theorem states that charge 'q' on a body is a product of 1/ε₀ for an enclosed body.
+Φ = q/ε₀ or Φ = ∫ E⃗ ⋅ ds⃗ = q_enc / ε₀
+Question 38: (a) An object on electric field lines when applied on it gives the direction of it.
+Properties of EFL
+-> Electric field lines never intersect each other
+-> Tangent on electric field lines gives the direction of it.
+-> Two electric field lines never intersect each other.
+(b) [Electric field on axial Point]
+A diagram shows a dipole with charges +q and -q, and a point P on the axial line.
+E_+q = Kq/(r+a)² -> E_-q = -Kq/(r-a)²
+E_axial = Kq/(r+a)² - Kq/(r-a)²
+E_ax = Kq [ 1/(r+a)² - 1/(r-a)² ]
+E_ax = Kq [ (r-a)² - (r+a)² / (r+a)²(r-a)² ]
+E_ax = Kq [ r²+a²-2ar - r²-a²-2ar / (r+a)²(r-a)² ]
+= Kq [ -4ar / (r+a)²(r-a)² ]
+E_ax = -2a(q)(2Kr) / (r+a)²(r-a)²
+E_ax = -2KPr / (r+a)²(r-a)²
+For short dipole
+E_ax = -2KPr/r⁴
+E_ax = -2KP/r³
+Question 39: (a) Coulomb's Law
+Electrostatic force b/w two charges is directly proportional to the product of their charge's and inversely proportional to the square of distance 'r'.
+F ∝ q₁q₂
+F ∝ 1/r²
+F ∝ Kq₁q₂/r² -> F = Kq₁q₂/r²
+Vector form of coulomb law ->
+F⃗ = Kq₁q₂/r² r̂

@@ -1,0 +1,30 @@
+Question 1: Value of Universal Gravitational Constant is :- 6.67x10⁻¹¹
+Dimensional Formula :- M⁻¹L³T⁻²
+Question 2: Acceleration due to gravity :- Acceleration due to gravity is the acceleration of an object when its fall under freely earth gravitational pull. (g= approx. 9.8m/s²).
+Question 3: Escape Velocity - It is the minimum velocity from which we escape. another.
+Question 4: Kepler's first law :- Planets revolve around the sun in its eleiche orbit.
+Question 5: Everybody in the universe attracts every other body with some force. The force is directly propotional to the product of their masses & inversely propotional to the square of distance between them.
+F α m₁m₂
+F α 1/r²
+* Always attractive
+K= G m₁m₂/r²
+G = Universal Gravitational Constant
+(g= 6.67 x 10⁻¹¹) = Nm²/Kg²
+Dimensional Formula = M¹L¹T⁻²xL² - M⁻¹L³T⁻²/M²
+Question 6: Mass
+Weight
+Question 7: geostationary Satellites:- It is used for weather information. It completes its one revolution in 1 day.
+Polar Satellites:- It lies in the north south direction
+Question 8: NO ANSWER PROVIDED
+Question 9: NO ANSWER PROVIDED
+Question 10: Time period
+Time = Change
+dA/dt = dA/dt
+∫₀ᵗ(dA/dt)
+T = MLT/M
+Question 11: accⁿ due to gravity
+g = GM/(R+H)²
+g = GM/R²(1+H/R)²
+g = GM/R² x (1+H/R)⁻²
+g = GM/R² x 1-2H/R
+g = GM/R² x 1-2H/R

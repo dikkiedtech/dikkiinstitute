@@ -1,0 +1,184 @@
+Question 1: b) Sin⁻¹(1.50/1.33) ☑
+Question 2: a) f/2 ☑
+Question 3: a) wavelength decreases ☑
+Question 4: c) total internal reflection ☑
+Question 5: c) remain unchanged ☑
+Question 6: c) -50° ☑
+Question 7: b) -33.3 cm ☑
+Question 8: c) virtual, erect and diminished ☑
+Question 9: c) Total internal reflection ☑
+Question 10: a) closer to surface than it actually is ☑
+Question 11: d) Sin⁻¹(1/3) ☑
+Question 12: d) violet ☑
+Question 13: c) ☑
+Question 14: c) ☑
+Question 15: a) ☑
+Question 16: a) ☑
+Question 17: Necessary conditions for total internal reflection to take place are:
+1) The angle of incidence should be greater than the critical angles
+2) The light should travel from denser to a rarer medium.
+Question 18: depth = 80cm = 0.8m
+Area = πR²
+μ = 1/sinC
+1.33 = 1/sinC, C = sin⁻¹(1.33)
+In ΔPBC,
+tan C = BP/PC = R/0.8
+sinC/cosC = R/0.8
+sinC = 1/1.33 = R/BC
+cosC = 0.8/BC
+∴ sinC/cosC = (R/BC)/(0.8/BC) = R/0.8 = tanC
+R = tanC x 0.
+Area = πR² = 22/7 x tan²C x 0.64
+Area = 14.08 x tan²C ans.
+Question 19: angle of incidence
+∠KLE = angle of deviation
+∠FEG = angle of emergence
+∠IDH = angle of incidence.
+Question 20: 1/F = 1/f₁ + 1/f₂
+P combination = P₁ + P₂ ...
+Question 21: aμg = 1.5 f' = 20cm
+aμw = 1.33
+gμw = 1.5/1.33 = 1.50/1.33
+Question 22: μ = 1.5
+R = 20cm
+∴ f = 10cm
+ho = 5cm
+u = -15cm
+1/f = 1/v - 1/u
+1/10 = 1/v - 1/(-15) = 1/v + 1/15
+1/v = 1/10 - 1/15 = (3-2)/30
+V = +30 cm
+image will be formed 30 cms away from lens on the right hand side and image is virtual and enlarged and inverted.
+m = v/u = 30/-15 = -2
+hi/ho = -2
+hi = 5 x -2 = -10cm
+Question 23: let angle of min. deviation be δm
+for angle of deviation to be minimum,
+i=i' and r=r' — ①
+δ = i+i' - A
+δm = 2i - A
+i = (δm + A)/2
+similarly, A = r + r'
+but by eq. ①
+∴ A=2r => r=A/2
+by Snell's law, sin i / sin r = μ
+∴ putting values of i & r
+Sin((δm+A)/2) / Sin(A/2) = μ
+proved
+Question 24: m=3, u=u, v=V
+u' = (u-10) cm
+m=3
+Case ①:
+m=3 ∴ if m = 3
+u=u
+v=v v=3u
+1/f = 1/v - 1/u
+1/f = 1/3u - 1/u = (1-3)/3u = -2/3u
+f = -3u/2 ①
+Case ②
+1/f = 1/3u' - 1/(u-10)
+1/f = (u-10-3u)/(3u(u-10))
+f = -3u(u-10)/(2u+10)
+-3u(2u+10) = 2(-3u(u-10))
+2u+10 = -2(u-10)
+-6u² - 30u = -6u² + 60u
+1/f + 1/f = -3u(u-10)/(2u+10) - (-3u/2)
+2/f = [-6u(u-10) - (2u+10)(-3u)] / 2(2u+10)
+2/f = [-6u²+60u+6u²+30u] / 2(2u+10)
+2/f = 90u / 2(2u+10)
+f = 4u+20
+4u+20 = 45/u ans.
+Question 25: Real depth / apparent depth = μ
+sin i / sin r = μ (Snell's law)
+In Δ AOP, sin i = AP/OP
+In Δ AIP, sin r = AP/PI
+AP/OP / AP/PI = sin i / sin r = μ
+OP/PI = μ
+let assume A and P to be closer
+∴ AI = PI and AO = PO
+OP/PI = μ
+AO/AI = μ
+H/h = μ
+→ proved
+Question 26: image formed is virtual, inverted and enlarged.
+Question 27: In ΔODC, α+β = i — ①
+In ΔDCI, r+γ = β
+r = β-γ — ②
+assuming, C & D are close,
+so α, β, γ, i and r angles are very small.
+∴ sin i / sin r = μ₂/μ₁
+i/r = μ₂/μ₁
+(α+β)μ₁ = (β-γ)μ₂
+αμ₁ + βμ₁ = βμ₂ - γμ₂
+αμ₁ + γμ₂ = βμ₂ - βμ₁
+αμ₁ + γμ₂ = β(μ₂ - μ₁)
+sinθ ≈ θ ≈ tanθ
+α = DP/OP , β = DP/PC , γ = DP/PI
+μ₁(DP/OP) + μ₂(DP/PI) = DP/PC (μ₂-μ₁)
+μ₁/OP + μ₂/PI = (μ₂-μ₁)/PC
+μ₁/-u + μ₂/v = (μ₂-μ₁)/R
+μ₂/v - μ₁/u = (μ₂-μ₁)/R
+Question 28: Lateral shift is the shift in the light ray's expected motion due to the change or diff. in the refractive indexes of two mediums.
+sin i / sin r = μ (by snell's law)
+In ΔANB, AN/AB = cos r
+AB = t/cos r
+In ΔABM; BM/AB = sin(i-r)
+l / (t/cos r) = sin(i-r)
+l = t . sin(i-r) / cos r
+δ = t sin(i-r) / cos r
+Proveβ
+Question 29: (i) A mirage occurs on a hot summer as on that day total internal reflection can occur due to air becoming or atmosphere a rarer medium.
+(ii) μ = 1/sinC
+(iii) aμcore = 1.52
+aμcladding = 1.48
+SinC = 1.52/1.48
+SinC = 1.03
+∴ C = Sin⁻¹(1.03)
+C ≈ 90° approximately.
+Question 30: (i) violet
+(ii) dispersion of light
+(iii) No, dispersion won't occur, refractive index is higher as wavelength is shorter and violet colour reflects quickly.
+Question 31: a) u < 0
+V is positive if convex mirror/lens
+V is negative if concave mirror/lens
+f is negative in concave
+f is positive in convex
+b) 1/v - 1/u = 1/f
+In first refraction,
+c) R = 20cm
+f = 10cm = 0.10m
+μ = 1.5
+P = ?
+P = 1/f = 1/0.10 = 100/10 = 10D ans.
+Question 32: a) 1/F = 1/f₁ + 1/f₂
+1/f = 1/4D₁ - 1/4D₁ + 1/4D₂
+b) u = -40cm
+f = 30cm
+1/f = 1/v - 1/u
+1/30 = 1/v - 1/(-40) = 1/v + 1/40
+1/v = 1/30 - 1/40 = (4-3)/120
+v = +120 cm
+m = -v/u = -120/-40 = -3
+image = inverted, virtual and
+Question 33: a) In ΔODC, α+β=i
+In ΔDCI, r+γ=β
+r=β-γ
+assume C & D are close,
+so α, β, γ, i and r angles are very small.
+sin i / sin r = μ₂/μ₁
+i/r = μ₂/μ₁
+(α+β)μ₁ = (β-γ)μ₂
+αμ₁ + βμ₁ = βμ₂ - γμ₂
+αμ₁ + γμ₂ = βμ₂ - βμ₁
+sinθ ≈ θ ≈ tanθ
+α=DP/OP, β=DP/PC, γ=DP/PI
+μ₁(DP/OP) + μ₂(DP/PI) = DP/PC (μ₂-μ₁)
+μ₁/OP + μ₂/PI = (μ₂-μ₁)/PC
+μ₁/-u + μ₂/v = (μ₂-μ₁)/R
+μ₂/v - μ₁/u = (μ₂-μ₁)/R
+b) d = 15cm
+r = 15cm / 2
+aμw = 4/3
+μ = 1/sinC
+∴ C = sin⁻¹(4/3)
+It gets focused in upwards direction.

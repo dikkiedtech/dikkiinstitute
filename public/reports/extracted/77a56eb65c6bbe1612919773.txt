@@ -1,0 +1,47 @@
+Question 1: (a) ✓
+Question 2: (d) ✓
+Question 3: (b)
+Question 4: (d) ✓
+Question 5: NO ANSWER PROVIDED
+Question 6: (b)
+(3,0,5) or (0,4,0)
+(0,-2,0) or (0,10,0)
+Question 7: A(2,3,5) B(4,3,1)
+Distance = √(x₂-x₁)² + (y₂-y₁)² + (z₂-z₁)²
+= √(2)² + (0)² + (-4)² = √20
+Dist= 2√5 unit
+Question 8: Show That Points A(-2,3,5), B(1,2,3) and C(7,0,-1) are co-linear.
+To Be Colinear, AB + BC = AC
+AB = √(3)² + (-1)² + (-2)² = √14 unit
+BC = √(6)² + (-2)² + (-4)² = √56 = 2√14 unit
+AC = √(9)² + (-3)² + (-6)² = √126 = 3√14 unit
+AB + BC = AC
+√14 + 2√14 = 3√14 | They are colinear
+3√14 = 3√14
+Question 9: Find The Co-ordinates of Point on z-Axis which is equidistant From Points P(1,5,7) and Q(5,1,-4)
+P(1,5,7) O•(0,0,z) Q•(5,1,-4)
+SBS
+(1)² + (5)² + (7-z)² = (-5)²+(-1)²+(z-4)²
+(7-z)² = (z-4)²
+49 + z² - 14z = z² + 16 - 8z
+49-16 = -8z + 14z
+33 = 6z (z = 11/2)
+Question 10: NO ANSWER PROVIDED
+Question 11: (d)
+Show That Points P(-1,2,1) Q(1,-2,5) R(4,-7,8) and S(2,-3,4) are The Vertices of Parallelogram
+[A drawing of a parallelogram with vertices labeled P(-1,2,1), S(2,-3,4), R(4,-7,8) and Q(1,-2,5)]
+* PQ = √(2)² + (-4)² + (4)² = √36 = 6 unit
+* RS = √(2)² + (-4)² + (4)² = √36 = 6 unit
+* RQ = √(3)² + (-5)² + (3)² = √44 = 2√11
+* SP = √(3)² + (-5)² + (3)² = √44 = 2√11
+* PQ = RS
+opposite Side are equal !
+* RQ = SP
+* opposite Side are equal !
+Question 12: NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: Case Study !
+[A drawing of a rectangle in a coordinate plane. The bottom-left corner is at origin (0,0). The bottom edge is 12m long along the x-axis. The left edge is 8m long along the y-axis. Text indicates "Height = 10m".]
+(I) (6,4,10)
+(II) (12,8)
+(III) 6 metre

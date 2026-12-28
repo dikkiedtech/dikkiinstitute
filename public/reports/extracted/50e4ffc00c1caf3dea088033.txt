@@ -1,0 +1,248 @@
+Question 1: i²⁰²⁶ + i²⁰²⁷
+i²⁰²⁶ → 4√2026|506
+      20
+      x26
+      24
+       2  → i²
+i²⁰²⁷ → 4√2027|506
+      20
+      x27
+      24
+       3  → i³
+i² + i³ → -1 - i
+i² = -1
+i³ = -i
+-1 - i Answer!
+
+Question 2: Multiplicative Inverse
+z = 3-4i
+Multiplicative Inverse = 1/z
+1/(3-4i) x (3+4i)/(3+4i) = (3+4i)/((3)²-(4i)²) = (3+4i)/(9-16i²) = (3+4i)/(9+16) = (3+4i)/25 Answer!
+i²=-1
+
+Question 3: (1-i)⁴ in standard form.
+((1-i)²)²
+i²=-1
+(1²+i²-2i)² → (1-1-2i)²
+(0-2i)²
+(-2i)² → 4i² → -4 Answer!
+a+ib -> -4+0i, Answer!
+
+Question 4: x+iy → (3+5i)/(2-3i)
+i²=-1
+(3+5i)/(2-3i) x (2+3i)/(2+3i) → (6+9i+10i+15i²)/((2)²-(3i)²) → (6+9i+10i-15)/(4+9) = (-9+18i)/13
+(-9+19i)/13
+Real part = -9/13 Answer
+
+Question 5: Conjugate of x=1/(2+i)
+i²=-1
+1/(2+i) x (2-i)/(2-i) = (2-i)/((2)²-(i)²) = (2-i)/(4-(-1)) = (2-i)/(4+1) = (2-i)/5
+Conjugate → (2+i)/5 Answer!
+
+Question 6: x²+25=0
+x²=-25
+x²+25=0
+x²=(-5)²i² 1-25=-x²
+(5)²=(-x)²
+-5i = x Answer!
+
+Question 7: z = -5+12i
+Modulus a+ib = √a²+b²
+i²=-1
+√(-5)²+(12)²
+√25+144
+√169 → 13 Answer!
+
+Question 8: 3x-2+i(5x-10)=0
+3x-2+5xi-10i=0
+Real
+3x-2=0
+3x=2
+x=2/3
+Imaginary
+5x-10=0
+5x=10
+x=2
+2 Answer!
+
+Question 9: a+ib = (5+√2i)/(1-√2i)
+Section-B
+i²=-1
+(5+√2i)/(1-√2i) x (1+√2i)/(1+√2i) = (5+5√2i+√2i+2i²)/((1)²-(√2i)²) → (5+6√2i-2)/(1+2)
+= (3+6√2i)/3
+= 3(1+2√2i)/3
+a+ib. = 1+2√2i Answer!
+
+Question 10: (x-iy)(3+5i)
+Conjugate of -6-24i = -6+24i
+3x+5xi-3iy-5i²y
+3x+5xi-3iy+5y = -6+24i
+Real part
+3x+5y=-6
+5y=-6-3x
+y=(-6-3x)/5
+Imagery part
+5x-3y=24
+5x=24+3y
+x=(24+3y)/5
+putting value of y.
+x = (24+3(-6-3x))/5
+5x = (120+3(-6-3x))/5
+25x = 120-18-9x
+25x+9x = 102
+34x=102
+x=102/34 = 51/17 = 3
+x=3
+Now y = (-6-3x)/5
+put x=3
+y = (-6-3(3))/5 = (-6-9)/5 = -15/5 = -3 Ans
+x=3
+y=-3
+
+Question 11: [i¹⁸ + (1/i)²⁵]³
+i¹⁸ → 4√18|4
+      -16
+        2 → i²
+i²⁵ = 4√25|6
+      24
+       1 → i¹
+[i² + 1/i²⁵]³ → [i² + 1/i]³ → [-1 + 1/i * i/i]³ → [-1+i/i²]³ → [-1+i/-1]³ → (-1-i)³
+Now,
+-(1+i)³
+a³+3a²b+3ab²+b³
+(1)³+3(1)²(i)+3(1)(i²)+(i)³
+1+3i+3i²+i³
+1+3i-3-i → 2i-2 → 2(i-1) Answer!
+
+Question 12: (1+i)/(1-i) - (1-i)/(1+i)
+i²=-1
+(1+i)/(1-i) x (1+i)/(1+i) → (1+i)²/(1²-i²) → (1²+i²+2i)/(1-(-1)) → (1-1+2i)/(1+1) → 2i/2 → i
+(1-i)/(1+i) x (1-i)/(1-i) → (1-i)²/(1²-i²) → (1²+i²-2i)/(1-(-1)) → (1-1-2i)/(1+1) → -2i/2 → -i
+i-[-i] → i+i → 2i
+Modulus → √a²+b²
+a+ib → 0+2i
+√0²+(2i)² = √4i² → √-4 → 2 Answer!
+
+Question 13: √2x²+x+√2 = 0
+√2x²+2x-x+√2=0
+√2x(x+√2) 1(x+√2)
+(√2x+1)(x+√2)
+x=-1/√2
+x=-√2
+
+Question 14: Multiplicative Inverse
+(2+√3i)²
+z = 1/(2+√3i)²
+i²=-1
+1/((2)²+(√3i)²+(2√3i)) → 1/(4-3+2√3i)
+(1/(1+2√3i)) x (1-2√3i)/(1-2√3i) = (1-2√3i)/(1²-(2√3i)²) = (1-2√3i)/(1-12i²) → (1-2√3i)/(1+12)
+(1-2√3i)/13 Answer!
+
+Question 15: x₁=2-i x₂=1+i
+|(x₁+x₂+1)/(x₁-x₂+1)|
+|(2-i+1+i+1)/(2-i-1-i+1)| => 4/(2-2i) => 4/(2(1-i)) = 2/(1-i)
+2/(1-i) x (1+i)/(1+i) => (2+2i)/((1)²-i²) => (2+2i)/(1+1) → 2(1+i)/2
+|1+i|
+√(1)²+(i)² → √1+(-1)² → √1-1 → 0 Ans.
+
+Question 16: a+ib = (x+i)²/(2x²+1) T.P.→ a²+b²=(x²+1)²/(2x²+1)²
+Taking Conjugate On Both Sides.
+(a+ib)(a-ib) = ((x+i)²(x-i)²)/((2x²+1)²(2x-1)²)
+i²=-1
+a²-aib+aib-i²b²
+a²+b² = (x²-i²)²/((2x²)²-(1)²)
+a²+b² = (x²+1)²/(2x²-1)² Answer
+
+Question 17: (x+iy)³ = u+iv T.P.→ u/x + v/y = 4(x²-y²)
+(x+iy)³=u+iv
+(a+b)³ a³+3a²b+3ab²+b³
+x³+3x²iy+3xi²y²+i³y³
+x³+3x²yi-3xy²-iy³ = u+iv
+Taking Real part.
+x³-3xy²=u
+x(x²-3y²)=u
+x²-3y²=u/x ①
+Taking Imagery part
+3x²y-y³=v
+y(3x²-y²)=v
+3x²-y²=v/y ②
+Now adding both eq. ① & ②
+x²-3y²+3x²-y² = u/x+v/y
+4x²-4y²=u/x+v/y
+4(x²-y²) = u/x+v/y Hence prooved!
+
+Question 18: 27x²-10x+1=0
+b²-4ac
+(-10)²-4x27x1
+100-108x1
+100-108
+d = -8
+x = (-b-√d)/2a → (-(-10)-√8)/54 → (+10-2√2)/54 → 2(5-√2)/54 → (5-√2)/27
+x = (-b-√d)/2a → (-10-√-8)/(2x27) → (-10-2√2i)/54 → -(5+√2i)/27
+(5-√2)/27
+
+Question 19: NO ANSWER PROVIDED
+
+Question 20: (3-2i)(2+3i)/(1+2i)(2-i) = a+ib
+i²=-1
+(6+9i-4i-6i²)/(2-i+4i-2i²) => (6+5i+6)/(4+3i) = (12+5i)/(4+3i) x (4-3i)/(4-3i)
+(48-36i-52i+39i²)/(4²-(3i)²) => (48-36i-52i-39)/(16+9) => (-88i+9)/25
+a+ib = (9-88i)/25
+
+Question 21: |1-i|^x = 2^x
+Modulus
+√(1)²+(-i)²
+√1²-(-1) = √1+1 = 2
+2^x = 2^x
+The no. will be = 1 Answer!
+
+Question 22: If (1+i)z=(1-i)z̄ is imagery no.
+show. z is purely imagery no.
+(1+i)z=(1-i)z̄
+Taking conjugate.
+(1+i)(1-i)z=(1-i)(1+i)z̄
+z(1²-i²)=(1²-i²)z̄
+(2)z=(2)z̄
+z=z̄
+And we can let any no in the z & it's z̄ will also be same.
+
+Question 23: ((1+i)x-2i)/(3+i) + ((2-3i)y+i)/(3-i) = i
+(x+xi-2i)/(3+i) + (2y-3yi+i)/(3-i) = i
+((x+xi-2i)/(3+i))x((3-i)/(3-i)) + ((2y-3yi+i)/(3-i))x((3+i)/(3+i)) = i
+(3x-ix+3xi-xi²-6i+2i²)/(9+1) + (6y+2yi-9yi-3yi²+3i+i²)/(9+1) = i
+(4x+2xi-6i-2)/10 + (9y-7yi+3i-1)/10 = i
+(4x-2xi-6i-2+9y-7yi+3i-1)/10 = i
+(4x-2xi-3i-3+9y-7yi)/10 = i
+Real part
+(4x+9y-3)/10=0
+4x+9y=3
+4x=3-9y
+x=(3-9y)/4
+Imaginary part
+(-2x-3-7y)/10 = 1
+-2x-7y=10+3
+-2x-7y=13
+putting value of x
+-7y=10+2x
+-7y = 10+2((3-9y)/4)
+-7y = 20+3-9y/2
+-14y = 23-9y
+-14y+9y=23
+-5y=23 y=-23/5
+x = 3-9(-23/5)/4
+x = (3+207)/20 = 210/20 => 21/2
+
+Question 24: Σ(i^k + i^(k+1)) for k=1 to 13
+= (i^k+i^(k+1))
+i⁰+i²
+i⁰+(-1) => i-1 Answer!
+
+Question 25: a) |z₁+z₂|²+|z₁-z₂|²=2(|z₁|²+|z₂|²)
+z₁=a+ib z₂=c+id
+|a+ib+c+id|² + |a+ib-c-id|²
+(√(a+ib)²+(c+id)²)² + (√(a+ib)²-(c+id)²)²
+(√a²+b²+c²+d²)² + (√a²+b²-c²-d²)²
+a²+b²+c²+d² + a²+b²-c²-d²
+2a²+2b²
+2(a²+b²) 2|z₁|²
+∴ 2(|a+ib|² + |c+id|²) -> ∴ 2(|z₁|²+|z₂|²) Answer

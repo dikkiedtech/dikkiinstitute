@@ -1,0 +1,53 @@
+Question 1: (D)
+Question 2: (A)
+Question 3: (A)
+Question 4: (C)
+Question 5: (A)
+Question 6: (B)
+Question 7: (C).
+Question 8: (C)
+Question 9: (C)
+Question 10: (D)
+Question 11: (B)
+Question 12: (C)
+Question 13: (B)
+Question 14: (A)
+Question 15: (A)
+Question 16: (A).
+Question 17: Henry's Law :-
+Henry's Law states that the pressure is directly proportional to the Solubility.
+p ∝ solubility
+p = Kₕ S
+Kₕ represents Henry's constant.
+* Practical application of Henry's Law :-
+when scuba divers move deep in the sea they feel more pressure. More they go deep they feel more pressure.
+Question 18: NO ANSWER PROVIDED
+Question 19: Lanthanoid Contraction :-
+Lanthanoids show a steady decrease in atomic and ionic radii across the 4f series due to poor shielding by 4f electrons, this is known as Lanthanoid contraction.
+-> One major consequence of it is :-
+Lanthanoid contraction causes Zr and Hf to have nearly identical atomic radii.
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: Using Valence Bond Theory (VBT).
+* Hybridisation of [Ni(CN)₄]²⁻ is Sp³.
+* geometry of [Ni(CN)₄]²⁻ is Tetrahedral
+* magnetic behaviour of [Ni(CN)₄]²⁺ is
+Question 26: (a) Haloarenes are less reactive towards nucleophilic substitution reaction than haloalkanes because of steric and electronic factors.
+(b) Phenols is more acidic than ethanol because in Phenol Alcohol(-OH) is attached to benzene ring which contain 6 Carbons in a ring and in Ethanol alcohol (-OH) is attached to only two carbon chain.
+Question 27: (a) Benzaldehyde to acetophenone :-
+(b) ~~Ethanoic acid to methanamine~~
+(b) Ethanamine to ethanol :-
+CH₃-CH₂-NH₂ -> CH₃-CH₂-OH
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) The electrode acts as the anode is
+The electrode acts as the cathode is
+(ii) The overall cell reaction of a hydrogen-oxygen fuel cell :-
+(iii) Two advantages of fuel cells over conventional thermal power plants/batteries :-
+* They convert the energy of combustion of fuels like hydrogen, methane or methanol directly into electrical energy with high efficiency.
+* Minimal pollution.
+Question 30: (i) Aldehydes are generally more reactives than ketones towards nucleophilic addition due to both steric and electronic factors.
+(ii) The chemical equation for the Aldol Condensation of ethanal (CH₃CHO) :-
+(iii) CH₃COOH > FCH₂COOH > ClCH₂COOH

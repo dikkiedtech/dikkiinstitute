@@ -1,0 +1,175 @@
+Question 1: In 1820, Oersted discovered that the current carrying conductor produces a magnetic field, then the magnetic compass needle deflect
+Question 2: The Lorentz force given by:
+F = q (E + (VXB)
+Where q is charge, E is Electric field, v is the velocity of the charge and B is the magnetic field.
+Question 3: The magnetic force experienced by a moving charge is equal to zero:
+(i) The change in charge (V=0).
+(ii) The change in the velocity vector and the magnetic field in a moving direction is equal to zero.
+Question 4: The magnetic field has no work done on moving charged particle because:
+W = F x dS
+W = Fds Cos 90°
+W=0
+Question 5: (a) This path is circular path.
+(b) This path is helical path (or helix)
+Question 6: The direction of the magnetic force is perpendicular to the straight current carrying conductor placed in a uniform magnetic field. It is used by Right hand thumb rule and Flemming's Left hand Rule.
+Question 7: Magnetic Dipole moment: Magnetic Dipole moment is defined as the number of turns in the loop and current (I) flows through the planar loop and it enclosed by the Area (A).
+τ = iA
+Its SI unit is Ampere-meter square or Joule per tesla (JT⁻¹).
+Question 8: The role of a radial magnetic field ensures that the plane of the coil remains parallel. This keeps the magnetic field, it maintaing constant and maximum torque deflects.
+Question 9: A moving coil galvanometer converted into an ammeter by connecting the low resistance called shunt resistance is to the parallel.
+Question 10: The resistance of an ideal voltmeter is high because the galvanometer is connected to parallel and the value of potential difference is unchanged.
+Question 11: Biot-Savart Law:
+According to this law, the magnitude of the magnetic field dB is directly proportional to the current element dl and inversely proportional to the square of distance r.
+Its directions and perpendicular to the plane Containing dl and r.
+In vector notation:
+dB = (μ₀/4π) * (idl x r̂) / r²
+Or Magnitude;
+dB = (μ₀/4π) * (idlsinθ) / r²
+μ₀/4π = 10⁻⁷ Tesla meter / Amper = Tm/A
+Question 12: Magnetic field: Produced by a vector source, namely the current element (idl). The current element and displacement vectors are perpendicular.
+Electric field: Produced by a scalar source, namely the charge (q), it is joined by field point and a source of electric force.
+Question 13: Ampere Circuital's law: Where the circulation of ∫B.dl along the plane bounded by the µ₀ times the total current carrying loop provided the
+∫B.dl = µ₀ x I enclosed
+Where I is the net current.
+Question 14: • Parallel wires: Wire I is along the same direction as wire II. Wire II has force on side of wire I so, they attract each other.
+• Antiparallel wires: Wire I and wire II has opposite directions in the parallel wires carrying current then, they repel each other because of forces point away from each other.
+Question 15: Current sensitivity is defined as the deflection produced by a galvanometer.
+Current Sensitivity ϕ/I = NAB/k
+Where N is the number of turns.
+A is the Area of loop
+B is the magnetic field
+k is the torsional constant of the spring.
+It can be increased by:
+(i) Increase the n number of loops.
+(ii) Increase in the magnetic field, and connected permanent magnet or Soft iron Core.
+(iii) Decrease the k of the loop then it is increased.
+Question 16: Current sensitivity is ϕ, if we doubled the number of turns and torsional constant of the loop.
+Given Voltage Sensitivity: R -> 2(R)
+ϕ/V = NAB/kR
+If we doubled:
+ϕ/V = (2N)AB / k(2R)
+ϕ/V = NAB/kR
+In this factor 2 is cancel out from each other, So, the increase in current sensitivity does not increase the voltage sensitivity it remains unaffected.
+Question 17: Shunt: So shunt is a low-resistance value device.
+It is connected in parallel to galvanometer into an ammeter because:
+(i) It bypasses the majority of the current, and the galvanometer is sensitive and it has a higher resistance so, shunt is connected because it has a low resistance.
+(ii) These overcome is essential for the value of current remains unaffected.
+Question 18: dB' = (µ₀/4π) * (i dl x r) / r³
+dB = (µ₀/4π) * (idl sin 90° x r) / r³
+dB = (µ₀/4π) * idl / r²
+B_net = ∫dBsinθ
+B_net = ∫(µ₀/4π) * (idl/r²) * (R / √(R²+x²))
+B_net = ∫(µ₀/4π) * (i dl R) / (r² √(R²+x²))
+B_net = (µ₀ i R) / (4π r² √(R²+x²)) ∫dl
+B_net = (µ₀ i R / (4π r² √(R²+x²))) * 2πR
+r = √(R²+x²)
+B_net = (µ₀ i R * 2πR) / (4π (R²+x²) (√(R²+x²)))
+B_net = (µ₀ i R²) / (2(R²+x²)³/²)
+If n loops present then:
+B_net = (µ₀ i R² x N) / (2(R²+x²)³/²)
+B_net = (µ₀ N i R²) / (2(R²+x²)³/²)
+B_net = (µ₀ N i R²) / (2(R²+x²)³/²)
+B_net = (µ₀ N i R²) / (2 R³)
+B_net = (µ₀ N i) / (2R)
+The direction of the magnetic field can be calculated by using Right hand thumb rule.
+Question 19: Using Ampere circuital's law:
+∫B.dl = µ₀ x I_enclosed.
+∫Bdl Cosθ = µ₀ x i
+∫Bdl cos 0° = µ₀ x i
+B∫dl = µ₀ x i
+B x 2πR = µ₀ x i
+B = (µ₀ i) / (2πR)
+B ∝ i (Directly proportional)
+B ∝ 1/r (Inversely proportional)
+Question 20: B₂₁ = Magnetic field at wire II due to wire I.
+B₂₁ = (µ₀ i₁) / (2πr)
+F₂₁ = i l x B
+F₂₁ = i l B Sin 90°
+F₂₁ = i₂ l₂ x (µ₀ i₁) / (2πr)
+F₂₁ = (µ₀ I₁I₂) / (2πr)
+One Ampere is defined as the metre apart in vacuum. And its SI unit is equal to 2x10⁻⁷ Newtons per metre.
+Question 21: Working principle: Current carrying conductor produces a magnetic field, it experiences torque, the magnitude of coil is equal to the rotater about a fixed axis in uniform magnetic field.
+Construction: Galvanometer consists of a
+Working principle: Current carrying conductor produces a magnetic field, it experiences a torque.
+Construction: Galvanometer consists of a rectangular coil of an insulated wire wound on an aluminium frame. It consists of a fixed axis rotates and a uniform magnetic field.
+Role of the soft iron core: (i) It is a ferromagnetic, and it connects a parallel to the moving coil galvanometer. (ii) It ensures that the plane of the coil remains parallel and this keeps the maintain a Constant B.
+Question 22: (a) An Ammeter:
+A galvanometer can be converted into an ammeter by connects a low resistance value shunt in the coil.
+It maintains the value of the current in the coil, galvanometer has a high resistance whereas it maintains the current by connecting low resistance device in the coil.
+V_AB = Potential difference b/w A&B.
+V_AB = I_g x G - (I)
+V_nB = (I-I_g)S - (II)
+I_g x G = (I-I_g)S
+S = (I_g G) / (I-I_g)
+(b) A voltmeter:
+Voltmeter has high resistance in the galvanometer. An ideal voltmeter has high resistance because of the value of potential difference remains unchanged. The galvanometer has to be converted into an voltmeter has high resistance.
+V = (I-I_g)xG
+V = IR (By ohm's law)
+Question 23: (a) dB = (µ₀/4π) * (i dl x r) / r³
+dB = (µ₀/4π) * (idl x r sin 90°) / r³
+dB = (µ₀/4π) * idl / r²
+B_net = ∫dBsinθ
+B_net = ∫(µ₀/4π) * (idl/r²) * (R/√(R²+x²))
+B_net = ∫(µ₀/4π) * (i d l R) / (r²√(R²+x²))
+B_net = (µ₀ i R / (4π r² √(R²+x²))) ∫dl
+B_net = (µ₀ i R / (4π r² √(R²+x²))) * 2πR
+B_net = (µ₀ i R * 2πR) / (4π (R²+x²)(√(R²+x²)))
+B_net = (µ₀ i R²) / (2(R²+x²)³/²)
+(b) From this result:
+Let x=0
+B_net = (µ₀ i R²) / (2 R³)
+It is magnetic field at the centre of the loop.
+Question 24: (a) Solenoid: A Solenoid consists of a long wire in a circular path.
+• Qualitatively Explanation: Outside field is Zero because the outside the solenoid tightly wound.
+• Inside field is strong and uniform because the current flows in the solenoid.
+(b) Derivation:
+∫B.dl = µ₀ x i_enclosed
+∫B.dl = µ₀ x [total current flow through the circuit]
+∫B.dl = µ₀ x [∫(from A to B) B.dl + ∫(from B to C) B.dl + ∫(from C to D) B.dl + ∫(from D to A) B.dl]
+Diagram:
+AB -> || B -> θ=0°
+CD -> || B -> θ=180°
+BC -> ⊥ B -> θ=90°
+DA -> ⊥ B -> θ=90°
+∫(from A to B) B.dl = µ₀ Bdl
+∫(from A to B) B.dl = Bl
+∫(from A to B) B.dl = Bh
+∫B.dl = Bh
+let the no. of loops / unit length = nh
+B.l = µ₀(nl) i
+B = µ₀ n i
+Question 25: (a) Derivation:
+dB = (µ₀/4π) * (i dl x r) / r³
+dB = (µ₀/4π) * (i dl x r sin 90°) / r³
+dB = (µ₀/4π) * idl / r²
+B_net = ∫dBsinθ
+B_net = ∫(µ₀/4π) * (idl/r²) * (R/√(R²+x²))
+B_net = (µ₀ i R / (4π r² √(R²+x²))) ∫dl
+B_net = (µ₀ i R / (4π r² √(R²+x²))) * 2πR
+r = √(R²+x²)
+B_net = (µ₀ i R * 2πR) / (4π (R²+x²) (√(R²+x²)))
+B_net = (µ₀ i R²) / (2(R²+x²)³/²)
+B_net = (µ₀ i R²) / (2(R²+x²)³/²)
+Analogue for electric Dipole:
+B_net = (µ₀ i R²) / (2(x²+R²)³/²)
+In this x² >> R, R², it can be ignored in the denominator
+B_net = (µ₀ i R²) / (2x³)
+B_net = (µ₀ i π R²) / (2π x³) = (µ₀ i A) / (2π x³)
+B_net = (µ₀ 2M) / (4π x³)
+Electric Dipole E ≈ (1/4πε₀) * (2p/x³)
+(b) Derivation:
+F = i l x B
+F = ilBsin90°
+F = ilB
+τ = r x F
+τ = rFsinθ
+τ = rFsin90°
+τ = r x F
+τ = τ₁ + τ₂
+τ = τ₁ + τ₂
+τ = (a/2) x ibB + (a/2) x ibB
+τ = ibB (a/2 + a/2)
+τ = i(axb) x B
+τ = iAB
+If n loops present then:
+τ = niAB

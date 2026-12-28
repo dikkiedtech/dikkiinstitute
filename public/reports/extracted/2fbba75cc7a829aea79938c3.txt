@@ -1,0 +1,67 @@
+Question 1: CH₃-NH-²CH(CH₃)-³CH₂-¹CH₃
+IUPAC Name -> N-Methyl Propan-2-amine. Ans.
+Question 2: CH₃NH₂ -> (CH₃)₃N -> (CH₃)₂ NH
+CH₃-NH₂ > CH₃-NH-CH₃ > CH₃-N(CH₃)-CH₃
+Question 3: Reagent Name which is used in Hinsberg's test is C₆H₅SO₂Cl
+aryl sulphonate chloride or
+Question 4: When a primary amine, is heated which chloroform it produces Foul smell.
+Question 5: Aniline + Br₂ -> 2,4,6-tribromoaniline
+This reaction is called Bromination.
+Question 6: Primary amines having highly boiling point than tertiary due to "hydrogen bonding".
+Hydrogen bonding in primary amines is much higher than tertiary amine wherefore boiling point in primary amine is higher.
+Question 7: Nitrobenzene --(Sn/HCl)--> Aniline
+Question 8: [ Hoffmann Bramide degradation ]
+R-C(=O)-NH₂ + Br₂ + NaOH -> R-NH₂ + 2H₂O + NaBr
+Amide Amine
+The number of carbon atoms in primary amine product Compare to the reactant amine because in product formation one Carbon atom is reduced. Therefore there is difference in Carbon atom.
+Question 9: (a)
+Question 10: (a)
+Question 11: C₆H₅NH₂ + CHCl₃ + 3KOH -> C₆H₅NC + 3KCl + 3H₂O
+Question 12: (i) Amines are basic in nature because it produces OH⁻ ion when dissolving in water.
+(ii) NO ANSWER PROVIDED
+Question 13: NO ANSWER PROVIDED
+Question 14: C₆H₅NH₂ < (C₂H₅)₂NH < C₂H₅NH₂
+Question 15: (i) (Carbylamine reaction)
+R-C(=O)-Cl + R
+R-NH₂ + CHCl₃ + 3KOH -> R-C≡N + 3KCl
+# It is also known as isocynite Test
+(ii) (Diazotisation)
+Aniline --(NaNO₃+HCl, 273K)--> Benzene diazonium chloride (R-N₂⁺Cl⁻)
+In this reaction there is a formation of salt.
+Question 16: (a)(i) Aniline + CHCl₃ + 3KOH --(Δ)--> Phenyl isocyanide
+isocynite
+It is known as isocynite Test.
+(iii) CH₃-C(=O)-NH₂ + Br₂ + 4NaOH -> CH₃-NH₂ + 2H₂O + °NaBr
+Question 17: (ii) Acetylation of aniline reduces its activation effect value to the formation of 1° Amine.
+(iii) CH₃NH₂ is more basic than C₆H₅NH₂ in an aqueous solution because it is easily soluble in water.
+Question 18: Nitrobenzene --(Fe/HCl)--> A --(NaNO₃+HCl, 273K)--> B --(H₂O)--> Phenol
+A = Aniline
+B = diazonium salt
+Question 19: (i) R-C(=O)-Cl
+Benzoyl chloride + R-NH₂ -> N-alkylbenzamide
+(ii) Aniline --(NaNO₃+HCl, 273-278K)--> Benzene diazonium chloride (RN₂⁺Cl⁻) + NaCl
+Diazonium Salt
+(iii) Aniline + Br₂ -> 2,4,6-tribromoaniline
+Question 20: (i) NH₃ < C₂H₅NH₂ < (C₂H₅)₂NH < (C₂H₅)₃N
+(ii) C₂H₅NH₂ > C₂H₅OH > (CH₃)₂NH
+(*) C₆H₅NH₂ > C
+(iii) C₆H₅N(H)CH₃ > (C₂H₅)₂NH > C₆H₅NH₂
+Question 21: (C₆H₅)₃N < (C₂H₅)₂NH &
+Question 22: (Ammonolysis reaction)
+NH₃ + R-X -> R-NH₃⁺X⁻ --(NaOH)--> R-NH₂ + NaX + H₂O 1° amine
+R-NH₂ + R-X -> R-NH₂⁺R X⁻ --(NaOH)--> R-NH-R + NaX + H₂O 2° amine
+R-NH-R + R-X -> R-N⁺H(R)R X⁻ --(NaOH)--> R-N(R)R + NaX + H₂O 3° amine
+Question 23: Nitrobenzene --(Fe/HCl or Sn/HCl)--> Aniline
+(b) Tertiary Amines do not undergo acylation reaction because there is absence of hydrogen in tertiary amine
+Question 24: (a)
+(i) (Gabriel Phthalimide synthesis)
+Phthalimide + KOH -> Potassium phthalimide + H₂O
+Potassium phthalimide + RX -> N-alkylphthalimide + KX
+N-alkylphthalimide + H₂O -> Phthalic acid (dicarboxylate anion) + RNH₂ 1° amine
+(ii) (Hoffman bromamide degradation)
+R-C(=O)-NH₂ + Br₂ + NaOH -> R-NH₂ + 2H₂O + NaBr
+(b)
+(i) Aniline is less basic than Cyclohexylamine due to hydrogen bonding present in higher amount in aniline than Cyclohexylamine.
+(ii) Aliphatic amines are stronger bases than Ammonia due to absence in branching in aliphatic amine.
+Question 25: (b)
+(ii) Nitro benzene to aniline

@@ -1,0 +1,142 @@
+Question 1: a. d=1
+Question 2: b.) 4
+Question 3: b.) always rational
+Question 4: b.) -10
+Question 5: b.) x²+3x+2
+Question 6: c.) 3
+Question 7: a.) One solution
+Question 8: (a.) 1/2
+Question 9: c.) (2,3)
+Question 10: C.) Intersecting or coincident.
+Question 11: a.) Both A and R true R is correct explanation of A
+Question 12: A)
+Question 13: 12, 15 and 21.
+12 -> 2²x3
+15 -> 3x5
+21 -> 3x7
+HCF = 3
+LCM = 5, 7
+Question 14: 3+2√5 is an irrational, Given is an irrational Number
+let us assume to contract
+3+2√5 is an rational.
+√5 = a/b a and b are coprime b≠0
+Squarring Both Sides.
+2√5 = a-3
+√5 = (a-3)/2
+(a-3)/2 is rational No.
+Our assumption wrong, 3+2√5 is irrational
+Question 15: 5+√2 and 5-√2
+a²+b²+2ab
+Question 16: x+y=14
+x-y=4
+x+y=14
+x-y=4
+2y=10
+y=10/2=5
+y=5
+x+y=14
+x+5=14
+x=14-5
+x=9
+x=9
+y=5
+Question 17: Prove that √3 is an Jurrational Number
+* Let us assume to contract
+√3 is an rational Number
+√3 = a/b a and b are coprime No b≠0
+Squaring Both Sides.
+3 = a²/b²
+a² = 3b²
+a² is divided by 3
+a is divided by 3
+a,c² = 3b²
+b² = 3k²
+b² is divided by 3
+b is divided by 3
+Our assumption is wrong
+√3 is an irrational number.
+Question 18: f(x) = 6x² - 3 - 7x
+6x² - 7x - 3 = 0
+6x² - 9x + 2x - 3 = 0
+3x(2x-3) + 1(2x-3) = 0
+(3x+1)(2x-3)
+x = 1/3 -> x = 3/2
+verfication - a=0
+b = 1/3
+c = 3/2
+b/a = (1/3)/0 = -1/3
+-c/a = -(3/2)/0 = 3/2
+Question 19: let the one digit = x
+let the two digit = y
+x+y²=9
+x+3y=2
+Question 20: Length = 4m
+width = 3.6m
+Question 21: (i) Sonia takes = 18 M
+Ravi takes = 12 M
+18 = 2x3² - 2x3 = 6
+12 = 2²x3 = 2x3 = 6
+HCF = 2,3
+LCM = 3,2
+6X6 = 36 M
+They meet again = 30 minutes
+(ii) The rounds complete By each
+is sonia = 5
+Ravi = 2 5
+Question 22: P(x) = √3x² - 8x + 4√3
+Question 23: x-y=1
+2x+y=8
+2(x-y=1)
+x(2x+y=8)
+2x - 2y = 2
+2x - y = 8
+-1y = -6
+y = 6/1 y=6
+x-y=1
+x-6=1
+x=1-6
+x=5
+x-y=1 put 1
+put 4
+1-y=1
+y=1-1
+y=0
+put 2
+2-y=1
+y=1-2
+y=-1
+x | 1 | 2
+y | 0 | -1
+x-y=1 Put 1
+x=1-1
+x=0
+x-y=1 Put 2
+x-2=1
+x=1-2
+x=-1
+x | 0 | -1
+y | 1 | 2
+Question 24: let the something college = x.
+let the susy = y
+7(3x+y=27)
+3(7x+y=21)
+21x + 7y = 189
+21x + 3y = 63
+4y = 252
+y = 252/4 = 67
+y=63
+3x+y=27
+3x+63=27
+3x=27-63
+3x=-36
+x=-13
+y=63
+x=13
+x+5y
+13+5(63)
+13+315
+328 Rs.
+Question 25: NO ANSWER PROVIDED
+Question 26: (i)
+2 | 420
+2 | 210

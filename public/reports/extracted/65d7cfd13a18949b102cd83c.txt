@@ -1,0 +1,156 @@
+Question 1: (b) 2x cos(x²+5)
+Question 2: (b) e^(sin x) cos x.
+Question 3: (b) 0.
+Question 4: (d) -cot t.
+Question 5: (a) -e^x tan(e^x).
+Question 6: (b) sec(tan√x) tan(tan√x).
+Question 7: (b) -x/y.
+Question 8: (a) a^x log a.
+Question 9: (C) 2 / (1+x²).
+Question 10: (C) 6x + 2 sec²x tan x
+Question 11: (a) x^x(1+log x).
+Question 12: (a) cos x / (2y-1).
+Question 13: (d) Both (b) & (c).
+Question 14: (C) 9e^(3x).
+Question 15: (b) -1.
+Question 16: (b) -a / (2by+siny).
+Question 17: (b) -1.
+Question 18: (c) -1 / (2at³).
+Question 19: (b) Both a & R are true but R is not correct explanation of A.
+Question 20: (a) Both a & R are true & R is correct explanation of A.
+Question 21: y = cos⁻¹((1-x²)/(1+x²))
+x = tan θ.
+y = cos⁻¹((1-tan²θ)/(1+tan²θ)) = cos⁻¹(cos 2θ)
+y = 2θ
+y = 2 tan⁻¹x
+dy/dx = 2 / (1+x²).
+Question 22: 2x + 3y = siny.
+2 + 3 dy/dx = cosy dy/dx.
+2 = dy/dx [cosy - 3].
+dy/dx = 2 / (cosy-3).
+Question 23: y = log(√x + 1/√x).
+dy/dx = 1 / (√x+1/√x) * (1/(2√x) + (-1/2)x^(-3/2))
+dy/dx = √x / (x+1) * (1/(2√x) - 1/(2√x) * 1/x)
+dy/dx = √x / (x+1) * (1/(2√x) (1-1/x)) = 1/(x+1) * (x-1)/(2x)
+dy/dx = 1/(x+1) * 1/(2√x) (1-1/√x)
+dy/dx = √x / (x+1) (1/(2√x) - 1/(2x√x)) = √x / (2(x+1)) ((x-1)/x)
+1/2 ((1-x)/(1+x))
+Question 24: (sin x)^(cos x) = y.
+logy = cosx log sinx.
+1/y * dy/dx = cosx/sinx * cosx + log(sinx) (-sinx)
+1/y * dy/dx = cotx cosx - sinx log(sinx)
+dy/dx = [cotx cosx - sinx log(sinx)](sinx)^(cos x).
+Question 25: y = A sinx + B cosx.
+dy/dx = A cosx - B sinx
+d²y/dx² = -A sinx - B cosx.
+d²y/dx² + y = -A sinx - B cosx + A sinx + B cosx
+d²y/dx² = 0.
+Question 26: siny = x sin(a+y).
+x = siny / sin(a+y).
+dx/dy = (sin(a+y)cosy - siny cos(a+y)) / sin²(a+y).
+dx/dy = sin(a+y-y) / sin²(a+y) = sin a / sin²(a+y).
+dy/dx = sin²(a+y) / sin a.
+Question 27: u = tan⁻¹((√(1+x²) - 1)/x) v=tan⁻¹x.
+x = cos θ. x = tan θ.
+tan⁻¹((√(1+tan²θ) - 1)/tanθ)
+tan⁻¹((secθ-1)/tanθ) = tan⁻¹((1-cosθ)/sinθ)
+tan⁻¹((2sin²θ/2)/(2sinθ/2cosθ/2)) = tan⁻¹(tanθ/2).
+u = θ/2 = (tan⁻¹x)/2
+du/dx = 1/2 * 1/(1+x²).
+v = tan⁻¹x.
+dv/dx = 1/(1+x²).
+(du/dx) * (dx/dv) = (1/(2(1+x²))) * (1+x²)
+du/dv = 1/2.
+Question 28: x = a(cost + t sint) y = a(sint - t cost)
+dx/dt = a(-sint + sint + t cost)
+dx/dt = at cost
+dy/dx = a(cost - (-sint) - cost + t sint)
+= a(cost - cost + t sint)
+= a t sint.
+dy/dx = (a t sint) / (a t cost) = tant.
+d²y/dx² = sec²t * dt/dx.
+= sec²t * 1/(at cost)
+= sec³t / at
+Question 29: y = (logx)^x + x^(logx).
+u + v.
+u = (logx)^x.
+log u = x log(log x).
+1/u * du/dx = (x/logx * 1/x + log(logx))
+du/dx = (1/logx + log(logx)) (logx)^x.
+v = x^(logx).
+logv = logx logx = (logx)²
+1/v * dv/dx = 2logx/x
+dv/dx = (2logx/x) x^(logx).
+dy/dx = du/dx + dv/dx
+(1/logx + log(logx)) (logx)^x + 2logx/x * x^(logx).
+Question 30: y = (tan⁻¹x)².
+dy/dx = 2 tan⁻¹x * 1/(1+x²) = (2 tan⁻¹x)/(1+x²).
+d²y/dx² = ((1+x²) * 2/(1+x²) - (2 tan⁻¹x)(2x)) / (1+x²)²
+= (2 - 4x tan⁻¹x) / (1+x²)².
+(x²+1)² y₂ + 2x(x²+1)y₁
+(x²+1)²((2-4xtan⁻¹x)/(x²+1)²) + 2x(x²+1)(2tan⁻¹x)/(1+x²)
+2 - 4x tan⁻¹x + 4x tan⁻¹x = 2.
+Question 31: y = tan⁻¹((cosx - sinx)/(cosx + sinx)).
+tan⁻¹((cosx(1-tanx))/(cosx(1+tanx)))
+tan⁻¹(tan(π/4 - x)) = π/4 - x.
+dy/dx = -1.
+Question 32: x^y + y^x = a^b
+u + v = c
+u = x^y v = y^x
+logu = y logx logv = x logy
+1/u * du/dx = y/x + logx dy/dx 1/v * dv/dx = x/y * dy/dx + logy.
+du/dx = (y/x + logx dy/dx) x^y. dv/dx = (x/y dy/dx + logy) y^x
+du/dx + dv/dx = 0.
+du/dx = -dv/dx.
+(y/x + logx dy/dx) x^y = - (x/y dy/dx + logy) y^x.
+y/x * x^y + logx x^y dy/dx = -x/y y^x dy/dx - logy y^x.
+dy/dx [logx x^y + x y^(x-1)] = -logy y^x - yx^(y-1).
+dy/dx = -(logy y^x + yx^(y-1)) / (logx x^y + xy^(x-1))
+dy/dx = -[y^x logy + yx^(y-1)] / [x^y logx + xy^(x-1)].
+Question 33: y = e^(a cos⁻¹x)
+dy/dx = e^(a cos⁻¹x) * (-a)/√(1-x²) = -ae^(a cos⁻¹x)/√(1-x²)
+d²y/dx² = (√(1-x²) * a²e^(a cos⁻¹x)/√(1-x²) - (-ae^(a cos⁻¹x) * -2x/2√(1-x²))) / (1-x²)
+d²y/dx² = (a²e^(a cos⁻¹x) - axe^(a cos⁻¹x)/√(1-x²)) / (1-x²)
+(1-x²)d²y/dx² - xdy/dx - a²y.
+a²e^(a cos⁻¹x) - axe^(a cos⁻¹x)/√(1-x²) + xae^(a cos⁻¹x)/√(1-x²) - a²e^(a cos⁻¹x)
+= 0.
+Question 34: f(x) = sin⁻¹(2^(x+1)/(1+4^x))
+2^x = tanθ. θ = tan⁻¹2^x
+sin⁻¹(2*2^x / (1+2^(2x)))
+sin⁻¹(2tanθ / (1+tan²θ)) = sin⁻¹(sin2θ).
+= 2θ = 2tan⁻¹2^x.
+f'(x) = 2 / (1+4^(x)) * 2^x log 2.
+f''(x) = (2^(x+1) log2) / (1+4^(2x)).
+Question 35: x^(sin x) + (sin x)^(cos x) = y
+u + v
+u = x^(sin x).
+log u = sinx logx.
+1/u * du/dx = sinx/x + logx cosx.
+du/dx = [sinx/x + logx cosx] x^(sin x).
+v = (sinx)^(cos x).
+log v = cosx log sinx
+1/v * dv/dx = cosx * cosx/sinx + logsinx (-sinx).
+1/v * dv/dx = cos²x/sinx - sinx logsinx
+dv/dx = v[cotx cosx - sinx logsinx]
+dv/dx = (sinx)^(cos x) [cotx cosx - sinx log sinx].
+dy/dx = du/dx + dv/dx
+[sinx/x + logx cosx] x^(sinx) + (sinx)^(cosx) [cotx cosx - sinx log sinx]
+Question 36: x = 2 cost. y = 3 sint.
+(i) dx/dt = -2 sint
+(ii) dy/dt = 3 cost.
+(iii) dy/dx = (3 cost) / (-2 sint) = -3/2 cot t.
+-3tan(π/4)/2 = -3/2.
+Question 37: x^y = y^x
+(i) y log x = x log y
+(ii) x/y * dy/dx + logy = y/x + logx dy/dx.
+dy/dx [x/y - logx] = y/x - logy.
+dy/dx = (y/x - logy) / (x/y - logx)
+dy/dx = y(y-xlogy) / x(x-ylogx)
+Question 38: s(t) = t³ - 6t² + 9t + 15.
+(i) v = ds/dt = 3t² - 12t + 9.
+(ii) a = dv/dt = 6t - 12.
+(iii) 3t² - 12t + 9 = 0.
+3(t² - 4t + 3) = 0.
+t² - 3t - t + 3 = 0.
+t(t-3) - 1(t-3) = 0.
+t=1 t=3

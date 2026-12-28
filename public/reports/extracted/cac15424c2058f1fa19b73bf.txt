@@ -1,0 +1,171 @@
+Question 1: (b)
+Question 2: (c)
+Question 3: (a)
+Question 4: (b)
+Question 5: (a)
+Question 6: (c)
+Question 7: (a)
+Question 8: (b)
+Question 9: (a)
+Question 10: (a)
+Question 11: (d)
+Question 12: (c)
+Question 13: (b)
+Question 14: (c)
+Question 15: (d)
+Question 16: (c)
+Question 17: (a)
+Question 18: (d)
+Question 19: (a)
+Question 20: (c)
+Question 21: Quantization of charge:- When integral number of electrons are transferred from one charged body to another charged body, it is called quantization of charge. (n= +1, +2, +3 ----).
+When dealing with macroscopic or large-scale charges the charge produced by them is very huge and is also difficult to calculate. That's why we ignore quantization of electric charge when dealing with macroscopic charges.
+Question 22: r = 0.90 m
+F = 0.025 N
+[A diagram shows two charges, q₁ and q₂, separated by a distance of 0.90m.]
+F= K q₁q₂ / r²
+0.025 = 9x10⁹(q₁q₂) / (0.9)²
+q₁q₂ = 0.025 X 0.81 / 9X10⁹
+q₁q₂ = 0.0225x10⁻⁹
+q₁q₂ = 2.2X10⁻⁷
+q₁ = 2.2X10⁻⁷ / q₂ -(I)
+Put the value of q₁ in-
+F = Kq₁q₂ / r²
+0.025 = 9X10⁹ x 2.2X10⁻⁷ x q₂ / (q₂ * (0.9)²)
+Question 23: Electric dipole moment:- When two equal charges are placed in a dipole and produce of twice of their distance / separation is called electric dipole moment.
+It is a vector quantity.
+S.I. unit - Cm²
+Question 24: E = 9X10⁴ N/C
+r = 2cm = 0.02m
+E = KQ / r²
+9X10⁴ = 9X10⁹ Q / (0.02)²
+Q = 4X10⁻⁴ X 10⁻⁵
+Q = 0.4C
+λ = Q / L = 0.4 / 0.02
+λ = 0.2
+Question 25: q₁ = +q
+q₂ = +4q
+r = 6a
+[A diagram shows three charges on a line. From left to right: +q, Q, +4q. The distance between +q and +4q is 6a. The distance between Q and +4q is x.]
+F= Kq₁q₂ / r² [crossed out]
+F= 9X10⁹(q x 4q) / (6a)² = 9X10⁹ 4q² / 36a² [crossed out]
+E₊q = Kq₁∙Q / (6a-x)² = K(q)(Q) / 36a²+x²-12ax
+E_Q+4q = Kq₂∙Q / (6a-x)² = K(Q)(+4q) / 36a²+x²-12ax
+Eq₁ = K(q)(Q) / 36a²+x²-6ax
+Eq₂ = K(Q)(+4q) / 36a²+x²-6ax
+Eq₁ / Eq₂ = q / 4q = 1/4
+Question 26: (a) Two equal & +ve point charges-
+[A diagram shows two positive point charges with electric field lines originating from them and repelling each other.]
+(b) An electric dipole.
+[A diagram on the left shows a dipole with charges -q and +q. Electric field lines are shown originating from +q and terminating on -q. A diagram on the right shows two +q charges with field lines originating from them.]
+Question 27: Gauss's Law in Electrostatics:- It states that the total no. of electric flux produced in a closed surface is 1/ε₀ times the total charge inclosed in the surface.
+Φ = ∮ E⃗ • dA⃗ = q_in / ε₀
+σ = q/A
+According to Gauss's Law
+For long straight uniformly charged wire -
+[A diagram shows a cylindrical Gaussian surface enclosing a line of positive charges.]
+∮ E⃗ • dA⃗ = q_in / ε₀
+∮ E • dA⃗ = λl / ε₀
+∮ EdAcosθ = λl / ε₀
+E • 2πrl = λl / ε₀
+E = 1/2πε₀ * λ/r
+Multiply num. and deno. by 2
+E = 1/4πε₀ * 2λ/r
+E = 2Kλ/r
+Question 28: [A diagram shows an electric dipole on the y-axis, with -q below the origin and +q above the origin. A point is shown on the x-axis at a distance r from the origin. Vectors E₁, E₂, and E_net are drawn at this point.]
+E₁ = 1/4πε₀ * q / (r²+a²) = 1/4πε₀ * q / (r²+a²)
+E₂ = 1/4πε₀ * q / (r²+a²) = 1/4πε₀ * q / (r²+a²)
+E = E₁cosθ + E₂cosθ [∵ E₁ = E₂]
+E = 2E₁cosθ
+E = 2 x 1/4πε₀ * q cosθ / (r²+a²)
+E = 1/4πε₀ * 2q / (r²+a²) * a / √(r²+a²) [∵ cosθ = a / √(r²+a²)]
+E = 1/4πε₀ * P / (r²+a²)^(3/2)
+As we know, r >> a, therefore a=0
+E = P / 4πε₀r³
+Question 29: Given,
+[A diagram shows a square with vertices labeled A, B, C, D. Charges are at the vertices: A=+2μC, B=-5μC, C=+2μC, D=-5μC. The side length is 10cm. A 1μC charge is at the center O.]
+diagonal, AC = BD = 10√2 cm
+AO = BO = CO = DO = 10√2 cm / 2 = 10/√2 x 10⁻² m
+F_BO = K q_B q_O / r² = (9x10⁹)(5x10⁻⁶)(1x10⁻⁶) / [(10/√2) x 10⁻²]² = 2 x 45 x 10⁻³ / 10²x10⁻⁴ = 90 x 10⁻³ x 10⁺²
+F_BO = 9 N
+Similarly, F_DO = 9N
+F = F_BO - F_DO
+F_net = 0
+F_AO = K q_A q_O / r² = (9x10⁹)(2x10⁻⁶)(1x10⁻⁶) / ( (10/√2) x 10⁻² )² = 2 X 18 X 10⁻³ / 10² X 10⁻⁴ = 36 x 10⁻³ x 10²
+F_AO = 3.6 N
+Similarly, F_CO = 3.6N
+F_net = F_AO - F_CO
+F_net = 0
+∴ force on charge of 1 μC placed at the centre of the square is 0.
+Question 30: NO ANSWER PROVIDED
+Question 31: [A diagram shows an electric dipole in a uniform electric field.]
+τ = Force X Arm of couple
+τ = qE X AB
+AB / AC = sinθ
+AB / 2a = sinθ
+AB = 2a sinθ
+τ = qE X 2a sinθ
+τ = pE sinθ
+θ=0° → stable equilibrium
+θ=90° → unstable equilibrium
+Question 32: q₁ = 0.2 C
+q₂ = 0.4 C
+r = 0.1 m
+E = K q₁q₂ / r²
+F = (9x10⁹)(0.2)(0.4) / (0.01)²
+F = (9x10⁹)(0.08) / 1x10⁻⁴
+E = 0.72X10⁹X10⁴ = 7.2X10¹² N/C
+Question 33: Principle of superposition of electrostatic force:-
+It states that the F_total is the sum of force applied on it charge separately.
+F⃗_net = F⃗₁ + F⃗₂ + F⃗₃ ----
+Question 34: (i) Because, no charge is present inside a hollow conductor.
+(ii) Q_net = 0
+(iii) Because, inside metallic Box no charge is present. Electrostatic shielding
+(iv) +q
+Question 35: (i) Q = +nxe
+(ii) Positive.
+(iii) F = qE
+F = mg
+qE = mg
+q = mg / E
+(iv) Yes, a body can have charge 0.32X10⁻¹⁹ but electrons Transfers from one body to another must be integral multiple (n = +1, +2, ---).
+Question 36: (i)
+(ii)
+(iii) θ = 0°
+Question 37: (a) Electric Flux: The total number of electric field lines pass through a surface is called electric flux.
+S. I. units- V/m.
+(b) [A diagram shows a point charge q at the center of a spherical shell of radius R, enclosed by a concentric spherical Gaussian surface of radius r.]
+E∮dA = q/ε₀
+E X 4πr² = q/ε₀
+E = 1/4πε₀ * q/r²
+(i) Outside the shell [r>R]
+E = 1/4πε₀ * q/(r²)
+(ii) Inside the shell [r<R]
+E_int = q_int / 4πε₀ = 0
+Question 38: (a) Electric Field Lines:- The electric field lines are imaginary closed curves formed in presence of charge.
+Important Properties of electric field lines are:-
+(i) Electric field lines never intersect each other.
+(ii) If there is only one charge they will either start or end at infinity.
+(iii) Electric field lines starts from positive and to negative
+(b) Electric Field Intensity at a point on axial line:-
+[A diagram shows a dipole with charges -q and +q separated by a distance 2a. A point P is on the axial line at a distance r from the center of the dipole. A +1μC test charge is at P.]
+E⃗₁ = 1/4πε₀ * q/(r-a)²
+E⃗₂ = -1/4πε₀ * q/(r+a)²
+E = E₁ + E₂
+E = 1/4πε₀ * q/(r-a)² - 1/4πε₀ * q/(r+a)²
+E = q/4πε₀ [ 1/(r-a)² - 1/(r+a)² ] = q/4πε₀ [ (r+a)² - (r-a)² / (r²-a²)² ]
+E = q/4πε₀ [ (r²+a²+2ar) - (r²+a²-2ar) / (r²-a²)² ]
+E = q/4πε₀ [ r²+a²+2ar - r²-a²+2ar / (r²-a²)² ]
+E = q/4πε₀ [ 4ar / (r²-a²)² ] = q(2a)/4πε₀ * p / (r²-a²)² * 2r
+r >> a, ∴ a=0
+E = p/4πε₀ * 2r / (r²-(0)²)² = p/4πε₀ * 2r/r⁴
+E_axial = 2p / 4πε₀r³
+Question 39: (a) Coulomb's Law:- It states that the force is directly proportional to the product of magnitude of charge and inversely proportional to the square of distance between them.
+F ∝ q₁q₂ / r²
+F = K q₁q₂ / r²
+K = 1 / 4πε₀
+K = 9x10⁹
+[A diagram shows three point charges q₁, q₂, and q₃ with position vectors.]
+F⃗₂₁ = K q₁q₂ / r₂₁² * r̂₂₁ = K q₁q₂ / r₂₁³ * r⃗₂₁
+F⃗₂₃ = K q₂q₃ / r₂₃² * r̂₂₃ = K q₂q₃ / r₂₃³ * r⃗₂₃
+F⃗₂₁ = -F⃗₁₂

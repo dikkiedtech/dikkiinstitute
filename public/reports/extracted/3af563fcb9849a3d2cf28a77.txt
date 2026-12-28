@@ -1,0 +1,69 @@
+Question 1: (c)
+Question 2: (c)
+Question 3: (D)
+Question 4: (b)
+Question 5: d
+Question 6: b
+Question 7: a
+Question 8: (a) Desired
+Question 9: (b) bundel, anation, sinu
+Question 10: (a)
+Question 11: (a)
+Question 12: (c)
+Question 13: (b)
+Question 14: (a)
+Question 15: (c)
+Question 16: (b)
+Question 17: Rate of a reaction
+(i) It is the reaction that changes unit of any reactant or product per unit time.
+(ii) Unit are Mole L⁻¹ S⁻¹
+Rate constant
+(i) It is Mathematical expression which determine the actual rate of chemical reaction.
+(ii) Units are depend on order of reaction.
+Question 18: A reaction is second order with respect to a reactant.
+(i) Doubled Rate = K[x]²
+R = [4x²] Rate becomes 4 times
+(ii) Reduced to Half = Rate = K[x/2]²
+= 1/4 Kx² -> rate becomes one-fourth
+Question 19: Given - K = 0.05⁻¹, Now t = 2.303/K log a/(a-x) = 2.303/60 log 1
+Question 20: 2H₂ + O₂ -> H₂O
+Rate = -1/2 d[H₂]/dt = d[O₂]/dt = 1/2 d[H₂O]/dt
+Relation = -d[O₂]/dt = 1/2 d[H₂O]/dt
+2.303 log 16/60
+2.303 x 0.012 / 60
+2.303 x 1.2 / 60 x 10 = 1 x 0.2303 / 5
+= 0.2 x 0.2303 = 0.04606
+= 0.04606 x 10⁻² Ans
+Question 21: when the surface area of a solid reactant is increased the rate of a reaction will the rate of the surface area increases
+Example -> a Long branch of wood takes more time to burn as compared as small wood Chimp.
+Question 22: The integrated rate equation for a zero order reaction...
+Rate = K[A]⁰
+Now x = dx => Kdt
+on integrating
+x = Kt + I
+At, x=0, t=0 this is also zero
+on substuting the value x = Kt
+Graph
+[A] vs time ->
+(A downward sloping line on a graph)
+Question 23: NO ANSWER PROVIDED
+Question 24: Given - t₂ = 131.3K
+Now, Ea = 2.303 R [T₁T₂ / T₂-T₁] log K₂/K₁
+= 2.303 * 8.314x0.6021 [313-293 / 313x293]
+Question 25: Given x=40 order
+now,
+(ii) Both A and B are doubled
+Rate = K[A]¹[B]²[C]⁰
+= K[2A]¹[2B]²[C]⁰
+= 8KAB² becomes 8 times
+(iii) Volume of the reacting vessel is halved then the rate of reaction is
+Question 26: (i) Threshold energy = It is defined as the sum of the activisation energy and average kinetic energy of the reactant Molecules.
+(ii) Collision Energy = The no. of collision per unit time per unit of volume of reactant mixture is known as collision Energy.
+(iii) Activated Complex = The Energy which takes steps through one or two or three steps.
+Question 27: Pseudo first order reaction:
+(i) concentration of B is tripled
+Rate = K[A]¹[B]²[C]⁰
+K[A]¹[3B]²[C]⁰
+= 9KAB² Becomes 9 times
+Question 28: Pseudo first-order reaction which concentrate the 2 order of reaction as one is known as pseudo first order reaction
+= H₂O₂ -> H₂ + O₂

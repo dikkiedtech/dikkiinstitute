@@ -1,0 +1,104 @@
+Question 1: Pî + Qĵ + Rk̂
+Pî + 2ĵ + 3k̂ = √14
+√14 = P+2+3
+√14 = P+5
+√14 - 5 = P
+Question 2: (2x4) + (2xλ) + (-2x1) = 0
+8 - 2λ - 2 = 0
+-2λ + 6 = 0 ⇒ -2λ = -6
+λ = 3
+Question 3: Range = u²sin2θ / g
+= 10²x10 x sin 2x15 / 10
+= 10 x sin30°
+= 10 x 1/2
+= 5m
+Question 4: Time of flight = 2usinθ / g
+2 = 2 x usinθ / 10
+usinθ = 10
+maximum height = u²sin²θ / 2g
+∵ usinθ = 10
+(usinθ)² = 10²
+u²sin²θ = 100
+Maximum height = 100 / (2x10)
+= 100/20 = 5
+Question 5: Magnitude = 3+4-5
+= 7-5
+= 2
+Question 6: P⃗ ⋅ Q⃗
+(2x3) + (-1x1)
+6-1
+5 units
+Question 7: 2 = √|4-1| / 2 = 3/2
+unit vector = (2î - 2ĵ + 2k̂) / 3
+Question 8: 6î
+Question 9: unit vector = A⃗ = î+ĵ
+= (î+ĵ)/2
+Question 10: 4x3 = 12
+dot product = 6
+angle = 6/12 = 1/2
+sin 30°
+Question 11: To prove R=4H
+u²sin2θ / g = 4 (u²sin²θ / 2g)
+u²/g sin2θ = 2(u²sin²θ / g)
+cosθ sinθ = 2sin²θ
+cosθ = 2sinθ
+sin 2x45° = 2(sin²θ)
+sin90° = 2(sin 45°)²
+1 = 2(1/2)
+1=1
+Hence Proved
+Question 12: magnitude = 4+3
+= 7
+direction = North-East
+Question 13: A⃗ x B⃗
+î   ĵ
+2   3
+6   4
+(2x(-4))ĵ + (6x3)î
+-8ĵ + 18î
+Question 14: maximum height = u²sin²θ / 2g
+= (20x20 x Sin²30) / (2x10)
+= (⁵20x20x1) / 4 / 20
+= 5m
+Question 15: R = u²sin2θ / g
+To prove range is maximum when angle is 45°
+u²sin(2x45) / g
+u²sin90° / g [sin90°=1]
+(u²x1)/g = u²/g
+Hence Proved
+Question 16: A⃗ = 2î + 3ĵ - k̂
+B⃗ = î - ĵ + 2k̂
+A⃗ x B⃗
+î   ĵ   k̂
+2   3  -1
+1  -1   2
+A⃗ x B⃗ = î(6+1) + ĵ(4-1) + k̂(-2+3)
+2xB⃗ = 7î + 3ĵ + k̂
+Question 17: NO ANSWER PROVIDED
+Question 18: Time = 2usinθ / g
+= (2 x 28 x 1/2) / 9.8
+= 28 / 9.8 = 2.96 approx
+Question 19: H = u²sin²θ / 2g
+14 7 = 28x28 * sin 1/4 =
+= 98 / 9.8 = 10m
+Question 20: NO ANSWER PROVIDED
+Question 21: To prove = θ = (90-θ)
+u²sin2θ/g = 90 - u²sin2θ/g
+u²sin2θ = 90 - u²sin²θ
+Question 22: NO ANSWER PROVIDED
+Question 23: (d) rg T = u²/g
+(i) Total time = 2usinθ / g
+(c) Maximum height attained = u²sin²θ / 2g
+Question 24: NO ANSWER PROVIDED
+Question 25: Time = 2usinθ / g
+= (2 x 100 x sin60) / 10
+= (2 x 100 x √3/2) / 10
+= 10√3
+Question 26: speed = 360 x 5 / 18
+= 100 m/s
+Height = u²sin²θ / 2
+490 = (100x100 sin²θ) / 10
+sin²θ = 49/100
+sinθ = 7/10
+(ii) Time = 2usinθ / g
+= 2x

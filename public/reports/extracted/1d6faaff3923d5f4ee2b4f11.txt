@@ -1,0 +1,92 @@
+Question 1: c) insulators
+Question 2: b) holes and electrons
+Question 3: c) perfect insulator
+Question 4: a) n-type semiconductor
+Question 5: b) 0.7V
+Question 6: c) n_e x n_h = n_i^2
+Question 7: a) increases
+Question 8: c) 100 Hz
+Question 9: a)
+Question 10: a)
+Question 11: c)
+Question 12: a)
+Question 13: Although carbon and silicon both are of group 14, and have 4 valence electrons but only in silicon, the energy band gap i.e. the gap between valence and conduction band is less than 3 eV whereas in carbon, it is more than 3 eV and those having band gap greater than 3eV are insulators and those having less than 3eV is a semiconductors.
+Question 14: [A diagram shows a 'Valence band' and a 'conduction' band. The valence band is shaded completely, while the conduction band has a few dots representing electrons. There is a gap between them labeled 'energy band gap < 3 eV'. An arrow points from the valence band to the conduction band.]
+Question 15: 
+Intrinsic Semiconductors
+1) These are the pure semiconductors without any impurity being added to them.
+2) Energy required to free the extra electrons is 0.72V for germanium and 1.1V for silicon.
+
+Extrinsic Semiconductors
+1) These are the impure semiconductors made by adding impurities in them. this process is called doping and impurity added is called dopant.
+2) Energy required to free the electrons (extra) is lesser than that of intrinsic semiconductors.
+Question 16: When the p-n junction is forward biased,
+a) The depletion region width decreases.
+b) The barrier potential here increases.
+Question 17: 10^6 -> 1 ppm
+no. of atoms = 5x10^28 atoms/m^3
+" electrons = 5x10^28 / 10^6
+no. of electrons = 5x10^22 electrons/m^3
+ans.
+Question 18: [A diagram of a simple LC circuit. An inductor and a capacitor are connected in parallel within a rectangle.]
+Question 19: 
+n-type semiconductor
+1) It is made by doping the semiconductor with the pentavalent impurity.
+2) Example of pentavalent impurity: Arsenic, Antimony, phosphorus etc.
+3) In n-type semiconductor, majority carriers are electrons whereas minority carriers are holes.
+
+p-type semiconductor
+1) It is made by doping the semiconductor with the trivalent impurity.
+2) example of trivalent impurity: Aluminium, Boron etc.
+3) In p-type semiconductor, majority carrier is holes and minority carrier is electrons.
+Question 20: In the p-n junction, the electrons from the n-side move to the p-side and holes from p-side move towards n-side. Their movement towards each other is called drift whereas these holes and electrons at a point diffuse into each other which is called diffusion, and create a depletion region and create a barrier potential further.
+[A diagram of a p-n junction is shown. The 'p' side is to the left, and the 'n' side is to the right. A depletion region is in the middle, with negative ions on the p-side and positive ions on the n-side. An arrow below points right, labeled 'depletion region'.]
+Question 21: In forward bias,
+[Two diagrams are shown. The first is a heavily scribbled region. The second is a V-I characteristic graph for forward bias. The voltage (V) is on the x-axis and current (I) is on the y-axis. The curve shows very little current until it rises sharply at a point labeled 'knee voltage'.]
+
+In reverse bias,
+[A V-I characteristic graph for reverse bias is shown. The voltage (V) is on the x-axis (negative direction) and current (I) is on the y-axis (negative direction). The curve shows a very small constant current until it sharply increases at a point labeled 'breakdown voltage'.]
+Question 22: n_e1 = n_h1 = 1.5 X 10^16 m^-3
+n_h2 = 4.5 X 10^22 m^-3
+a) p-type semiconductor
+b) n_e2 = ?
+n_e1 x n_h1 = n_i^2
+1.5 X 10^16 X 1.5 X 10^16 = n_i^2
+now, n_i^2 = n_e2 n_h2
+(1.5 x 10^16)^2 = 4.5 x 10^22 x n_e2
+n_e2 = (2.25 x 10^32) / (4.5 x 10^22)
+n_e2 = 5 X 10^9 m^-3 ans.
+Question 23: In metals, either the conduction band is partially filled or both the bands overlap. energy band gap is 0eV.
+[A diagram labeled 'Partially filled' shows a filled valence band and a partially filled conduction band directly above it.]
+or
+[A diagram labeled 'overlapping' shows a valence band and a conduction band that are overlapping.]
+
+In insulators, the energy band gap is more than 3eV.
+[A diagram shows a 'Conduction band' and a 'valence band' with a large gap between them. An arrow indicates the gap and is labeled '>3eV = energy band gap'.]
+
+In semiconductors, energy band gap is less than 3eV.
+[A diagram shows a 'conduction band' and a 'valence band' with a small gap between them. An arrow indicates the gap and is labeled '<3eV = energyband gap'.]
+Question 24: We cannot simply take the n-type and p-type semiconductors as firstly, we know that diffusion and creation of depletion region is one of the main tasks in p-n junction, so we first need to heat up the n-type semiconductor so that both the semiconductors diffuse into each other and create the p-n junction.
+Question 25: (i) Because it conducts only during forward biased half cycle.
+(ii) Centre-tapped transformer in a full-wave rectifier is used to step up and step down the current.
+(iii) It will be 30Hz
+(iv) capacitors or inductors.
+Question 26: (i) It is because if we dop a semi-conductor with a suitable impurity, its conductivity increases very much.
+(ii) pentavalent impurity: Arsenic
+trivalent impurity: Aluminium
+(iii) It is because at increased temperatures, the intrinsic carrier concentration increases significantly, and at a very high temperature, a semiconductor losed its extrinsic properties.
+Question 27: a) In a p-n junction, after we heat up n-type semiconductor once, then join p-type and n-type to each other, they diffuse and electrons from the n-side move towards p-side and holes from p-side move towards n-side and create this is called drift. it creates the depletion layer in between and due to this hinderance in between, this stops further electrons or holes to move or drift which creates a barrier potential.
+b) In forward bias; depletion layer decreases whereas in reverse bias, the depletion layer increases.
+Forward bias:
+[A diagram shows a p-n junction with a narrow depletion region.]
+Reverse bias:
+[A diagram shows a p-n junction with a wide depletion region.]
+Question 28: a) In forward biased p-n junction, the voltage increases after a particular value called knee voltage. Here, the depletion layer width decreases and current flow is only allowed here.
+[A diagram of a p-n junction with a depletion region is shown.]
+Here, p-side is connected to positive terminal and n-side is connected to negative terminal.
+b) forward bias:
+[A diagram of a p-n junction with a narrow depletion region, with an arrow labeled 'diffusion' pointing right and an arrow labeled 'e- drift' pointing left.]
+Reverse bias:
+[A diagram of a p-n junction with a wider depletion region.]
+c) In Reverse bias, the voltage before a sudden breakdown is good and that sudden breakdown voltage value is called the breakdown voltage.
+[A V-I characteristic graph for reverse bias is shown. An arrow points to the sharp drop in the curve, labeled 'breakdown voltage'.]

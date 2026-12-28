@@ -1,0 +1,182 @@
+Question 1: pî + 2ĵ + 3k̂ = A
+√14 = |A|
+√p²+4+9 = √14
+Squaring Both Side
+p² = 14-13
+p = ± 1
+
+Question 2: A = 2î + λĵ + k̂
+B = 4î - 2ĵ - 2k̂, They are perpendicular!
+8 - 2λ - 2 = 0
+6 = 2λ
+[λ = 3]
+
+Question 3: u = 10m/s
+θ = 15°
+Range = u²sin2θ / g = (15)² x 1 / (10 x 2) = (15 X 15) / 20 = 225/20 = 11.2m
+
+Question 4: 2uSinθ / g = 2 Second
+[uSinθ = g]
+Maximum Height = u²sin²θ / 2g = uSinθ x uSinθ / 2g = g x g / (2 x g) = g/2 = 10/2 = 5 metre
+
+Question 5: A = 3î + 4ĵ - 5k̂
+|A| = √9+16+25 = √50 = 5√2
+
+Question 6: P = 2î + ĵ
+Q = 3î - ĵ
+P.Q = 6-1 = 5 unit
+
+Question 7: A = î + ĵ
+Â = A / |A| = (î + ĵ) / √2
+
+Question 8: oî + 2ĵ + ok̂ = A
+oî + oĵ + 3k̂ = B
+A x B = 6î
+
+Question 9: P = 2î - ĵ + 2k̂
+P̂ = (2î - ĵ + 2k̂) / 3, Direction of This Vector
+Now, Vector C = C |C|
+Ĉ = (2î - ĵ + 2k̂) / 3, |C| = 1
+C = ((2î - ĵ + 2k̂) / 3) x 1 = A
+
+Question 10: A . B = 6
+|A| = 3, |B| = 4
+A . B = |A||B| x Cosθ
+Cosθ = 6/12 = 1/2
+θ = 60°
+
+Question 11: Range = Height
+(u²2sinθcosθ)/g = (u²sinθxsinθ)/2g
+4 = Tanθ
+
+Question 12: A+B
+4Km = B
+3Km = A
+D = 7 Km
+Direction = North east
+
+Question 13: A = 2î + 3ĵ
+B = 6î - 4ĵ
+A . B = 12-12 = 0
+Since A . B = 0
+There fore Cosθ = 0
+θ = 90°
+
+Question 14: θ = 30
+u = 20m/s
+g = 10m/s²
+Maximum Height = u²sin²30 / 2g = (400 x 1) / (20 x 1) = 100/20 = 5
+
+Question 15: NO ANSWER PROVIDED
+
+Question 16: A = 2î + 3ĵ - k̂
+B = î - ĵ + 2k̂
+A x B = | î(+) ĵ(-) k(+) | 2 3 -1 | 1 -1 2 |
+Ans] = [6-(-1)]î - [4+1]ĵ + [-2-3]k̂
+A' x B' = 5î - 5ĵ - 5k̂
+
+Question 17: Derivation Four Horizontal Range
+ux = Ucosθ
+T = 2usinθ / g
+ax = 0 m/s²
+s = Range
+s = ut + 1/2 at²
+R = Ucosθ x (2usinθ/g) + 1/2 x 0
+Range = u²2sinθcosθ / g = u²sin2θ / g
+* In Range expression Angle 2θ, which Mean Twice of angle θ. if we Throw 'θ = 45°', expression will Make it out.
+2xθ = ?
+θ=90, Since we Know -1 ≤ sinθ ≤ 1
+'sinθ' Maximum Value = 1. θ=90 i.e = 2θ = 2x45 = 90
+
+Question 18: NO ANSWER PROVIDED
+
+Question 19: (a) Maximum Height = u²sin²θ / 2g = (28x28x1)/(2x4x9.8) = (14X7)/9.8 = 98/9.8 = 10m
+(b) T = 2usinθ / g = (2x28x1)/(9.8x2) = 28/9.8 = 280/98 = 2.8
+
+Question 20: Derivation Four equation of Trajectary.
+x Axis
+ax = 0
+ux = ucosθ
+s = x
+s = u x t
+t = s/u = x/ucosθ
+y Axis
+uay = usinθ
+ay = -gm/s²
+s = y, t= x/cosθ
+s = ut + 1/2 x a x t²
+y = u sinθ x (x/ucosθ) + 1/2 x -g x (x²/u²cos²θ)
+y = Tanθ x - gx² / (2u²cos²θ)
+equation of Trajectay!
+
+Question 21: Area of ||gm =
+Sides = 5, 5
+
+Question 22: θ = θ'
+θ = (90-θ)
+R = u²sin2θ / g, R = u²sin²(90-θ) / g
+R = u²sin2θ / g, R = u²sin²θ / g
+
+Question 23: (a)
+(ii) Derivation Four Time of Flight
+(y Axis)
+ay = -g m/s²
+uay = usinθ m/s
+vay = 0 m/s
+v=u+at
+0 = usinθ - gxt , t = usinθ / g -> Time of Accent
+Time of (Accent + Decent) = Time of Flight
+Time of Accert = Time of Decent
+usinθ/g + usinθ/g = 2usinθ/g
+(i) Time To Reach Maximum Height = (Time of Accent)
+Vay = 0
+uy = usinθ
+ay = -gm/s²
+v = u+at
+0 = usinθ - gt
+t = usinθ/g
+(iii) Maximum Height
+vy = 0 m/s
+uy = u sinθ m/s
+ay = -g m/s
+s = H
+v² - u² = 2as
+(0) - u²sin²θ = -2xgxH
+H = -u²sin²θ / g
+(b) Time = (2/x 100 x √3) / (9.8 x 2) = 100√3 / 98 = 10.2√3 Secd
+
+Question 24: (b) A = 3î - 4ĵ + 5k̂
+B = -2î + ĵ - 3k̂
+A x B = Perpendicular To Both
+| î(+) ĵ(-) k(+) | 3 -4 5 | -2 1 -3 |
+(12-5)î - [-9+10]ĵ + [3-8]k̂
+8î - ĵ - 5k̂ = C
+
+Question 25: (a)
+x-Axis
+ax = 0
+ux = ucosθ
+s = x
+x = uxt
+t = x/ucosθ
+y-Axis
+uy = usinθ
+ay = -gm/s²
+s = y
+t = x/cosθ
+y = u sinθ x (x/ucosθ) + 1/2 x -g x (x²/u²cos²θ)
+y = Tanθ x - gx² / (2u²cos²θ)
+equation of Trajout
+* equation of Parabola = y = Kx² (K = constant)
+y = Tanθx - (g / (2u²cos²θ)) x²
+↓ K
+y = -Kx²
+(b) h = 490m
+speed = 360 x 5/18 = 100 m/s
+[i] aˣ = 0 m/s
+s = 490m
+uˣ = 100 m/s
+s = uxt + 1/2 at²
+490 = 100 x t + 0
+t = 4.9 sec
+[ii] Horizontal Distance

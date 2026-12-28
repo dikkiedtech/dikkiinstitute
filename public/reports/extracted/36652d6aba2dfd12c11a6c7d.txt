@@ -1,0 +1,66 @@
+Question 1: (d)
+Question 2: (d)
+Question 3: (d)
+Question 4: (c)
+Question 5: (b)
+Question 6: (a)
+Question 7: (c)
+Question 8: (b)
+Question 9: (c)
+Question 10: (b)
+Question 11: (c)
+Question 12: (d)
+Question 13: (a)
+Question 14: (a)
+Question 15: (a)
+Question 16: (a)
+Question 17: Apomixis => It is an form of asexual reproduction that mimics sexual reproduction resulting in the production of seeds without fertilisation.
+Advantages => Farmers can keep replanting seeds year after year without losing hybrid vigor.
+Question 18: It is legally banned in India to check in a menace of females foeticides as it was being misused to determine the sex of unborn fetus.
+legitimate medical use : It is used to test for the presence of genetic disorder in the fetus. Such as down syndrome, haemophilia etc.
+Question 19: Homologous organ
+• Have the same basic structural design and developmental origin but perform diff. function
+• Example => Thorns of bougainvillea and tendrils of cucurbita
+
+Analogous organs.
+• Have diff. basic structure and developmental organs but perform similar functions.
+• Ex = Sweet potato and Potato
+Question 20: Flocs in sewage treatment : Masses of bacteria associated with fungal filaments to form mesh-like structures during secondary treatment of sewage. While growing in aeration tanks, these vigorous aerobic microbes consume the major part of the organic matter in the effluent. This reduces the BOD of the sewage.
+Question 21: Each trophic level has a certain mass of living material at a particular time called the standing crop.
+• It measured as the mass of living organism or the number in a unit area. It is expressed in term of dry weight.
+Question 22: NO ANSWER PROVIDED
+Question 23: Multiple allelism : When more than two allels govern the same character in the population It is called Multiple allele in Human ABO Blood grouping the gamete into three alleles: I^A, I^B and i, although one individual passes only two allels.
+
+• Co-dominance => When both alleles in a hetrozygous condition express themselves fully and equally without blending. It is called co-domain. Alleles I^A and I^B are present together both express their own types to convince them of sugar resulting in the AB blood group.
+Question 24: Splicing : Removal of non-coding sequences and joining of coding sequences in a defined order by spliceosomes.
+• Capping : Add of an unusual nucleotide Methyl gaunosine triphosphate, to the 5-end of the hnRNA.
+• Tailing : Add of denylate residues at the 3 end in a template independent manner. The fully processed hnRNA is now called functional mRNA.
+Question 25: NO ANSWER PROVIDED
+Question 26: (a) Restriction endonucleases => It is act as Molecular scissors that inspect the length of the DNA sequence Find their specific palindromic recognition sequence bind to the DNA and cut each of the two strands of the double helix.
+Example => 5'-GAATTC-3'
+3'-CTTAAG-5'
+• : Genes Antibiotic resistance line Amp^R or Tet^R. Present on a cloning vector that helps in identifying and eliminating non transformants and selectively permitted the growth.
+• Chilled ethanol : Added to the aq. cell lysate containing purified DNA to pitate out the DNA.
+Question 27: Bacillus thuringiensis produces crystal proteins during a particular phase of its growth that contain a toxic insecticidal proteins.
+• The Bt toxin protein exists as an inactive protoxin inside the bacterium. Once an insect into a active form of toxin due to the alkaline pH of the insects. That cause cells swelling and lysis, eventually causing death of insects.
+Question 28: Fragmentation => Detritivores break down detritus into smaller particles.
+• Leaching => Water soluble inorganic nutrients go down into the soil horizon and get precipitated as unavailable salts.
+• Catabolism : bacterial and fungal enzymes degraded detritus into simple inorganic matters.
+• Humification : Dark coloured amorphous called Humus which slightly resistant microbes called Humification.
+• Mineralisation : It humus in further degraded by some microbes resulting in the release of inorganic nutrients back into soil
+Question 29: (i) Klinefelter's Syndrome Karyotype
+47, XXY (44 autosome + XXY)
+
+(ii) Turner's Syndrome Karyotype
+45, XO (44 " + XO)
+
+(iii) Turner's syndrome symptoms
+= Rudimentary ovaries, lack of secondary sexual characteristics, short stature and sterility.
+Question 30: (i) Most commonly use bioreactor :-
+Stirred-tank bioreactor.
+
+(ii) Curved base preferred it is
+Facilitates smooth mixing/circulation of content and prevent stagnation of setting of cells/material in corners.
+
+(iii) Agitator system => Helps the culture medium well mixed so that cells remain in uniform suspension and nutrients, temp are evenly distributed.
+• Oxygen delivery system : Supplies sterile air/oxygen throughout the bioreactor to ensure oxygen availability.

@@ -1,0 +1,157 @@
+All transcribed answers are already correctly numbered and map accurately to the corresponding questions in the marking scheme.
+
+STUDENT'S ANSWERS:
+Question 1: a
+
+Question 2: b
+
+Question 3: c
+
+Question 4: c
+
+Question 5: a
+
+Question 6: c
+
+Question 7: d
+
+Question 8: c
+
+Question 9: b
+
+Question 10: c
+
+Question 11: b
+
+Question 12: c
+
+Question 13: a
+
+Question 14: a
+
+Question 15: b
+
+Question 16: c
+
+Question 17: b
+
+Question 18: c
+
+Question 19: b
+
+Question 20: c
+
+Question 21: 
+$\operatorname{HCF}(306,657) = 9$
+$\operatorname{LCM} = ?$
+
+$\operatorname{HCF} = 306, 657 \quad \text{Polynomial} : \text{I and II}$
+$\quad\quad\quad\quad \text{I} \quad\quad \text{II}$
+
+$\frac{\text{I} \times \text{II}}{9} = 306 \times 657$
+$= 306 \times 657$
+$= \frac{\cancel{306} \times 657}{9}$
+$= 34 \times 657$
+
+$\text{Ans} = 22338$
+
+Question 22: 
+$6x^2 - 3 - 7x$
+
+$6x^2 - 7x - 3$
+$6x^2 - 9x + 7x - 3$
+$3x(2x-3) + \cancel{3(2x-3)}$
+$3x+1 \quad 2x-3$
+$3x+1=0 \quad 2x-3=0$
+$3x=-1 \quad 2x=3$
+$x = \frac{-1}{3} \quad x = \frac{3}{-2}$
+$\alpha \quad\quad\quad\quad \beta$
+
+$\alpha + \beta = -\frac{b}{a} = \frac{-(-1)}{3} = \frac{1}{3} \quad\quad \cancel{\alpha} + \beta = \frac{-1}{3} + \frac{3}{-2}$
+$\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad = \frac{-2 \cancel{+} -9}{+6} = \frac{-11}{6}$
+$\beta \alpha = \frac{c}{a} = \frac{3}{2} \quad\quad\quad\quad\quad \alpha\beta = \frac{-1}{3} \times \frac{3}{-2} = \frac{-3}{-6} \frac{-1}{6}$
+
+Question 23: 
+$\cancel{\text{Of}}$ Given $= DE \parallel BC$
+$AD = x$
+$DB = \cancel{x} - 2$
+$AE = x+2$
+$EC = x-1$
+
+[Diagram showing triangle $ABC$ with line segment $DE$ parallel to $BC$:
+Side $AB$ has points $A$, $D$, $B$ with $AD = x$, $DB = x-1$;
+Side $AC$ has points $A$, $E$, $C$ with $AE = x+2$, $EC = x+1$]
+
+$\text{Find} : x$
+
+$\text{Proof} : \frac{AD}{DB} = \frac{AE}{EC} = \frac{x}{x-1} = \frac{x+2}{x+1} = x^2+x = x^2-3$
+$x^2+x = x^2-3 = \cancel{0} 2x^2 = x^2-3 = 2x^2-x^2 = -3$
+$2x^2-x^2 = -3$
+$\cancel{2} x^2 = -3$
+$x^2 = -3$
+
+Question 24: 
+[Diagram of a circle with center $O$, an external point labeled $P$ (or $F$), and tangent lines drawn to points $A$ and $B$ on the circle. Line segments connect $O$ to $A$, $O$ to $B$, and the external point to $O$. Angles at the external point are marked $1$ and $2$. Angles at the circle line intersection are marked $3$ and $4$ (or $a$).]
+
+Question 25: NO ANSWER PROVIDED
+
+Question 26: 
+$\cancel{160} \sqrt{5} \text{ is irrational}$
+$\text{Let } \sqrt{5} \text{ is rational}$
+
+$\sqrt{5} = \frac{a}{b} \text{ (where } b \neq 0 \text{ and both } a \text{ and } b \text{ are co-prime)}$
+
+$\sqrt{5}b = a$
+
+$\text{Squaring both the sides}$
+
+$\sqrt{5}b^2 = a^2$
+
+$5b^2 = a^2$
+$\frac{b^2}{5} = a^2$
+
+$5 \text{ divides } a^2$
+$5 \text{ divides } a$
+
+$a^2 = 5c$
+$5b^2 = 5c^2$
+
+$b^2 = 5 \cancel{c}^2$
+
+$5 \text{ divide } b^2$
+$5 \text{ divide } b$
+
+$5 \text{ divide both } a \text{ and } b$
+$5 \text{ is not co-prime}$
+$5 \text{ is irrational}$
+
+Question 27: 
+$\cancel{\text{Present age of son} = x}$
+$\cancel{\text{Present age of father} = y}$
+
+$\begin{aligned}
+(2x + 3y &= 11) \\
+-\quad 2x - 4y &= -24 \\
++\quad\quad &+ \\
+\hline
+7y &= 35 \\
+y &= \frac{35}{7} \\
+y &= 5
+\end{aligned}$
+
+$\begin{array}{l|l}
+2x + 3y = 11 & 2x - 4y = -24 \\
+2x + 3 \times 5 = 11 & 2x - 4 \times 5 = -24 \\
+\cancel{2}x + 15 = 11 & 2x - 20 = -24 \\
+2x = 11 - 15 & 2x = -24 + 20 \\
+2x = -4 & 2x = -4 \\
+\cancel{20} x = \frac{-4}{-2} & 2x = \frac{-4}{2} \\
+x = -2 & x = -2
+\end{array}$
+
+$y = mx + 3$
+$5 = mx(-2) + 5$
+$\cancel{0} = m(-2) + \cancel{5}$
+$5 = m + 3$
+$m = \cancel{0} 3 - 5$
+$m = -2$

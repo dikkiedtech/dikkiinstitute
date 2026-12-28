@@ -1,0 +1,241 @@
+Question 1: Work and Torque - (b)
+Question 2: Velocity - (b)
+Question 3: Zero - (c)
+Question 4: Force and Inertia - (a)
+Question 5: Watt (w) - (c)
+Question 6: Angular Momentum - (b)
+Question 7: Zero - (c)
+Question 8: Pressure - (b)
+Question 9: Temperature - (c)
+Question 10: Both Conduction and Convection - (d)
+Question 11: Heat - (b)
+Question 12: 5 - (b)
+Question 13: Both Assⁿ and Reason are correct and Correct exp of it (A)
+Question 14: Both Assⁿ and Reason are Correct and Correct exp of it (A)
+Question 15: Both Ass and Reason are Correct and Correct exp. of it (A)
+Question 16: Both Ass and Reason are correct and correct exp of it (A)
+Question 17: NO ANSWER PROVIDED
+Question 18: Work Energy Theorm.
+
+$v^2 - u^2 = 2as$.
+Multiplying Both Sides with $\frac{1}{2}m$.
+
+$\frac{1}{2}mv^2 - \frac{1}{2}mu^2 = \frac{\cancel{2}mas}{\cancel{2}}$
+$\frac{1}{2}mv^2 - \frac{1}{2}mu^2 = ma \cdot s$
+$\frac{1}{2}mv^2 - \frac{1}{2}mu^2 = F \cdot S$
+$K \cdot E_f - K \cdot E_i = W$
+
+$u \to \text{initial vel.}$
+$v \to \text{final vel.}$
+$\frac{1}{2}mv^2 \to \text{Final } K.E.$
+$\frac{1}{2}mu^2 \to \text{Initial } K.E.$
+
+$W = F \cdot S$
+
+Work is said to be done when the force is applied and the body changes its state from rest to Motion.
+
+It is also the diff between the final kinetic Energy to initial kinetic Energy.
+Question 19: Accⁿ due to Gravity
+
+$g = \frac{GM}{R^2}$
+$g = \frac{GMm}{R^2}$ also, $ma = F$ [crossed out]
+
+We know,
+$F = \frac{GMm}{R^2}$ & $F = ma$
+
+Putting Both eqn's as equal.
+$\therefore \frac{GM\cancel{m}}{R^2} = \cancel{m}a$
+$\frac{GM}{R^2} = a$
+
+$\therefore \text{Acc}^n \text{ due to Gravity is } \frac{GM}{R^2}$ H.P
+Question 20: Pressure Exerted by a liquid Column
+
+Here Pressure $\propto$ height
+$P \propto \rho$ - ① & $P \propto g$ - ②
+$P \propto \rho g$
+$P = h\rho g$ H  (h is Constant).
+Question 21: First Law of Thermodynamics
+
+$dQ = dU + dW \to \text{Formula used!}$
+
+First law of Thermodynamics, states that the change in heat is equals to the pressure applied on it.
+Question 22: $v = u + at$
+
+* Inst. $\text{acc}^n = \frac{dv}{dt}$
+$a = \frac{dv}{dt}$
+$adt = dv$
+
+Integration on Both Sides
+$\int_u^v dv = \int_0^t adt$
+$[v]_u^v = [a]_0^t$
+$v - u = at$ H.P
+
+* $S = ut + \frac{1}{2}at^2$
+
+Ins vel $= \frac{dx}{dt}$
+$v = \frac{dx}{dt}$
+$dx = vdt$
+$dx = (u + at)dt$
+$dx = udt + atdt$
+
+Integration On Both Sides
+$\int_0^S dx = \int_0^t udt + [\frac{a}{2}]_0^t$
+$\int_0^S dx = [u]_t^u + [\frac{a}{2}]_0^t$
+
+$S = ut + \frac{1}{2}at^2$ H.P
+
+* $v^2 - u^2 = 2as$
+
+Inst. $\text{acc}^n = \frac{dv}{dt}$
+$a = \frac{dv}{dt} \times \frac{dx}{dx}$
+$a = \frac{dv}{dx} \times v$
+$adx = vdv$
+
+Integration on Both Sides
+$\int_0^S adx = \int_{u^2}^{v^2} vdv$
+$[a]_0^S = [\frac{v^2 - u^2}{2}]$
+$v^2 - u^2 = 2as$ H.P
+Question 23: NO ANSWER PROVIDED
+Question 24: Law of Conservation of Linear Momentum
+
+When no external force acts on a system then the total linear momentum of Conservation is Constant.
+Question 25: Relation b/w Torque and angular accⁿ.
+Question 26: Effect of Height
+
+$F = ma$
+$F = \frac{GMm}{R^2}$
+
+$ma = \frac{GMm}{R^2}$
+$g = \frac{GM}{R^2}$
+
+$g' = \frac{GM}{(R+h)^2}$
+$g' = \frac{GM}{(R+h)^2}$
+$g' = \frac{GM}{R(1+h)}$
+
+$g = g'(1 - \frac{2h}{R})$ H.P
+Question 27: Mayer's Relation.
+$(C_p - C_v = R)$
+
+Acc to first law of Thermodynamics we know
+$dQ = dU + dW$
+
+$\because C_p - C_v = R$
+$Rdt = dUdt + dWdt$
+$Rdt = dt ($ [crossed out]
+$Rdt = dU + dW$
+$Rdt = C_p dt - C_v dt$
+$Rdt + C_v dt = C_p dt$
+$dt (R + C_v) = C_p dt$
+$R + C_v = C_p$
+$R = C_p - C_v$ H.P
+Question 28: Work Done during Isothermal Expansion
+
+[Diagram of a cylinder with piston, containing $P_2 V_2$ and $P_1 V_1$, with Conducting base]
+
+$dW = Fdx$
+$dW = Padx$
+
+Integration on Both Sides
+$\int dW = \int Padx$
+$W = \int Padx$
+$W = \int P \frac{dv}{dt} \times dx$
+
+Using $\log_e$ Method
+$W = |\log_e v_2 - \log_e v_1|$
+$W = |\frac{\log_e v_2}{\log_e v_1}|$
+$W = |\frac{\log_e V_2}{\log_e}|$
+$= 2.303 RT(V_2 - V_1)$ Hence proved!
+Question 29: Case study-I
+
+I) Hooke's law
+In it stress is directly proportion to strain within it's elastic limit.
+$\text{stress} \propto \text{strain}$  where E is Constant.
+$\text{stress} = E \cdot \text{strain}$
+$\text{stress} = \frac{F}{A}$ [crossed out]
+
+II) Young's Modulus
+$\frac{\text{longitudinal stress}}{\text{longitudinal strain}}$
+The Ratio of the longitudinal stress with longitudinal strain.
+It's S.I unit is Pascal
+
+III) $\text{len} = 2\text{m}$, $\text{Area} = 2 \times 10^{-6}$, $\text{Stretched} = 1\text{mm} \to 0.001\text{ m}$
+Young Modulus of Wire is $\frac{\text{Longitudinal stress}}{\text{Longitudinal strain}}$
+$\frac{2 \times 0.001}{2 \times 10^{-6}} \to \frac{0.001 \times 10^6}{1 \times 1000000} \to \frac{1000}{1000} \to 10^3 \text{ Ans}$
+Question 30: Case study-II
+
+I) Stokes law: The visional force is acting on a body with radius (r) [crossed out]
+(I) When the body falls in the fluid it drags the layers of fluid in contact of it.
+Mathematical formula $= 6\pi\eta rv$
+
+II) Equation of Continuity.
+When an ideal, incompressible fluid flows steadily through a pipe of varying cross sectional area, the mass of fluid entering per second equals the mass leaving per sec.
+
+III) $A_1 V_1 = A_2 V_2$
+Question 31: (I) [Diagram showing coordinate axes with trajectory/line from origin O to point P, angle $\theta$, velocity $u$, and projection B on the x-axis]
+
+$\hookrightarrow$ Time of flight
+$v = u + at$
+$0 = u\sin\theta - gt$
+$gt = u\sin\theta$
+$t = \frac{u\sin\theta}{g}$
+
+$v = 0$
+$a = -g$
+$u = u\sin\theta$
+
+In case of Maximum Height $\text{Time of ascent} = \text{Time of descent}$
+$\therefore T = \frac{2u\sin\theta}{g}$
+
+$\hookrightarrow$ Maximum Height
+$v^2 - u^2 = 2as$
+$(0)^2 - (u\sin\theta)^2 = -2gs$
+$u^2\sin^2\theta = 2gH$
+$\frac{u^2\sin^2\theta}{2g} = H$
+
+$\hookrightarrow$ HORIZONTAL RANGE
+$u_x = u\cos\theta$
+$t = \frac{u\sin\theta}{g}$
+$S_x = u_x \cdot t$
+$S_x \to x$
+$x = u\cos\theta \times \frac{2u\sin\theta}{g}$
+$R = \frac{2u^2\sin\theta\cos\theta}{g}$
+$R = \frac{u^2\sin 2\theta}{g}$
+
+$\text{Range} = \frac{\text{distance}}{\text{speed}}$
+
+(II) HORIZONTAL RANGE at $45^\circ$
+$R = \frac{u^2\sin 2\theta}{g}$
+$R = \frac{u^2\sin 2(45^\circ)}{g}$
+$R = \frac{u^2\sin 90^\circ}{g}$
+$R = \frac{u^2}{g}$ Answer
+Question 32: Escape Velocity
+It is the minimum velocity required by the body to escape the gravitational pull of the planet.
+
+$T.E = K.E + P.E$
+$T.E = 0$
+$0 = \frac{1}{2}mv^2 + (-\frac{GMm}{R})$
+$\frac{GMm}{R} = \frac{1}{2}mv^2$
+$\frac{2GM}{R} = v^2$
+$\sqrt{\frac{2GM}{R}} = v$
+
+Orbital velocity
+It is the minimum velocity required by the body to remain on its orbit.
+
+$F = \frac{GMm}{R^2} \quad F = m \cdot a$
+$\frac{GMm}{R^2} = ma$
+$\frac{GM}{R^2} = a$
+Question 33: [Diagram showing a reference circle with center O, radius $a$, point P on the circle, projection P' on the vertical/horizontal axis, and angle $\theta$]
+
+$x_{(t)} = A\omega^2\cos\omega t$
+$A\omega^2\sin\omega t$
+$\theta = \omega t$
+$A\omega^2\sin\theta$
+
+$\cos\theta \to \frac{OP'}{OP}$
+$\cos\theta \to \frac{OP'}{A}$
+$A\cos\theta \to OP'$
+$x = A\cos\theta$
+
+$\therefore v = \frac{dx}{dt}$
+$\text{acc} = \frac{dv}{dt}$
+$a = \frac{d}{dt}($

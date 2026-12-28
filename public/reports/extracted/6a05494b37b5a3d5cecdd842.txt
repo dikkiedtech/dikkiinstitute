@@ -1,0 +1,32 @@
+Question 1: Distance of the Point P(-6,8).
+10
+Question 2: 4√10
+Question 3: x = -3
+Question 4: x = -3
+Question 5: NO ANSWER PROVIDED
+Question 6: A(2,3) and B(4,1)
+Distance formula = √(x₂-x₁)²+(y₂-y₁)²
+= √(4-2)²+(1-3)²
+= √(2)²+(-2)²
+= √4+4
+= √8 = 2√2
+Question 7: Point P(a,b) Q(-a,-b)
+Distance farmula = √(x₂-x₁)²+(y₂-y₁)²
+√(-a-a)² + (-a-b)
+a²+b²
+Question 8: A diagram showing a line segment between points A(4,-3) and B(8,5) divided in a 3:1 ratio.
+Section fourmala = x₁m₂+x₂m₁ / m+n
+Distance fourmula = √(x₂-x₁)²+(y₂-y₁)²
+=> √(8-4)² + (5-3)²
+=> √(4)² + (-2)²
+Section farmula = x₁m₂ + x₂m₁ / m+n
+4x
+Question 9: A diagram showing a line segment with points A(1,5), B(2,3), C(-2,-11).
+Question 10: A diagram of a triangle with vertices A(5,-2), B(6,4), C(7,-2).
+Question 11: (2,-3) and (-2,9)
+= √(-2-2)²+(-3-9)²
+Question 12: Paines P(2,-3) and A(10,y) is 10 unies.
+√(x₂-x₁)² + (y₂-y₁)
+Question 13: A(-3,10) and B(6,-8) P(-1,6)
+√(x₂-x₁)² + (y₂-y₁)
+Question 14: A(5,-6) and B(-1,-4)

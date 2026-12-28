@@ -1,0 +1,161 @@
+Question 1: Work function :- The minimum energy required by an electron to vanish or escape from the surface of metal is called work function.
+S.I Unit -> Joule
+
+Question 2: [A graph is drawn with the y-axis labeled "Photoelectric Current" and the x-axis labeled "frequency". A straight line with a positive slope originates from a point on the positive x-axis and extends upwards and to the right.]
+
+Question 3: NO ANSWER PROVIDED
+
+Question 4: (a) K.E also doubled
+(b) Saturation also increased.
+
+Question 5: Because macroscopic particles are very fast and small. we cannot see it with naked eyes.
+
+Question 6: Bohrs second postulate states that the orbital angular momentum of an electron is given by n times multiple of h/2π.
+mvr = nh/2π
+where, n = 1,2,3----- (Principal quantum no)
+
+Question 7: It tells about the energy state of orbit.
+
+Question 8: Ionisation energy is the energy required Energy to separate the electron completely.
+In ground state its value -> 13.6
+
+Question 9: Relⁿ b/w impact parameter and angle of scattering:-
+b = (1/4πε₀) (Ze² cot θ/2 / Ek)
+where, b -> Impact parameter
+Z -> Atomic number
+Ek -> Kinetic Energy.
+
+Question 10: SECTION = B
+
+Question 11: [A graph is drawn with the y-axis labeled "Stopping potential" and the x-axis labeled "frequency". Two parallel lines with positive slopes are shown for "Metal I" and "Metal II". The lines have different x-intercepts (labeled V₀ for Metal I) and different y-intercepts (labeled -Φ₁/e and -Φ₂/e). A note on the graph says Φ₂ > Φ₁.]
+V₀ = (hν/e) - (Φ/e)
+compare with y=mx+c
+Slope is same for all metals which is equal to h/e.
+
+Question 12: de-Broglie wavelength :-
+λ = h/p
+or
+λ = 1.229/√V
+-> λ = 1.229/√100
+-> λ = 1.229/10
+-> λ = 0.1229 ev Ans.
+
+Question 13: Because electromagnetic wave theory predict that light take very time to emits particle but experimentally it emits instantaneously.
+
+Question 14: E = hc/λ
+E = hc/λ
+λ = hc/E
+Hence
+[A box is drawn around the expression λ ∝ 1/E]
+
+Question 15: Given/- wavelength -> 300nm
+Φ -> 4.2eV
+we know,
+E = hc/λ
+-> E = (6.63x10⁻³⁴ X 3X10⁸) / (300X10⁻⁹)
+-> E = (6.63 x10⁻³⁴ x 3x10⁸) / (3x10⁻⁷)
+-> E = 6.63 x 10⁻³⁴ x 10¹⁵
+-> E = 6.63 x 10⁻¹⁹
+In eV
+-> E = (6.63 x 10⁻¹⁹) / (1.6 x 10⁻¹⁹) eV
+-> E = 663x10 / 16x100
+-> E = 41.4375 / 10
+-> E = 4.19375 eV
+Now,
+Φ > E
+Photoelectric effect will not take place.
+
+Question 16: Distance of closest approach :-
+The minimum distance up to which an electron can approach the nucleus just before retracting its path.
+Mathematical form :-
+r₀ = (1/4πε₀) (Ze x Ze)/Ek
+where,
+r₀ -> Distance of closest app.
+Z -> atomic no.
+Ek -> Kinetic Energy
+
+Question 17: Formula :- 1/λ = R_H (1/n₁² - 1/n₂²)
+1/λ -> 1.0973x10⁷ (1/(2)² - 1/(1)²)
+-> 1.0973x10⁷ (1/4 - 1/1)
+-> = -1.0973x10⁷ x 3/4
+-> = 3.3x10⁷ / 4
+
+Question 18: [A graph is drawn with the y-axis labeled "photoelectric current" and the x-axis labeled "Collector plate potential". Three curves are shown starting from the same stopping potential, -V₀, and rising to three different saturation current levels. The saturation currents are labeled to indicate I₃ > I₂ > I₁.]
+* Photoelectric current increases with the increase in accelerating potential.
+* At some stage, for a certain positive potential of the plate all the emitted electrons are collected by the plate and photoelectric current becomes maximum.
+* If we increase the accelerating potential the photocurrent does not increase as all the ejected electrons are collected by the plate.
+* The maximum value of photoelectric current is saturation current.
+
+[A second graph is drawn with the y-axis labeled "photoelectric current" and the x-axis labeled "Collector plate potential". Three curves are shown starting from different stopping potentials (-V₀₃, -V₀₂, -V₀₁) and rising to different saturation current levels. A note on the graph says V₃ > V₂ > V₁.]
+* Stopping potential is directly proportional to frequency of the incident light. As the Value of frequency increases stopping potential also increases.
+= V₀ = (h/e)V - (Φ/e)
+
+Question 19: NO ANSWER PROVIDED
+
+Question 20: [A diagram shows several parallel horizontal lines representing particle trajectories approaching a "+ Target nucleus" from the left. The trajectories are shown deflecting at various angles (θ). The initial perpendicular distance of a trajectory from the central axis is labeled 'b'.]
+
+Question 21: NO ANSWER PROVIDED
+
+Question 22: [A diagram shows a central "Nucleus" with an electron wave orbit drawn around it, depicting a standing wave pattern.]
+* electrons revolve around the nucleus in an orbit.
+* The orbit of electrons the nucleus can take only some special values of radius.
+* energy of an electron has definite value in a given stationary orbit.
+
+Question 23: NO ANSWER PROVIDED
+
+Question 24: NO ANSWER PROVIDED
+
+Question 25: (a) Diagram :-
+[A diagram shows a "Beam of light" hitting a "Surface of metal". An arrow pointing away from the surface is labeled "no of e⁻ ejected".]
+[A box is drawn around the expression K.E = hν - hν₀]
+(b) Stopping potential:- It is the minimum negative voltage required to stop Even the fastest photoelectrons. And making the photoelectric current zero.
+(c) (i) Given
+hν = 8.2 x 10¹⁴ Hz
+hν₀ = 3.3 x 10¹⁴ Hz
+K.E -> hν - hν₀
+-> h(8.2 x 10¹⁴ - 3.3x10¹⁴)
+-> 6.63 x 10⁻³⁴ x 10¹⁴ x 4.9
+-> 32.487 x 10⁻²⁰
+-> 3.2 x 10⁻¹⁹ Ans
+(ii) V₀ = (hν - Φ)/e
+-> (h x 8.2 x 10¹⁴)/(1.6 x 10⁻¹⁹) - (3.3 x 10¹⁴)/(1.6 x 10⁻¹⁹)
+-> (6.63 x 8.2 x 10¹⁴⁻¹⁹ - 3.3 x 10¹⁴)/(1.6 x 10⁻¹⁹)
+-> ((54.366-3.3)10¹⁴) / (1.6 x 10⁻¹⁹)
+-> ((51.07) x 10³³) / 1.6
+-> (51.1 x 10³³) / 16
+-> 511 x 10³³ / 16
+-> 31.94 x 10³³
+-> 3.2 x 10³² Ans
+
+Question A: F = (1/4πε₀) * (Zex(-e))/r²
+F = (1/4πε₀) * (Zex(-e))/r² = mv²/r
+r = (1/4πε₀) * (Ze²)/mv² -(i)
+L = mvr = nh/2π
+r = nh / 2πmv -(ii)
+from eq(i) and (ii)
+r = (1/4πε₀) * Ze²/mv² = nh/2πmv
+V = Ze² / 2ε₀nh
+V = (e²/2ε₀h) x (Z/n)
+V ∝ Z/n
+r = (1/4πε₀) * (Ze²)/mv²
+r = (1/4πε₀) * Ze² / (m(Ze²/2ε₀nh)²)
+r = (ε₀h²n²π) / (πmZe²)
+r = (ε₀h²/πme²) x (n²/Z)
+r ∝ n²/Z
+a₀ = (ε₀h²/πme²) x 1²/1
+r = a₀ x n²/Z
+K.E = 1/2 mv²
+v = Ze²/2ε₀nh
+K.E = 1/2 mv² = 1/2 m(Ze²/2ε₀nh)²
+K.E = me⁴Z² / 8ε₀²n²h²
+P.E = (1/4πε₀) * (Zex-e)/r
+P.E = -1/(4πε₀) * Ze²/r
+r = ε₀h²n²/πmZe²
+P.E = -1/(4πε₀) * (x Ze²) / (ε₀h²n²/πmZe²)
+P.E = -me⁴Z² / 4ε₀²n²h²
+T.E = P.E + K.E
+T.E = -me⁴Z²/4ε₀²n²h² + me⁴Z²/8ε₀²n²h²
+T.E = -me⁴Z² / 8ε₀²n²h²
+Enth = -me⁴Z² / 8ε₀²n²h²
+En = (-me⁴/8ε₀²h²) x (Z²/n²)
+En = -13.6 Z²ev / n²

@@ -1,0 +1,57 @@
+Question 1: (a)
+Question 2: (c)
+Question 3: (c)
+Question 4: (a)
+Question 5: (a)
+Question 6: (d)
+Question 7: (b)
+Question 8: (b)
+Question 9: (a)
+Question 10: (a)
+Question 11: i) (S) = 2 (E₁) = Heads = 1 P(E₁) = 1/2 or (0.5)
+ii) (S) = 2 (E₂) = Tails = 1 P(E₂) = 1/2 or (0.5)
+Question 12: (i) (S) = 6 (E) = 2,4,6 = 3 P(E) = 3/6 = 1/2
+(ii) (S) = 6 (E) = 2,3,4 = 3 P(E) = 3/6 = 1/2
+Question 13: (S) = 150 (E) = Good pen = 138 P(E) = 138/150
+Question 14: (S) = 6 (E) = A composite number = 4,6 = 2 P(E) = 2/6 = 1/3
+Question 15: (S) = 11
+(i) (E₁) = Vowel from P,R,O,B,A,B,I,L,I,T,Y = 4 P(E₁) = 4/11
+(ii) (E₂) = consonent from P,R,O,B,A,B,I,L,I,T,Y = 7 P(E₂) = 7/11
+Question 16: (S) = 6+5+9 = 20
+(i) (E₁) = Blue marble = 5 P(E₁) = 5/20 = 1/4
+(ii) (E₂) = yellow marble = 9 P(E₂) = 9/20
+(iii) (E₃) = Not green = Blue + yellow = 5+9=14 P(E₃) = 14/20 = 7/10
+Question 17: (S) = 52
+(i) (E₁) = A red card = 20 P(E₁) = 20/52 = 5/13
+(ii) (E₂) = A black King = 2 P(E₂) = 2/52 = 1/26
+(iii) (E₃) = A spade card = 13 P(E₃) = 13/52 = 1/4
+Question 18: (S) = 30
+(i) (E₁) = he hit a boundary = 6 P(E₁) = 6/30 = 1/5
+(ii) (E₂) = he doesn't hit boundary = 24 P(E₂) = 24/30 = 4/5
+(iii) Sum of both probabilities = 1/5 + 4/5 = 5/5 = 1 Hence proved 5/5 is equal to 1.
+Question 19: (i) (S) = 440 + 160 + 110 = 710 (E₁) = age 18-29 Drivers with exactly 1 accident = 160 P(E₁) = 160/710 = 16/71
+(ii) (S) = 505 + 125 + 60 = 690 (E₂) = Drivers of age 30-50 with 0 accidents = 505 P(E₂) = 505/690 = 101/138
+(iii) (S) = all ages = 2000 (E₃) = Having 0 accidents = 440 + 505 + 360 = 1205 P(E₃) = 1205/2000 = 241/400
+Question 20: (i) Total number of outcomes (S) = 6x6 = 32
+(ii) probability of sum of two numbers is equal to:-
+(a) (E₁) = equal to 8 = 16 P(E₁) = 16/32 = 1/2
+(b) (E₂) = A doublet = 6 P(E₂) = 6/32 = 1/8
+(c) (E₃) = less than or equal to 12 = 24 P(E₃) = 24/32 = 3/4
+Question 21: (S) = 100 shirts
+(i) (E₁) = Shirts acceptable to Jimmy = 88 P(E₁) = 88/100 = 22/25
+(ii) (E₂) = Shirts appectable to Sujatha = 96 P(E₂) = 96/100 = 24/25
+(iii) (E₃) = Shirts with any kind of defect = 8+4=12 P(E₃) = 12/100 = 3/25
+(iv) (E₄) = Shirts rejected by both traders = 16 P(E₄) = 16/100 = 4/25
+Question 22: (S) = 90
+(i) (E₁) = A two-digit number = 81 P(E₁) = 81/90 = 9/10
+(ii) (E₂) = Numbers divisible by 5 = 18 P(E₂) = 18/90 = 1/5
+(iii) (E₃) = A perfect square = 9 P(E₃) = 9/90 = 1/10
+(iv) (E₄) = Number divisible by both 2 and 3 = 15 p(E₄) = 15/90 = 1/6
+Question 23: (i) (S) = 40 (E₁) = Student with blood group O = 12 P(E₁) = 12/40 = 3/10
+(ii) (S) = 40 (E₂) = Student with blood group AB = 6 P(E₂) = 6/40 = 3/20
+Question 24: (S) = 500 LED
+(i) (E₁) = Bulb has a life of at least 900hrs 210 P(E₁) = 210/500 = 21/50
+(ii) (E₂) = Bulb with life less than 900 hrs = 185 + 35 = 220 P(E₂) = 220/500 = 11/25
+Question 25: (S) = 250
+(i) (E₁) = Commuter uses bicycle = 25 P(E₁) = 25/250 = 1/10
+(ii) (E₂) = Commuter uses car = 85 P(E₂) = 85/250 = 17/50

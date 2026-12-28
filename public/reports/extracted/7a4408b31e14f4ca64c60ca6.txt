@@ -1,0 +1,59 @@
+Question 1: (d) Dimensionless.
+Question 2: (a) mB
+Question 3: (c) Copper.
+Question 4: (b) Zero.
+Question 5: (c) Mr > 1 (slightly).
+Question 6: (a) Weaker to stronger part of the field.
+Question 7: (b) H = H₀ (1+x)
+Question 8: (b) Paramagnetic substance.
+Question 9: (c) Meissner effect.
+Question 10: (c) High permeability and low coercivity.
+Question 11: (c) 1/n.
+Question 12: (a) B.
+Question 13: (a) Both (A) and (R) are true and (R) is the correct explanation of (A).
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: Directive property: When suspended freely, it aligns itself throug magnetism.
+Attractive property: It attracts.
+Question 18: τ = m.B.sinθ
+τ = mBsinθ
+Given τ = 0.06 Nm
+B = 0.2 T
+θ = 30°
+τ = mBsinθ
+τ = m X 0.2 X sin30'
+0.06 / 0.1 = m
+m = 0.01 Ans
+Question 19: Magnetic Intensity (H): Magnetic intensity (H) is defined as the ex magnetic field and the permeability (H₀) magnetisation. H=B₀/μ₀
+SI unit: Magnetic intensity has a same units as N is Am⁻¹.
+Magnetization: M is defined as the net magnetic moment per u M = mnet/v
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: (a) Gauss's law in magnetism: Gauss's law is defined as the net ma flux through any closed surface is z
+∮ = ∮B.ds. = 0.
+(b) The physical significance of this law is that when magnetic fiele form a continuous closed loop, then this law is exist.
+(c) If a magnetic monopodes were to exist, the gauss's law in not be modified because it does not valid for magnetic m
+Question 23: (b) τ=mXB
+τ=1.5x0.22
+τ=3.3
+Question 24: Relation between Magnetic susceptibility (x) and Relative permeability (µr) of a magnetic material is:
+x = Mo Mr
+x is Magnetic susceptibility
+Mr is Relative permeability
+Mo is permeability which is constant
+Question 25: (a) Diamagnetic: [Diagram showing a rectangle with horizontal lines representing a magnetic field flowing around it, indicating repulsion.]
+(b) Paramagnetic: [Diagram shows a rectangle with no field lines drawn.]
+Question 26: NO ANSWER PROVIDED
+Question 27: [Table with four columns. The first column contains the material type, the second is labeled χ, the third µr, and the fourth µ]
+Row 1: Diamagnetic | Negative and Small | 0 ≤ µr < 1 | µ < µo
+Row 2: Ferromagnetic | Positive and Large | µr > 1 (Slightly | µ >> µo
+Question 28: Let the current carrying solenoid of n turns and current I.
+Bo = µo n I
+Question 29: (i) Magnetic susceptibility would be positive and Large.
+(ii) Relative permeability µr for a superconductor would be µr < 1.
+(iii) When Magnet levitates placed over a superconducting material then sho perfect dingmagnetism so when magnetic placed over superconductor will show levitate.
+Question 30: (i) U = m x B
+(ii) (a) Maximum: when it is in Unstable equlibtium, when θ = 180°.
+(b) Minimum: When it is in stable equilibrium, when θ = 0°.
+(iii) when bar magnet is rotated from its stable equilibrium position to an unstable equilibrium posistion its Work done is equal to "U=-mB"

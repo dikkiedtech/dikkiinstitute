@@ -1,0 +1,60 @@
+Question 1: (c) Insulators
+Question 2: (b) Holes & Electrons
+Question 3: (c) Perfect insulator
+Question 4: (a) n-type semiconductor
+Question 5: (c) 1.1V
+Question 6: (c) ne x nh = ni²
+Question 7: (a) Increases
+Question 8: (c) 100 Hz
+Question 9: (a) Both A & R are true & R is the Correct exp. of A.
+Question 10: (d) A is false but R is true.
+Question 11: (a) Both A & R are true & R is the Correct exp of A.
+Question 12: (a) Both A & R are true & R is the Correct exp. of A.
+Question 13: Carbon is a insulator because Carbon has strong covalent bond as compare to silicon & the gap b/w the electron of carbon is more as compared to silicon.
+Question 14: At temp T > 0K
+the Valence bond is fully filled & conduction bond is empty.
+[DIAGRAM: A box labeled 'Valence bond' is shown filled with three rows of circles. Another box above it labeled 'Conduction bond' is empty. An upward arrow is between them.]
+Question 15: Intrinsic Semiconductors.
+* It is the pure form of Si/Ge (no impurities).
+* Equal electrons & holes (ne = nh = ni)
+* Very low at room temp.
+Extrinsic Semiconductors
+* Doped with pentavalent / Trivalent impurity
+* Unequal carriers (ne >> nh or nh >> ne)
+* High, controllable by doping level.
+Question 16: Depletion Region width decreases & barrier potential increases in forward biased.
+(a) depletion region width
+Electrons leaving the n-region leave positive donorious. Holes leaving the P-region leave negative acceptor ions. The space charged region devoid of free Carriers is the depletion layer.
+(b) The field strengthens until drift current equal diffusion current. The resulting potential opposes further movement of majority carrier forming the potential barriers.
+Question 17: nh = 5x10²⁸ / 10⁶
+= 5x10²⁸⁻⁶
+= 5x10²² m⁻³
+ne x nh = ni²
+ne = ni²/nh = (1.5x10¹⁶)² / 5x10²² = 4.5x10⁹ m⁻³
+Question 18: [DIAGRAM: A graph with two waveforms. The top waveform, labeled 'Input', is a sine wave with a DC offset, staying above the x-axis. The bottom waveform, labeled 'Output', is a half-wave rectified sine wave, showing only the positive half-cycles.]
+Question 19: NO ANSWER PROVIDED
+Question 20: Diffusion
+In an n-type semiconductor the concentration of electrons is higher than that of holes, while in a p-type semiconductor, holes are more concentrated than electrons.
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: Semiconductor
+A small finite energy band gap exists (Eg < 3ev) for silicon Eg=1.1ev for Germanium Ev=0.7ev
+Insulator
+A Very large energy bond exists (Eg > 3ev) for diamond Eg= 5.4ev
+Metal
+Valence & Conduction band overlap Energy band gap is zero (Eg≈0).
+Question 24: NO ANSWER PROVIDED
+Question 25: (i) A p-n junction diode acts as a half wave rectifier because it allows current to flow only during the forward biased half cycle & blocks the reverse biased half cycle of AC.
+(ii) A Centre-tapped transformer provides two equal voltages in opposite phases, allowing two diodes to conduct alternatively during both half cycle of AC.
+(iii) f' = 2f
+= 2x60
+= 120Hz
+(iv) Capacitor
+Question 26: (i) Doping is the process of adding a small amount of suitable impurity to a pure semiconductor to increase its electrical conductivity.
+(ii) Trivalent impurity -> Boron
+Pentavalent impurity -> Phosphorus (P)
+(iii) At very high temp., thermally generated electron-hole pairs dominate over impurity Charge Carriers. Hence, it behaves like an intrinsic semiconductor.
+Question 27: (a) [DIAGRAM: A circuit diagram of a full-wave rectifier. It shows a center-tapped transformer with a primary and secondary coil. The top of the secondary coil is connected to point A and then to diode D1. The bottom of the secondary coil is connected to point B and then to diode D2. The center tap is grounded. The outputs of both diodes are connected at point X, which goes through a load resistor RL to point Y, which is grounded. The output is taken across RL.]
+(b) [DIAGRAM: A waveform diagram. (i) shows a complete sine wave. (ii) shows the output waveform, which is a full-wave rectified sine wave, with alternating peaks labeled 'Due to D1' and 'Due to D2'.]
+Question 28: (a) Forward biad
+When an external voltage is applied such that the p-side is connected to the positive terminal of the battery & the n-side to the negative terminals the diode is said to be in forward biad.

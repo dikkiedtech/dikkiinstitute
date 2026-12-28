@@ -1,0 +1,32 @@
+Question 1: Basic theme of organisation in the modern periodic table is atomic number.
+Question 2: Most electronegative element in the periodic table is Fluorine (F).
+Question 3: Group 18 in the periodic table has a completely filled valence shell configration.
+Question 4: It signifies the atomic number of an element.
+Question 5: NO ANSWER PROVIDED
+Question 6: Mendeleev's Periodic Law states that physical and chemical properties of elements are a periodic function of their atomic masses. He believed that atomic masses are not always accurate. So he arranged elements according to their properties. For example:- Iodine had similar properties to the elements in Group VII. So it was arranged in Group VII along with Fluorine, Chlorine.
+Question 7: 0:-num
+1:-
+2-bi
+3-tri
+4:-hex
+5:- Pent
+6:-
+Question 8: Zinc (Zn), Cadmium (Cd), and Mercury (Hg) are often excluded from showing typical transition elements because of difference in general outer electronic configration.
+Question 9: Elements which have properties of metals and non-metals are called metalloids. Example: Boron, Germanium.
+Question 10: Covalent Radius is half the distance between the nuclei of similar atoms in the covalent bond. Cl-Cl has a diska (198)pm. Cl has covalent radius of 99 pm. Metallic radius is half the distance between the nuclei of metal atoms in metal crystals. Cu-Cu (256pm). Cu has metallic radius 128pm.
+Question 11: In cation, there is a loss of electrons. In anion, there is a gain of electrons. So cation is always smaller than its parent neutral atom, whereas an anion is always larger.
+Question 12: Beryllium has a higher first ionisation enthalpy than Boron, despite Boron having larger Nuclear charge because Atomic size of Boron is larger than Beryllium, nuclear charge increases across a period.
+Question 13: NO ANSWER PROVIDED
+Question 14: Because Atomic size of chlorine is greater than Fluorine.
+Question 15: Electronegativity is the tendency of an atom to attract the shared pair of electron towards itself. It differ from electron gain enthalpy because in electron gain enthalpy there is sharing of electrons.
+Question 16: Classification of elements is considered a necessity because it will be easy to study the properties of elements and identifying the properties of elements which are not yet discovered. In 1800, only 31 elements were discovered. In 1850, 63 elements were discovered. At Present, 118 elements are discovered.
+Question 17: Mendleeve used (gaps) in the periodic table to identify the properties of undiscovered element. He used prefix "eka" for those elements. Eka-Aluminium:- He identified the atomic weight of the undiscovered element which was 68, and the formula with oxide E₂O₃. Later Germanium was discovered, with atomic weight 70, and the formula with oxide is GeO₂. Eka-Silicon:- He identified the atomic weight of undiscovered element, which was 72, and the formula with chloride is ECl₄. Later Galium was discovered with atomic weight 72.6 and formula with chloride is GaCl₄.
+Question 18: Modern periodic Law states that physical and chemical properties of elements are a periodic function of their atomic number. Henry Moseley proposed the law. In 1913, English physicist, Henry Moseley said that the principles of Mendeleev. He said that arranging elements according to atomic number, which is equal to number of electrons and protons, is more accurate.
+Question 19: Electrons 4s<5d<4p one of 4s -> 1 electrons Five of 5d -> 5 Three of 4p -> 3 Total number of Shells = 5+3+1 =8+1 =9 As we know each shell contains 2 electrons, ie 9x2 electrons. 9x2 = 18 electrons
+Question 20: a) Atomic radii across a period remains the same because nuclear charge increases.
+b.) Atomic radii across a period increases because nuclear charge increases.
+Question 21: Al³⁺ < Mg²⁺ < Na⁺ < F⁻ < O²⁻ < N³⁻. Isoelectronic species means increase in charge on an element.
+Question 22: Ionisation enthalpy is the energy required to lose an electron from a neutral isolated gaseous atom. All ionization enthalpies positive value because of of lose of electrons. Ionisation enthalpy of an elements always higher than first because because second element (ΔiH₂) readily loses electrons.
+Question 23: Electron gain enthalpy is the energy required by an atom to attract the shared pair of electrons towards itself. Halogens have highly electron gain enthalpies because it readily gains electrons and are reactive non metals. Noble gases have large positive values because they are stable.
+Question 24: Second-period elements are reactive metals. Three factors responsible for their behavior are:- • They have only two electrons in their valence shell. • They can readily lose electrons.
+Question 25: Atomic size and metallic character increases decreases across a period.

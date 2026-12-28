@@ -1,0 +1,112 @@
+Question 1: CH₃-NH-C²H-C¹H₃
+|
+³CH₃
+N-methyl-2 propanamine.
+Question 2: CH₃NH₂, (CH₃)₃N, (CH₃)₂NH.
+Inc. order of basic strength
+(CH₃)₃N < (CH₃)₂NH < CH₃NH₂.
+Question 3: Catalyst used in Hinsberg's test
+C₆H₅SO₂Cl
+1° amine react with C₆H₅SO₂Cl to produce water soluble compound.
+2° amine react with C₆H₅SO₂Cl to produce water insoluble compound.
+Whereas 3° amine don't react.
+Question 4: Isocyanide is formed.
+CH₃-NH₂ + CHCl₃ + 3KOH -> (alc) -> CH₃N≡C
+foul smell.
+Question 5: [A reaction is shown where aniline reacts with 3Br₂ to form 2,4,6-tribromoaniline.]
+2,4,6-tribromo aniline.
+Question 6: Primary amines have higher boiling points than tertiary amine because of H-bonding primary amine make H-bonding with water whereas tertiary amine don't because of absence of Hydrogen atom.
+Question 7: [A reaction is shown where nitrobenzene is converted to aniline using HCl/SN.]
+Question 8: In Hoffmann bromanide degradation rxⁿ primary amine product contain one C-atom less than reactant amide.
+Question 9: (a) Both a & R are true and R is correct explanation of A.
+Question 10: (a) Both a & R are true and R is correct explanation of A.
+Question 11: (i) Methylamine CH₃NH₂ and dimethylamine CH₃NHCH₃
+Isocyanide Test.
+Methylamine react with chloroform and ethanolic potassium to produce foul smell where as dimethyl amine don't react because it is a 2° amine.
+(ii) Aniline [structure of aniline] and N-methyl aniline. [structure of N-methyl aniline]
+Isocyanide Test.
+Aniline react with chloroform and ethanolic potassium to produce
+Hinsberg's Test
+aniline is primary amine and react with C₆H₅SO₂Cl to form water soluble compound. Whereas N-methyl aniline react with C₆H₅SO₂Cl to form water insoluble compound.
+Question 12: (i) Amines are basic in nature because it accept Hydrogen atom and As [text crossed out] pair donate its lone pair of e⁻.
+(ii) Aromatic primary amines can't be prepared by Gabriel phthalimide synthesis because of present of partial double bond character in Benzene [text crossed out].
+Question 13: Benzene into aniline.
+[A reaction scheme is shown: Benzene reacts with Conc H₂SO₄ and conc HNO₃ to form Nitrobenzene, which then reacts with Sn/HCl to form aniline.]
+Labels: Benzene, Nitrobenzene, aniline.
+Question 14: C₆H₅NH₂, (C₂H₅)₂NH, C₂H₅NH₂.
+C₆H₅NH₂ < (C₂H₅)₂NH < C₂H₅NH₂.
+C₆H₅NH₂ Benzene is hydrophobic in nature so does not make H-bonding & Hence very less soluble.
+(C₂H₅)₂NH form Less H-bonding than that of 1° amine
+(C₂H₅)NH₂ form very strong H-bonding with water hence more soluble
+Question 15: Carbylamine rxⁿ.
+Primary amine react with chloroform and alcoholic potassium hydroxide to form offensive smelling compound. This rxⁿ is also known as Isocyanide Test rxⁿ.
+CH₃NH₂ + CHCl₃ + 3KOH -> (alc) -> CH₃N≡C
+methyl Isocyanide
+foul smelling
+(sub.)
+(ii) Diazotisation.
+Amine react with NaNO₂ & Hydrochloric acid to form Diazonium salt.
+Alphatic amine are unstable.
+Aromatic amine are stable.
+Ar/RNH₂ -> (NaNO₂+, HCl) -> Ar/R-N₂⁺Cl⁻
+Question 16: (i) C₆H₅NH₂ + CHCl₃ + 3KOH (alc.) -> (Δ) -> C₆H₅N≡C
+(ii) [Benzenediazonium chloride structure] + H₃PO₂ + H₂O -> [Benzene structure] + H₃PO₃ + H₂.
+(iii) 2 CH₃-C(=O)-NH₂ + Br₂ + 4NaOH -> 2CH₃-NH₂ + 2Na₂CO₃ + 2H₂O
+Question 17: (i) Direct nitration of aniline yields a significant amount of m-nitro aniline because of Resonance and yield of m-nitroaniline is around 47%.
+(ii) Acetylation of aniline reduces its activation effect because nitrogen loss its lone pair after acetylation.
+(iii) CH₃NH₂ is more basic than C₆H₅NH₂ because C₆H₅NH₂ form resonating structure and there is +ve charge on 3 & 5 resonating structure hence it is less basic than CH₃NH₂ -> show no resonating structure.
+[Resonance structures of aniline are drawn.]
+Resonating structure of aniline
+Question 18: [A reaction scheme is shown: Nitrobenzene -> (Fe/HCl) -> A -> (NaNO₂, HCl, 273K) -> B -> (H₂O, Δ) -> C (Phenol).]
+A = [Aniline structure]
+Aniline
+B = [Benzenediazonium chloride structure]
+C = [Phenol structure]
+Question 19: (i) [Aniline structure] + (CH₃CO)₂O -> (Pyridine) -> [Acetanilide structure]
+(ii) [Aniline structure] -> (NaNO₂, HCl, 0-5°C) -> [Benzenediazonium chloride structure]
+(iii) [Aniline structure] + 3Br₂ -> [2,4,6-tribromoaniline structure]
+Question 20: (i) C₂H₅NH₂, (C₂H₅)₂NH, (C₂H₅)₃N, NH₃.
+Dec. order of Basic strength in gas phase.
+(C₂H₅)₃N > (C₂H₅)₂NH > C₂H₅NH₂ > NH₃.
+(ii) C₂H₅OH, (CH₃)₂NH, C₂H₅NH₂.
+Inc order of Boiling point.
+(CH₃)₂NH < C₂H₅NH₂ < C₂H₅OH.
+(iii) C₆H₅NH₂, C₆H₅NHCH₃, (C₂H₅)₂NH.
+Inc order of pKb.
+(C₂H₅)₂NH < C₆H₅NHCH₃ < C₆H₅NH₂.
+Question 21: (i) Ethanoic acid to methanamine.
+CH₃COOH + NH₃ -> CH₃-C(=O)-NH₂ + Br₂ + NaOH -> CH₃-NH₂ + Na₂CO₃
+Labels: Ethanoic acid, Methanamine
+(ii) Aniline to chlorobenzene.
+[Two reaction schemes are drawn. First: Aniline reacts with Cu₂Cl₂/HCl to form chlorobenzene and N₂. Second: Aniline reacts with NaNO₂ + HCl to form benzenediazonium chloride, which then reacts with HCl/Cu₂Cl₂ to form chlorobenzene.]
+(iii) Methyl chloride to ethylamine.
+CH₃Cl -> (KCN) -> CH₃-C≡N -> (H₂/Pt, LiAlH₄) -> CH₃-CH₂-NH₂.
+Question 22: 1° amine can be distinguish from 2° & 3° amine by isocyanide test & 2° and 3° amine do not react.
+CH₃NH₂ + CHCl₃ + 3KOH -> CH₃N≡C
+foul smell.
+Compound
+2° and 3° amine can be distinguish. by Hinsberg's test
+CH₃NH₂ + C₆H₅SO₂Cl -> C₆H₅SO₂-NH-CH₃
+water insoluble
+2° amine react with C₆H₅SO₂Cl to form water insoluble compound whereas 3° amine don't react with C₆H₅SO₂Cl.
+Question 23: (a) A + NH₃ -> (Δ) -> B.
+'B' + Br₂ + KOH -> C. [C₆H₉N].
+C = [Aniline Structure] Aniline.
+(b) Tertiary amine do not undergo acylation Rⁿ because in tertiary amine does doesn't contain H atom.
+Question 24: (i) Gabriel Phthalimide Rⁿ.
+[A reaction scheme is drawn showing Phthalimide reacting with KOH, then RX, then NaOH to form a primary amine (CH₃NH₂) and sodium phthalate.]
+Label: Phthalimide, 1° amine
+(ii) Hoffmann bromanide degration rxⁿ.
+CH₃-C(=O)-NH₂ + Br₂ + 4NaOH -> CH₃-NH₂ + 2Na₂CO₃ + 2H₂O.
+(b) (i) Aniline is less basic than cyclohexylamine because aniline show resonating structure Whereas cyclohexylamine don't any type of resonating structure.
+(ii) Alphatic amine are stronger base than ammonia because alphatic amine easily accept from H-atom or Donate lone pair than ammonia. More over pKb value of alphatic amine is less than ammonia which is indirectly proportional to basicity.
+Question 25: (i) [Benzenediazonium chloride structure] -> (CuCN, KCN) -> [Benzonitrile structure].
+(ii) [Benzenediazonium chloride structure] + KI -> [Iodobenzene structure].
+(iii) [Benzenediazonium chloride structure] -> `H2O Phenol` [crossed out]
+(iii) [Benzenediazonium chloride structure] + [Phenol structure] -> [p-hydroxyazobenzene structure]
+p-hydroxo azo di benzene.
+(Orange Dye).
+(b) (i) [Reaction scheme drawn: Aniline -> (Br₂, (CH₃CO)₂O, Pyridine) -> N-acetyl-p-bromoaniline -> p-Bromoaniline.]
+Labels: Aniline, P-Bromoaniline.
+(ii) [Reaction scheme drawn: Nitrobenzene -> (Fe, HCl) -> Aniline.]
+Labels: Nitrobenzene, aniline.

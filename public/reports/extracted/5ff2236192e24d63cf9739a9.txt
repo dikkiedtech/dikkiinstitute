@@ -1,0 +1,40 @@
+Question 1: Insulators
+Question 2: holes and electrons
+Question 3: Perfect insulator
+Question 4: n-type semiconductor
+Question 5: 0.7 V
+Question 6: ne = nh = ni²
+Question 7: Increases
+Question 8: 50 Hz
+Question 9: Both A and R are true and R is the correct explanation of A
+Question 10: A is false but R is true
+Question 11: Both A and R are true and R is correct explanation of A
+Question 12: (c)
+Question 13: A is true but R is false
+Question 14: Carbon and silicon Carbon belong to group 14 of the periodic table and have 4 valence electrons. However carbon is an insulator while silicon is a semiconductor. This is because germanium and silicon both are p-type semiconductor.
+Question 15: Intrinsic :- These are the semiconductors that are used to. Comment Extrinsic: =>
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: p-type semiconductor =>
+* Electrons are the majority carriers and holes are minority carriers.
+n-type =>
+* Holes are majority carriers and electrons are minority carriers.
+Question 20: Diffusion is the process of current diffusion across the p-n junction.
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: We cannot take one p-type semiconductor slab and one n-type semiconductor slab and simply join them physically to form p-n junction.
+Question 25: a) A single p-n junction diode act as a half-wave rectifier because it conducts only during the forward biased half cycle.
+b) to get output for both half cycle two diodes are used in a full wave rectifier configuration with a center tapped transformer.
+c) f_out = 120 Hz
+d) Filter circuits are used across load resistor
+Question 26: a) (a)
+b) Trivalent =>
+Pentavalent =>
+c) As the temperature is increased the intrinsic carrier concentration increases significantly and at very high/larger temperature the semiconductor behaves as an intrinsic semiconductor.
+Question 27: NO ANSWER PROVIDED
+Question 28: a) In a forward biased p-n junction the p-part is connected to positive terminal and n-part is connected to negative terminal.
+b) Forward bias => [A circuit diagram shows a P-N junction connected to a battery. The P-side is connected to the positive terminal, and the N-side is connected to the negative terminal.]
+Reverse bias => [A circuit diagram shows a P-N junction connected to a battery. The P-side is connected to the negative terminal, and the N-side is connected to the positive terminal.]
+c) [A graph of Current (I) vs. Voltage (V) is drawn. It shows a curve characteristic of a p-n junction diode, with a small current in reverse bias and an exponentially increasing current in forward bias after a certain threshold voltage.]

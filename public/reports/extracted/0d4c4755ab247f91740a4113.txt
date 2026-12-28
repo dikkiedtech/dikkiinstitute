@@ -1,0 +1,24 @@
+Question 1: Work Function:- It is defined as the potential used to stop an the electrons having maximum kinetic energy. S. I. Unit: Joule (J).
+Question 2: [A graph is shown with the y-axis labeled "Photoelectric Current" and the x-axis labeled "Intensity of incident radiation". A straight line with a positive slope starts from the origin.]
+Question 3: K.E. = 1/2 mv² [V=1.5] = 1/2 m[1.5]² = 1/2 m[2.25] Kmax = e.V₀ = e.(1.5) x (1.6x10⁻¹⁹) = 2.4J
+Question 4: (a) If the intensity of light incident on a photosensitive is doubled, the max. kinetic energy of the emitted photoelectrons will next remain same. (b) Then the saturation photoelectric current will increase.
+Question 5: NO ANSWER PROVIDED
+Question 6: Bohr's second postulate state the
+Question 7: NO ANSWER PROVIDED
+Question 8: Ionization Energy :- Ionization energy is defined as the energy of an atom by which it can loose or gain electron. Value for an electron in the ground state : 1
+Question 9: Relation b/w impact parameter and the scattering angle: F= 1/4πε₀ (Ze) sin θ/2 r= atomic no. e = electron charge N(θ) = no. of particles scattered and passed α-particle and the angle formed is θ. N is proportional to the sea that directly proportional to the θ. N∝ 1 / 4πε₀ (Ze)cot θ/2 / r²
+Question 10: NO ANSWER PROVIDED
+Question 11: [A graph is shown with the y-axis labeled "Stopping Potential (V₀)" and the x-axis labeled "frequency (v)". Two lines with positive slopes are drawn, labeled "Metal A" and "Metal B". The line for Metal A starts at a lower frequency intercept (v₀) and has a less negative V₀-intercept. The line for Metal B starts at a higher frequency intercept (v>v₀) and has a more negative V₀-intercept.] The slope and x-intercept of this graph represents the work function of metal B is greater than that of metal A.
+Question 12: V=100V λ= 12.22/√V nm λ= 12.22/√100 nm = 12.22/10 nm λ= 1.22nm
+Question 13: The electromagnetic wave theory of light fail to explain instantaneous nature of photoelectric current because this theory spess is specially based on light and thus, it can't explain instantaneous nature of photoelectric current.
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: Distance of closest approach :- The min. distance upto which an particle can approach just before retracing its path is known as distance of closest approach. Ro= 1/4πε₀ 2Ze²/K It depends on atomic number and initial kinetic energy. 10⁻³ m
+Question 17: Ro=1.1x10⁻⁷ m⁻¹ Z= 1 e=1 R= 1/4πε₀ 2Ze²/K 1.1X10⁻⁷ = 9.8x10⁹ X 2(1)(1)²/K 1.1 x 10⁻⁷ = 9.8 X 2 X 10⁹/K = 19.6x10⁹/K = 19X10¹⁰/K
+Question 18: (a) Different intensities of incident radiation (I₃>I₂>I₁) - [A graph is shown with the y-axis labeled "Photoelectric current" and the x-axis labeled "Collector Plate Potential". Three curves start from the same negative potential ("Stopping Potential") and rise to different saturation current levels labeled I₁, I₂, and I₃, where I₃ > I₂ > I₁.] (b) Different frequencies of incident radiation [v₃>v₂>v₁] at a constant intensity - [A graph is shown with the y-axis labeled "Photoelectric current" and the x-axis labeled "Collector Plate Potential". Three curves start from different negative potentials (V₀₁, V₀₂, V₀₃) and rise to the same saturation current level.]
+Question 19: NO ANSWER PROVIDED
+Question 20: K = 1.9X10¹⁰ / 1.1 X 10⁻⁷ = 0.9 X 10⁻³ m
+Question 21: Kinetic energy = 1/2 mv² V= Ze²mh/2ε₀n = 1/2 m (Ze²mh/2ε₀n)² = 1/2 m Z²e⁴m²h²/4ε₀²n² = Z²e⁴m³h²/8ε₀²n² Potential energy = 1/4πε₀ x (-Ze²)
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: (b) Reydberg formula for the wave no. = -13.6 Ze² eV / n [A diagram shows energy levels n=1 through n=6. Arrows indicating transitions from higher levels down to n=1 are labeled "Laymer Series". Arrows indicating transitions from higher levels down to n=2 are labeled "Balmer Series".] Layman Series: When the light falls from n=6,5,4,3 into n=2, the series is called lyman series. Balmer Series: When the light falls from u=4,5,6 ... into u=3, the series is called balmer series.

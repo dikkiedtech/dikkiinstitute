@@ -1,0 +1,114 @@
+Question 1: b) 8.85x10⁻¹² C² N⁻¹ m⁻²
+Question 2: c) Giving some electron to it
+Question 3: a) F/K
+Question 4: b) Vm⁻¹
+Question 5: a) PE
+Question 6: c) They form closed loops
+Question 7: a) A q / E₀
+Question 8: b) 1/r²
+Question 9: a) 6.25 x 10¹⁸
+Question 10: a) It remains same
+Question 11: b) Remain the same
+Question 12: a) [MLT⁻³A⁻¹]
+Question 13: b) zero
+Question 14: c) Both a net force and a torque
+Question 15: a) -q
+Question 16: a) It is a Conservative field
+Question 17: a) Both A and R are true and R is the correct option of A.
+Question 18: d) A is false but R is true
+Question 19: a) Both A and R are true and R is the correct option of A.
+Question 20: c) A is true but R is false
+Question 21: Electric charge is always integral of the basic quantum of charge e = 1.6 X 10⁻¹⁹ C q = ±ne. At Macroscopic scale- macroscopic charges involve millions of elementary charges, so addition or removal of individual e⁻ is negligible making charges continuous.
+Question 22: v = 0.90m, F = 0.025N
+F = 1 / 4πε₀ (q/r)² , (q')² = 0.625 / 100 = 2.5x10⁻¹² C² = 2.25x10⁻¹² C²
+q' = √2.25 x 10⁻¹² = 1.5 x 10⁻⁶ C = 1.5 µC
+Question 23: electric dipole moment is the product of Magnitude of one charge at the pole and distance separation Vector b/w them. p⃗ = q . 2a⃗ . It is Vector quantity
+Question 24: E = 9x10⁴ N/C, r = 0.02m | E = λ / 2πε₀r
+λ = 9x10⁴ / 9x10¹¹ = 10⁻⁷ C/N = 0.1µc
+Question 25: x_q = h(4q)
+x₂ / (6a-x)² = 1 / x² = 4 / (6a-x²) = 1 / x = 3 oc = 6a = x=2a
+Question 26: i) Two equal and positive charges- lines were outward from both charges, repelling each other with a central neutral point where E=0.
+ii) An electric dipole - continuous, curved lines originating from +q and ending on -q.
+Question 27: Gauss's law
+ϕ = ∮ E⃗ ⋅ dA⃗ = Q_enclosed / ε₀
+Cylindrical surface through sheet
+2EA = σA / ε₀ ⇒ E = σ / 2ε₀
+Cylindrical surface around wire
+E(2πrl) = λl / ε₀ = E = λ / 2πε₀r
+Question 28: NO ANSWER PROVIDED
+Question 29: F⃗_A and F⃗_C (due to q_A = q_C = 2µc)
+⇒ F⃗_A + F⃗_C = 0
+F⃗_B = F⃗_D (due to q_B = q_D = -5µc)
+F⃗_B + F⃗_D = 0
+Net force = 0
+Question 30: E⃗ = 5000 î
+Area = 25 x 10⁻⁴ m², x₁=0.7, x₂=1
+i) Φ₁ = 0
+Φ₂ = E₂A = 50(1) x 25 x 10⁻⁴ = 0.125 Nm²/C
+ii) enclosed charge
+q = ε₀ Φ_net = 8.854 x 10⁻¹² x 0.125 = 1.11 x 10⁻¹² c
+Question 31: T = force x perpendicular distance
+= qE x 2a sin θ = pE sin θ
+(τ⃗ = p⃗ x E⃗)
+Maxᵐ = θ = 90°
+(τ_max = pE)
+Minᵐ = θ = 0° or 180°
+(τ_min = 0)
+Question 32: d = 0.1 m
+mid point distance r = 0.1 / 2 = 0.05m
+E₁ = K . q₁ / r² = (9x10⁹)x0.2 / (0.05)² = 1.8x10¹¹ / 0.0025
+E₂ = 9x10⁹ x 0.4 / (0.05)² = 3.6x10¹¹ / 0.0025
+Net field
+E_net = E₂ - E₁ = (14.4 - 7.2)x10¹¹
+(directed towards q₁)
+Question 33: Principle of superposition - The total electrostatic force on a given charge due to a system of surrounding charges is the Vector sum of individual force exerted on it by all other charges, each force being unaffected by the presence of other charges.
+Question 34: i) charges on the outer surface of a Conductor to attain electrostatic eqm
+ii) zero
+iii) electrostatic shielding iv) +q
+Question 35: i) q = ±ne
+ii) negative sign
+iii) No
+Question 36: i) V = -p²
+ii) E₂ = -pE cos θ
+iii) Q = 0
+iv) None
+Question 37: (a) State and Prove Gauss's theorem in electrostatics
+* Statement: The total electric flux through any closed surface is 1/ε₀ times the total charge enclosed.
+∮ E⃗ ⋅ dA⃗ = Q / ε₀
+* Proof:
+1. Consider a point charge +q surrounded by a spherical Gaussian Surface of radius r.
+2. Electric field at radius r:
+E = 1 / 4πε₀ q/r²
+3. Total flux:
+(b) Given: R = 1.2 m
+σ = 80 x 10⁻⁶ c/m²
+(i) Find the Charge on the sphere:
+q = σ . A = σ(4πR²) = (80x10⁻⁶) x 4π(2.4)²
+(ii) ϕ = q/ε₀ = 1.45x10⁻³ / 8.854x10⁻¹² ≈ 1.64x10⁸ Nm²/C
+Question 38: Definition = Continous imaginary lines or curves drawn in an electric field such that the tangent at any point gives the direction of the electric field vector at that point.
+Properties:
+1. Start from +ve Charge and end at -ve Charge; they do not from Closed Loop.
+2. Two electric field lines never intersect each other.
+3. Field lines are closely packed in regions of strong electric fields and spaced apart in weak fields.
+(b) consider dipole charge -q and +q seperated by 2a. Point P lies on the axis at distance 'r' from mid point O.
+Field due to +q; E+ = 1 / 4πε₀ q / (r-a)²
+Field due to -q; E- = 1 / 4πε₀ q / (r+a)²
+Net field E_axial = E+ - E-
+E_axial = q / 4πε₀ [ 1/(r-a)² - 1/(r+a)² ]
+since p = q(2a)
+E_axial = 1 / 4πε₀ 2pr / (r²-a²)²
+Question 39: a) Columb's Law in Vector form:
+The force between two points charges is directly proportional to the product of their charges and inversely proportional to the square of the dis b/w them.
+F_e = 1 / 4πε₀ |q₁q₂| / r²
+Vector form:
+F⃗₁₂ = 1 / 4πε₀ q₁q₂ / r³ r⃗₁₂
+Significance:
+* Gives Magnitude and direction.
+* Force can be added using the superposition principle.
+(b) For two identical spheres suspended by threads
+Electrostatics repulsion:
+Fe = Kq² / x²
+The is equilibrium loads to
+Small angle:
+tan θ ≈ θ
+x = [ q²l / 2πε₀mg ]¹/³

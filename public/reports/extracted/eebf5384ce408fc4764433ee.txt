@@ -1,0 +1,317 @@
+Question 1: a)
+
+Question 2: b)
+
+Question 3: c)
+
+Question 4: [scribble] c)
+
+Question 5: a)
+
+Question 6: c)
+
+Question 7: b)
+
+Question 8: c)
+
+Question 9: [crossed out: a)]
+
+Question 10: c)
+
+Question 11: b)
+
+Question 12: c)
+
+Question 13: a)
+
+Question 14: a)
+
+Question 15: b)
+
+Question 16: b)
+
+Question 17: d)
+
+Question 18: [scribble] c)
+
+Question 19: b)
+
+Question 20: [scribble] c)
+
+Question 21: HCF = 9
+HCF × LCM = (i) × (ii)
+9 × LCM = 306 × 657
+LCM = (306 × 657) / 9
+= 102 × 219
+= 67014
+
+Question 22: 6x² - 7x - 3
+6x² - 9x + 2x - 3
+3x(2x - 3) + 1(2x - 3)
+(2x - 3)(3x + 1)
+2x - 3 = 0,  3x + 1 = 0
+2x = 3,       3x = -1
+x = 3/2,      x = -1/3
+
+Sum = 3/2 + (-1/3)
+= 3/2 - 1/3 = (9 - 2)/6 = 7/6
+
+α + β = -b/a = -(-7)/6 = 7/6
+
+[crossed out: αβ = c/a = -3]
+Product = 3/2 × -1/3 = -3/6
+αβ = c/a = -3/6
+
+Question 23: [Diagram: Triangle ABC with segment DE parallel to base BC; AD = x, DB = x - 2, AE = x + 2, EC = x - 1]
+Given - A triangle ABC in which DE || BC and AD = x, DB = x - 2, AE = x + 2 and EC = x - 1
+Find = x
+Sol - AD/DB = AE/EC
+x / (x - 2) = (x + 2) / (x - 1)
+x(x - 1) = (x - 2)(x + 2)
+[crossed out: x²] - x = [crossed out: x²] - 4
+-x = -4
+x = 4
+
+Question 24: [Crossed out draft: diagram of circle with tangent lines]
+[Diagram: Circle with center D, external point A, tangents AB and AC touching circle at B and C. Segment AD connects A to D. Radii DB ⊥ AB and DC ⊥ AC marked as angles ∠1 and ∠2]
+Given - A circle have two tangents AB and AC from one point A. A is also point to D emid point of circle.
+To prove - AB = AC
+Sol - [crossed out: In Δ ABD and Δ ACD, AB = AC, BD = DC]
+Sol - In Δ ABD and Δ ACD
+BD = DC (radii of the circle)
+∠1 = ∠2 = 90° (line drawn on a tangent)
+AD = AD (common)
+Δ ABD ≅ Δ ACD (By RHS)
+AB = AC (By CPCT)
+
+Question 25: (5 cos² 60° + 4 sec² 30° - tan² 45°) / (sin² 30° + cos² 30°)
+= (5(1/2)² + 4(2/√3)² - (1)²) / ((1/2)² + (√3/2)²)
+[crossed out: (25/4 + 4(4/3) - 1) / (1/4 + 3/4) = (25/4 + 16/3 - 1) / (1/4 + 3/4) ...]
+= (25/4 + 4(4/3) - 1) / (1/4 + 3/4)
+= (25/4 + 16/3 - 1) / (1/4 + 3/4)
+= ((75 + 64 - 12) / 12) / ((1 + 3) / 4)
+= (127 / 12) / (4 / 4)
+= 127 / 12
+
+Question 26: Let √5 is an irrational number
+√5 = a/b where a and b are non composite number and b ≠ 0
+√5 = a/b
+√5 b = a
+SBS
+(√5 b)² = (a)²
+5b² = a²  (i)
+b² = a²/5
+5 divides a²
+∴ 5 divides a
+a/5 = c
+a = 5c  (ii)
+Put (ii) in (i)
+5b² = (5c)²
+5b² = 25c²
+[crossed out: 5] b² = [crossed out: 25] 5 c²
+b²/5 = c²
+5 divides b²
+∴ 5 divides b
+5 is a common factor between a and b
+Our contradiction is not right due to our wrong supposition.
+∴ √5 is an irrational number.
+
+Question 27: 2x + 3y = 11
+2x - 4y = -24
+
+   2x + 3y = 11
+-  2x - 4y = -24
+-----------------
+        7y = 35
+         y = 35/7 = 5
+
+y = 5
+2x + 3(5) = 11
+2x + 15 = 11
+2x = 11 - 15
+2x = -4
+x = -4/2
+x = -2
+
+y = mx + 3
+5 = m(-2) + 3
+5 - 3 = -2m
+2 = -2m
+2 / (-2) = m
+-1 = m
+m = -1
+
+Question 28: [Crossed out draft: circle inscribed inside a quadrilateral]
+[Diagram: Circle inscribed in quadrilateral ABCD, touching sides AB, BC, CD, and DA at points P, Q, R, and S respectively]
+Given - A quadrilateral circumscribe a circle
+To prove - AB + CD = AD + BC
+Sol - BP = BQ
+AP = AS
+DR = DS
+CR = CQ
+Add all
+BP + AP + DR + CR = BQ + AS + DS + CQ
+[crossed out: AB + CD = BC + AD + BC]
+BP + AP + DR + CR = AS + DS + BQ + CQ
+AB + CD = AD + BC
+
+Question 29: tan(A + B) = √3
+tan(A - B) = 1/√3
+tan 60 = √3
+∵ tan 30 = 1/√3
+A + B = 60
+A - B = 30
+2A = 90
+A = 90/2 = 45
+A = 45
+A + B = 60
+45 + B = 60
+B = 60 - 45
+B = 15
+
+Question 30: r = 10
+θ = 90
+i) [crossed out scribble]
+θ/360 × πr²
+= 90°/360° × 3.14 × 10²
+= 1/4 × 314 = 78.5
+ii) 1/2 × base × height
+= 1/2 × 10 × 10 = 50
+78.5 - 50 = 28.5
+iii) 3.14 × 10² = 314
+314
+314 - 78.5 = 235.5
+
+Question 31: i) 5/36
+ii) 36/36 = 1
+iii) 6/36 = 1/6
+
+Question 32: Speed = 18 km/h
+time = 24
+[crossed out: 24/(18-x) - 24/(18+x) = x, 24 - 24]
+Speed upstream = 18 - x km/h
+Speed downstream = 18 + x km/h
+24/(18 - x) - 24/(18 + x) = 1
+[crossed out: (24((18+x) - (18-x))) / ((18-x)(18+x)) = 1]
+[crossed out: 324 - 12x ...]
+(24(18 + x) - 24(18 - x)) / ((18 - x)(18 + x)) = 1
+[crossed out: (432 + 24x - 432 + 24x) / (18² - x²) = 1]
+48x / (324 - x²) = 1
+48x = 324 - x²
+x² + 48x - 324 = 0
+x² + 54x - 6x - 324 = 0
+x(x + 54) - 6(x + 54) = 0
+(x - 6)(x + 54) = 0
+x = 6
+x = -54
+Ans = 6 km/h because speed can't be negative
+
+Question 33: [Diagram: Triangle ABC with DE || BC; construction lines DM ⊥ AE, EN ⊥ AD, and lines BE and CD joined]
+Given - A ΔABC in which DE || BC
+To prove - AD/DB = AE/EC
+Const - Draw DM ⊥ AE, EN ⊥ AD and join BE, CD
+Sol - Area of ΔADE (when base is AD)
+= 1/2 × AD × EN  -(i)
+Area of ΔADE (when base is AE)
+= 1/2 × AE × DM  -(ii)
+Area of ΔBDE
+= 1/2 × DB × EN  -(iii)
+Area of ΔCDE
+= 1/2 × EC × DM  -(iv)
+Divide (i) by (iii)
+Area of ΔADE / Area of ΔBDE = ([crossed out: 1/2] × AD × [crossed out: EN]) / ([crossed out: 1/2] × DB × [crossed out: EN]) = AD/DB
+Divide (ii) by (iv)
+Area of ΔADE / Area of ΔCDE = ([crossed out: 1/2] × AE × [crossed out: DM]) / ([crossed out: 1/2] × EC × [crossed out: DM]) = AE/EC
+ΔBDE and ΔCDE lie on same base and between same parallels
+DE || BC
+∴ DB = EC
+AD/DB = AE/EC  Hence proved
+
+Question 34: NO ANSWER PROVIDED
+
+Question 35: [Crossed-out draft table on left]
+CI | f | x_i | u_i | f_i u_i
+10-20 | 5 | 15 | -2 | -10
+20-30 | 8 | 25 | -1 | -8  --> -18
+30-40 | 12 | 35 | 0 | 0
+40-50 | 10 | 45 | 1 | 10 --> 20
+50-60 | 5 | 55 | 2 | 10
+Total: Σf_i = 40, Σf_i u_i = 2
+
+Mean:
+a + (Σf_i u_i / Σf_i) × h
+= 30 + (2 / 40) × 10
+= 30 + 1/2
+= (60 + 1) / 2
+= 61/2 = 30.5
+
+CI | f | cf
+10-20 | 5 | 5
+20-30 | 8 | 13
+30-40 | 12 | 25
+40-50 | 10 | 35
+50-60 | 5 | 40
+Total: N = 40
+
+Median:
+l + ((N/2 - cf) / f) × h
+= 30 + ((40/2 - 13) / 12) × 10
+= 30 + (20 - 13) / 4
+= 30 + 7/4
+= 127/4 = 31.75 ans
+
+Question 36: i) a = 20
+d = 24 - 20 = 4
+4th row = 28 + 4 = 32
+
+ii) a + (n - 1)d
+= 20 + (8 - 1)4
+= 20 + (7)4
+= 20 + 28
+= 48 ans
+
+iii) n/2 (2a + (n - 1)d)
+= 10/2 (2(20) + (10 - 1)4)
+= 5(40 + (9)4)
+= 5(40 + 36)
+= 5(76)
+= 380 ans
+
+Question 37: i) [crossed out: AB
+√((x2 - x1)² + (y2 - y1)²)
+√((8 - 2)² + (3 - 3)²)
+√(6² + 0²)
+√(36 + 0)
+= √36
+= 6 Ans]
+(x1 + x2)/2
+= (2 + 8)/2 = 10/2 = 5
+(y1 + y2)/2
+= (3 + 3)/2 = 6/2 = 3
+(5, 3)
+
+ii) [crossed out scribble]
+
+Question 38: i) l = √(r² + h²)
+l = √(7² + (24)²)
+l = √(49 + 576)
+= √625
+= 25 Ans
+
+ii) 2πrh
+= 2 × 22/7 × 7 × 10
+[crossed out scribble]
+= 44 × 10
+= 440
+
+iii) CSA = πrl
+= 22/7 × 7 × 25
+= 22 × 25
+= 550 m²
+[crossed out: 440 + 550]
+2πrh
+= 2 × 22/7 × 7 × 10
+= 44 × 10
+= 440
+440 + 550 = 990 m²
+990 × 10 = 9900

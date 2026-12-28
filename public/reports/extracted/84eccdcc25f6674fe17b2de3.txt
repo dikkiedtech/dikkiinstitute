@@ -1,0 +1,194 @@
+Question 1: (a) 13 & 182
+
+Question 2: (b) $\frac{5}{6}$
+
+Question 3: NO ANSWER PROVIDED
+
+Question 4: NO ANSWER PROVIDED
+
+Question 5: (c)
+
+Question 6: NO ANSWER PROVIDED
+
+Question 7: ~~(a)~~ (b)
+
+Question 8: (a)
+
+Question 9: NO ANSWER PROVIDED
+
+Question 10: (d)
+
+Question 11: (b)
+
+Question 12: ~~(b)~~ (c)
+
+Question 13: (b)
+
+Question 14: NO ANSWER PROVIDED
+
+Question 15: NO ANSWER PROVIDED
+
+Question 16: NO ANSWER PROVIDED
+
+Question 17: (b)
+
+Question 18: ~~(d)~~ (b)
+
+Question 19: ~~(a)~~ (b)
+
+Question 20: (b)
+
+Question 21: 
+$\text{HCF} = 9$
+$\text{LCM} =$
+
+\begin{array}{c|c}
+2 & 306 \\
+\hline
+3 & 153 \\
+\hline
+3 & 51 \\
+\hline
+17 & 17 \\
+\hline
+& 1
+\end{array}
+
+\begin{array}{c|c}
+3 & 657 \\
+\hline
+3 & 219 \\
+\hline
+73 & 73 \\
+\hline
+& 1
+\end{array}
+
+Question 22: 
+$6x^2 - 3 - 7x$
+$6x^2 - 3 - 7x$
+$6x^2 - 2 - 1 - 7x$
+~~$2x(3x^2 - 1) 2x$~~
+$2(3x^2 - 1)[1 - 7x]$
+
+$3x^2 - 1 = 0$
+$3x^2 = 1$
+$x = \sqrt{\frac{1}{3}}$
+
+$1 - 7x = 0$
+$1$
+
+Question 23: 
+[Diagram of triangle ADE with line BC parallel to DE, where $AB = x$, $BD = x - 2$, $CE = x - 1$, $AE = x + 2$]
+
+$BD = x - 2$
+$CE = x - 1$
+$AB = x$
+$AE = x + 2$
+
+~~$BD + CE = AB$~~
+$x - 2 + x - 1$
+$2x - 1 + 2 =$
+$2x - 3$
+$x = \frac{3}{2}$
+
+$AB + AE$
+$x + x + 2$
+$2x + 2$
+$x = \frac{2}{2}$
+
+$\frac{3}{2} + \frac{2}{2} = \frac{5}{2}$
+
+Question 24: NO ANSWER PROVIDED
+
+Question 25: NO ANSWER PROVIDED
+
+Question 26: 
+$\sqrt{5}\text{ is irrational no}$
+$\text{Let }\sqrt{5}\text{ be a rational no}$
+$\sqrt{5}\text{ is equal to }\frac{a}{b}\text{ where }a\text{ \& }b\text{ are co prime, but }b \neq 0$
+
+$\sqrt{5} = \frac{a}{b}$
+$b = \frac{a}{\sqrt{5}}$
+
+So SBS
+~~$(\sqrt{5})^2 [b]^2 = (\frac{a}{\sqrt{5}})^2$~~
+~~$\sqrt{5} = (\frac{a^2}{b^2})$~~
+$b = (\frac{a}{\sqrt{5}})^2$
+$b^2 = \frac{a^2}{5}$
+
+$5\text{ divides }a^2$
+$5\text{ divides }a\text{ also}$
+
+Question 27: 
+$2(2x + 3y = 11)$
+$2(2x - 4y = -24)$
+
+$\begin{aligned}
+4x + 6y &= 22 \\
+-\ (4x - 8y &= -48) \\
+\hline
+2y &= -26 \\
+y &= -13
+\end{aligned}$
+
+$2x + 3y = 11$
+$2x + 3(-13) = 11$
+$2x + (-39) = 11$
+$2x - 39 = 11$
+$2x = 11 - 39$
+$2x = -28$
+$x = \frac{-28}{2}$
+$x = -14$
+
+$y = mx + 3$
+$-13 = m(-14) + 3$
+$-13 = -14m + 3$
+$14m + 3 = -13$
+$14m = -13 + 3$
+$14m = -10$
+$m = \frac{-10}{14}$
+
+Question 28: NO ANSWER PROVIDED
+
+Question 29: NO ANSWER PROVIDED
+
+Question 30: NO ANSWER PROVIDED
+
+Question 31: NO ANSWER PROVIDED
+
+Question 32: NO ANSWER PROVIDED
+
+Question 33: NO ANSWER PROVIDED
+
+Question 34: NO ANSWER PROVIDED
+
+Question 35: NO ANSWER PROVIDED
+
+Question 36: 
+i
+$a = 20$
+$d = 4$
+$n = 4$
+
+$a + (n - 1) \times d$
+$20 + (4 - 1) \times 4$
+$20 + 3 \times 4 = 20 + 12 = 32$
+
+ii
+$a = 20$
+$n = 8$
+$d = 4$
+
+$a + (n - 1) \times d$
+$20 + (8 - 1) \times d$
+$20 + 7 \times 4$
+$20 + 28$
+$= 48$
+
+iii
+10th row
+
+Question 37: NO ANSWER PROVIDED
+
+Question 38: NO ANSWER PROVIDED

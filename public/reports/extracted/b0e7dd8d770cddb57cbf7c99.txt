@@ -1,0 +1,73 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: Methane With Steam
+CHy + -> CH3 - Cl -
+CHy + H2O ->(Ni) CH3-Cl + HCl
+Question 3: Nickel Catalyst
+Question 4: Incomplete Combustion
+CH + C -> O + H2O
+CHy + O2 -> C + 2H2O
+Question 5: CH3HBr + 2Na + HBrCH3 -> CH3-CH3 + 2NaBr
+Question 6: NO ANSWER PROVIDED
+Question 7: NO ANSWER PROVIDED
+Question 8: NO ANSWER PROVIDED
+Question 9: C6H6 + NaOH ->(Anhy. Alcl3) C6H5-Cl + Na2CO3
+Question 10: NO ANSWER PROVIDED
+Question 11: iodization of alkanes is slow because it is sluggish and unreactive, it is carried out by the oxidising agents like HNO3.
+CH4 + I2 -> ICH3 +
+CH3 + I2 -> (ICH3)x + H2
+Question 12: Complete combustion takes place In the presence of air and dioxygen. With the presence of light and heat.
+CH4 + 2H2O -> CH3 + 2O2
+Question 13: n-hexane
+CH3(CH)2) 4CH3 -> CH3-CH(CH3)-CH2-CH(CH3)-CH3
+Question 14: C-C-C-C-C-C-C - 7 carbon.
+-> [A drawing of a benzene ring with a CH3 group attached, representing toluene.]
+Question 15: addition of water to propyne and ethyne
+Propyne -> CH3≡CH2-CH
+CH3=CH2-CH + H2O -> CH3-CH(H2O)=CH +
+Question 16: [A diagram illustrating the cyclic polymerization of three ethyne (HC≡CH) molecules to form one benzene (C6H6) molecule.]
+Red hot
+C6H6
+Benzene
+Question 17: Friedel Craft Alkylation -> substituent the H hydrocarbon in the alkyl group using alkyl halide.
+CH3CH2COONa ->(Alcl3) CH3CH2COCl + H2O
+Question 18: Friedel craft Acylation Reaction of Benzene:-
+Substituent the H hydrocarbon in the acyl group using acyl halide.
+C6H5 + Na2CO3 ->(AlCl3) C6H6 + COCl + HCl
+Question 19: Nitration Rx of Benzene:-
+6 C6H5 + HNO3 ->(NaOH) C6H6 + Na2CO3
+Question 20: Chlorination reaction of Benzene
+-> When it is heated by the excess amount of chlorine (cl) in the presence of Sodium Metal of strong Bas
+C6H6 + Cl ->(Na) C6H5 + NaCl
+Question 21: Mechanism of the Anti-Markovnikov Rule
+-> it gives fewer hydrocarbons to the carbon atom.
+-> It is more stable than Carbocation.
+-> it gives the AX bond
+Question 22: Wurtz Reaction -> Alkyl halide, heated in the dry ether in the presence of Sodium metal to give higher alkanes is known as Wurtz Reaction. It is used to make higher alkanes and contain even carbon atoms.
+CH3-Cl (I) + CH3-CH2- 2Na -Cl (II)
+-> Mixture:-
+I-I CH3-Cl + 2Na -Cl-CH3 -> [Box containing CH3Cl + 2NaCl]
+II-II CH3-CH2-Cl + 2Na -Cl-CH2-CH3 -> [Box containing CH3CH2Cl + 2NaCl]
+II-I CH3-CH2, CH3-CH2-Cl + 2Na -Cl-CH3 -> [Box containing CH3-CH2 + 2Na -Cl-CH3]
+Question 23: NO ANSWER PROVIDED
+Question 24: CH3COO-Na+ ->(Cu Catalyst) CH3Cl + NaCl CH3OH
+CHy + cl ->(Mo2O3) CH3-cl + Hcl
+CH3COO-Na+ ->(Catalyst (CH3COO)2Mn) CH3COOH + HCl
+Question 25: Resonating Structures of Phenol
+[A diagram showing a phenol molecule and its four resonance structures, illustrating the delocalization of electrons from the oxygen atom into the benzene ring.]
+Question 26: a) Kolbe Electrolytic Method :- In the aqueous solution the presence of sodium me and potassium metal is needed, and in this all even number of carbon atom is needed.
+CH3COO-Na+ + ->(Electrolysis) O2 + H2O + 2NaOH
+b) CH3COO-Na+ + NaOH ->(CaO, Δ) CH3CH2CH3 + NaCl
+Question 27: a) -> Initiation -> In, this, Cl-Cl bond is weaker than C-C bond and C-H bond.
+Cl-Cl -> CH-CH
+-> Propagation:-
+CH3Br + 2Na + BrCH3 -> CH3Br + 2Na(Br) + BrCH3 -> CH3-CH3 + 2Na Br
+-> Termination -> Reaction needs to be stope due to after sometime. because of the reactants
+CH-CH -> CH+CH
+Question 28: a) Markovnikov's Rule:-
+# The C-X bond is replaced by H atom
+# it is more stable than Carbocation
+# it gives more hydrocarbons to hydrogen carbons to carbon atoms.
+b) • Substituent incoming electrophiles to Ortho(ls) position
+• These are @ Electron donating groups, via +R effect and +I effect.
+• These Resonance structures avoid electron density towards itself
+(eg: - -CH3, -NO2)

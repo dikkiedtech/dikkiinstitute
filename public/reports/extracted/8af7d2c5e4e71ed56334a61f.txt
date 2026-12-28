@@ -1,0 +1,223 @@
+Question 1: ∫e^(2x+3) . dx
+let, 2x+3=t
+2.dx=dt
+dx=dt/2
+1/2 ∫e^t . dt
+=> 1/2 e^t
+=> 1/2 e^(2x+3) + C Ans
+(Ans1 | - (C))
+
+Question 2: ∫(√x + 1/√x) . dx
+=> ∫√x . dx + ∫1/√x . dx
+=> (2x^(3/2))/3 + 2x^(1/2) + C Ans
+Ans2. (C)
+
+Question 3: ∫(sec²x)/(cosec²x) dx
+∫(sin²x)/(cos²x) . dx
+∫tan²x . dx
+∫(sec²x - 1) . dx
+=> ∫sec²x dx - ∫1.dx
+=> tan x - x + C Ans
+Ans3 -> (A)
+
+Question 4: ∫ 1/(x²-16) . dx
+∫ 1/(x²-(4)²) . dx
+=> 1/8 log |(x+4)/(x-4)| + C Ans
+Ans4 -> (C)
+
+Question 5: ∫ 2x/(1+x²) . dx
+=> ∫ (x+x)/(1+x²) . dx
+=> ∫ x/(1+x²) dxt + ∫ x/(1+x²) dx
+let, 1+x²=t
+2x dx = dt
+x.dx => dt/2
+=> 1/2 ∫ dt/t + 1/2 ∫ dt/t
+=> 1/2 log|t| + 1/2 log|t|
+=> 1/2 log|1+x²| + 1/2 log|1+x²|
+=> log|1+x²| + C Ans
+Ans5 -> (A)
+
+Question 6: ∫ (x³+5x²-4)/x² . dx
+∫ (x³/x² + 5x²/x² - 4/x²) dx
+=> ∫ (x + 5 - 4/x²) . dx
+=> ∫x.dx + 5∫1.dx - 4∫1/x² . dx
+=> x²/2 + 5x + 4/x + C Ans
+
+Question 7: ∫ (logx)²/x . dx
+let, logx = t
+1/x . dx = dt
+∫ t² dt
+=> [t³/3]
+=> (logx)³/3 + C Ans
+
+Question 8: f(x) = 1/(x+xlogx)
+∫ 1/(x+xlogx) . dx
+=> ∫ 1/(x(1+logx)) . dx
+=> ∫ (1/x)/(1+logx) . dx
+let, 1+logx = t
+1/x dx = dt
+=> ∫ dt/t
+=> log|t| + C
+=> log|1+logx| + C Ans
+
+Question 9: ∫ sin²(2x+5) . dx
+we know,
+cos2x => 1-2sin²x
+1-cos2x => 2sin²x
+(1-cos2x)/2 => sin²x
+∫ (1-cos2(2x+5))/2 . dx
+∫ (1-cos(4x+10))/2 . dx
+1/2 ∫1.dx - 1/2 ∫cos(4x+10)
+=> x/2 - 1/8 sin(4x+10) + C Ans
+
+Question 10: ∫ sec²x / √(tan²x+4) . dx
+∫ sec²x / √(tan²x+(2)²) . dx
+let, Tanx = t
+sec²x.dx = dt
+=> ∫ dt / √(t²+(2)²)
+=> log |t + √(t²+4)|
+=> log |tanx| + √(tan²x+4) + C Ans
+
+Question 11: ∫ 1/√(1+4x²) . dx
+∫ 1/√(1²+(2x)²) . dx
+let, 2x = t
+2.dx = dt
+1.dx = dt/2
+=> 1/2 ∫ 1/√(1²+(t)²) . dx
+=> 1/2 log|t| + √(1²+t²)
+=> 1/2 log|2x| + √(1+2x) + C Ans
+
+Question 12: ∫ (sin2x - 4e^(3x)) . dx
+∫ sin2x . dx - 4∫e^(3x) . dx
+-cos2x/2 - (4e^(3x))/3 + C Ans
+
+Question 13: ∫ sin3x cos4x . dx
+∫ 1/2 [sin7x + sin(-x)] . dx
+∫ 1/2 sin7x - sinx . dx
+1/2 ∫sin7x.dx - 1/2 ∫sinx.dx
+-cos7x/14 + cosx/2
+cosx/2 - cos7x/14 + C Ans
+
+Question 14: ∫ 1/(x-√x) . dx
+=> ∫ 1/(√x(√x-1)) . dx
+let, √x-1=t
+1/(2√x) dx=dt
+=> ∫dt/t
+=> log|t|
+=> log|√x-1| + C Ans
+
+Question 15: ∫ (e^(tan⁻¹x))/(1+x²) . dx
+let, tan⁻¹x = t
+(1/(1+x²)) dx = dt
+∫ e^t . dt
+=> e^t
+=> e^(tan⁻¹x) + C Ans
+
+Question 16: ∫ (cosx - cos2α)/(cosx - cosα) dx
+Now ∫ (2cos²x-1 - (2cos²α-1))/(cosx - cosα) . dx
+2 ∫ (cos²x - cos²α)/(cosx-cosα) . dx
+2 ∫ ((cosx+cosα)(cosx-cosα))/(cosx-cosα) dx
+=> 2 ∫ cosx . dx + 2 ∫ cosα . dx
+=> 2 sinx + 2 sinα
+=> 2(sinx + sinα) + C Ans
+
+Question 17: ∫ (cosx - sinx)/(1+sin2x) . dx
+∫ (cosx - sinx)/(sin²x+cos²x+2sinxcosx) dx
+=> ∫ (cosx-sinx)/(sinx+cosx)² dx
+let, sinx+cosx = t
+cosx-sinx dx = dt
+=> ∫ dt/t²
+=> ∫ t⁻² . dt
+=> [-1/t]
+=> -1/(sinx+cosx) + C Ans
+
+Question 18: ∫ 1/(x²+6x+13) . dx
+Now, completing the square
+(x²+6x+9) - 9 + 13
+(x+3)² + 4
+Now, ∫ 1/((x+3)²+4) . dx
+∫ dt/(t²+(2)²)
+let, x+3 = t
+1.dx = dt
+=> 1/2 tan⁻¹(t/2)
+=> 1/2 tan⁻¹((x+3)/2) + C Ans
+
+Question 19: ∫ 1/√(7-6x-x²) . dx
+Step 1/- Completing the square
+7-6x-x²
+-x²-6x+7
+-(x²+6x-7)
+-((x²+6x+9)-9-7)
+-((x+3)²-16)
+16-(x+3)²
+Now, ∫ 1/√(16-(x+3)²) . dx
+let, x+3=t
+1.dx=dt
+∫ dt/√(4)²-(t)²
+=> sin⁻¹(t/4)
+=> sin⁻¹((x+3)/4) + C Ans
+
+Question 20: ∫ (cos2x + 2sin²x)/cos²x . dx
+∫ (1-2sin²x + 2sin²x)/cos²x . dx
+∫ 1/cos²x . dx
+∫ sec²x dx
+=> tanx + C Ans
+
+Question 21: ∫ 1/(1+tanx) . dx
+=> ∫ 1/(1+sinx/cosx) . dx
+=> ∫ cosx/(cosx+sinx) . dx
+Multiply & Divide by 2.
+=> 1/2 ∫ 2cosx/(cosx+sinx) . dx
+=> 1/2 ∫ (cosx+cosx+sinx-sinx)/(cosx+sinx) dx
+=> 1/2 ∫ (cosx+sinx)/(cosx+sinx) dx + 1/2 ∫ (cosx-sinx)/(cosx+sinx) dx
+=> 1/2 ∫ 1.dx + 1/2 ∫ (cosx-sinx)/(cosx+sinx) . dx
+let, cosx+sinx = t
+-sinx+cosx . dx = dt
+cosx-sinx dx = dt
+Now, => x/2 + 1/2 ∫ dt/t
+=> x/2 + 1/2 log|t| + C
+=> x/2 + 1/2 log|cosx+sinx| + C Ans
+
+Question 22: ∫ (x+2)/(2x²+6x+5) . dx
+completing the square
+2x²+6x+5
+=> 2(x+3/2)² + (1/2)²
+=> (x+3)²/2 + 1/4
+=> ∫ (x+2) / (2(x+3/2)²+(1/2)²)
+
+Question 23: ∫ (5x+3)/√(x²+4x+10) . dx
+=> Completing the square
+x²+4x+10
+(x²+4x+4)-4+10
+(x+2)²+6
+=> ∫ (5x+3)/√((x+2)²+6) . dx
+x+2=t
+x=t-2
+dx=dt
+∫ (5(t-2)+3)/√(t²+6) . dt
+∫ (5t-10+3)/(t²+6) . dt
+∫ (5t-7)/√(t²+6)
+
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+
+Question 29: ∫ cos2x cos4x cos6x dx
+Using Identity => 1/2[Cos(A+B)+Cos(A-B)]
+1/2 ∫ [cos6x - cos2x]cos6x . dx
+=> 1/2 ∫ cos6x . cos6x - cos2x . cos6x
+=> 1/2 ∫ cos²6x - 1/2(cos8x + cos4x)/2 . dx
+=> ∫ 1/2 cos²6x - 1/4 cos8x + 1/4 cos4x . dx
+=> 1/4 ∫ cos12x.dx - 1/4 ∫ 1.dx + 1/32 sin8x - 1/16 sin4x
+1/48 sin12x - x/4 + 1/32 sin8x - 1/16 sin4x + C Ans
+
+Question 30: F'(x) => 4x³ - 3/x⁴
+F(2)=0
+F(2) => 4(2)³ - 3/(2)⁴
+=> 4x8 - 3/64
+=> 32/1 - 3/64
+=> (2048-3)/64
+=> 2045/64
+F(x) => 4x³ - 3/x⁴ + 2045/64

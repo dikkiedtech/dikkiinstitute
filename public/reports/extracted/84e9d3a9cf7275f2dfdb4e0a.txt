@@ -1,0 +1,96 @@
+Question 1: (b) ✓
+Question 2: (a) ✓
+Question 3: (c) ✓
+Question 4: (a) ✓
+Question 5: (c) ✓
+Question 6: (c) ✓
+Question 7: (b) ✓
+Question 8: (a) ✓
+Question 9: (a) ✓
+Question 10: (c) ✓
+Question 11: (a) ✓
+Question 12: (d) ✓
+Question 13: ∫ (1-cosx)/(1+cosx) dx
+We Know -> cosx = 1-2sin²(x/2)
+And cosx = 2cos²(x/2) - 1
+∫ (1 - (1-2sin²(x/2))) / (1 + 2cos²(x/2) - 1) dx
+= ∫ (2sin²(x/2)) / (2cos²(x/2)) dx = ∫ tan²(x/2) dx
+= tanx - x + C Ans
+Question 14: ∫ x.e^(x²) dx
+ILATE
+f(x) = x, g(x) = ∫e^(x²) dx
+f'(x) = dx, g(x) = e^(x²) x 2x
+x²e^(x²) - ∫e^(x²)x2x dx
+x²e^(x²) - 2 ∫x x e^(x²) dx
+x²e^(x²) - 2 [ f(x)=x, g(x)=∫e^(x²)dx, f'(x)=dx, g(x)=e^(x²)x2x ]
+2x²e^(x²) - 2x²e^(x²) = 2x²e^(x²) - 4x²e^(x²) - [-2x²e^(x²)] Ans
+Question 15: NO ANSWER PROVIDED
+Question 16: ∫ dx / √(9-25x²)
+= ∫ dx / √((3)²-(5x)²)
+We Know -> ∫ dx/√(a²-x²) = 1/2a log |(a-x)/(a+x)| + C
+= x 1/(2x3) log |(3-5x)/(3+5x)| + C
+= 1/6 log |(3-5x)/(3+5x)| + C Ans
+Question 17: ∫ x² / (1-x⁶) dx
+∫ x² / ((1)²-(x³)² ) dx
+We know the formula -
+∫ x² / (a²-x²) = 1/a log |(1-x)/(1+x)| + C
+= 1/3 log |(1-x³)/(1+x³)| + C
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: ∫ √(x²+4x+1) dx
+Completing the Square Root.
+(x²+4x+1) = (x²+4x+(2)²) - (2)² + 1
+= (x+2)² - 4 + 1
+= (x+2)² - 3
+= (x+2)² - (√3)²
+We Know -> ∫ √(x²-a²) = log |x + √(x²+a²)| + C
+= log |x+2 + √((x+2)² + (√3)²)| + C
+= log |x+2 + √(x²+4+4x+3)| + C
+= log |x+2 + √(x²+4x+7)| + C Ans
+Question 21: ∫ (x+2)/(2x²+6x+5) dx
+= 2x²+6x+5
+divide by 2
+= x²+3x+5/2
+= [x²+3x+(3/2)²] - (3/2)² + 5/2
+= (x+3/2)² - 9/4 + 5/2
+(x+3/2)² (1/2)²
+Question 22: NO ANSWER PROVIDED
+Question 23: ∫ x tan⁻¹x dx
+ILATE
+f(x) = tan⁻¹x, g(x) = ∫ x dx
+f'(x) = 1/(1+x²), g(x) = x²/2
+= (x²/2) tan⁻¹x - ∫ (x²/2) * (1/(1+x²)) dx
+= (x²/2) tan⁻¹x - ∫ x²/(2(1+x²)) dx
+= (x²/2) tan⁻¹x - 1/2 ∫ x²/(1+x²) dx
+= (x²/2) tan⁻¹x - 1/2 [ ∫ (t-1)/t X dt/(2√t-1) ]
+side work: let 1+x²=t, 2x dx = dt, dx = dt/2x, {x²=t-1}, {x=√t-1}, {dx=dt/(2√t-1)}
+= (x²/2) tan⁻¹x - 1/2 * 1/2 ∫ (t-1)/t X dt/√t-1
+= (x²/2) tan⁻¹x - 1/4 ∫ (√t-1 √t-1)/t X 1/√t-1 dt
+= (x²/2) tan⁻¹x - 1/4 ∫ √t-1 dt
+= (x²/2) tan⁻¹x - 1/4
+Question 24: NO ANSWER PROVIDED
+Question 25: (ii) ∫ 2x / √(x²+1) dx
+let x²+1 = t
+2x = dt/dx
+dx = dt/2x
+∫ 2x/√(x²+1) X dt/2x
+∫ dt/√t = ∫ (t)^(-1/2) dt
+= (t^(-1/2+1))/(-1/2+1) + C
+= t^(1/2) / (1/2) = 2t^(1/2) + C
+= {2√t + c} Ans
+= 2√1+x² + C
+(i) Substitution Method (using 't').
+(iii) 2√1+x² + C = 10
+x=0
+2√1+0
+= 2√1 = 2.
+Question 26: (ii) ∫ t.e^t . dt
+f(t) = t, g(t) = ∫e^t dt
+f'(t) = dt, g(t) = e^t
+t.e^t - ∫ e^t dt
+t.e^t - e^t
+e^t(t-1)+Ans
+(i) ILATE Rule.
+(iii) e^t(t-1)
+t=0
+e⁰(0) = ?

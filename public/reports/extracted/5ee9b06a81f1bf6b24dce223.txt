@@ -1,0 +1,112 @@
+Question 1: Value of Universal gravitational constant is => 6.67 x 10⁻¹¹ Nm²/kg⁻². dimensional formula is =) M⁻¹L³T⁻²
+Question 2: The acceleration prod produced by a freely falling body with the gravitational pull of earth in its centre of earth known as acceleration due to gravity.
+Question 3: Escape velocity :-> It is the minimum velocity from which we escape and we escape the earth gravitational constant and the force of earth.
+Question 4: Kepler's first law :-> Planets revolve around the sun in its ellipitical orbits, with which Sun at one focus.
+Question 5: Universal law of gravition :-> The force in universal law of gravition is directly the product of their masses meand propotional product of mass of two objects and inversly propotional to their radius. [A diagram shows two masses, m₁ and m₂, separated by a distance r]. f ∝ m₁m₂ F ∝ 1/r²
+Question 6: Mass
+i) It is a scalar quandity
+ii) It is the total amount of matter present in the substance
+iii) It does not varies from planet to planet.
+Weight
+i) It is a vector quantity.
+ii) It is the total amount of substance measure in kg. It is the force exerted by earth.
+iii) It varies from planet to planet due to the acceleration.
+Question 7: Geostationary :-> It is the satellities which revolves around the earth in the same direction of earth.
+(ii) This Satellities mainly for krowning weather-conditions and this satellities are 35,800 km away from earth.
+Polar Satellities :-> This Satellities revolve in the north-south directions, around the earth.
+(ii) This satellities opposed the east-west directions around the earth and this is relay satellities.
+Question 8: NO ANSWER PROVIDED
+Question 9: [A diagram shows a central mass M and a smaller mass m orbiting at a radius r.]
+F = GmM/r² {Gravitational constant}
+Cause centripital force
+GMm/r² = mv²/r
+GM/r = v²
+v = √GM/r
+orbital velocity of a satellite
+V₀ = √GM/r
+Question 10: Time period of a satellities is
+Time = Distance / Speed
+Time = 2πr / V₀
+T = 2πr / √GM/r ∵ V₀=√GM/r
+T = 2πr x r¹/² / √GM
+T = 2πr³/² / √GM
+S.B.S
+T² = 4π²r³ / GM
+T = √4π²r³ / GM
+Question 11: Variation of height 'h' above the surface of earth :->
+[A diagram shows the Earth with radius R, and a mass m at a height h above the surface.]
+F = GMm / (R+h)²
+F = m x a
+m x a = GMm / (R+h)²
+a = GM / (R+h)² = a = GM / {R[1+h/R]}²
+a = GM / R²{1+h/R}²
+a = GM / R²{1+2h/R} (1+x)ⁿ = (1+nx) if x -> 0
+a = g{1+2h/R} d
+Question 12: [A diagram shows a sphere of radius R, with an internal point m at a distance r from the center. The distance from the surface to the point is d, so r = R-d.]
+r = R-d
+Density = Mass / Volume :-> same = const
+Density = M / (4/3)πR³ = m / (4/3)πr³
+m = M x r³ / R³
+g' = GMm / r² = GM/r² (M x r³ / R³)
+g' = GM x r / R³
+g' = g₀(1+d/R)
+Question 13: kepler 1st law :-> Planets revolve around the sun in an elliptical orbits, with Sun at one focus
+[Diagram of an elliptical orbit with the sun at one focus.]
+kepler 2nd law :-> The line that joined the sun and planet sweeps equal areas in equal time of intervel's.
+[Diagram showing a planet sweeping out equal areas in its orbit over equal time intervals.]
+Kepler 3rd law :-> Square of time of revolution of planet is directly propotional to the the cube of semi-major axis of planets.
+T² ∝ r³
+Question 14: a) Acceleration due to gravity (g)
+F = GmM / r²
+F = m x a
+GMm/r² = mxa
+a = GM / r²
+accn represents the gravity 'g'
+g = GM / r²
+G = 6.67 x 10⁻¹¹
+M = 6 x 10²⁴
+r = 6400 km
+g_earth = 6.67 x 10⁻¹¹ x 6 x 10²⁴ / (6400000)²
+g_earth = 9.81 m/s²
+b) factors effecting g is the kinetic energy, Potential energy and the effect of gravitation also effects acceleration due to gravity.
+Question 15: a) Gravitational Potential energy :->
+F_ext = -F_G
+F_G = GMm / r²
+F_ext = -GMm / r²
+dW = F⃗_ext ⋅ dx⃗ = F_ext dx cos 180°
+= -F_ext dx
+dW = ∫(GMm/r² dx)
+dW = GMm ∫(1/r² dr)
+dW = GMm ∫(1/r² dx)
+dW = GMm ∫r⁻² dx
+dW = GMm [r⁻²⁺¹ / -2+1]
+dW = GMm [-1/r]|^r_∞
+dW = -GMm / r²
+P.E = -GMm / r²
+U = -GMm / r²
+b) K.E = 1/2 mv²
+v₀ = √GM/r
+K.E = 1/2 m x GM / r
+K.E = GMm / 2r
+K.E of a satellite is = GMm / 2r
+b) P.E of a satellite is
+P.E = -GMm / r²
+Question 16: a) E_surface = P.E + K.E
+= -mvr/r² + 1/2 mu²
+E_∞ = 0 + 1/2 mu²
+By conservation E_surface = E_∞
+1/2 mv² = -mvr/r² + 1/2 mu²
+v² = -vr/r² + u²
+v² - v²/r = u²
+u = √v²/r d
+b) 2nd law:
+[Diagram of a planet in an elliptical orbit.]
+dW = 1/2 x base x height
+= 1/2 x |r⃗| x |dr⃗|
+dW/dt = 1/2 x |r⃗| x |dr⃗|/dt
+dW/dt = 1/2 x |r⃗| x m
+dW/dt = 1/2 x r x mv / m
+= 1/2 x mur / m
+dW/dt = mur / m
+dW/dt = 2L / m
+m d_z

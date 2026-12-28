@@ -1,0 +1,117 @@
+Question 1: The attractive force which holds various consituents together in different chemical properties known as chemical bond.
+Atoms combines bcz every system in nature tends to be more stable, due to lowering the energies to attain stability. There is no atoms exist as independent in nature except noble gases.
+
+Question 2: Formation of Na⁺ from Na needs +495.8 KJ mol⁻¹ energy and cl⁻ formation from cl needs 358.7 KJ mol⁻¹ energy. So, the sum of both J.E is +147.1 KJ mol⁻¹. This energy is more than lattice Enthalpy of making crystal of Nacl. So that why Nacl exists as highly stable solid.
+
+Question 3: In lewis desprict description, Bond order is defined as the members of bonds shared between two atoms of a molecule.
+Some correlation are :-)
+i) If bond order increases, bond enthalpy increases.
+ii) If bond order decreases, bond length decreases.
+
+Question 4: Non-polar :-) When coulent bond shared b/w to similar atoms known as Non-polar covlent bond.
+Ex H₂, O₂.
+Polar :-) when coulent bond shared b/w two adjent atoms known as Polar Coulent bond.
+Ex HCl, HFl etc.
+
+Question 5: Beryllium Fluoride (BeF₂) is a triatomic atom with (F-Be-F) angle 180°.
+Due to their, opposite directions of dipoles they both cancel out each other so, that cause its net molecular dipole moment zero.
+
+Question 6: G.N Lewis pictured the atom is terms of positively charged kernal and the outer shell that an be accomadte only eight electrons.
+He assume that, all outer electrons occupy the corners of cubes first around the central atom. For ex:-) in Na one corner of cube filled first bcz there is only one electron in outer shell, but in cause of Noble gases all corners of cubes occupied.
+
+Question 7: Octet rule, states that compounds forms by sharing valence electrons from one to another or by transfer of valence electrons from one to another.
+Its main major limitations is an in incomplete octet around the central atom where less than 8 electrons present in outer shell This happens in case of Atoms less than 4 atomic number for example Li, B Lithium, Boron, carbon etc.
+
+Question 8: Expanded octet means vacant 3d orbitals, means having more than eight electrons in their outershells this happens in 3d orbitals.
+Some examples :-)
+1) Phosphorus Pentachloride (PCl₅) having 10 electrons around the central atom.
+2) Sulpher hexachloride :-) having 12 electrons in their outershell around the central atom.
+3) Sulphuric acid :-) having more than 8 electrons in outershell around the central atom.
+
+Question 9: Lattice Enthalpy of an ionic solid is define as the amount of energy required to break one mole of too ionic solid from its gaseous consituents atom.
+It is not possible to calculate lattice enthalpy directly from the simple attractive and repulsive electrostatic forces of ions because lattice Enthalpy is three-dimensional. Due to the structure we cannot calculate lattice directly.
+
+Question 10: Bond Enthalpy is defined as the amount of energy required to break one mole of electron from its neutral gaseous atom, it is the energy for which we use term mean or average bond enthalpy in polyatomic molecules.
+In polyatomic molecule we use this terms because in this bond strength is complicated. In H₂O to break first bond and after that second bond Bond enthalpy is different like 148pm on 121pm.
+After breaking first bond first O.Bond chemical environment changes around the second O.bond. So, that why we use this terms
+
+Question 11: Single classical Lewis structure is inadequate to describe the Ozone O₃ molecule because single structure can't exam explain molecules accurately, so, that why we use resonance concept to explain. Resonance is a way that has no physical existance but has power more that single structure
+
+Question 12: Three misconceptions associated with concept of reponance are :-)
+1) Physical existance: There is no physical existance of this resonace-
+2) Time misconceptions :-) In this, time not exist like molecule not convert of some specific time, after sometime they completly convert.
+3) Dynmic equillibrilum Sc There is no, chemical equillibrilum of this resonance structure.
+
+Question 13: According to kossel's approach, electron transfers by the transfer of valance shell electrons between the highly electropositive alkali earth metals or b/w the highly electronegative ions.
+In the formation of Calcium Fluoride! (CaF₂) Ca loses two electrons and becames Ca cation (ca⁺) where Fluorine atoms gaine one electron to comp became (F₂⁻). They do so to complete their octet is and outer shell, For ex :-)
+Ca⁺ + F₂⁺ => Ca F₂
+Both signs attract each other or cancel out each other and became neutral after reaction or electron transfer.
+
+Question 14: To Calculate the Formal charge (F.C) Formula is :-)
+Formal charge (F.C) = Total no. of valance electrons - Total no. of anti-bonding electron - 1/2 x Total no. of shared (bonding) electrons
+Formal charge of each three oxygen atoms in Ozone O₃ :-)
+for central atom F.C = 1/2 x 6 x 1/2 (2) x 6 = 36 electrons
+ii) For Second atom F.C = 6 x 1/2(4) x 4 = 48.
+iii) for third atom F.C = 6 x 1/2(6) x 2 = 36.
+
+Question 15: For the formation of a ionic compound those factors are :-)
+i) Ionization Enthalpy :-) Energy required to remove one electron from neutral gaseous atom.
+ii) Electron gain Enthalpy :-) Energy required to make positive anion of neutral gaseous atom. means adding electron.
+iii) Lattice Enthalpy :-) Energy required to break one mole of electron from a crystal structure
+This are some factors the govern the ease of formation of an ionic compound.
+
+Question 16: Covalent radius :-) It is the half of the distance between two similiar atoms with only one shared coulent bond.
+Van der Waals radius :-) It is the half of the distance between two similiar atoms in seprate, nergbouwing atoms of a molecule.
+Van der Waals radius of an atom always larger that its Covalent radius because in coulent bond Partial interpentration and overlapping of atomic orbitals happens. But on the otherside, van der Waals radius their is no overlapping of atomic orbitals. So it is larger.
+
+Question 17: Dipole Moment (µ) :-) It is the product of magnitude of vector and the distance between the positive and negative ions. charge
+Dipole Moment (µ) => magnitude of vector x distance of ions.
+SI unit of Dipole Moment is Coulumb metre (Cm).
+Debye unit :-) It is the unit of Dipole moment in the form of 1D with some value.
+
+Question 18: Net-dipole moment of Ammonia (NH₃) is higher than of Nitrogen Trifluoride (NF₃) becz :-)
+Ammonia (-NH₃) B Nitrogen is more electronegative that Hydrogen so bond dipoles point to foward Nitrogen and, orbitals dipoles also in same direction so both dipoles in same direction they rainforce each other causing high net dipole moment.
+In NF₃ Fluorine is more electronegative Bond dipoles points Fluorine and orbital dipole towards Nitrogen both in different directions cancel out each other causing less not-dipole moment.
+
+Question 19: This laws states => No 100% ionic bond in this. Some positive ions or negtive ions they attract each other this positive ions attact electrons clouds with -ve ions.
+The partial covalent character of an ionic bond are :-)
+i) Size of ions :-) When size of anions increases and size of cations decreases it increase polarization and covalent character of ionic bond
+ii) Size of cations :-) size of cations increases cause polarization. make ionic bonds.
+
+Question 20: According to the VSEPR theory, the arrangement of lone and bonding pairy are lp-lp > lp-bp > bp-bp.
+This are the arrangement according to VSEPR theory.
+NH₃ are based on tetrahedral arrangement in this lp lone pair bond and bonding bond both intermix so the bond angle of NH₃ is 108° 120°
+In H₂O bond pain and bond pain intermix so bond angle of H₂O is 90 H₂O are based on tetrahedral arrangement.
+
+Question 21: Hybridisation => It is defined as the intermixing of Atomic orbitals to form hybrid orbitals to redistribute their energies and making new orbitals of max. energies
+Three silent feature of hybridisation :-)
+i) Hybridisation orbitals are equal to the atomic orbitals.
+ii) Hybrid orbital has same bond fractions like atomic orbitals.
+iii) Hybrid orbital is more stable than that of unHybrid orbitals.
+
+Question 22: Some main postulates of Valence shell Electron pair Repulsion (VSEPR) theory are :-)
+i) the main Repulsive arrangement of VSEPR are lp-lp > lp-bp > bp-bp.
+ii) The anti-bonding molecules takes more space than that of chemicals bonds.
+iii) Unlike ions attract each other and like charges repel each other.
+iv) Orbitals tries to settle them as far as possible at stable position.
+v) shapes of atoms basically based on the no. of electron pairs shared between molecules.
+
+Question 23: In the molecule of Phosphorus Penta-Chloride (PCl₅) their is one 3s three 3p and one d orbitals in the hybridisation in Phosphorus Pentachloride.
+i) Axial bonds longer and weaker than the equatorial bonds because of some reasons as follow as :-)
+In Axial bonds ano bond angle between atoms have 90° angle and in this the atoms placed as far as they can from central atom
+On ther other hand equatorial bonds make 120° bond angle between atoms and they are closed to each other not so but likely closed.
+Due to ther bond angly angles and their structure Axial is longer and weaker than that of equatorial bond.
+
+Question 24: formation of a double-bond in Ethane molecule happens according to hybridisation because C₂ has incomplete outershell they intermix with H₂ to complete their outershell and comes in stable form. They intermix and re-distribute their energies, and makes double bond between them and C₂ also gives one electron to H₂ to complete their Ocetes.
+
+Question 25: According to Molecular Orbital theory, O₂ means (O=O). Single has 16 electrons between them because Z (atomic number) is 8 of O.
+electronic confugration σ2s, σ*1s², σ*1s², σ2s², σ*2s² σ2p²z, Π2px = Π2py(Π*2px¹=Π*2py)¹.
+* No. of bonding => 10
+* No. of anti-bonding = 6
+* Paramagnetic in nature.
+ii) Bond order
+Formula => 1/2 (Nb - Na)
+= 1/2(10-6) = 2
+Double bond between them
+Bond order calculated by multiplying 1/2 to No. of bonding electrons - No. of anti-bonding electrons.
+iii) Paramagnetic nature :-) O₂ molecule is para-magnetic in nature because there is two subshells which can't filled they are incomplete this shows there paramg paramagnetic nature of O₂ molecule.

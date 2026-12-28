@@ -1,0 +1,159 @@
+Question 1: (b)
+
+Question 2: (c)
+
+Question 3: (b)
+
+Question 4: (d)
+
+Question 5: (c)
+
+Question 6: (d)
+
+Question 7: (c)
+
+Question 8: (d)
+
+Question 9: (d)
+
+Question 10: (b)
+
+Question 11: (b)
+
+Question 12: (B)
+
+Question 13: (A)
+
+Question 14: (A)
+
+Question 15: (A)
+
+Question 16: (A)
+
+Question 17: NO ANSWER PROVIDED
+
+Question 18: Kirchoff's junction rule :- It states that the algebraic sum of current entering the junction is equal to sum of current leaving that junction.
+
+[Diagram showing junction with incoming currents $I_1, I_2$ and outgoing currents $I_3, I_4, I_5$]
+
+$$I_1 + I_2 = I_3 + I_4 + I_5$$
+
+Kirchoff's Loop rule :- It states that the
+
+Question 19: Given :- Charge particle of mass = m
+and, an charge q enters in $\vec{B}$ with velocity $v_0$.
+
+(a) Radius
+We know
+$$m = \frac{qvB}{a} \quad \left[ \begin{aligned} F &= qvB \\ ma &= qvB \\ \therefore m &= \frac{qvB}{a} \end{aligned} \right]$$
+
+Question 20: (a) UV rays
+(b) Microwave
+UV > Micro
+
+Question 21: 
+| n-type semiconductor | p-type semiconductor |
+| :--- | :--- |
+| (i) It is an extrinsic semiconductor which doped with an pentavalent impurity like Indium etc. | (i) It is an extrinsic semiconductor which is doped with trivalent impurity like Al etc. |
+| (ii) It has large no. of free electrons. | (ii) It has large no. of vacancy or holes |
+
+Question 22: Section - C
+we know, $E = \frac{\sigma}{2\varepsilon_0}$
+
+Question 23: Given :-
+$E_1 = 2\text{ V}$
+$E_2 = 4\text{ V}$
+$r_1 = 1\ \Omega$
+$r_2 = 2\ \Omega$
+and $R = 4\ \Omega$
+
+Now,
+(a) $R_{eq} = 1 + 2 = 3\ \Omega$
+$E_{eq} = 4 + 2 = 6\ \Omega$
+
+(b) $I = \frac{6}{3} = 2\text{ A}$
+
+Question 24: Galvanometer :- It is a device which is used to measure small current.
+
+Mathematical expression :-
+$$\tau = NIAB$$
+
+Galvanometer to voltmeter :-
+$\rightarrow$ We can convert a galvanometer to a voltmeter by adding high resistance to it.
+
+[Circuit diagram of galvanometer in series with resistance $R$]
+
+$$V_g = \frac{I - I_g}{g}$$
+
+Question 25: NO ANSWER PROVIDED
+
+Question 26: NO ANSWER PROVIDED
+
+Question 27: NO ANSWER PROVIDED
+
+Question 28: Energy level Diagram :-
+[Diagram depicting spectral lines for Pfund, Brackett, Paschen, Balmer, and Lyman series corresponding to energy levels $n=1$ to $n=\infty$]
+
+Given :-
+$$E_n = \frac{-13.6}{n^2}\text{ eV}$$
+$$E_2 = \frac{-13.6}{4}\text{ eV} \implies E_2 = -3.4\text{ eV}$$
+$$E_3 = \frac{-13.6}{9}\text{ eV} \implies -1.5\text{ eV}$$
+$$\Delta E = E_3 - E_2$$
+$$= -1.5 + 3.4$$
+$$= 1.9\text{ eV Ans}$$
+
+Question 29: Section - D
+(i) 1. Light must travel from rarer to Denser medium
+2. Angle of Incidence is greater than the critical angle.
+(ii) Because negligible loss of Intensity.
+(iii) 
+(iv) 
+
+Question 30: (i) $K_{max} = h\nu - \phi_0$
+(ii) Current remains Constant.
+(iii) Kmax inc.
+(iv) Work function :- It is the minimum value with which the electron can escape from the metal surface
+
+Question 31: Section - E
+Gauss's law :-
+$\rightarrow$ It states that the total electric flux in a closed surface is equal to the $\frac{1}{\varepsilon_0}$ times the total net charge in enclosed surface.
+
+Mathematical Expression :-
+$$\oint \vec{E}\cdot d\vec{s} = \frac{1}{\varepsilon_0} \times q_{enc}$$
+
+Electric field due to an infinitely long straight uniformly charged wire :-
+$$E = \frac{\lambda}{2\pi r \varepsilon_0}$$
+
+Proof :-
+$$\oint E\,ds \cos\theta = \frac{1}{\varepsilon_0} q$$
+$$\int E\,ds = \frac{q}{\varepsilon_0}$$
+$$E \times 2\pi r = \frac{\lambda}{\varepsilon_0}$$
+$$E = \frac{\lambda}{2\pi r \varepsilon_0}$$
+
+Question 32: (b) Given :-
+$I_1 = 5\text{ A}$
+$I_2 = 10\text{ A}$
+$d = 10\text{ cm}$
+
+$$F = \frac{\mu_0}{4\pi} \frac{I_1 \times I_2}{d}$$
+$$= \frac{10^{-7} \times 5 \times 10}{10}\frac{\text{A}^2\text{ T m}}{\text{A cm}}$$
+$$F = 5 \times 10^{-7}\text{ A T m cm}^{-1}$$
+$$F = 5 \times 10^{-9}\text{ A T m Ans}$$
+
+Question 33: (a) Law of refraction :-
+By Snell's law :-
+$$\frac{\sin i}{\sin r} = \frac{v_1 \Delta t_1}{v_2 \Delta t_2}$$
+$$\frac{\sin i}{\sin r} = 1$$
+$$\sin i = \sin r$$
+Hence,
+$$i = r$$
+Proved
+
+(b) Given :-
+$d = 0.28\text{ mm} \implies 0.28 \times 10^{-3}\text{ m}$
+$D = 1.4\text{ m}$
+$y_4 = 1.2 \times 10^{-2}\text{ m}$
+
+$$\beta = \frac{\lambda D}{d}$$
+$$1.2 \times 10^{-2} = \frac{\lambda \times 1.4}{0.28 \times 10^{-3}}$$
+$$\lambda = 12 \times 10^{-5}\text{ Ans}$$

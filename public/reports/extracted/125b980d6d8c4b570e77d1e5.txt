@@ -1,0 +1,112 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: Ans = X = (x₂+x₁)/2 = (-6+(-2))/2 = -8/2 4 (note: -8/2 is crossed out and 4 is written above) x=4 y=2
+Question 3: NO ANSWER PROVIDED
+Question 4: NO ANSWER PROVIDED
+Question 5: 5 =) No.
+Question 6: Ans A(2,3) and B(4,1)
+AB = √(x₂-x₁)²+(y₂-y₁)²
+AB = √[4-2]²+[1-3]²
+AB = √(2)²+(-2)²
+AB = √4+4
+AB = √8
+AB = 4
+Question 7: Ans P(a,b) and Q(-a,-b)
+PQ = √[x₂-x₁]²+[y₂-y₁]²
+PQ = √[+a+a]²+[(-b)-b]²
+Question 8: Ans A(4,3) B(8,5)
+M 3:1 N
+x = (Mx₂+Nx₁)/(M+N)
+x = (3x8+1x4)/(3+1) = (24+4)/4
+x = 28/4 7
+x=7
+y = (My₂+Ny₁)/(M+N)
+y = (3x5+1x-3)/(3+1) = (15+(-3))/4
+y = 12/4 3
+y=3
+Question 9: Ans A(1,5) B(2,3) C(-2,-11)
+AB = √(x₂-x₁)²+(y₂-y₁)²
+AB = √[2-1]²+(3-5)²
+AB = √(1)²+(-2)²
+AB = √1+9
+AB = √5
+BC = √[+2+2]²+[(-11)+3]²
+BC √(4)²+(14)²
+BC √16+196
+BC = √212
+CA = √(+2+1)²+(+11+5)²
+CA = √(3)²+(16)²
+CA² = 9+256
+CA² = 265
+CA = √265
+Not Collinear
+Question 10: AB = √[x₂-x₁]²+[y₂-y₁]² (note: this entire line is crossed out)
+AB = √[6-5]²+[4-2]² (note: this entire line is crossed out)
+AB = √(1)²+(2)² (note: this entire line is crossed out)
+AB = √1+4 (note: this entire line is crossed out)
+AB = √5 (note: this entire line is crossed out)
+BC = √[(7-6)²+(+2-4)²] (note: this entire line is crossed out)
+BC √[1]²+(illegible) (note: this entire line is crossed out)
+√1+36 (note: this entire line is crossed out)
+CA = √[7-5]²+(-2+(+2))² (note: this entire line is crossed out)
+CA √[2]²+[0]² (note: this entire line is crossed out)
+CA² = √4 (note: this entire line is crossed out)
+Ans = AB = √(x₂-x₁)²+(y₂-y₁)²
+AB = √[6-5]²+[4-(-2)]²
+AB = √(1)²+(6)²
+AB = √1+36
+AB = √37
+BC = √[7-6]²+[+2+4]²
+BC √[1]²+(6)²
+BC = √1+36
+BC = √37
+CA = √[7-5]²+(-2+(+2))²
+CA √[2]²+(0)²
+CA = √4
+AB = BC
+yes the verties of an isoceles triangle.
+Question 11: Section C
+A(2,-5) P(x,0) B(-2,9)
+K:1
+0 = (Kx9 + 1x-5)/(K+1)
+-K = 9K+5
+5 = 9K+K
+5 = 10K
+K = 10/5 2
+K=2
+Question 12: NO ANSWER PROVIDED
+Question 13: Ans A(-3,10) P(-1,6) B(6,-8)
+K:1
+-1 = (Kx6 + 1x-3)/(K+1)
+-K-1 = 6K-3
+-K-6K = -3+1
+7K = 2
+K=2 (note: crossed out)
+K=2/7 (note: circled and crossed out)
+K=2/7
+2/7
+2.07 (note: crossed out)
+Question 14: A(5,-6) P(x,0) B(-1,-4)
+K:1
+0 = (Kx-4 + 1x(-6))/(K+1)
+-K = -4K+6
+4K = -6 (note: the negative sign on 4K is crossed out)
+K = -6/4 3 (note: fraction is written as -6/4, simplified to 3/2 with numbers written above and below, and then 3 is written next to it)
+K = 3/4
+Question 15: NO ANSWER PROVIDED
+Question 16: Section C
+Ans
+A(2,-2) (x₁y₁) (x₂y₂) B(-7,4)
+x₂ = (2x-7+1x2)/(2+1) = (-14+2)/3
+x₂ = -12/3 4 (note: -12/3 is crossed out and 4 written next to it)
+x₂=4
+y₂ = (2x4 + 1x-2)/(2+1) = (8+(-2))/3
+y₂ = 6/3 2 (note: 6/3 is crossed out and 2 written next to it)
+y₂=2
+x = (x₂+x₁)/2
+x = (4+2)/2 = 6/2 3 (note: 6/2 is crossed out and 3 written next to it)
+x=3
+y = (y₂+y₁)/2 = (2+(-2))/2
+y=0
+Question 17: A(6,1) B(8,2) C(9,4) D(p,3)
+(Diagram of a parallelogram ABCD)
+diagonals bisects each others.

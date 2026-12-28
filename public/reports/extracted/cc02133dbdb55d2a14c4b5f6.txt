@@ -1,0 +1,45 @@
+Question 1: The scalar dot product of two vector depends is defined by many as scaler quantity equal to the magnitude product of the two vector and cosine between them
+A . B = AB Cosθ
+AB are magnitude of the vector and Cosθ is the angle between them
+Question 2: Work done is so zero Because eraum gravitaional force acts radically towards the centre while force at mean acts tangently which creates angle of θ=90 as Cos 90=0 so work done is zero
+Question 3: No No, a body having linear momentum without possesing Kinetic energy is not possible as if a body having non zero linear momentum it must be having non zero velocity which means body must be possesing Kinetic energy
+Question 4: Work energy theorem for a single pauncle can be stated as energy required for its work change in position is exactly same as external force acting on it
+Question 5: Frichonal force is always opposite to the directions of body sliding so frictional vector is opposite to the magnitude vector which creates angle of θ=180 to ax and cos 180 is -1 so Frictional force is alway negative
+Question 6: Work done in per unit time is power
+ST unit= Watt - I watt = I joule per sec
+Question 7: Condition in which the total mechanical energy of system is conserved if strictly conservative force is there (like gravitational force) and no non conservative force is there (like frictional force)
+Question 8: Conservative force
+• Conservative force is independent of its own path
+• eg - gravitational force, spring force
+Non Conservative force
+• Non conservative force is dependent of its path path
+• eg - frichonal force,
+Question 9: elastic potentential eneg energy of spring increases in both cases.
+1/2 Kx^2
+K is spring initial velocity x^2 is always positive its spring force while compressing and streching both are against spring's force
+Question 10: Law of consurvation of energy
+The total energy of the isolated system remains constant energy can transfer from on medium to another in the form of (heat, light, sound) and energy can now be created nor be destroyed
+Law of consurvation of mechanical energy
+This is a restricted law in which some of Kinetic energy remains constant This law holds truly if the force conservative and no energy is converted into other form
+Question 11: eleastic collision
+• In this totally energy is conserved no Kin Kinetic energy is released it is also conserved
+inelastic collision
+• In this total linear momentum is conserved but Kinetic energy is partially released.
+Question 12: This a type of inelastic collision in which missing Kienotic energy gets converted into heat which becomes sparks.
+Question 13: m1 have greater linear momentum
+p = √2mk
+(m1 > m2) they have greater mass is as (p α m) p is directly proportional to mass so m1 have greater linear momentum
+Question 14: completly inelastic collision occurs when no linear momentum is conserved and all the Kinetic energy is releases and both masses of body gets stickd together and moves as same mass and same velocity
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: NO ANSWER PROVIDED
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: Scalar parameter that measures the as level of collision
+i perfectly elas elastic = momentum conserv Kienitic conserv
+ii inelastic =
+iii completly inelastic =
+Question 21: Properties of conservative force are:-
+• It is idenpentend of its path
+• No Kienetic energy is released
+• energy is pre conserved

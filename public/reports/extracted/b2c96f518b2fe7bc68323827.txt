@@ -1,0 +1,185 @@
+Question 1: (a)
+
+Question 2: (c)
+
+Question 3: (b)
+
+Question 4: (c)
+
+Question 5: (b)
+
+Question 6: (b)
+
+Question 7: (b)
+
+Question 8: (a)
+
+Question 9: (a)
+
+Question 10: (b)
+
+Question 11: (a)
+
+Question 12: (c)
+
+Question 13: (a)
+
+Question 14: (a)
+
+Question 15: (c)
+
+Question 16: (c)
+
+Question 17: $p = 4 \times 10^{-9}\text{ C m}$  
+$\theta = 30^\circ$  
+$E = 5 \times 10^4\text{ N/C}$  
+$\tau = ?$  
+
+$\vec{\tau} = \vec{p} \times \vec{E}\sin 30^\circ$  
+$\vec{\tau} = 4 \times 10^{-9} \times 5 \times 10^4 \times \frac{1}{2}$  
+$\vec{\tau} = 20 \times 10^{-5} \times \frac{1}{2}$  
+$\vec{\tau} = 10^{-4}\text{ Nm}$
+
+Question 18: Kirchhoff's Rules:
+
+First Law: The Kirchhoff's First law states the the voltage moving through any loop the total voltage calculated at the end will be zero ($\Delta V = 0$).
+
+Second Law: The Kirchhoff's second law states that the energy is conserved, energy can neither be created nor be destroyed. The electrostatic force is a conservative force, so the net work done in moving a charge around a closed loop is zero ($\Delta T = 0$).
+
+Question 19: NO ANSWER PROVIDED
+
+Question 20: NO ANSWER PROVIDED
+
+Question 21: (i) n-type semiconductors contain pentavalent impurity where as p-type semiconductors contain tetravalent impurities.  
+(ii) The n-type semiconductors have higher number of electron than number of holes, where as p-type semiconductor have lower number ($n_e > n_h$) of electrons than number of holes ($n_e < n_h$).
+
+Question 22: [Diagram of parallel plate capacitor with negative charges on left plate, positive charges on middle region with thickness $t$, distance $d$ between plates]
+
+Question 23: (a) 0  
+(b) $R = 4\Omega$  
+$V = E_1 + E_2$  
+$V = 6\text{ V}$  
+
+$R = VI$  
+$I = \frac{4}{6}$  
+$I = 0.66\text{ A}$
+
+Question 24: [Diagram of moving coil galvanometer showing North and South poles, rotating coil with current $I$ loop and battery connection]  
+When the current is passed through the moving coil galvanometer, it will start rotating over its axis due deflection. If current is clockwise then it is +ve and if current is anti-clockwise then it is negative.
+
+Question 25: NO ANSWER PROVIDED
+
+Question 26: NO ANSWER PROVIDED
+
+Question 27: Refraction at convex spherical surface:  
+[Ray diagram showing convex spherical surface separating media of refractive index $n_1$ and $n_2$, object at $O$, point $A$ on surface, normal through center of curvature $C$, image at $I$, pole $P$, angles $\alpha, \beta, \gamma$, angle of incidence $i$, angle of refraction $r$]  
+
+As we know, $\alpha, \beta, \gamma, \angle i\text{ and } \angle r\text{ are very small}$,  
+$\alpha + \beta = i$ - (i)  
+$\gamma + r = \beta$ - (ii)  
+
+Using Snell's law  
+$\frac{\sin i}{\sin r} = \frac{n_2}{n_1}$  
+
+As we know,  
+$\angle i\text{ and }\angle r\text{ are very small}$  
+$\sin i \approx i\text{ and }\sin r \approx r$  
+
+$\therefore n_1 i = n_2 r$  
+
+Put the value of $i$ and $r$ from eqn-(i) and (ii)  
+$n_1 (\alpha + \beta) = n_2 (\beta - \gamma)$  
+$n_1 \alpha + n_1 \beta = n_2 \beta - n_2 \gamma$  
+$n_1 \alpha + n_2 \gamma = (n_2 - n_1)\beta$ - (iii)  
+
+As we know, angles are small, we can say the $A\text{ and }P\text{ are very close to each other}$,  
+$\alpha = \frac{AP}{OP}$, $\beta = \frac{AP}{PC}$, $\gamma = \frac{AP}{PI}$  
+
+Now, put these values of $\alpha, \beta\text{ and }\gamma\text{ in eqn-(iii)}$  
+$n_1 \alpha + n_2 \gamma = (n_2 - n_1)\beta$  
+$n_1\left(\frac{AP}{OP}\right) + n_2\left(\frac{AP}{PI}\right) = (n_2 - n_1)\left(\frac{AP}{PC}\right)$  
+Taking $AP$ as common,  
+$\frac{n_1}{OP} + \frac{n_2}{PI} = \frac{n_2 - n_1}{PC}$  
+
+From the diagram we can say that,  
+$OP = -u$  
+$PI = v$  
+$PC = R$  
+
+$\frac{n_1}{-u} + \frac{n_2}{v} = \frac{n_2 - n_1}{R}$  
+$\frac{n_2}{v} - \frac{n_1}{u} = \frac{n_2 - n_1}{R}$
+
+Question 28: Energy level diagram for the hydrogen atom:  
+[Diagram of energy levels $n=1, 2, 3, 4, 5, 6$ with downward transitions for Lyman and Balmer series]  
+Lyman Series:- When the electrons from top orbital falls in $n=2, 3, 4, 5, 6$ than the series is Lyman series.  
+Balmer Series:- When the electrons from top orbital falls in $n=2, 3, 4, 5\text{ and }6$ than the series is balmer series.  
+
+$n = 3$  
+$E_3 = \frac{-13.6}{(3)^2} = \frac{-13.6}{9}$  
+$E_3 = -1.4\text{ eV}$  
+
+$n = 2$  
+$E_2 = \frac{-13.6}{(2)^2} = \frac{-13.6}{4}$  
+$E_2 = -3.4\text{ eV}$  
+
+$E = E_3 - E_2$  
+$E = -1.4 - (-3.4)$  
+$E = 2\text{ eV}$
+
+Question 29: Optical Fibres and TIR-  
+(i) The two essential conditions required for TIR to occur are:-  
+- Interface at an angle greater than the critical angle.  
+- When fibre is bent, along the length.  
+(ii) The core must be greater than that of the cladding because optical fibres are extensively used for transmitting audio and video signals over long distance.  
+(iii) When critical angle is formed from denser medium to rarer medium, critical angle is $90^\circ$  
+$\frac{1}{\mu_{12}} = \sin C$  
+$\mu_{12} = \frac{1}{\sin C}$  
+$\mu_{12} \propto \frac{1}{\sin C}$  
+(iv) $\mu = \sqrt{2}$  
+$\sqrt{2} = \frac{1}{\sin C}$  
+$\sin C = \frac{1}{\sqrt{2}}$
+
+Question 30: Photoelectric Effect:  
+(i) $K_{max} = h\nu + \phi$  
+(ii) Photoelectric energy will also be doubled.  
+(iii) $K_{max}$ will be doubled.  
+(iv) Stopping potential $(V)$: $V = 1.5\text{ V}$  
+So, $K_{max} = 1.5\text{ eV}$
+
+Question 31: (a) Axial Electric potential:  
+[Diagram with charges $-q$ and $+q$ separated by $2a$, observation point $P$ at distance $r$, with test charge $+1\mu\text{C}$]  
+$E_1 = -\frac{1}{4\pi\varepsilon_0}\frac{q}{(r+a)^2}$  
+$E_2 = \frac{1}{4\pi\varepsilon_0}\frac{q}{(r-a)^2}$  
+$E = E_2 + E_1$  
+$E = \frac{1}{4\pi\varepsilon_0}\frac{q}{(r-a)^2} + \left[\frac{-1}{4\pi\varepsilon_0}\frac{q}{(r+a)^2}\right]$  
+$E = \frac{q}{4\pi\varepsilon_0}\left[\frac{1}{(r-a)^2} - \frac{1}{(r+a)^2}\right]$  
+$E = \frac{q}{4\pi\varepsilon_0}\left[\frac{(r+a)^2 - (r-a)^2}{(r^2 - a^2)^2}\right] = \frac{q}{4\pi\varepsilon_0}\left[\frac{(r^2 + a^2 + 2ar) - (r^2 + a^2 - 2ar)}{(r^2 - a^2)^2}\right]$  
+$E = \frac{q}{4\pi\varepsilon_0}\frac{4ar}{(r^2 - a^2)^2}$  
+$E = \frac{2P}{4\pi\varepsilon_0}\frac{2r}{r^4} \quad r \gg a \quad \therefore a = 0$  
+$E = \frac{2P}{4\pi\varepsilon_0 r^3}$  
+Electric potential at any point on its equatorial line is zero.
+
+Question 32: NO ANSWER PROVIDED
+
+Question 33: (a) [Diagram illustrating wave refraction at a plane interface with incident wavefront $AB$, refracted wavefront $CE$, angles $i$ and $r$]  
+$\sin i = \frac{BC}{AC}$  
+$\sin r = \frac{AE}{AC}$  
+$\frac{\sin i}{\sin r} = \frac{\frac{BC}{AC}}{\frac{AE}{AC}}$  
+$\frac{\sin i}{\sin r} = \frac{BC}{AE}$  
+At time $t$  
+$\frac{\sin i}{\sin r} = \frac{v_1}{v_2}$  
+$\sin i = \frac{c}{\mu_1}$  
+$\sin r = \frac{c}{\mu_2}$  
+$\frac{\sin i}{\sin r} = \frac{v_1}{v_2} = \frac{\mu_2}{\mu_1}$  
+
+(b) $d = 0.28\text{ mm} = 0.28 \times 10^{-3}\text{ m}$  
+$D = 1.4\text{ m}$  
+$y = 4$  
+$\lambda = ?$  
+
+$y = \frac{2\lambda D}{d}$  
+$4 = \frac{2\lambda(1.4)}{0.28 \times 10^{-3}}$  
+$\lambda = \frac{4 \times 0.28 \times 10^{-3}}{2(1.4)}$  
+$\lambda = \frac{1.12 \times 10^{-3} \times 10}{2.8 \times 100}$  
+$\lambda = \frac{112 \times 10^{-3}}{28}$  
+$\lambda = 4$

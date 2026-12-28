@@ -1,0 +1,109 @@
+Question 1: (d)
+Question 2: (a)
+Question 3: (c)
+Question 4: (b)
+Question 5: (d)
+Question 6: (c)
+Question 7: (b)
+Question 8: (b)
+Question 9: (c)
+Question 10: (b)
+Question 11: (b)
+Question 12: (a)
+Question 13: (a)
+Question 14: (a)
+Question 15: (a)
+Question 16: (a)
+Question 17: The two fundamental properties of magnetic field lines are:-
+* Outside the magnet magnetic field lines moves from north to south, inside the magnet they moves from south to north.
+* Magnetic field are closed curves, tangent to which gives the magnet direction of magnetic field line.
+They are differ from electric field lines as -
+Manguetic field lines are continuous curves where as electric field lines are not.
+Question 18: Given, θ=30°
+B=0.2
+τ= 0.06 N
+M=?
+Formula used: τ = MBsinθ 30°
+0.06 = M X 0.2 X 1/2
+M= (0.06X2)/0.2
+M= 0.6 Am²
+Question 19: Magustic Intensity (H):- The ability of a magnet to magnetise other material.
+S.I. unit:
+Magnetization:- The phenomenon of attraction and repulsion of metals like iron, cobalt and nickle.
+S.I. unit:
+Question 20: Temperature affect on Paramagnetic substances:
+[A graph is drawn showing χ on the y-axis and T on the x-axis. The curve shows χ decreasing as T increases.]
+χ ∝ 1/T
+χ = Cμ₀/T and χ = I/H
+Cμ₀/T = I/H
+I= Cμ₀H/T
+I ∝ 1/T
+Question 21: Permanent magnets :- Permanent magnets are the magnet which can resist their magnetic properties at room temperature.
+Example - Iron rod.
+Question 22: (a) Gauss's Law: As monopoles do not exist in magnet. The magnetic field lines entering and exiting are same. Therefore, net flux will be zero.
+Φnet=0.
+(b) It signifies that, when amount of magnetic field lines entering the gaussian surface will be equals to amout of magnetic field lines exiting.
+(c) If magnetic monopoles were to exist, then it will not be a magnet. Because, even if we cut a magnet either longitudinally or perpendicularly both the poles will exist in it.
+Question 23: m̄=1.5J/T
+B= 0.22T
+(a) W= m̄x B̄
+= 1.5 X 0.22
+W= 0.33
+(b) τ̄ = M̄ x B̄
+τ̄ = 0.33 X 0.22
+τ̄ = 0.726 Nm
+Question 24: Relationship between Magnetic Suceptibility and relative permeability (μᵣ):
+μ₀ = B/H B₀=μ₀H
+B = μ₀I
+Bnet = B₀ + B
+μmH = μ₀H + μ₀I
+μm = μ₀H + μ₀I / H
+μm = μ₀ + μ₀I/H
+μm = μ₀(1+χ) [in a box: χ = I/H]
+μm/μ₀ = 1+χ
+Question 25: [A diagram shows magnetic field lines passing through a cylinder labeled "Paramagnetic", indicating the field lines are concentrated through it. A second diagram shows magnetic field lines passing around a cylinder labeled "Diamagnetic", indicating the field lines are expelled from it.]
+Paramagnetic material
+In paramagnetic magnet, the direction of magnetic field and particles inside is same.
+Diamagnetic
+In diamagnetic magnet, the direction of magnetic field and particles inside are opposite.
+Question 26: NO ANSWER PROVIDED
+Question 27: Diamagnetic Material
+* They are feebly repelled by magnets.
+* Their magnetic susceptibility (χ) is less than 0.
+* They have tendency to move from strong magnetic field region to weak magnetic field regions.
+
+Ferromagnetic Material
+* They are strongly attracted by magnets.
+* Their magnetic susceptibility (χ) is very high & than 1.
+* They have strong tendency to move from weak magnetic field region to strong magnetic field regions.
+Question 28: Equivalent of a bar magnet as a current-carrying solenoid:..
+* Two current-carrying solenoids when kept close will repel and attract each other.
+* Once the flow of current stop it will not behave like bar magnet.
+Question 29: Case Study:
+(i) χ < 0
+(ii) μᵣ < 0
+(iii) When a material transitions into the superconducting state, it completely expels all magnetic field lines from interior. Because of this perfect diamagnetism, a magnet placed over a superconductor will levitate.
+Question 30: Case Study:
+(i) U= +mB
+(ii) maximum: θ = 180° [unstable]
+minimum: θ=0° [stable]
+Question 31: (i) [A diagram shows a bar magnet on an axis. The magnet has length 2a, with poles -m and +m. A point P is on the axis at a distance r from the center of the magnet.]
+B₁ = - μ₀/4π m/(r+a)²
+B₂ = - μ₀/4π m/(r-a)²
+Bnet = B₁+B₂
+= B₂-B₁
+= μ₀m/4π(r-a)² - μ₀m/4π(r+a)²
+= μ₀m/4π (1/(r-a)² - 1/(r+a)²) = (μ₀m/4π) * ((r+a)²-(r-a)²)/((r²-a²)²)
+= (μ₀m/4π) * (r²+a²+2ar-r²-a²+2ar)/((r²-a²)²)
+= (μ₀m/4π) * (4ar)/((r²-a²)²)
+= (μ₀m 2a/4π) * (2r)/((r²-a²)²)
+= (μ₀M/4π) * (2r)/r⁴ [∵ r>>>a ∴a=0]
+Baxial = (μ₀/4π) * (2M/r³)
+Question 32: NO ANSWER PROVIDED
+Question 33: (b) N=16
+I=0.75 A
+r=10cm = 0.1m
+A=πr² = 0.031 m²
+τ = NIA
+= 16(0.75)(0.031)
+τ = 0.36 Nm

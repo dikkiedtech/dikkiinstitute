@@ -1,0 +1,97 @@
+Question 1: Chemical Bond: It is a type
+Question 2: NO ANSWER PROVIDED
+Question 3: Bond Order -> It is the no. of Bonds present b/w a compound For ex BO of H₂ is 1
+As As Bond order increases Bond enthally increases
+As Bond order increases Bond length decrease
+Question 4: Nonpolar covalent bonds -> It is the covalent bond made up of two ions which have same electro negativity
+EX H₂, O₂
+Polar covalent compound is made from different ions of different electronegativity
+For Ex F⁻ HF, HCl
+Question 5: Beryllium Fluoride (BeF₂) has a structure of triagonal pyrimadid (F-B-F) with the angle b/w them 180°.
+It dipole movement is 0
+Question 6: GN Lewis model of atoms -> the nuclei and outer shell of the e⁻ contains 8e⁻. He experienced that the atom should contain 8e⁻ to complete its octet shell. He assumed the first shell of the central atom shoud contain 2e⁻
+Question 7: An expanded see octet happens when a single atom
+octet rule - It is a rule in elements share or of transfer e⁻ to complete their 8 atoms or 2 atoms.
+It main limi
+For ex H, He, Li, Be, B needs 2 atoms to complete their octet
+and C, N, .... and so on needs 8 atoms
+Question 8: Expanded octet refers to the arrangement of the e⁻ in an atom. Taking ex of BF₂ & BeF₂ in it BF₂ B contains 4e⁻ whereas BeF₂ contains 6e⁻
+Question 9: Lattice enthalpy states that ionic crystals & solids formed through its gaseous form
+For ex NaU -> Na⁺ & Cl⁻ in it large amount of lattic enthalpy is released
+It is the amant of energy that is needed when compound is formed
+Question 10: Bond enthalpy is the energy required to form a compound
+In H₂O the no. of molecules are different so the nature is mean average bond enthalpy is considered
+Question 11: Single Lewis classical structure is inadequate to describe Ozone molecule. As the structure O=O have different bonds order whereas it is experimentally proven that both are having same bond faus
+Question 12: ① Molecules aren't different whereas arrangement is.
+② Molecules doesn't change their structure from one resonance to another
+③ Have same atoms but different electrons
+Question 13: Kossel -> It is the formation of ionic or electrovalent bond by bond by the transfer of electrons b/w highly electropositive earth metals and highly electronegative halogens
+a. => [Ar] 4s² lose 2s2e⁻ 2 electrons to form Ca²⁺
+Ca²⁺ + 2F⁻ => CaF₂
+Question 14: Formula of calcutating formal charge
+=> (Total no. of valence e⁻) - (no. of Lone Pairs) - 1/2 (no. of Bond Pairs)
+Ozone
+O-O=O
+1st orbit
+6-6-1/2(2)=1 6-4-1/2(2) = 1
+2nd orbit
+6-3-1/2(4)=1 6-6-1/2(4)=-2
+3rd orbit
+6-4-1/2(4) 6-4-4/2 =
+Question 15: The Key thermodynamics factors that govern the the ease of formation of an ionic compound are e⁻ electron gain enthalpy that helps to gain the e⁻
+Lattice Enthalpy -> is the ionic solid that forms from the compound of its gasious state
+Electro negativity -> helps to gain the electron
+Question 16: Covalent Radius -> It is half the distance b/w the neclie of similar atoms of covalent bonds
+Van Der Walt Waals Radius -> It is the half the distance b/w 2 non bonded simi ar covalent bond
+Van Der Waals Radius is always greater than covalent radius because of its bonded and non bonded states
+Question 17: Dipole movement - It is the product of the magnitude & distance blw the opp +ve & -ve charge
+Dipole movement is the process through which a compound. we can tell the angle present inside a compound
+For ex: there BeCl₂ has an angle of 180°
+SI unit is cum cubicmetre coloumb metre
+Mathematical expression is M=Qxr M= q x r
+It's relation to Debye unit is that 1D = 3.336 x 10³ cubic metre
+Question 18: Net dipole movement of Ammonia is st higher than NF₃ even though of lourens is more electro negative than Hydrogen be because of more its direction.
+The direction Lone pair of NH₃ & to NF₃ are opp to each other so it reinforces & the dipole movement is different
+The lone pairs of NH₃ are towards itself so they reinforce and lone pair of NF₃ are opp to it so they don't reinforce so dipole movement is higher of NH₃ is grater than NF₃
+Question 19: The partial character of an ionic bond varies when the cation is to pollarises a -ve cation while pulling e⁻ cloud towards itself
+Rules that govern it are:-
+① size of ion
+② charge of cation
+③ electronic configuration
+Question 20: The geom of both NH₃ & H₂O are based on a tetrahydral arrang-ement of e⁻ pairs, yet the bond angle in H₂O is 104.5° is less than Ammonia 107° because it is a tetrahydral bipuramidal geometry. It is having high polarity polariseability
+e⁻ elec
+Question 21: Hybridisation is a process through which random compounds combine together to form new compound.
+Three salient & feasible features are:-
+① Hybridusidised contain eo atoms the have atoms that have equivalent shape & energy
+Part of Q21 ① No. of Hybrid orbitals is equal to atomic orbitals
+② orbitals are strongest equivalent in shape & Energy
+A chemical bond is an attractive force that holds ion together to form compounds. Atoms form bonds to achieve stable e⁻ electronic configuration
+Question 22: Main Postulates of VSEPR theory are
+1. The decreasing order of the Pair
+Lone Pair Lone Pair > Lone Pair Bond > Lone Pair Bond Pair
+2. It has a cloud of -ve ions
+3. The antibonding molecules take more space
+4. The orbitals with only Antibonding have perfect shape
+5. The negative e⁻ tries to push eachother
+6. Shapes of molecules based on the e⁻ pairs of Central atom
+Question 23: sp³d hybridisation is formed by mixing one 3s, three 3p, one 3d
+# Geometry -> triagonal pyrimadial
+It is formed by equitorial and 2 Arial bonds
+Arial bonds longer and weaks than the equatorial bonds because Arial bonds experiences strong repulsion at the right angle of 90° than equatorial Bond (120°
+Question 24: It is formed by mixing of one 2s and two 2p orbital to form hybrid orbitals of 2p 2p² and one unhybrided orbital of unhgridized 2p orbital which is prependicular to the plane
+The C-C bond is formed from head on overlap by sp²sp² orbital
+The C-H bond is formed from head-on-overlap by sp²-1s orbital
+π bond -> The C-C double bond is formed by 2 unhybridised
+Question 25: O₂ has an e⁻ configuration of
+σ1s² σ*1s² σ2s² σ*2s² π2pz² π2px²=π2py² π*2pz²⁻π*
+[Molecular orbital diagram with levels from bottom to top labeled and filled as follows:
+π*2pz*π* with [↑↓ ↑]
+π2px² π2py² with [↑↓] [↑↓]
+π2pz² with [↑↓]
+σ*2s²
+σ2s²
+σ*1s² with [↑↓]
+σ1s² with [↑↓]]
+Bond order = 10-6/2 = 2 Bond Pair
+Bonding Pair = 10
+Anti '' '' = 6

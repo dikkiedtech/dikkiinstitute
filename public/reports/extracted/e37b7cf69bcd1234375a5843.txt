@@ -1,0 +1,133 @@
+Question 1: Ambident nucleophile :- A nucleophile which can attack from sides.
+For ex:- KCN, AgCN.
+Question 2: Chloroform stored in closed, dark-coloured bottles because they decompose in presence of sunlight.
+Question 3: 1 2 3 4 5
+CH₃-CH-CH₂-CH=CH₂
+|
+Br
+2-Bromopent-4-ene.
+Question 4: 1-bromobutane.
+H H H
+| | |
+Br-C-C-C-CH₃.
+| | |
+H H H
+2-Bromobutane.
+H H
+| |
+H₃C-C-C-CH₃
+| |
+Br H
+Out of 1-bromobutane & 2-bromobutane, 1-bromobutane undergoes SN2 rxn faster because in SN2 rxn order of reactivity is 1° > 2° > 3°.
+Question 5: Enatiomers :- They are asymmetric compound which rotate in bo both which are both dextro & leavo rotary.
+Question 6: Markovnikov's rule :- when hyrogen halide is attached to any alkene then hydrogen attach to that C-atom which contain more no H-atom whereas Bromine attach to that C-atom which contain less no of C-atom.
+Question 7: H H H
+| | |
+Cl-C-C-C-CH₃
+| | |
+H H H
+1-Chlorobutane
+H H
+| |
+H₃C-C-C-CH₃
+| |
+Cl H
+2-Chlorobutane.
+2-Chloro butane is chiral molecule.
+Question 8: Finkelstein's rxn.
+Question 9: Haloarenes are much less reactive then haloalken towards nucleophilic substitution rxn because
+(i) Resonance :- Haloarene has partial double bond b/w Chlorin halogen & Benzene ring which can't be easily break.
+(ii) Bond length :- Haloarenes has less less Bond length than haloalkane.
+In haloalkane Bond length :- 177 mm
+In haloarenes Bond length :- 169 mm
+Question 10: Wurtz fittig rxn.
+[Chlorobenzene] + 2Na + ClCH₃ --Methylchloride--> [Toluene] + 2NaCl
+Chlorobenzene Toluene.
+Question 11: Racemization :- It is process of conversion of enantiomers into ba racemic mixture.
+SN1 is two step rxn.
+In which the nucleophile attach to same C-atom & at same place to which halogen is attach.
+Question 12: Bromoethane, Bromoform, Chloromethane.
+CH₃CH₂-Br CHBr₃ CH₃-Cl.
+Dibromomethane.
+Br-CH₂-Br
+CH₃-Cl < CH₃CH₂-Br < Br-CH₂-Br < CHBr₃.
+Question 13: Benzyl chloride is more reactive towards aqueous NaOH because in Chlorobenzene their is partial double bond b/w chlorine & benzene which can't easily break
+Question 14: Cl H H
+| | |
+H₃C-C-C-CH₃ --NaI, acetone--> I-CH₂-CH₂-CH₂-CH₃.
+| |
+H H
+1-Chloro butane 1-Iodo butane.
+Question 15: Swarts rxn.
+CH₃-CH₂-Br --Hg₂F₂, AgF--> CH₃-CH₂-F.
+Bromoethane Fluoroethane.
+Question 16: In SN2 mechanism.
+Inversion of configuration.
+Nucleophile attach to opposite dir to that halogen is attach.
+Nu⁻ R₁-C(H)(R₂)-Br → [Nu---C(H)(R₁)(R₂)---Br] → Nu-C(H)(R₁)(R₂)
+Transition state.
+Instable state.
+Question 17: (i) Propene to Propan-1-ol.
+H₃C-CH=CH₂ + H-Br --Peroxide--> CH₃-CH₂-CH₂-Br --aq. KOH--> CH₃-CH₂-CH₂-OH + KBr.
+Propan-1-ol.
+(ii) Ethanol to Ethylfluoride.
+CH₃-CH₂-OH --HCl, Anhy ZnCl₂--> CH₃-CH₂-Cl --Hg₂F₂--> CH₃-CH₂-F
+Ethanol Ethylfluoride.
+(iii) Toluene to Benzyl alcohol.
+[Toluene] --aq. KOH--> [Benzyl alcohol]
+Toluene Benzyl alcohol.
+Question 18: (i) Sandmeyer's rxn.
+[Benzene diazonium chloride] --Cu₂Cl₂--> [Chlorobenzene] + N₂.
+Diazonium Salt.
+(ii) Friedel-craft alkylation of chlorobenzene
+[Chlorobenzene] + CH₃Cl --Anhy AlCl₃--> [o-chlorotoluene] + [p-chlorotoluene]
+Question 19: (i) Chlorobenzene Benzyl Chloride.
+[Chlorobenzene structure] [Benzyl Chloride structure]
+Chlorobenzene is less reactive with nucleophilic substitution whereas Benzyl chloride readily undergo nucleophilic substitution rxn.
+(ii) Chloroform react with in presence of sunlight whereas carbon tetrachloride doesn't react when exposed in presence of sunlight.
+Question 20: Saffzaitsev's rule :- This rule state in β-dehydrohalogenation rxn H-atom left from that β C-atom which has already less no of C-atom.
+2-bromobutane.
+H H H
+| | |
+H₃C-C-C-C-H → CH₃-CH=CH-CH₃ + CH₂=CH-CH₂-CH₃
+| | |
+Br H H But-2-ene But-1-ene
+(Major) (Minor)
+Question 21: (i) CH₃-CH₂-Br + AgCN → CH₃-CH₂-NC + AgBr.
+(ii) CH₃-CH=CH₂ + HBr → CH₃-CH(Br)-CH₃.
+(iii) [Chlorobenzene] + HNO₃ --Conc H₂SO₄--> [o-nitrochlorobenzene] + [p-nitrochlorobenzene]
+Question 22: Retention of configuration :- It is preservation of spatial arrangment of asymmetric Carbon atom. SN1 mechanism.
+Inversion of configuration when nucleophile attach to diff.
+Inversion of configuration :- when nucluophile attach to opposite dir to that of halogen. SN₂ mechanism.
+For ex.
+Y⁻ + R₁-C(H)(R₂)-X
+(arrow pointing to inverted product) Inversion
+(arrow pointing to retained product) Retention
+Question 23: (a) Alkyl halides, through polar, are immiscible in water because they form H-bonding.
+(b) Grignard reagents should be prepared under strictly anhydrous condition. because it react with water to form hydrocarbon.
+(c) Because -NO₂ is e⁻ withdrawing grp which withdraw e⁻ from haloarene and make them reactive toward nucleophilic substitution rxn.
+(d) P because P-Dichlorobenzene is more reactive than stable than that of ortho and meta isomers.
+(e) Thionyl chloride (SOCl₂) form SO₂ & HCl gas on rxn with alcohols which can be easily remove.
+Question 24: (a)
+| SN1 | SN2 |
+|---|---|
+| (i) 2 step rxn | (i) 1-step rxn |
+| (ii) Also known as Unimolecular rxn | (ii) known as Bi molecular rxn. |
+| (iii) 1° < 2° < 3° order of reactivity | (iii) 1° > 2° > 3° order of reactivity |
+(b) CH₃-CH₂-CH₂-Br --alc. KOH--> CH₃-CH=CH₂ (A)
+↓HBr
+CH₃-CH(OH)-CH₃ --alc KOH--> CH₃-CH(Br)-CH₃ (B)
+Question 25: (i) [Chlorobenzene] --CH₃COCl, Anhy AlCl₃--> [o-chloroacetophenone] (Minor) + [p-chloroacetophenone] (Major)
+(ii) CH₃-CH₂-Cl --aq. KOH--> CH₃-CH₂-OH + KCl.
+(iii) H H H H
+| | | |
+H₃C-C-C-C-CH₃ --alc KOH--> CH₃-CH=CH-CH₂-CH₃
+| | |
+Br H H
+Pent-2-ene.
+(b) SN2 mechanism.
+H |
+Cl-C-H + OH⁻ → [Cl---C(H)(H)---OH] → CH₃-OH
+|
+H
+Unstable.

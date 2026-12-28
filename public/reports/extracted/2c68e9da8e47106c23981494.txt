@@ -1,0 +1,144 @@
+Question 1: d) Observation
+Question 2: b) Evaporation
+Question 3: c) Milk
+Question 4: b) Na
+Question 5: c) Electron
+Question 6: b) 8
+Question 7: a) 1
+Question 8: c) Mitochondria
+Question 9: b) Xylem
+Question 10: b) Budding
+Question 11: d) Genus & Species
+Question 12: c) Newton
+Question 13: b) Lever
+Question 14: d) Vaccum
+Question 15: c) Atmosphere
+Question 16: b) Carbon Dioxide ($CO_2$)
+Question 17: b) Both (A) & (R) are correct, (R) is not the correct explanation of (A)
+Question 18: a) Both (A) & (R) are correct, (R) is the correct explanation (A)
+Question 19: a) Both (A) & (R) are correct, (R) is the correct explanation (A)
+Question 20: a) Both (A) and (R) are correct, (R) is the correct explanation of (A)
+Question 21: i) Evaporation - Salt & water
+ii) Filtration - Sand & water
+Question 22: 
+| Plant Cell | Animal Cell |
+|---|---|
+| i) cell wall is present | Cell wall is absent |
+| ii) Vacuoles. It has a central vacuole. | Vacuoles are small & temporary |
+Question 23: 
+Acceleration = $4\text{ ms}^{-2}$
+Mass = $5\text{ kg}$
+
+$$\text{Force} = \text{mass} \times \text{acceleration}$$
+$$= 5 \times 4$$
+$$= 20\text{ N}$$
+Question 24: 
+i) $\text{Acceleration} = \frac{v - u}{t}$
+
+$$= \frac{20 - 0}{5}$$
+$$= \frac{20}{5}$$
+$$= 4\text{ ms}^{-2}$$
+
+ii) $\text{Distance} = \text{Speed} \times \text{Time}$
+
+$$= 20 \times 5$$
+$$= 100\text{ m}$$
+Question 25: 
+Biosphere includes all the types of landforms which are present all over.
+There 3 names which are present in the sphere of Earth.
+* Mountains
+* Plains
+* Plateus.
+Question 26: 
+| Renewable Resources | Non-Renewable Resources |
+|---|---|
+| 1. The Resources which can be renewed easily are known as renewable resources | The Resources which cannot be renewed easily are known as non-renewable resources |
+| 2. some eg include fresh water, rain water, paper etc are example of renewable resource | some eg include crude oil, petroleum etc are example of non-renewable resource |
+Question 27: 
+| Homogeneous Mixture | Heterogeneous Mixture |
+|---|---|
+| 1. Homogeneous Mixtures are those mixtures which can be mixed easily | Heterogeneous Mixture are those mixtures which cannot be mixed easily. |
+| 2. They have do not show seperated particles | They show seperated particles. |
+| 3. Eg - sugar & water, salt & water etc | Eg - sand & water, oil & water etc |
+Question 28: 
+1. $CaCO_3$
+$\text{Ca} = 40\text{u}, \text{C} = 12\text{u}, \text{O} = 16\text{u}$
+
+2. $H_2SO_4$
+$\text{H} = 1\text{u}, \text{S} = 32\text{u}, \text{O} = 16\text{u}$
+
+3. $NH_3$
+$\text{N} = 14\text{u}, \text{H} = 1\text{u}$
+Question 29: 
+Protista
+Monera
+Fungi
+Question 30: 
+| Asexual Reproduction | Sexual Reproduction |
+|---|---|
+| 1. In asexual reproduction only single parent is involved | In Sexual Reproduction two parents are involved |
+| 2. In this no fission of male & female gamete takes place | In this fission of both male & female takes place |
+| 3. The child is the exact copy of the parent | The child is almost similar to the parent |
+| 4. Eg - Binary Fission, Amoeba. | Eg - Flowering Plants, Humans. |
+Question 31: 
+NO ANSWER PROVIDED
+Question 32: 
+NO ANSWER PROVIDED
+Question 33: 
+i) Newton's 2nd Law of Motion: The rate of change of motion is directly proportional to the force acting on it.
+
+ii) Newton's 3rd Law of Motion: Action and Reaction are two relative terms. If an object applies force on another object, then the same another object applies the same amount of force on the object.
+Question 34: 
+i) 
+| K-shell | L-shell | M-shell |
+|---|---|---|
+| 2 | 8 | 1 |
+
+ii) Valency refers to the atoms which are left in the last shell.
+Sodium's Valency = 1
+
+iii) Isotopes are those which have same element having same atomic no. but different mass no.
+$\text{Eg } C^{12}, C^{14}$
+Question 35: 
+i) 
+1. Parenchyma - It is used for the storage of the food, water & minerals.
+2. Collenchyma - It provides flexibility to plants without breaking.
+3. Sclerenchyma - It is made up of dead cells & provides is useful in making ropes.
+
+ii) 
+| Xylem | Phloem |
+|---|---|
+| 1. It is used for the transportation of water & minerals | It is used for the transport of food |
+| 2. It is uni-directional | It is multi-directional |
+| 3. It consists of xylem parenchyma, xylem fibres, tracheids, vessels | It consists of phloem parenchyma, phloem fibres, companion cells, |
+Question 36: 
+i) Simple Machines are those machines which make our work easy & efficient
+Mechanical Advantage refers to load upon effort
+$$\text{M.A.} = \frac{\text{Load}}{\text{Effort}}$$
+
+ii) 
+$\text{Load} = 120\text{N}$
+$\text{Effort} = 40\text{N}$
+
+$$\text{M.A.} = \frac{\text{Load}}{\text{Effort}}$$
+$$= \frac{120}{40}$$
+$$= 3$$
+
+iii) NO ANSWER PROVIDED
+Question 37: 
+i) $\text{Beaker-A} = \text{True Solution}$
+$\text{Beaker-B} = \text{colloid}$
+
+ii) $\text{Beaker C}$ has the largest
+
+iii) 
+| True Solution | Suspension |
+|---|---|
+| 1) Particle size is $1\text{nm}$ | Particle size is $1000\text{nm}$ |
+| 2) Light cannot pass through it | Light can pass through it. |
+Question 38: 
+i) 
+$\text{Male} - \text{Stamen} \begin{cases} \text{Anther} \\ \text{Filament} \end{cases}$
+$\text{Female} - \text{Carpel/Pistil} \begin{cases} \text{Stigma} \\ \text{Ovary} \end{cases}$
+Question 39: 
+NO ANSWER PROVIDED

@@ -1,0 +1,159 @@
+Question 1: Desta. In 1820 Oersted discovered that the current carrying wire produced magnetic field in its sorrounding which due to this masgnetic field there is a nearby deflection in the compass neddle.
+
+Question 2: Mathematical expression for lorentz law F = q(E + (v x B)) where q = charge, E = Electric field, v = velocity, B = magnetic field
+
+Question 3: • charge at stationary (v=0).
+• The magnel charge vector is parallel or anti parallel to the magnetic fields i.e θ=0° or 180°.
+
+Question 4: force is perpendicular to the velocity (F⊥v) and F is also perpendicular to distance of motion W = F.d Fdcosθ Fdcos90° = 0 in this case warr done is zero.
+
+Question 5: @ Circular motion (b) Helix
+
+Question 6: The direction of magnetic force acting on a straight current carrying conductor placed in uniform magnetic field is perpendicular. It's given by fleming left hand rule.
+
+Question 7: Magnetic diople is product of current produced in the loop and area enclosed by the loop. m = I x A. SI unit:- Joule per Tesla
+
+Question 8: Radical magnetic field
+• It ensures that the coil B is always parallel to magnitude magnetic field.
+• It maintains the angle b/w the magnetic diople and magnetic field which is always 90°.
+• It constant the value of deflecting Torque.
+
+Question 9: The moving coil galvanometer can be converted into ammeter by attaching a low resistane called shunt parallel to the galvanometer.
+[A diagram shows a current I splitting into Ig through a galvanometer G and (I-Ig) through a shunt resistor S in parallel.]
+
+Question 10: The voltmeter have an expectionally high resistance because so it can take negligiable current from the circuit and therefore will no changle in voltage of the circuit.
+
+Question 11: Biot savart's law states that the magnetic field in infinitesimal wire is directly propotional to the lenght (dl) and angle (θ) and current (I) and inversly propotional to the square of distance (r).
+dB ∝ sinθ - ①
+dB ∝ dl - ②
+dB ∝ I - ③
+dB ∝ 1/r² - ④
+Combing 1,2,3 and 4
+dB ∝ Idlsinθ/r²
+dB = (μ₀/4π) * (Idlsinθ/r²) -> constant
+
+Question 12: magnetic field comes from the moving particles like electric charges and even from the spine of the electron.
+• electric field come from stationary objects as we as moving objects.
+
+Question 13: Ampere circuital law:- It state that the line integral of the magnetic field is equal to the product of μ₀ times current enclosed in a loop. ∮B.dl = μ₀I
+
+Question 14: [A diagram shows two parallel wires with currents I₁ and I₂, and forces F₁ and F₂.]
+F₂ = B₁L₁I₂ sin90°
+F₂/L₁ = B₁I₂ sin90°
+F₂/L₁ = (μ₀I₁/2πr) I₂ sinθ
+F₂/L₁ = (μ₀/2π) * (I₁I₂/r) sinθ
+-> The magnetic lines carrying current in same direction attract each other.
+-> In opposite direction of current it will repel each other.
+
+Question 15: current sensitivity of a moving coil galvanometer can be defined as the current change in deflection due to of the galvanometer when 1 unit current pass through it.
+Φ/I = NAB/K
+As value of N, A, B increase the current senstivity increase.
+If value of K decrease current senstivity will increase.
+
+Question 16: curren senstivity = Φ/I = NAB/K
+If N will double, N -> 2N
+∴ R wilo also get double R -> 2R
+As we know voltage senstivity Φ/V = NAB/KR
+New voltage senstivity = Φ/V = 2NAB/K2R
+2 will cancle out ∴ there is no change in voltage sensity when current senstivity increase.
+
+Question 17: Shunt is a low resistance connected in parallel of galvanometer to cover. convert galvanometer to ammeter.
+It's connected to the parallel of galvanometer because.
+• galvanometer is very sensetive. it deflectes on large scale even in smale current.
+• galvanometer has high resistance which result in change in value of current to avoid sudden problems it's connected parallel to galvanometer.
+
+Question 18: dB = (μ₀/4π) * (Idlsinθ/r²) [Bio Savart law]
+[A diagram of a circular current loop is shown]
+dB = (μ₀/4π) * (Idl/r²) [as θ=90°]
+Integrating both side.
+∫dB = (μ₀/4π) * (I/r²) ∫(dl)
+B = (μ₀/4π) * (I/r²) x 2πr
+[B = (μ₀/2) * (I/r)]
+
+Question 19: ∮B.dl = μ₀I
+∮B.dl Cosθ = μ₀I [θ=0]
+Integrating Both side
+B∫dl = μ₀I
+B x 2πr = μ₀I
+[B = μ₀I/2πr]
+[A diagram of a straight wire with a circular Amperian loop is shown.]
+
+Question 20: F₂ = B₁L₁I₂ sinθ
+F₂/L₁ = B₁I₂ sinθ
+F₂/L₁ = (μ₀I₁/2πr) I₂ sinθ
+F₂/L₁ = (μ₀/2π) * (I₁I₂/r) sinθ
+(b) one ampere can definied when two current carrying wire has the same current and distance b/w them is 1 unit and force b/w them of 2x10⁻⁷ N/m this is said to be one ampere!
+
+Question 21: working principal: The coil current carrying coil in the magnetic fields experience some torque result in rotation of coil.
+construction:- It consist of rectangular coil wire bounded with the aluminium frame. It consist of n number of turns which make it rotate around it axis.
+Role of soft iron:-
+• Soft iron is used to make galvanometer sensitive.
+• It help to make magnetic lines radical [θ=90°]
+
+Question 22: @ an ammeter
+galvanometer can be converted into ammeter by connecting a shunt in the parallel.
+[A diagram shows a galvanometer G in parallel with a shunt resistor S, with currents I, Ig, and (I-Ig) indicated.]
+1/Ra = 1/Rg + 1/Rs
+[Vg=Vs] Ra [V=Voltage]
+Ig Rg = Rs (I-Rg)
+[Ig Rg / (I-Rg) = Rs]
+(b) Voltmeter
+galvanometer Voltage voltmeter can be converted into voltmeter by a connecting high resistance in series.
+[V=I(R)] (Ohm's law)
+[V=I(G+R)]
+[A diagram shows a galvanometer G in series with a resistor R.]
+
+Question 23: (a) [A diagram of a circular current loop showing a point on the axis and the magnetic field components dBsinθ and dBcosθ.]
+By = 0
+Bx = dBsinθ - ③
+Bx = dB = (μ₀/4π) * (Idl/r²) [r² = a² + r²] - ②
+B sinθ = P/H = a/√(a²+r²) - ①
+put ① and ② in ③
+Bx = (μ₀/4π) * (Idl/(a²+r²)) * (a/√(a²+r²))
+Integration
+Bx = (μ₀/4π) * (Ia/(a²+r²)³/²) ∫d l
+Integration
+Bx = (μ₀/4π) * (Ia/(a²+r²)³/²) x 2πa
+[Bx = μ₀Ia²/2(√a²+r²)³/²]
+(b) put value of r=0 as a>>r
+Bx = μ₀Ia²/2(√a²+0)³/²
+Bx = μ₀Ia²/2a³
+[Bx = (μ₀/2) x (I/a)]
+
+Question 24: Solinoid is a long coil wire having no number of turns. It's like the helix.
+Magnetic field outside the a long wound solinoid assumed to be zero because opposite magnetic field cancle out each other.
+Magnetic field inside the solinoid is strong due to large number of turns inside the solinoid.
+(b) [A diagram of a rectangular Amperian loop P.Q.R.S. around a solenoid cross-section.]
+using ampere circuital law in P.Q.R.S
+∮B.dl = ∫PQ B.dl + ∫RG B.dl + ∫RS B.dl + ∫SP B.dl (Bnet)
+B.lcosθ + 0 + 0 = μ₀(Inet)
+B.l = μ₀(Inet)
+for N turns
+n=N/l
+nl=N
+Bl = μ₀nl(I)
+[B = μ₀nI]
+
+Question 25: (a) expression for torque:-
+τ = r x F
+τ = IaBsinθ x b
+τ = I(ab)Bsinθ
+τ = IABsinθ
+for n turns
+τ = NIAXBsinθ -> m
+[τ = m x B]
+[A diagram of a circular current loop showing a point on the axis and the magnetic field components dBsinθ and dBcosθ is drawn.]
+By = 0
+Bx = dBsinθ - ③
+dB = (μ₀/4π) * (Idl/r²) (r=√a²+r²) - ②
+sinθ = P/H = a/√(a²+r²) - ①
+put ① and ② in ③
+Bx = (μ₀/4π) * (Idl/(a²+r²)) * (a/√(a²+r²))
+Integration
+Bx = (μ₀/4π) * (Ia/(√a²+r²)³/²) ∫dl
+Bx = (μ₀/4π) * (Ia/(√a²+r²)³/²) x 2πa
+Bx = μ₀Ia²/2(√a²+r²)³/²
+put value of r=0 as a>>>r
+Bx = μ₀Ia²/2(√a²+0)³/²
+Bx = μ₀Ia²/2a³
+[Bx = μ₀I/2a]

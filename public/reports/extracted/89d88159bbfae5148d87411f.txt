@@ -1,0 +1,92 @@
+Question 1: (b)
+Question 2: (a)
+Question 3: (a)
+Question 4: (c)
+Question 5: (d)
+Question 6: (b)
+Question 7: (b)
+Question 8: (b)
+Question 9: (a)
+Question 10: (c)
+Question 11: (a)
+Question 12: (a)
+Question 13: (a)
+Question 14: (a)
+Question 15: (d)
+Question 16: (a)
+Question 17: (i) Riemer-Tiemann reaction :-
+Phenol + CHCl₃, NaOH → Intermediate [Sodium phenoxide with CHCl₂ at ortho position] --(NaOH)--> Intermediate [Sodium phenoxide with CHO at ortho position] --(H⁺)--> Salicylaldehyde
+(ii) Kolbe's Rⁿ :-
+Phenol --(NaOH)--> Sodium phenoxide --(i) CO₂, (ii) H⁺--> Salicylic acid
+Question 18: Methanol < Ethanol < Propan-1-ol < butan-2-ol < butan-1-ol < Pent
+-> Boiling point increase with the no. of Carbon branching.
+Question 19: Step-1
+H₂O + H⁺ ⇌ H₃O⁺
+Now,
+C=C + H₃O⁺ → H-C(H)-C⁺(H)-H + H₂O:
+Ethene
+Step-2
+H-C(H)-C⁺(H)-H + :Ö:H₂ → H-C(H)-C(H)(H)-O⁺H₂
+Step-3
+H-C(H)-C(H)(H)-O⁺H₂ → H-C(H)(H)-C(H)(OH)-H + H⁺
+Ethanol
+Question 20: Propan-1-ol H-C(H)(H)-C(H)(H)-C(H)(H)-OH
+Propan-2-ol H-C(H)(H)-C(H)(OH)-C(H)(H)-H
+- Secondary alcohol reacts with lucas reagen which is mixture of conc. HCl and Anhydrous ZnCl₂
+- Primary alcohols do not reacts with lucas reagent.
+Question 21: Williamson Synthesis can't be used for preparing di-tert butyl ether because
+Question 22: (i) Alcohols are easily soluble in water because the form of H-bonding whereas solubility dec. as the size of alkyl group increases because alkyl gap is hydrophobic in nature
+(ii) Anisole + HBr → Phenol + R-Br alkyl Bromide
+→ Cleavage of phenyl alkyl ethers with HBr always produces phenol and an alky bromide, never bromobenzene and an alkanol because of partial double bond Character b/w Oxygen and benzene ring where bond b/w oxygen and alkyl group is weak.
+(iii) P-nitrophenol is more acidic than phenol because nitro group is electron withdrawing group. Withdraw the lone pair of oxygen and decreasing its Electron density. This make the polarity and ionisation.
+Question 23: i) Propene to propan-2-ol
+H₃C-CH=CH₂ --(H₂O, H⁺)--> H₃C-CH(OH)-CH₃
+Propene Propan-2-ol
+ii) Phenol --(Na₂Cr₂O₇, H₂SO₄)--> Benzoquinone
+iii) Phenol to Salicylic acid
+Phenol --(NaOH)--> Sodium Phenoxide --(i) CO₂, (ii) H⁺--> Salicylic acid
+Question 24: (i) CH₃-CH₂-CH=CH₂ --(i) B₂H₆, (ii) 3H₂O₂ OH⁻--> 3(CH₃-CH₂-CH₂-CH₂OH)
+(ii) C₆H₅-O-CH₃ + HI --(Δ)--> CH₃I + C₆H₅OH
+(iii) C₆H₅OH + Br₂(aq.) → o-bromophenol (Minor) + p-bromophenol (Major)
+Question 25: Dehydration of ethanol to yield ethene
+Step-1 Protonation :-
+H-C(H)(H)-C(H)(H)-OH + H⁺ → H-C(H)(H)-C(H)(H)-O⁺H₂
+Step-2 Formation
+H-C(H)(H)-C(H)(H)-O⁺H₂ → H-C(H)(H)-C⁺(H)-H + H₂O
+Step-3
+H-C(H)(H)-C⁺(H)-H → H-C(H)=C(H)-H + H⁺
+Question 26: (A) (C₃H₈O)
+B (C₃H₆O)
+B + I₂ + NaOH
+A -> H-C(H)(H)-C(H)(H)-C(H)(H)-OH
+B -> CH₃-CH₂-CH₂OH → CH₃-CH₂-CHO [B]
+CH₃-CH₂-CHO + I₂ + NaOH ↓
+CHI₃ + CH₃-C(=O)-ONa
+Yellow PPT
+Question 27: i) Phenol --(dil. HNO₃, 298K)--> o-nitrophenol (Minor) + p-nitrophenol (Major)
+ii) CH₃-CH₂-OH --(Cu, 273K)--> CH₃-C(=O)-H
+Ethanol
+Question 28: Anisole + CH₃Cl --(Anhd. AlCl₃)--> o-methylanisole (Minor) + p-methylanisole (Major)
+i) Phenol + Zn → Benzene + ZnO
+ii) 2 CH₃-CH₂-OH + Na₂ → 2 CH₃-CH₂-ONa + H₂
+iii) Salicylic acid + CH₃OH --(conc. H₂SO₄)--> Methyl Salicylate
+Question 29: i) Due to Resonance.
+ii) P-nitrophenol is more acidic because nitro grp is EWG.
+iii) 2,4-dinitrophenol < p-nitrophenol > Phenol > o-cresol
+Question 30: i) CH₃-C(I)(CH₃)-CH₃ + CH₃OH
+ii) Because Oxygen & benzene have partial double bond character whereas
+iii) H₃C-C(OC₂H₅)(CH₃)-CH₃ + HI ↓ H₃C-CH(OH)-CH₃ + C₂H₅I
+Question 31: (a) CH₃-CH=CH₂ + BH₃ → CH₃-CH₂-CH₂-BH₂ --(CH₃-CH=CH₂)--> (CH₃-CH₂-CH₂)₂BH --(CH₃-CH=CH₂)--> (CH₃-CH₂-CH₂)₃B
+Now,
+B(CH₃-CH₂-CH₂)₃ --(OH⁻/H₂O₂)--> 3 CH₃-CH₂-CH₂-OH + B(OH)₃
+(ii) Friedel craft alkylation of Anisole
+Anisole + CH₃Cl --(Anhd AlCl₃)--> o-methylanisole (Minor) + p-methylanisole (Major)
+(b) (i) Because propanol has OH group which increase its boiling point.
+(ii) Because of the steric hindrance b/w adjacent compounds.
+(iii) Because phenol has resonance-stabalized phenoxide ion.
+Question 32: (a) Cumene --(O₂)--> Cumene hydroperoxide --(H⁺)--> Phenol + CH₃COCH₃
+(b) i) Anisole --(Conc. H₂SO₄, Conc. HNO₃)--> o-nitroanisole (Minor) + p-nitroanisole (Major)
+ii) Anisole + Br₂ (CH₃COOH) → o-bromoanisole (Minor) + p-bromoanisole (Major)
+Question 33: i) CH₃-CH₂-OH PCl₅ →
+ii) Phenol --(NaOH)--> Sodium Phenoxide (C) --(CH₃I)--> Anisole (D)
+iii) CH₃-CH=CH₂ --(H₂O/H⁺)--> CH₃-CH(OH)-CH₃ (E)

@@ -1,0 +1,167 @@
+Question 1: (a) 10π.
+Question 2: (b) (2, ∞)
+Question 3: (d) 126
+Question 4: (b) strictly increasing on R.
+Question 5: (a) 80π cm²/s.
+Question 6: (b) (π/2, π).
+Question 7: (a) (2,3).
+Question 8: (a) 20.967.
+Question 9: (a) Both (a) & R are true & R is correct explanation of A.
+Question 10: (a) Both a & R are true & R is correct explanation of A.
+Question 11: Section- B.
+dr/dt = 3m/s.
+r = 10 mm.
+A = πr².
+dA/dt = 2πr dr/dt = 2π (10) 3.
+60π cm²/s.
+Question 12: f(x) = 2x² - 3x.
+f'(x) = 4x - 3.
+x = 3/4.
+<--(-)---(+)-->
+-∞ 3/4 ∞
+Inc (3/4, ∞) Dec (-∞, 3/4).
+Question 13: r= 10cm.
+V = 4/3 πr³.
+dv/dr = (4x3πr²)/3
+4π(10)² = 400π cm³/cm.
+Question 14: f(x) = log(cosx)
+f'(x) = 1/cosx (-sinx) = -tanx.
+tanx > 0. x ∈ (0, π/2).
+-tanx < 0 x ∈ (0, π/2).
+Hence, log(cosx) is strictly dec on (0, π/2).
+Question 15: Section-C.
+6y = x³ + 2.
+dy/dt = 8 dx/dt.
+6 dy/dt = 3x² dx/dt
+6 x 8 dx/dt = 3x² dx/dt
+16 = x²
+x = ±4.
+x = +4.
+6y = (4)³ + 2
+6y = 64 + 2
+y = 66/6 = 11
+(4, 11)
+x = -4.
+6y = (-4)³ + 2.
+6y = -64 + 2.
+y = -62/6 = -31/3
+y = -31/3.
+(-4, -31/3).
+Question 16: f(x) = 2x³ - 3x² - 36x + 7.
+f'(x) = 6x² - 6x - 36.
+6x² - 6x - 36 = 0.
+6(x² - x - 6) = 0.
+x² - 3x + 2x - 6 = 0.
+x(x-3) + 2(x-3) = 0.
+x = -2 x = 3
+<--(+)---(-)---(+)-->
+-∞ -2 3 ∞
+Inc (-∞, 2) U (3, ∞).
+Dec (-2, 3).
+Question 17: length x, x=8cm.
+dx/dt = -5cm/min.
+width y, y=6cm.
+dy/dt = 4cm/min.
+(a) P = 2(x+y).
+dP/dt = 2(dx/dt + dy/dt).
+dP/dt = 2(-5+4).
+2(-1) = 2 cm/min.
+(b) A = xy
+dA/dt = x dy/dt + y dx/dt
+8(4) + 6(-5).
+32-30=2.
+Question 18: dv/dt = 12 cm³/s.
+h = 4cm.
+h = 1/6 r.
+V = 1/3 πr²h.
+V = 1/3 π(6h)²h.
+V = 1/3 π 36h³.
+V = 12πh³.
+dv/dt = 12π 3h² dh/dt.
+12 = 12π 3(4)² dh/dt.
+dh/dt = 12 / (12π 48)
+dh/dt = 1/(48π) cm/sec.
+Question 19: f(x) = x³ - 3x² + 4x.
+f'(x) = 3x² - 6x + 4.
+D = 36 - 4(4)3.
+36 - 48 = -42
+f'(x) > 0.
+Hence f(x) is strictly inc on R.
+Question 20: Section- D.
+Let AB= x 'm' BC= y 'm'.
+y= 4m.
+x² + y² = (5)².
+x² + 16 = 25.
+x = 3m.
+dy/dt = 2m/s.
+x² + y² = 25.
+2x dx/dt + 2y dy/dt = 0.
+2(3) dx/dt + 2(4)(2) = 0.
+dx/dt = -16 / (2x3)
+dx/dt = -8/3 m/s.
+height of wall dec at rate of 8/3 m/s.
+Question 21: f(x) = (x+1)³(x-3)³.
+uv = uv' + vu'.
+f'(x) = (x+1)³ 3(x-3)² + (x-3)³ 3(x+1)².
+= 3(x+1)²(x-3)² [x+1+x-3].
+f''(x) = 3(x+1)²(x-3)² [2x-2].
+f'(x)=0.
+(x+1)² > 0 (x-3)² > 0.
+2x-2=0.
+x=1.
+<--(-)---(+)-->
+-∞ 1 ∞
+Inc (1, ∞).
+Dec (-∞, 1).
+Question 22: f(x) = sin3x x ∈ [0, π/2].
+f'(x) = 3cos3x
+x ∈ [0, π/2].
+cos3x > 0
+∴ f'(x) > 0.
+Hence f(x) is strictly inc on x ∈ [0, π/2].
+Question 23: Section-E.
+R(x) = 3x² + 36x + 5
+(i) MR.
+R'(x) = 6x + 36. (x=5)
+6(5) + 36.
+30 + 36 = 66
+(ii) C(x) = 2x² + 15x + 10.
+C'(x) = 4x + 15
+x = 5.
+4(5) + 15 = 20 + 15 = ₹35.
+(iii) P(x) = R(x) - C(x).
+3x² + 36x + 5 - 2x² - 15x - 10.
+x² + 21x - 5
+P'(x) = 2x + 21.
+P'(10) = 2(10) + 21 = 20 + 21 = 41 > 0
+Inc.
+Question 24: P(t) = -t³ + 9t² - 15t + 20.
+(i) P'(t) = -3t² + 18t - 15
+(ii) P'(t) = 0.
+-3t² + 18t - 15 = 0.
+-3[t² - 6t + 5] = 0.
+t² - 6t + 5 = 0.
+t² - 5t - 1t + 5 = 0.
+t(t-5) -1(t-5) = 0.
+t = 1 t = 5
+(iii) P(t) = -t³ + 9t² - 15t + 20.
+P(1) = -1 + 9 - 15 + 20.
+29 - 16 = 13
+13 > 0 Inc.
+(iii) 0 ≤ t ≤ 10
+t=1, 5
+<--(-)-o-(+)-o-(-)-->
+0     1     5     10
+Inc (1, 5) Dec (0, 1) U (5, 10]
+Question 25: dV/dt = 8cm³/min. θ = 30°.
+(i) tanθ = P/B = r/h.
+tan30 = r/h = 1/√3.
+r = h/√3.
+(ii) V = 1/3 πr²h.
+V = 1/3 π (h/√3)² h. r=h/√3
+V = 1/3 π h²/3 (h) = πh³/9
+(iii) h = 2cm.
+dv/dt = 3cm³/min.
+dv/dt = π/9 * 3h² dh/dt.
+3 = π/3 (2)² dh/dt.
+9cm/min / 4π = dh/dt.

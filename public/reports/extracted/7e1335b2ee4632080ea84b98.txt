@@ -1,0 +1,106 @@
+Question 1: (b)
+Question 2: (c)
+Question 3: (b)
+Question 4: (A)
+Question 5: (a)
+Question 6: (d)
+Question 7: (c)
+Question 8: (d)
+Question 9: (c)
+Question 10: (b)
+Question 11: (C)
+Question 12: (d)
+Question 13: (a)
+Question 14: (a)
+Question 15: (a)
+Question 16: (a)
+Question 17: $p = 4 \times 10^{-9}\text{ C m}$
+$\theta = 30^\circ$
+$E = 5 \times 10^4\text{ NC}^{-1}$
+
+$\tau = \vec{p} \times \vec{E}$
+$\tau = 4 \times 10^{-9} \times 5 \times 10^4$
+$\tau = 20 \times 10^{-5}\text{ Nm Ans}$
+Question 18: [Kirchhoff's rule's]
+
+(i) Junction law
+It states that the total current that is entering to the junction is equal to the current that is moving out the Junction.
+[Diagram showing intersecting currents $I_1, I_2$ entering and $I_3, I_4, I_5$ leaving]
+$I_1 + I_2 = I_3 + I_4 + I_5$
+
+ii) (Loop law)
+Kirchhoff's loop rule is based on the law of conservation of energy.
+The electrostatic force is a conservative force so the net work done in moving a charge around a closed loop is zero.
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: 
+| n-type | p-type |
+| :--- | :--- |
+| $\star$ It is a Pentavalent Semiconductor | $\star$ It is a trivalent Semiconductor |
+| $\star$ It Contains Donor plate on the conduction shell. | $\star$ It Contains acceptor plate above the Valence shell. |
+| $\star$ It Contains more electrons | $\star$ It Contains more holes. |
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: [Galvanometer]
+It is a device which is used to measure the reading of small circuit.
+$\tau = niAB$
+
+[Ammeter to Voltmeter]
+Convert the Galvanometer into the Voltmeter when give it high resistence.
+$V_g = \frac{I - I_g}{e_g}$
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: [Energy level diagram showing transitions for Lyman ($n=1$), Balmer ($n=2$), Paschen ($n=3$), and Pfund ($n=4$ to $n=6$)]
+
+$E_n = \frac{-13.6}{n^2}\text{ eV}$
+
+$E_3 = \frac{-13.6}{(3)^2}\text{ eV} = -\frac{13.6}{9}$ | $E_2 = \frac{-13.6}{(2)^2}\text{ eV} = -\frac{13.6}{4}$
+
+$E_3 - E_2 = -\frac{13.6}{9} - \left(-\frac{13.6}{4}\right)$
+$= -\frac{13.6}{9} + \frac{13.6}{4}$
+$= 13.6\left(\frac{-4 + 9}{36}\right) = 13.6\left(\frac{5}{36}\right)$
+$\Delta E = 1.9\text{ eV Ans}$
+Question 29: (i) [Condition for TIR]
+$\star$ The light is always moves from the denser medium to the rarer medium.
+$\star$ The angle of incidence is always greater than critical angle.
+
+(ii) Each fibre consists of a central core of high refractive index glass or quartz surrounded by a cladding of slightly lower refractive index.
+
+(iii) $n = \frac{1}{\sin i_c}$
+
+(iv) refractive index $= \sqrt{2}$
+We know.
+$n = \frac{1}{\sin i_c}$
+$\sqrt{2} = \frac{1}{\sin i_c}$
+$\sin i_c = \frac{1}{\sqrt{2}}$
+$\sin i_c = \sin 45^\circ$
+$\{i_c = 45^\circ\}\text{ Ans}$
+Question 30: (i) [Photoelectric equation]
+$h\nu = \phi + K_{max}$
+
+(ii) If the intensity of incident light is doubled the photo electric current is also doubled.
+$\text{Intensity} \propto \text{Photo electric current}$
+
+(iii) When intensity of incident light is doubled maximum kinetic energy is also doubled.
+$\text{Intensity} \propto K_{max}$
+
+(iv) (Work function).
+The minimum amount of energy required to eject the electron from the surface of the metal plate.
+Represents by $\phi$
+Also known as Theshold energy.
+Question 31: (a) [Gauss law]
+It states that the total electric flux through an enclosed surface is equal to $\frac{1}{\varepsilon_0}$ times the net charge.
+$\oint \vec{E}\cdot d\vec{s} = \frac{q_{enc}}{\varepsilon_0}$
+
+[Infinitely long straight wire].
+[Diagram of a cylindrical Gaussian surface around a line of charge with linear charge density $\lambda$ and point $P$]
+$\{\text{linear charge density}\}$
+$\lambda = \frac{q}{l}$
+
+$\oint \vec{E}\cdot d\vec{s}\cos 90^\circ + \oint \vec{E}\cdot d\vec{s}\cos 90^\circ + \oint \vec{E}\cdot d\vec{s}\cos 0^\circ = \frac{q_{enc}}{\varepsilon_0}$
+$E \oint ds = \frac{q}{\varepsilon_0}$
+
+$E \times 2\pi r l = \frac{q}{\varepsilon_0}$
+$E = \frac{q}{2\pi r l \varepsilon_0}$
+$\{E = \frac{\lambda}{2\pi r \varepsilon_0}\}$

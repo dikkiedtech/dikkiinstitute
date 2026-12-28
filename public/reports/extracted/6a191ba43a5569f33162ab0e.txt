@@ -1,0 +1,121 @@
+Question 1: V
+Question 2: A non-linear region and a negative resistance region
+Question 3: 64Ω
+Question 4: Charge
+Question 5: m²V⁻¹s⁻¹
+Question 6: E, F
+Question 7: Decrease exponentially
+Question 8: All of the above
+Question 9: current density
+Question 10: Remain unchanged
+Question 11: r = R(γ/l - 1)
+Question 12: 12R
+Question 13: Both A and R are true and R is correct explanation of A
+Question 14: A is true but R is false
+Question 15: Both A and R are true and R is correct exp: of A
+Question 16: A is false and are is also false
+Question 17: Relaxation time is the average time interval b/w two successive collisions of a e⁻ with the +ve ions or atoms in conductor. When the temp increases the thermal energy of +ve ions increases causing them to vibrate with greater amplitude this inc. the probability of collisions b/w these free e⁻ and the vibrating ions.
+Question 18: i) Copper- For metals like copper resistivity inc. with temp. because the relaxation time dec. (ρ ∝ 1/τ). At low temp the vibration is nonlinear
+ii) Silicone - For semi conductor like sili-cone resistivity dec. exponenti-ally with an inc in temp. b'coz this happens because higher temperature supply enough energy to covalent bonds.
+i) Copper [graph of resistance vs temperature, showing a line starting from a positive y-intercept and increasing with a positive slope]
+Silicone [graph of resistance vs temperature, showing a curve starting from a high y-value and decreasing exponentially]
+Question 19: R = ρL/A
+Since both wires have the same material (same resistivity) and the same length their resistance is inv. proportional their cross sectional area.
+R ∝ 1/A => RA/RB = AB/AA
+Given that
+AA/AB = 1/2
+RA/RB = 2/1
+Question 20: First rule
+-> The algebric sum of currents meeting at any junction in an electrical circuit is zero (ΣI=0). The total current entering a juction equals the total current leaving it.
+Second It is based on the law of conservation of charge.
+Second rule
+- In any closed loop of a network the algebric sum of the changes in pot. around the loop is zero.
+Principle
+The energy given to the e⁻ by a battery must match the total energy they spend moving through the resistor in that loop.
+Question 21: * when R=0 -> The wire acts like a shortcut (short circuit) so the terminal voltage V=0 (The ext. resistance equal the int. resistance making the voltage exactly half of the maximum)
+* when R is very large:
+When R=r The exterior resistance equal the internal resistance making the voltage exactly half of the maximum.
+* When I is very low -> The voltage approaches the full electromotive force (E of the cell)
+[A graph with V on y-axis and R on x-axis, showing a curve that starts at V=0 for R=0, rises, and then asymptotes to a maximum value as R increases]
+Question 22: n the free electron density
+A = cross section area
+drift velocity Vd is δx = Vd δt
+Vol = A Vd δt
+ΔQ = ne (A Vd δt)
+I = ΔQ / δt
+= n e A Vd
+Question 23: The avg. velocity attained by a free electron.
+Vd = eEτ/m = eVτ/ml
+I = nA(eVτ/ml)
+= (ne²Aτ/ml) V
+V = IR
+R = ml/ne²Aτ
+Question 24: NO ANSWER PROVIDED
+Question 25: Loop ABDA
+I₁P + IgRg - I₂R = 0
+Loop BCDB
+(I₁ + Ig)Q - (I₂ + Ig)S - IgRg = 0
+I₁P = I₂R => I₁/I₂ = R/P
+I₁Q = I₂S => I₁/I₂ = S/Q
+P/Q = R/S
+Question 26: V = 230V
+I₁ = 3.2A
+T₁ = 27°C
+I₂ = 2.8A
+a = 1.70 x 10⁻⁴ °C⁻¹
+R₁ = 230/3.2 = 71.8
+R₂ = 230/2.8 = 82.14
+T₂ - 27 = (82.14 - 71.8) / ((1.70 x 10⁻⁴) x 71.8)
+≈ 848.5°C
+840.5°C
+T₂ = 867.3
+...840+27 = 867.3
+Question 27: E = 10V
+r = 3Ω
+I = 0.5
+I = E / (R+r) => 0.5
+=> R + 3 = 20RΩ
+R = 17Ω
+V = E - Ir = 10 - (0.5 x 3) = 8.5
+Question 28: i) Reciprocal of electrical resistivity
+SI = Sm⁻¹
+ii) Mobility remains unchanged
+Question 29: i) K⁻¹ or °C⁻¹
+ii) when temp. rises covalent bond breaks releasing a large no. of charge carriers. This rapid inc. carrier concentration overcomes the effect of atomic collisions making it easier for current to flow and reduces resistivity.
+iii) R₁ = 2.1Ω
+T₁ = 27.5°C
+R₂ = 2.7Ω
+T₂ = 100°C
+2.7 = 2.1[1 + a(100-27.5)]
+1.28 - 1 = 72.5a
+a = 0.0039°C⁻¹
+Question 30: Series connection is preffered when the external resistance is signifi-cally larger than the total internal resistivity of cells
+ii) Eeq = 3 x 2V = 6V
+req = 3 x 0.5Ω = 1.5Ω
+iii) Eeq = (E₁/r₁ + E₂/r₂) / (1/r₁ + 1/r₂)
+= (1.5/0.2 + 2.0/0.3) / (1/0.2 + 1/0.3) = (7.5 + 6.67) / (5 + 3.33)
+= 14.17 / 8.33
+= 1.7V
+= 1.7V
+Question 31: NO ANSWER PROVIDED
+Question 32: a) Wheatstone bridge has parallel connected circuits. It produces energy and slows resistance.
+[Diagram of a Wheatstone bridge with resistors labeled R₁, R₂, R₃, R₄]
+b) P/Q = R/S
+Given
+P = 10Ω
+Q = 20Ω
+R = 15Ω
+S = 30Ω
+G = 50Ω
+V = 6V
+P/Q = 10/20 = 1/2
+R/S = 15/30 = 1/2
+Yes, it is a bridge
+(G = 50Ω)
+(P+Q)
+= 10+20 = 30Ω
+(R+S)
+15+30 = 45Ω
+Question 33: a) EMF = The potential diff across the terminals of the cell when no current is drawn from it.
+b) Terminal potential diff.
+The potential diff across the terminals of a cell when current is flowing through the cell.

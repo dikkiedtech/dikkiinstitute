@@ -1,0 +1,42 @@
+Question 1: Minimum Energy required to emit electron from its surface
+Si unit - eV
+Number of particles escaping the metal surface is work function
+SI unit -> eV
+Question 2: A graph with the y-axis labeled "Photoelectric current" and the x-axis labeled "Intensity". A straight line with a positive slope passes through the origin.
+A graph with a straight line labeled "Photoelectric current" passing through the origin with a positive slope. The axes are not labeled.
+Question 3: 1.5V It will remain same
+1.5 V
+Question 4: NO ANSWER PROVIDED
+Question 5: Everyday masses have very big mass compared to subatomic partils
+Because it lies is Lyman series at is ultraviolet.
+Question 6: mvr = nh/2π
+Question 7: Kinetic Negative sign means the means that the electron is bounded to the positive nucles by an attractive energy.
+Question 8: It is the minimum energy req. to remove an electron from an atom to the ground state
+A graph with the y-axis labeled "Current" and the x-axis having a point labeled "Energy -V₀". There are three curves labeled I₃, I₂, I₁ which start at -V₀ and plateau at different current levels corresponding to their intensity. An L-shaped drawing is present at the top of the answer space.
+Question 9: NO ANSWER PROVIDED
+Question 10: NO ANSWER PROVIDED
+Question 11: The graph consists of the parallel straight lines rising from the x-axis.
+• Line for metal A touches x-axis at V₀A
+• Line for metal B touches the x-axis at V₀B
+∴ Φ = hν₀
+Question 14: v = E/e = hν/e
+c = νλ => ν = c/λ
+p = h(1/λ) => λ = h/p
+Question 18: A graph with the y-axis labeled "photoelectric current" and the x-axis marked with "-V₀". Three curves, labeled I₃, I₂, and I₁, are shown starting at the same stopping potential -V₀ and reaching different saturation currents. Text on the left indicates I₃ > I₂ > I₁.
+a) I₃ > I₂ > I₁, is suitable because the energy is more in I₃ than I₂ and more in I₂ than I₁.
+b) -V₀ is the stopping potential, that is it stops the e⁻ and do repulsion
+c) With Inc. in -V₀ stopping p-otential I₃ > I₂ > I₁, increases.
+Question 22: Louis de Broglie suggested that a e⁻ orbiting behaves like a standing wave.
+2πr = nλ
+λ = h/p = h/mv
+2πr = n(h/mv)
+mvr = nh/2π
+Question 23: a) Einstein's photoelectric equation
+K_max = hν - Φ₀
+b) • Threshold frequency
+hν - Φ₀ ≥ 0 -> hν ≥ Φ₀
+ν ≥ Φ₀/h
+Linear relationship between K_max and ν
+The eqn K_max = hν - Φ₀ is similar to y = mx + c. Here the slope is planck's Constant which is always positive
+Instantaneous emission
+Einstein said that light consists of energy packets

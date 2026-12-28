@@ -1,0 +1,178 @@
+Question 1: HC Oersted in 1820, when brought current carrying conductor near the to magnetic compass, the compass needles gets deflected. (due to charge on wire).
+Question 2: The total Lorentz force acting on a moving charge in presence of both electrical and magnetic fields is:
+F = qE+
+Lorentz force = FE + FM
+F = qE + q(VXB)
+F = q(E + VXB)
+Where; q is charge; E is electrical field, v is velocity and B is magnetic field.
+Question 3: Magnetic force is represented by:
+Fm= q(VXB)
+It can be zero under two conditions:
+1) the charged particle is stationary (V=0)
+2) Force velocity and magnetic are field are parallel or anti-parallel to each other (0° or 180° respectively).
+Question 4: Magnetic field exert no force. work done on a moving charged particle as Magnetic force is perpendicular to velocity. displacement.
+W.D = Fm.d = Fm.d Cos90°
+W.D = 0.
+And hence, the change in kinetic energy also becomes zero.
+Question 5: a) circular path
+b) helical (helix) path
+Question 6: The magnetic force
+Question 7: The magnetic dipole moment is basically equal to the product of the current flowing in the loop and cross section area enclosed in the loop.
+m = iA
+m = i X A
+Its S.I unit is Ampere metre square (Am²). (Or Joule per Tesla, JT⁻¹)
+Question 8: Function of radial magnetic field:
+1) It helps to produce a constant torque on the coil on alumium frame.
+2) It helps us measure the relation between the current and angle which is non-linear such that current can't be measured easily.
+Question 9: A moving coil galvanometer is converted into an ammeter by adding a low resistance wire called shunt, parallel to the galvanometric coil.
+Question 10: The voltmeter have an exceptionally high electrical resistance as it is connected in parallel and as higher resistance won't give so it may take more current from the main circuit which can alter the readings of potential difference, so voltmeter has high electrical resistance.
+Question 11: The Biot-savart law states that the the magnetic field is directly proportional to the current element de and inversely proportional to the square of distance.
+dB ∝ de/r²
+in vector form dB = μ₀/4π i dl x r / r³
+in magnitude, dB = μ₀/4π i dlsinθ/r²
+Question 12: Electric field
+- produced from scalar source, which is charge (Q).
+- It is along the direction of displacement vector joining source and field point.
+magnetic field
+- produced from vector source, which is current element idl.
+- It is perpendicular to plane containing displacement vector and current element idl.
+Question 13: Ampere's circuital law states that the integral of magnetic field is equal to Mo times the current enclosed in loop.
+∮B.dl = μ₀ x I enclosed
+Mo is the permittivity of free space here.
+Question 14: The parallel lines carrying currents in same direction attract each other as the magnetic field on wire 2 due to wire 1 is μ₀i / 2πr and also force acts on wire 2 due to wire 1, similarly both are applied on wire 1 also due to wire 2 so both the wires attract each other.
+Whereas, anti-parallel currents reverse everything described above which makes them repel each other.
+Question 15: Galvanometer is a device used to detect and measure current, if the galvanometer gives large scale deflection by reading even on small currents, it is said to be sensitive. When on a unit current, galvanometer gives large reading it is called current sensitivity. θ/I = NAB/k
+if you want to increase it, do these?
+(I) increase 'N', take more no. of wounds.
+(II) increase 'A', take bigger cross section area.
+(III) increase 'B', to a stronger magnetic field.
+(IV) take a weaker smaller spring torsional constant (k).
+Question 16: The current sensitivity doesn't necessarily increase voltage sensitivity
+As if we increase the no. of turns (N), also the length of coil will increase, which means resistance will increase too. So, it will cancel out and voltage sensitivity remains unchanged.
+Voltage sensitivity = θ/I = NAB/k x 1/R
+putting increased values,
+θ/I = 2N(AB)/k X 1/2R
+So, 2 will cancel out each other.
+Question 17: Shunt is a low resistance wire which is added in parallel way to the galvanometer.
+It is connected or the reason behind this setup to convert galvanometer to ammeter are:
+1) galvanometer gives large scale deflection even on very small currents.
+2) if Galvanometer is connected in series, it will take alter the current reading and to avoid all the difficulties, shunt is connected in parallel.
+Question 18: Magnetic field at centre of a circular current - carrying loop of radius R carrying current I.
+angle between current and element idl and magnetic field dB is 90°.
+by Biot savart law,
+dB = (μ₀/4π) i dl x r / r³
+dB = (μ₀/4π) idlsin90° / r²
+dB = μ₀idl / 4πr²
+r = √(R²+x²) -- (I)
+sinθ = R / √(R²+x²) -- (II)
+Bnet = ∫(all) dBsinθ -- (III)
+put eq. (I) & (II) in (III)
+Bnet = ∫(coil) (μ₀idl/4π) X (1/(R²+x²)) X (R/√(R²+x²))
+Bnet = ∫(coil) (μ₀idR)/(4π(R²+x²)³/²)
+Bnet = (μ₀i X R)/(4π(R²+x²)³/²) ∫dl
+Bnet = (μ₀i/4π) X (R/(R²+x²)³/²) X 2πR = (μ₀i/2) X (R²/(R²+x²)³/²)
+if there are N no. of coil turns:
+Bnet = (Nμ₀iR²)/(2(R²+x²)³/²) = (Nμ₀i/2π) X (πR²/(R²+x²)³/²)
+πR² = area (cross-section)
+Bnet = (Nμ₀i X A)/(2π(R²+x²)³/²) <- main equation for your question
+Special case if x=0
+Bnet = (Nμ₀i X πR²)/(2π X (R²)³/²) = (Nμ₀i X R²)/(2R³)
+Bnet = Nμ₀i / 2R
+if N=1
+Bnet = μ₀i / 2R Hence, proved.
+Question 19: by ampere circuital law,
+∮B.dl = μ₀ x Ienclosed => Bdlcos0 = μ₀xI
+B ∮dl = μ₀ x Ienclosed
+B x 2πr = μ₀ x I enclosed
+Question 20: magnetic field on wire b due to wire a, B = μ₀Ia/2πd
+Force on wire b due to a,
+F = i x dl x B
+Fba = Ib x l x B
+Fba = Ib x l x μ₀Ia / 2πd
+Fba/l = Ib x μ₀Ia / 2πd
+Force per unit length = Ib Ia X μ₀ / 2πd Hence proved
+When two wires are parallel to each other, in same direction, with same current, they exert force attract each other and exert 2x10⁻⁷ N/m on each wire, which is so said to be 1 ampere.
+Question 21: Principle: the moving coil experiences a torque, which depends on the amount of current passed.
+in aluminium frame
+Construction: a rectangular coil loop is placed in radial magnetic field, which rotates about a fixed axis.
+The radical magnetic field produces a constant torque on the coil.
+θ/I = NAB/k
+Here, N is the no. of turns of coil around the frame.
+A is the cross sectional area.
+B is the magnetic field
+k is torsional spring constant.
+θ = (NAB/k) X I
+Role of soft iron core?
+1) it is ferromagnetic. 2) causes a smooth functioning of galvanometer.
+Question 22: galvanometer
+a) A moving coils can be converted into the ammeter by adding a low resistance wire called shunt (s). -> ammeter.
+Reason for this setup:
+1) galvanometer even shows large deflection for small currents.
+2) if galvanometer was in series, it should extract current from main circuit and alter the readings, to avoid all difficulties, it is connected in parallel.
+S = Ig / (I+Ig) * A
+b) A voltmeter can be converted by adding high resistance wire in series.
+V = IR (by ohm's law)
+V = I(R+G)
+Question 23: a) angle between current and element idl and magnetic field dB is 90°.
+by Biot Savart law,
+dB = (μ₀i/4π) . (dl x r)/r³
+dB = (μ₀/4π) x idl sin90° / r²
+dB = μ₀idl / 4πr²
+r = √(R²+x²) -- (I)
+sinθ = R / √(R²+x²) -- (II)
+Bnet = ∫(coil) dB sinθ -- (III)
+But put (I) & (II) in (III)
+Bnet = ∫(coil) (μ₀idl/4π) x (1/(R²+x²)) x (R/√(R²+x²))
+Bnet = ∫(coil) (μ₀idR)/(4π(R²+x²)³/²)
+Bnet = (μ₀i/4π) x (R/(R²+x²)³/²) x 2πR
+Bnet = (μ₀iR²)/(2(R²+x²)³/²)
+if there are N no. of turns:
+Bnet = (Nμ₀iR²)/(2(R²+x²)³/²) = (Nμ₀i/2π) x (πR²/(R²+x²)³/²)
+πR² = cross-section area
+Bnet = (Nμ₀i x A)/(2π(R²+x²)³/²)
+b) Bnet = (Nμ₀i/2π) x A/((R²+x²)³/²)
+special case, x=0
+Bnet = (Nμ₀i/2π) x (πR²/(R²)³/²) = (Nμ₀i x R²)/(2R³)
+Bnet = Nμ₀i / 2R
+if N=1
+Bnet = μ₀i / 2R Hence, proved
+Question 24: a). A solenoid is long curled coil wound in a no. of turns with no distance between in helix form. Magnetic field inside it is strong and uniform whereas zero outside.
+-> The magnetic field inside is strong and uniform as the turns of coil are strongly held and are at almost zero gap which makes the field steady and strong, Field lines are strong.
+-> Whereas, magnetic field outside is zero as field lines are weak there and loosely coil turns are held, which makes strength of field nearly zero.
+b) by ampere circuital law,
+∮B.dl = μ₀ x Ienclosed
+total current will be:
+P enclosed = ∫(A to B) B.dl + ∫(B to C) B.dl + ∫(C to D) B.dl + ∫(D to A) B.dl
+θ=90° at AD and BC
+P enclosed = ∫(A to B) Bdlcos0° + ∫(B to C) Bdlcos90° + ∫(C to D) Bdlcos180° + ∫(D to A) Bdlcos90°
+P enclosed = ∫(A to B) Bdl
+if there are n no. of turns:
+∮B.dl = μ₀(nhi)
+Bl = μ₀nhi
+B = μ₀ni Hence, proved
+Question 25: a) angle between current and element idl and magnetic field dB is 90°.
+by Biot savart law,
+dB = (μ₀i/4π) . (dl x r)/r³
+dB = (μ₀/4π) x idl sin90° / r²
+dB = μ₀idl / 4πr²
+r = √(R²+x²) -- (I)
+sinθ = R / √(R²+x²) -- (II)
+Bnet = ∫(coil) dB sinθ -- (III)
+put (I) & (II) in (III)
+Bnet = ∫(coil) (μ₀idl/4π) x (1/(R²+x²)) x (R/√(R²+x²))
+Bnet = ∫(coil) (μ₀idR)/(4π(R²+x²)³/²)
+Bnet = (μ₀i/4π) x (R/(R²+x²)³/²) x 2πR
+Bnet = (μ₀iR²)/(2(R²+x²)³/²)
+if there are N no. of turns:
+Bnet = (Nμ₀iR²)/(2(R²+x²)³/²) = (Nμ₀i/2π) x (πR²/(R²+x²)³/²)
+πR² = cross-section area
+Bnet = (Nμ₀i x A)/(2π(R²+x²)³/²)
+b) τ = F₁ x a/2 + F₂ x a/2
+let AB=b
+F₁ = i x dl x B
+F₁ = ibB
+let AB=b
+τ = ibB a/2 + ibB a/2
+τ = ibB
+τ = m x a
+if angle between them is θ

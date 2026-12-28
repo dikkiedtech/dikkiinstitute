@@ -1,0 +1,70 @@
+Question 1: (c) Insulators
+Question 2: (b) Holes and electrons
+Question 3: (c) perfect insulator
+Question 4: (a) n-type semiconductor
+Question 5: (c) 1.1 V
+Question 6: (c) ne x nh = ni²
+Question 7: (a) Increases
+Question 8: (c) 100 Hz
+Question 9: Both Assertion and Reason are true and R is the correct explanation of A.
+Question 10: (D) Assertion is false but R is true.
+Question 11: Both Assertion and Reason are true and R is the correct explanation of A.
+Question 12: Both Assertion and Reason are true and R is the correct explanation of A.
+Question 13: A Carbon is a insulator because Carbon has strong Covalent bond as compare to silicone and the gap b/w the electron of carbon is more as compared to silicone....
+Question 14: At temp T>OK, the valance band is fully filled and conduction band is empty. [Diagram showing a lower 'valance band' with dots representing electrons and an empty upper 'conduction band' with an arrow pointing upwards between them.]
+Question 15: Intrinsic
+* It is pure semiconductor having no impurities.
+* No need to do doping
+* e.g silicon, germanium
+extrensic
+* semiconductor having some impurities
+* doping take place
+* e.g Cdgs
+Question 16: (a) depletion region decrease in the forward bais due to the immobilistion of electrons and holes.
+(b) barrier potential increase due to depletion wall depleted barrier are formed by the the holes on the n-side and electrons on the p-side.
+Question 17: nh= 5x10²⁸ / 10⁶
+5x10²⁸⁻⁶
+5x10²² m³
+ne x nh = ni²
+ne = ni² / nh
+ne = (1.5x10¹⁶)² / 5X10²²
+ne = 4.5 X 10⁸ m³
+Question 18: half-wave rectifier
+only half wave is con direct current is converted to alternating current.
+[Diagram showing a waveform with only the positive half-cycles of a sine wave present, plotted against time.]
+Question 19: P-type Semiconductor
+* trivalant impurities are added
+* holes are in majority
+* electrons are in minority
+* eg:- Boron, alluminium
+
+n-type semiconductor
+* Pentavalent impurities are added
+* electrons are in majority.
+* electrons are in majority.
+* eg: Arsenic, silicon.
+Question 20: In p-n junction
+In forward bias, p-type semiconductor is p is attacked to the positive terminal and n is attached to the negative terminal.
+In reverse bias, p is attached to the negative terminal and n type is attached to the positive terminal.
+Diffusion
+when the holes from p diffuse to the electrons from n and similarly electrons from n diffuse to the holes from p create the potential barrier. the electron.
+Question 21: [Diagram showing the I-V characteristic curve for a diode. The vertical axis is labeled 'current' and the horizontal axis is labeled 'voltage'. The forward bias region shows an exponential increase in current past a 'knee voltage'. The reverse bias region shows a very small current until the 'breakdown voltage'.]
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: i) A p-n junction diode acts as a half wave rectifier, because it allows current to flow only during the forward-biased half cycle and blocks the reverse-biased half-cycle of AC.
+ii) A Centre-tapped transformer provides two equal voltages in opposite phases, allowing two diodes to conduct alternatively during both half cycle of AC.
+iii) f' = 2f
+= 2x60
+= 120 Hz
+iv) capacitor
+Question 26: i) Doping is the process of adding a small amount of suitable impurity to a pure semiconductor to increase its electrical conductivity.
+ii) Trivalent impurity- Boron
+Pentavalent impurity- phosphorous.
+iii) At a very high temperature, thermally generated electron hole pairs dominate over impurity charge carriers. Hence, it behaves like an intrinsic semiconductor.
+Question 27: full wave - A full wave rectifier is a rectifier is a circuit that converts alternating current into direct current by allowing only one of the AC voltage to pass while blocking the other half-cycle.
+centre-tap transformer
+a) [Diagram of a center-tapped full-wave rectifier circuit, showing a transformer with a center-tapped secondary coil, two diodes (D1 and D2), and a load resistor (RL). The output is taken across RL.]
+b) [Diagram showing three waveforms over time (t). The first, (i), is a sine wave. The second, (ii), is a sine wave phase-shifted by 180 degrees. The third shows the rectified output, with consecutive positive half-cycles. The peaks are labeled 'Due to D1', 'Due to D2', 'Due to D1', 'Due to D2', corresponding to which diode is conducting.]
+Question 28: i) forward bias- when an external voltage is applied such that the p-side is connected to the positive terminal of the battery and the n-side to the negative terminal, the diode is said to be in forward bias.
+[Diagram showing a horizontal line with tick marks.]

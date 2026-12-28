@@ -1,0 +1,26 @@
+Question 1: i²⁰²⁶ + i²⁰²⁷ = (i⁴)⁵⁰⁶ x i² + (i⁴)⁵⁰⁶ x i³ = -1 + (-i) = (-1-i)
+Question 2: z = 3-4i Multiplicative inverse = 1/(3-4i) x (3+4i)/(3+4i) = (3+4i)/(9+16) { 3/25 + 4i/25 }
+Question 3: (1-i)⁴ in the Standard Form ((1-i)²)² = (1+i²-2i)² = (-2i)² = 4i² = [-4]
+Question 4: x + iy = (3+5i)/(2-3i) x (2+3i)/(2+3i) = (6+9i+10i-15)/(4+9) x+iy = (-9+19i)/13 x = -9/13
+Question 5: z = 1/(2+i) x (2-i)/(2-i) = (2-i)/(4+1) = (2-i)/5 z̄ = (2+i)/5
+Question 6: NO ANSWER PROVIDED
+Question 7: z = -5+12i |z| = 13
+Question 8: NO ANSWER PROVIDED
+Question 9: (5+√2i)/(1-√2i) x (1+√2i)/(1+√2i) = (5+5√2i+√2i-2)/(1+2) = (3+6√2i)/3 = 1+2√2i
+Question 10: Find The Real Value of x,y (x-iy)(3+5i) = -6+24i 3x+5y+(5x-3y)i = -6+24i 3x+5y = -6 5x-3y = 24 3x+5y = -6 (x=(-6-5y)/3) 5((-6-5y)/3) - 3y = 24 (-30-25y-9y)/3 = 24 -34y = 24x3+30 -34y = 102 (y=-3) 5x-3y=24 5x-3(-3)=24 5x+9=24 (x=3) (y=-3)
+Question 11: [i¹⁸ + (1/i)²⁵]³ = (i² + 1/i)³ = (a+b)³ = a³+b³+3axb(a+b) = (i²)³ + 1/(i)³ + 3xi²x1/i (i²+1/i) = i² + 1/i³ + 3i(i²+1/i) i² + 1/i³ + 3i[(i³+1)/i] i² + 1/i³ + 3(i³+1) i² + 1/i³ + 3i³+3 (1+3i⁶)/i³ + 3-1 (1+3i⁶)/i³ + 2 1+3i⁶/i³ + 2 = 1+3(-1)/i³ + 2 -2/i³ + 2 (-2+2i³)/i³ = -2-2i/i³
+Question 12: NO ANSWER PROVIDED
+Question 13: √2x² + x + √2 = 0 D = -b ± √(b²-4ac)/2xa = -1 ± √(1)-4x√2x√2 / 2√2 x = (-1 ± √-15)/2√2 , x = (-1 + i√15)/2√2
+Question 14: (2+√3i)² = 4-3+4√3i = 1+4√3i 1/(4+4√3i) x (1-4√3i)/(1-4√3i) = (1-4√3i)/(1+48) = (1-4√3i)/49
+Question 14: (1+i)/(1-i) => (1+i)/(1-i) x (1+i)/(1+i) - (1-i)/(1+i) x (1-i)/(1-i) = 2i/2 - (-2i)/2 = 2i/2 + 2i/2 z = 4i/2 = [2i+0] |z| = √4 = 2
+Question 15: z₁ = 2-i z₂ = 1+i Value of |(z₁+z₂+1)/(z₁-z₂+1)| = |(2-i+1+i+1)/(2-i-1-i+1)| = 4/(2-2i) x (2+2i)/(2+2i) = (8+8i)/(4+4) = (8+8i)/8 = (i+1) |z| = √(1)²+(1)² = √2
+Question 16: a+ib = (x+i)²/(2x²+1) a-ib = (x-i)²/(2x²+1) (a+ib)x(a-ib) = (x+i)²x(x-i)² / (2x²+1)² a²+b² = (x²+1)² / (2x²+1)²
+Question 17: NO ANSWER PROVIDED
+Question 18: 27x² - 10x + 1 = 0 D = -b ± √(b²-4ac)/2a = 10 ± √(100-4x27)/54 x = (10±√-8)/54 , x = (10-√-8)/54
+Question 19: NO ANSWER PROVIDED
+Question 20: z = (3-2i)(2+3i)/(1+2i)(2-i) = (6+9i-4i+6)/(2-i+4i+2) = (12+5i)/(4+3i) (12+5i)/(4+3i) x (4-3i)/(4-3i) = (48-36i+20i+15)/(16+9) = (63-16i)/25 = 63/25 - 16i/25
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: (b) Σⁿ-¹³ (iⁿ + iⁿ⁺¹) (i¹+i²) + (i²+i³) + (i³+i⁴) + (i⁴+i⁵) + (i⁵+i⁶) + (i⁶+i⁷) + (i⁷+i⁸) + (i⁸+i⁹) + (i⁹+i¹⁰) + (i¹⁰+i¹¹) + (i¹¹+i¹²) + (i¹²+i¹³) + (i¹³+i¹⁴) = (-1+i) + (-1-i) + (-i+1) + (1+i) + (i-1) + (-1-i) + (-i+1) + (1+i) + (-1+i) + (-1-i) + (-i+1) + (1+i) + (i-1) = 2i-1
+Question 24: NO ANSWER PROVIDED
+Question 25: (a) For Any Two Complex Number z₁ and z₂ Prove the Identity |z₁+z₂|² + |z₁-z₂|² = 2(|z₁|²+|z₂|²) let, z₁ = 2+i z₂ = 3+i LHS = |2+i+3+i|² + |2+i-3-i|² = |5+2i|² + |-1+0i|² |5+2i| = √25+4 = √29 [√29]² = 29 |-1+0i|² = 1 RHS |z₁|² = |2+i|² = √4+1 = (√5)² = 5 |z₂|² = |3+i|² = (√10)² = 10 Now, |z₁+z₂|² + |z₁-z₂|² = 2(|z₁|²+|z₂|²) 29+1 = 2(5+10) 30 = 30 (b) x+iy = √(1+i)/(1-i) , x-iy = √(1-i)/(1+i) (x+iy)(x-iy) = √(1+i)/(1-i) x √(1-i)/(1+i) = 1 x²+y² = 1

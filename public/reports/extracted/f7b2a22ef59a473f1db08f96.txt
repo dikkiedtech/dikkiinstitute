@@ -1,0 +1,71 @@
+Question 1: Ambident nucleophiles :- The nucleophiles which attack through two different atoms are called ambident nucleophile. Eg:- CN⁻ is a ambident nucleophile because it attacks from C or N.
+Question 2: NO ANSWER PROVIDED
+Question 3: 2-bromopentene.
+Question 4: 1-bromobutane because it has less steric hindrance.
+Question 5: Definition:- The compounds which are non-superimposable at mirror images among each other.
+Question 6: Markovnikov's rule :- It states that in a chemical r^xn the hydrogen atom is attached to that carbon atom which has higher no. of hydrogen.
+Question 7: 2-chlorobutane is a chiral molecule.
+Question 8: Finkelstein's reaction.
+Question 9: 1. Hybridization:- Haloalkanes are Sp³ hybridised atoms on the other hand haloarenes are Sp² hybridized. Sp² hybridized has more S-character.
+2. Resonance
+Question 10: Wurtz Fittig reaction :- The reaction in which an alkyl halide and an aryl halide react in dry ether to form aryl alkyl.
+Reaction Ar-X + R-X + 2Na --(dry ether)--> Ar-R + 2NaX
+Question 11: Racemization |- It contains two enantiomers. Eg/- 50% (+)-butanol + 50% (-)-butanol.
+> SN₁ mechanism generally proceed because It does not react from backside and not inversion of configuration.
+Question 12: Chloromethane < Bromomethane < Dibromomethane < bromoform
+Question 13: Chlorobenzene is more reactive towards aqueous NaOH because it is more symmetric than benzyl chloride.
+Question 14: Prep^n of 1-iodobutane :-
+H₃C-CH₂-CH₂-CH₂Cl + NaI --(dry acetone)--> H₃C-CH₂-CH₂-CH₂-I + NaCl
+Question 15: Swarts Reaction :- The reaction in which an alkyl halide reacts with metallic fluoride to form alkyl fluoride.
+Reaction R-X + AgF -> R-F + AgX
+Question 16: The SN₂ r^xn occurs by a backside attack of the nucleophile on the carbon atom attached to the leaving group. Therefore, the configuration of carbon is inverted.
+Eg/- CH₃Br + OH⁻ -> [OH---CH₃---Br]⁻
+↓
+CH₃OH + Cl⁻
+Question 17: (i) CH₃-CH=CH₂ --(H₂O/OH⁻)--> CH₃-OH
+(ii) CH₃CH₂OH --(SOCl₂)--> CH₃CH₂Cl --(AgF)--> CH₃CH₂F
+(iii) C₆H₅CH₂ -> C₆H₅CH₂Cl --(alc. KOH)--> C₆H₅OH
+Question 18: (a) Sandmeyer's reaction:- The r^xn in which aryl diazonium chloride reacts to form aryl chloride.
+Reaction Ar-N₂⁺ + Cl⁻ + CuCl -> Ar-Cl + N₂↑
+(b) Friedal craft alkylation The reaction in which benzene diazonium chloride reacts with HCl or HBr to form Chlorobenzene.
+Reaction C₆H₅N₂⁺Cl⁻ + HCl
+↓
+C₆H₅Cl + N₂↑
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: (i) CH₃CH₂Br + AgCN
+↓
+CH₃CH₂CN + AgBr
+(ii) CH₃CH=CH₂ + HBr
+↓
+CH₃-CH(Br)-CH₃
+(iii) C₆H₅Cl + HNO₃ --(Conc. H₂SO₄)-->
+Question 22: retention of configuration | Inversion of configuration
+i) It is produce by SN₁ mechanism | i) It is produced by SN₂ mechanism
+ii) It react from any side. | ii) It reacts from backside.
+iii) It preffer 1st order. | iii) it preffer 2nd order.
+Question 23: (a) Although the alkyl halides have strong intermolecular hydrogen bonding and does not break by water easily that's why the alkyl halides are immiscible with water.
+(b) Grignard's reagent R-MgX should be prepared under strictly anhydrous cond^n because R has partial +ve ach and MgX has partial -ve charge.
+(c) Due to the steric hinderance of NO₂ at ortho and para positions it increases the reactivity of haloarenes.
+(d) P-dichlorobenzene is more symmetric than ortho and para. Due to this closed packing in the lattice it has higher melting point.
+(e) Thionyl Chloride is preffered because it removes the O-H bond and attache Cl to the carbon chain.
+Question 24: (a) is kinetics/-
+SN₁ It is a slow reaction and two step reaction.
+Step-1)- CH₃-Cl + Br -> CH₃-Br⁺Cl⁻
+Step-2)- OH attack
+CH₃-Cl + OH⁻ -> CH₃-OH + Cl⁻
+SN₂ It is one step and fast reaction.
+CH₃-Cl + OH⁻ -> [OH⁻---CH₃---Cl]
+↓
+CH₃OH + Cl⁻
+(b) CH₃-CH₂CH₂Br --(alc. KOH, Δ)--> CH₃CH₂CH₂OH + KBr
+↓ HBr
+CH₃-CH₂CH₂Br + H₂O
+↓ aq KOH, Δ
+CH₃-CH₂CH₂OH + H₂O + KBr
+Question 25: (i) C₂H₅Cl + KOH(alc)
+↓
+C₂H₅OH + KCl
+(ii) CH₃-CH(Br)-CH₂-CH₂-CH₃
+↓ alc. KOH
+CH₃-CH(OH)-CH₂-CH₂-CH₃ + KBr

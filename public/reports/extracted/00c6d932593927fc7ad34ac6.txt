@@ -1,0 +1,75 @@
+Question 1: (b) 4-methylpentan-2-ol
+Question 2: (d) pentan-1-ol
+Question 3: (a) Conc. HCl and anhydrous Zncl2
+Question 4: (c) 2-methylpropan-2-ol
+Question 5: (d) 2-4-6-Tribromophenol
+Question 6: (c) pyridinium chlorochromate (PCC)
+Question 7: (b) phenol and methyliodide
+Question 8: (b) p-cresol < phenol < p-Nitrophenol
+Question 9: (c) 443 K
+Question 10: (c) nucleophilic substitution
+Question 11: (b) Acetone
+Question 12: -
+Question 13: -
+Question 14: (a) Both A and R are true and R is the correct explanation of A.
+Question 15: (d) A is false but R is true
+Question 16: (c) A is true but R is false
+Question 17: i) Reimer - Tiemann reaction
++CHCl3 + 3NaOH -> +3NaCl+2H2O
+phenol
+Treatment of phenol with chloroform in the presence of aqueous NaOH at 340K, followed by acidification introduces an aldehyde group at the ortho-position to form salicylaldehyde.
+ii) Kolbe's reaction
+NaOH -> 1) CO2 2) H+ ->
+phenol
+sodium phenolate
+salicylic acid
+Treatment of sodium phenoxide with Carbon dioxide at 400K under 4-7 atm pressure, followed by acidification gives salicylic acid.
+Question 18: Methanol < ethanol < propan-1-ol < Butan-2-ol < Butan-1-ol < pentane-1-ol
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: i) propane to propan-2-ol -
+Treat propane with water in the presence of dilute sulfuric acid following Markovnikov's rule.
+ii) phenol to Benzoquinone -
+oxidize phenol using acidified sodium dichromate.
+iii) phenol to salicylic acid -
+Treat sodium phenoxide with CO2 at 400 K under 4-7 atm pressure, followed by acidification.
+Question 24: NO ANSWER PROVIDED
+Question 25: • Step1- protonation of ethanol to form ethyl oxonium ion.
+• Step-2 - formation of carbocation by loss of water.
+CH3CH2 - O⁺H₂ -> CH3 - CH₂⁺ + H₂O
+• Step-3 - elimination of a proton to form ethene.
+CH3-CH₂⁺ -> CH2=CH2 + H⁺
+Question 26: • Compound (A) - propan-2-ol
+(CH3CH(OH)CH3)
+• Compound (B) - propanone
+(CH3COCH3)
+• equation = Iodoform test
+-> CH3COCH3 + 4NaOH + 3I2 -> CHI3 + CH3COONa+ + 3NaI+ + 3H2O
+Question 27: i) phenol + dilute HNO3 at 298K-
+mixture of o-Nitrophenol and p-nitrophenol.
+ii) ethanol over heated Copper at 573K-
+-ethanol (CH3CHO) (dehydrogenation)
+iii) Anisole + CH3Cl
+mixture of 2-Methoxytoulene and 2-Methoxytoulene.
+Question 28: i) phenol reacts with Zn dust - phenol is reduced to benzene.
+ii) ethanol reacts with sodium Metal
+forms sodium ethoxide and Hydrogen gas.
+2CH3CH2OH + 2Na -> 2CH3CH2ONa + H2↑
+iii) methanol reacts with salicylic acid in presence of conc H2SO4
+It forms methyl salicylate (oil of wintergreen).
+Question 29: i) phenol is a weaker acid than Carbonic acid and Carboxylic acids are stronger than carbonic acid therefore phenol cannot decomposed to release CO2 gas.
+ii) p-Nitrophenol is more acidic
+iii) 2,4-Dinitrophenol > o-nitrophenol > phenol > p-cresol.
+Question 30: i) It yields tert-butyl iodide and methanol an SN1 mechanism due to stability of the tertiary carbocation.
+ii) Because the O-C6H5 bond has partial double-bond character due to resonance with the benzene ring, making it much stronger than the o-CH3 bond.
+iii) Isopropyl iodide and ethanol
+Question 31: a) • protonation - X
+• Nucleophilic Attack-
+CH3CH2-O⁺H₂ + HO-CH2CH3 -> (CH3CH2)2O⁺H + H2O
+• Deprotonation
+(CH3CH2)2O⁺H -> (CH3CH2)2O + H⁺
+b) Grignard Reagent preparations
+i) primary alcohol- React grignard reagent with formaldehyde (HCHO) followed by acid hydrolysis (H2O/H⁺).
+ii) Tertiary alcohol- React Grignard reagent with a Ketone followed by acid hydrolysis

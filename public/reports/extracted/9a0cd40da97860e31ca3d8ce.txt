@@ -1,0 +1,142 @@
+Question 1: (d) 1
+Question 2: (b) 4
+Question 3: (a) always irrational
+Question 4: (b) -10
+Question 5: (b) x² + 3x + 2
+Question 6: (c) 3
+Question 7: (c) Infinitely many solution
+Question 8: (a) 1/2
+Question 9: b) (-2, 3)
+Question 10: (c) intersecting or coincident
+Question 11: (a) Both A and R are true and R is correct explanation of A
+Question 12: (a) Both A and R are true a R is correct explanation of A.
+Question 13: NO ANSWER PROVIDED
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16: NO ANSWER PROVIDED
+Question 17: let √3 be rational = a/b where a a b are co-prime
+√3 = a/b
+b√3 = a
+sq both side
+3b² = a²
+b² = a²/3 --- ①
+3 divides a², .. 3 divides a
+let a/3 be c
+a/3 = c
+a = 3c
+sq both side
+a² = 9c² --- II
+Put II in ①
+b² = 9c²/3
+b²/3 = c²
+3 divides b², .. 3 divides b
+But their is a contradiction, as we assumed that a a b are co-prime
+∴ √3 is not rational
+√3 is irrational
+Question 18: 6x² - 7x - 3
+6x² - 9x + 2x - 3
+2x(3x + 1) - 3(3x + 1)
+(2x - 3)(3x + 1)
+2x - 3 = 0 | 3x + 1 = 0
+x = 3/2 | x = -1/3
+Sum of roots
+α + β = -b/a = 7/6 | 3/2 + -1/3 -> 7/6
+Product of Roots
+αβ = c/a = -3/6 = -1/2 | 3/2 x -1/3 = -1/2
+Verified ans Both coefficient a Roots are equal
+Question 19: x + y = 9
+9(10x+y) = 2(10y+x)
+90x + 9y = 20y + 2x
+88x = 11y
+8x = y
+y = 9-x
+8x = 9-x
+9x = 9
+x = 1
+y = 8
+The no is 18
+Question 20: Perimeter = 2 x 36 = 72m
+width = x
+length = y
+2 x (x+y) = 72m
+x+y = 36m
+y+x = 36m
+y-x = 4m
+y+x = 36
+y-x = 4
+(-) (+) (-)
+2x = 32
+x = 16
+y-16 = 4
+y = 20
+x=16, y=20
+Question 21: time taken by Sonia = 18 min
+time taken by Ravi = 12 min
+time at which they will meet =
+2 | 18
+3 | 9
+3 | 3
+  | 1
+2 | 12
+2 | 6
+3 | 3
+  | 1
+LCM = 2² 3² = 4x9 = 36
+i) after 36 min they will meet
+ii) Rounds taken by Sonia in 36 min = 36/18 = 2 rounds
+Rounds taken by Ravi in 36 min = 36/12 = 3 rounds
+Question 22: NO ANSWER PROVIDED
+Question 23: x-y=1
+x = 1+y
+x | 2 | 3 | 4 | 1 | 0
+y | 1 | 2 | 3 | 0 | -1
+
+2x+y = 8
+x = 8-y/2
+x | 3 | 2 | 4 | 8
+y | 2 | 4 | 0 | 0
+
+[A graph is drawn showing two intersecting lines. The intersection point is labeled (3,2). A triangle is shaded by the lines and the y-axis.]
+
+Ans = (3,2)
+Vertices of Δ = (3,2), (0,-1) (0,8)
+Question 24: Saritha for 7days = ₹27 => x+4y = 27
+Amount paid by Susy for 5days = ₹21 => x+2y=21
+x + 4y = 27
+x + 2y = 21
+(-) (-)   (-)
+2y = 6
+y = 3 (Charge after 3days)
+x + 6 = 21
+x = 15
+fixed charge = ₹ 15
+charges after 3 days = ₹ 3
+Question 25: √3x² - 8x + 4√3
+√3x² - 6x - 2x + 4√3
+√3x(x - 2√3) - 2(x - 2√3)
+(√3x - 2)(x - 2√3)
+x = 2/√3 | x = 2√3
+Sum of roots
+α+β = -b/a = 8/√3 | 2/√3 + 2√3 -> 8/√3
+Product of roots
+αβ = c/a = 4√3/√3 = 4 | 2/√3 x 2√3 = 4
+Verified
+i) x = -2m
+x = 4m
+ii) a = -1
+new eqn = -x² + bx + c
+Question 26: i) We should use HCF to find out the highest maximum no of barfis in a Tray.
+2 | 420
+2 | 210
+3 | 105
+5 | 35
+7 | 7
+  | 1
+2 | 130
+5 | 65
+13| 13
+  | 1
+HCF = 10
+In one stack 10 barfis can be kept.
+ii) No. of Stacks for Kaju barfi = 420/10 = 42 stacks
+iii) No. of stacks for Badam barfi = 130/10 = 13 stacks.

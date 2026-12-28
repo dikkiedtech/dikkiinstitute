@@ -1,0 +1,67 @@
+Question 1: C
+Question 2: b
+Question 3: C
+Question 4: a
+Question 5: C
+Question 6: C
+Question 7: a
+Question 8: C
+Question 9: a
+Question 10: C
+Question 11: a
+Question 12: C
+Question 13: Carbon is a insulator because carbon has strong covalent bond as compare to silicon and the gap b/w the e- of carbon is more as compared to silicon.
+Question 14: At temp T>0K
+the valence band is fully filled and conduction band is empty.
+[A diagram shows two energy bands. The lower band, labeled "Valence band", is filled with circles representing electrons. The upper band, labeled "Conduction band", is empty. An upward arrow is drawn between the two bands.]
+Question 15: Intrinsic semiconductor
+. It is the pure form of silpe cno Impure(diles)
+. Equal e- and holes (ne=nh=ni)
+. Very low at room temperature
+Extrinsic semiconductors
+. Doped with pentamalan / trivalent impurity
+. unequal carriers (ne >> np or nh >> ne)
+. High controllable by doping level
+Question 16: Depletion cry sen width decreases and barrier potential increases in forward biased
+Question 17: nh = 5x10²⁸ / 10⁶
+5 x 10²⁸⁻⁶
+5 x 10²² m³
+ne x nh = ni²
+ne = ni² / nh
+ne = (1.5 x 10¹⁶)² / 5 x 10²²
+ne = 4.5 x 10⁷ m³
+Question 18: Half wave rectifier - only have save wave rectifier is converted to AC.
+[A graph shows a rectified sine wave, with only the positive half-cycles appearing above the horizontal axis.]
+Question 19: p type conductor
+. trivalent impurities are added
+. Holes are in majority
+. eg Boron, Aluminium
+n type semiconductor
+. Pentavalent impurities are added
+. Electrons are in majority
+. Rg - Arsenic, silicon
+Question 20: In p-n junction
+In forward bias,
+p is attached to the +ve terminal and n is attached to -ve terminal
+In reverse bias,
+p is attached to the -ve terminal and n type is attached to the +ve terminal. When the holes from p diffuse to the electrons from n diffuse to the holes from p create the potential power the electron
+Question 21: [A V-I characteristic curve for a diode is drawn. The vertical axis is labeled "Current" and the horizontal axis is labeled "Voltage". In the first quadrant (forward bias), the curve shows a sharp increase in current after a "knee voltage". In the third quadrant (reverse bias), the curve shows a very small, constant reverse current until it sharply drops at the "breakdown voltage".]
+Question 22: NO ANSWER PROVIDED
+Question 23: . Semiconductor: A small fonde energy band gap exists (Eg < 3ev)
+for silicon Eg=1.1ev : for Germanium Eg=0.7ev
+. Insulator: A very large energy band exists (Eg > 3ev) for diamond Eg=5.4ev
+. Metal: valence and conduction band overlap. Energy band gap is zero (Eg=0)
+Question 24: NO ANSWER PROVIDED
+Question 25: a) A p-n junction diode acts as a half wave rectifier because it allows current to flow only during the forward bias and half-cycle and blocks the reverse bias and half cycle of AC
+ii) A centre-tapped transformer provides the equal voltage in opp. phases allowing two diodes to conduct alternately during each half cycle of a AC
+iii) f' = 2f
+= 2x60
+= 120Hz
+iv) Capacitor
+Question 26: i) Doping is the process of adding a small amount of suitable impurity to a pure semiconductor to inc. its electrical conductivity
+ii) Trivalent Impurity: Boron
+Pentavalent Impurity: Phosphorus
+iii) At very high temperature, thermally generated electrons take part dominate over impurity charge carriers. Hence, it behaves like an intrinsic semiconductor
+Question 27: [A circuit diagram for a center-tapped full-wave rectifier is drawn. A transformer with a primary and a center-tapped secondary coil is shown. Diode D1 is connected to the top of the secondary, and Diode D2 is connected to the bottom. Their cathodes are joined. The load resistor RL is connected between this common cathode point and the center tap of the secondary coil.]
+b) [A waveform diagram is shown. Two input sine waves, labeled (i) and (ii), are drawn 180 degrees out of phase with each other. Below this, the output waveform is drawn as a series of consecutive positive half-cycles. The peaks are labeled sequentially: "Due to D1", "Due to D2", "Due to D1", "Due to D2".]
+Question 28: a) Reduction of barrier height: External voltage V opposes the built up barrier V₀. Effective barrier height becomes weakened by the electric field

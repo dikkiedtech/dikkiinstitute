@@ -1,0 +1,76 @@
+Question 1: (c)
+Question 2: (a)
+Question 3: (d)
+Question 4: (a) Ti³⁺
+Question 5: (a)
+Question 6: (b)
+Question 7: (c)
+Question 8: (c)
+Question 9: (b)
+Question 10: (c)
+Question 11: (a) 0.1 M.
+Question 12: (a) mol L⁻¹ s⁻¹
+Question 13: (a)
+Question 14: (b)
+Question 15: (a)
+Question 16: (d)
+Question 17: Henry's Law:- Henry's Law states that the partial Vapour pressure of each component is equal to its mole fraction. p=K_H . x
+Application: Its application is production of soda and juices in industries and the other is when a scuba diver swim under deep deep sea, and suddenly they swim upward to come out of the water this sudden changes of pressure in oxygen tank can lead death to scuba diver.
+Question 18: Order of a reaction
+(i) Order is a zero, fractional or integer reaction.
+(ii) Order can take place in both elementary and complex reaction.
+Molecularity of a reaction
+(i) Molecularity is always zero.
+(ii) Molecularity can take place in only elementary reaction.
+Question 19: Lanthanoid Contraction: Lanthanoid contraction states that steady in atomic and ionic radii across the 4f series due to poor shielding by 4f electrons.
+Consequences: Lanthanoid contraction causes Zr and Hf to have nearly identical atomic radii.
+Question 20: (i) Reimer-Tiemann Reaction:
+[A diagram of a benzene ring with an OH group attached.]
+Question 21: Peptide bond: The amide bond (-CO-NH-) formed between the -COOH group of one α-bond by the another group -NH₂ off the H₂O
+H₂N-CH₂-COOH + H₂N-CH(CH₃)-CH₂
+Glycine Alanine
+H₂N-CH₂-[CO-NH]-CH(CH₃)-CH₂
+[The bracketed part -CO-NH- has an arrow pointing to it with the label "Peptide bond".]
+(Glyclalanine)
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: Ni at +2 oxidation state 3d⁸ configuration.
+CN⁻ is a strong field ligand, so it pairs electrons.
+• Hybridisation: dsp²
+• Geometry: Square planar.
+• Magnetic behaviour: Diamagnetic (0, unpaired electron).
+Question 26: (a) Haloarenes are less reactive towards nucleophillic substitution than haloalkanes because haloalkanes has Inductive effect stronger than Haloarenes.
+(b) Phenol is more acidic than ethanol because Phenol has resonance and partial double bond character So they are more acidic wherease ethanol has no resonance and so no acidic.
+Question 27: (a) Benzaldehyde to acetophenone:
+[A chemical reaction diagram showing Benzaldehyde (a benzene ring with a CHO group) converting to an incomplete drawing of acetophenone (a benzene ring with a single bond to another atom).]
+(b) CH₃COOH
+Question 28: (a) Amines have higher boiling point than hydrocarbons of comparable molar mass, but lower than alcohols because amines have stronger resonance.
+(b) (i) Hinsberg Test:
+[A reaction diagram showing a benzene ring with an NH₂ group (1° amine) reacting with SOCl₂ to produce a benzene ring bonded to N(H)-S(=O)₂-Cl.]
+(ii) Hoffmann bromamide degradation Reaction:
+R-NH₂ + 3KOH + 3NaOH -> R-C-NH₂ + NaBr + 2H₂O + 2NaOH + 2NaCl
+Question 29: (i) Anode: H₂ --+O₂--> 4H⁺ + 4e⁻ -> 4H₂O
+Cathode: O₂ + 2H⁺ -> O₂H₂ -> 2H₂O
+(ii) Overall Reaction: H₂ + O₂ -> 2H₂O
+(iii) Two advantages: (i) High efficiency, (ii) Minimal Pollution.
+Question 30: (i) Aldehydes are generally more reactive than ketones towards nucleophillic substitution reactions because of steric hindrance and electronic factors.
+(ii) Aldol Condensation: Ethanal reacts with dil. NaOH
+2CH₃CHO --dil. NaOH--> 2CH₃CH(OH)CH₂CHO
+--Δ-H₂O-->
+2CH₃-CH=CH-CHO + H₂O
+(iii) Increasing order of acidic strength: FCH₂COOH > ClCH₂COOH > CH₃COOH.
+Reason: F(fluorine) is more acidic than Cl because Cl is electronegative more than F.
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: (b) [A reaction diagram showing Aniline (a benzene ring with an NH₂ group) reacting with NaOH + HCl to form Diazonium chloride (a benzene ring with an N₂⁺Cl⁻ group).]
+(c) DNA
+(i) DNA has sugar component Deoxyribose.
+(ii) DNA has four bases: (i) Adenine; (ii) Guanine, (iii) Thymine, (iv) Cytosine.
+RNA
+(i) RNA has sugar component Ribose.
+(ii) RNA has also four bases: (i) Adenine; (ii) Guanine, etc. but it has fourth base Uracil.
+(a) [A reaction diagram showing a benzene ring with an NH-CH₃ group (labeled 1° amine) reacting with SOCl₂ to produce a benzene ring attached to N(H)-S(=O)₂Cl₂.]
+[A reaction diagram showing diphenylamine (labeled 2° amine) reacting with SOCl₂ to produce a benzene ring attached to N(phenyl)-S-Cl₂.]
+[A reaction diagram showing N-methyl-N-phenylaniline (labeled 3° amine) reacting with SO₂Cl₂.]
+In primary amines there are hydrogen bond present when react with Sulphonylchloride but 2° and 3° has no hydrogen bonds.

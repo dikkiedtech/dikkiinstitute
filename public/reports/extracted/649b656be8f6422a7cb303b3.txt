@@ -1,0 +1,88 @@
+All of the student's transcribed answers already correctly correspond to their respective question numbers in the marking scheme.
+
+Question 1: (a) 4
+
+Question 2: (b) 30
+
+Question 3: (b) $\frac{3\pi}{4}$
+
+Question 4: (d) $-\frac{1}{2}$
+
+Question 5: (d) $-i$
+
+Question 6: (c) 7
+
+Question 7: (b) $(-\infty, 2]$
+
+Question 8: (d) $x \leqslant 3$
+
+Question 9: (a) 12
+
+Question 10: (a) 21
+
+Question 11: (b) 8
+
+Question 12: (c) 48
+
+Question 13: (c) $-3$
+
+Question 14: (b) $-\frac{2}{3}$
+
+Question 15: (d) $(2, 3)$ and $4$
+
+Question 16: (b) $(3, 0)$
+
+Question 17: (c) [crossed out: (a)] IV Octant
+
+Question 18: (a) [crossed out scribble] $0.35$
+
+Question 19: (a) Both A and R are true, and R is the correct explanation of A.
+
+Question 20: (a) [crossed out: A is tru but R is false.] Both A and R are true, and R is the correct explanation of A.
+
+Question 21: Let $U = \{1, 2, 3, 4, 5, 6, 7, 8\}$, $A = \{2, 4, 6, 8\}$, and $B = \{1, 2, 3, 4\}$
+$(A \cup B)' = A' \cap B'$
+
+Question 22: [crossed out draft:
+$\frac{5\pi}{6} = \frac{5\pi \times \overset{40}{18\cancel{0}^\circ}}{\underset{3}{\cancel{6}} \quad \cancel{\pi}} = \frac{200^\circ}{3}$]
+
+$\frac{5\pi}{6} = 90^\circ$
+
+(ii) $\tan 15^\circ$
+$\tan(45 - 30)$
+$\tan(A - B) = \frac{\tan A - \tan B}{1 + \tan A \tan B}$
+
+$\tan(45 - 30) = \frac{\tan 45 - \tan 30}{1 + \tan 45 + \tan 30}$
+
+$= 2\sqrt{3}$
+
+Question 23: NO ANSWER PROVIDED
+
+Question 24: $P(2, -1, 3)$ and $Q(-2, 1, 3)$
+
+\begin{tabular}{c|c|c}
+$x$ & $y$ & $z$ \\
+\hline
+$2$ & $-1$ & $3$
+\end{tabular}
+and
+\begin{tabular}{c|c|c}
+$x$ & $y$ & $z$ \\
+\hline
+$-2$ & $1$ & $3$
+\end{tabular}
+
+Question 25: $1, 2, 3, 4, 5, 6$
+$\text{Total Number} = 6$
+
+(i) a prime number
+$\frac{\cancel{4}\ 2}{\cancel{6}\ 3}$
+$\text{Ans} = \frac{2}{3}$
+
+(ii) A of number greater than 4
+$\frac{\cancel{2}\ 1}{\cancel{6}\ 3}$
+$\text{Ans} = \frac{1}{3}$
+
+Question 26: Set $A = \{a, b, c\}$
+$\phi, \{a\}, \{b\}, \{c\}, \{a, b\}, \{b, c\}, \{c, a\}$
+$\phi$

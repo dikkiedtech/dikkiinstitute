@@ -1,0 +1,205 @@
+Question 1: NO ANSWER PROVIDED
+Question 2: b) loss of electrons.
+c) 0
+Question 3: KMnO₄⁻
+-1+x+4(-2)=0
++1+x=8
+x=8-1=7
+d) +7
+Question 4: H₂SO₄
+2(+1)+x+4(-2)=0
++2+x+(-8)=0
++2+x=8
+x=8-2=6
+c) +6
+Question 5: CuO
+x+(-2)=0
+x=2
+b) Copper (II) oxide
+Question 6: A substance that loses electrons.
+Question 7: b) Cu²⁺
+Question 8: b) C+O₂→CO₂
+Question 9: a) Both A and R are true, and R is correct explanation of A.
+Question 10: a) Both A and R are true, and R is correct explanation of A.
+Question 11: a) Both A and R are true, and R is correct explanation of A.
+Question 12: d) A is false, but R is true.
+Question 13: a) Classical concept
+Oxidation is adding oxygen to any substance or adding electronegative element this process is known as oxidation.
+Reduction is adding Hydrogen to any substance or removal of oxygen from an substance this process is known as Reduction.
+b) electronic concept
+Oxidation is loose of electron from any substance is known as oxidation.
+Reduction is gaining of electron from any substance is known as Reduction.
+Question 14: a) K₂(Cr₂O₇)
+2(-1)+2x+7(-2)=0
+-2+2x-14=0
+2x=14+2=16
+x=8
+K₂⁻¹Cr₂⁸O₇⁻²
+b) HNO₃
+1+x+3(-2)=0
+x=6-1
+x=5
+H⁺¹N⁵O₃⁻²
+Question 15: a) FeCl₃
+x+3(-1)=0
+x+(-3)=0
+x=3
+Fe(III)Cl₃
+b) MnO₂
+x+2(-2)=0
+x=4
+Mn(IV)O₂
+c) FeO
+x+(-2)=0
+x=2
+Fe(II)O
+d) SnCl₂
+x+2(-1)=0
+x-2=0
+x=2
+Sn(II)Cl₂
+Question 16: Disproportionation reaction is splitting of any element into two or more substance in equal portion known as Disproportionation
+ex P₄ -> 2PCl₃ + 2PCl₄
+7Cl₂ + P₄ -> 2PCl₃ + 2PCl₄
+Question 17: Rules for oxidation numbers to atoms and molecules or ions are
+i) The oxidation number of an element in its uncombined state. such as O₂, Na, or Cl₂ is always zero.
+ii) Fluorine always has an oxidation number -1 in all its compounds because it is the most electronegative element in the periodic table
+iii) Oxygen has an oxidation Number -2 in most of cases but in case of peroxides it has oxidation number -1 or in supraoxide it has -1/2 or with fluroine it has oxidation number -2 or -1.
+iv) Total charge on every molecule or ions are zero if it is not given.
+Question 18: a) 2Na(s) + Cl₂(g) -> 2NaCl(s)
+-> Cl₂ substance is reduced.
+-> Na substance oxidised.
+-> Cl₂ is oxidising agent and Na is reducing agent.
+b) CuO + H₂ -> Cu + H₂O
+-> Cu gets reduced and H₂ gets oxidised
+-> Cu is oxidising agent and H₂ is reducing agent.
+Question 19: Cr₂O₇²⁻ + Fe²⁺ → Cr³⁺ + Fe³⁺
+step-1
+Cr₂O₇²⁻ → Cr³⁺
+Fe²⁺ → Fe³⁺
+Cr₂O₇²⁻
+2x+7(-2)=-2
+2x=14-2
+x=6
+-2 (equilise O.N)
+Cr₂O₇²⁻ +6 → +3 = Dec. 3
+Fe²⁺ +2 → +3 = Inc. 1
+Multiply (Fe²⁺ → Fe³⁺) by 3
+3Fe²⁺ → 3Fe³⁺
+14H⁺ + Cr₂O₇²⁻ → 2Cr³⁺ + 7H₂O
+3.Fe²⁺ → 3.Fe³⁺
+Balance O and H and Other atoms
+Step-4 Add both
+Cr₂O₇²⁻ + 3Fe²⁺ + 14H⁺ → 2Cr³⁺ + 3Fe³⁺ + 7H₂O
+This is the proper balanced eqⁿ
+Question 20: MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺
+b. step 1
+MnO₄⁻ → Mn²⁺
+Fe²⁺ → Fe³⁺
+MnO₄⁻
+x+4(-2)=-1
+x=7
+Step 2 Balance O and H
+8H⁺ + MnO₄⁻ → Mn²⁺ + 4H₂O
+Fe²⁺ → Fe³⁺
+Step 3 Balance charge
+→ 8H⁺ + MnO₄⁻ → Mn²⁺ + 4H₂O
++8 + (-1) = +7 2+
+Add 5e⁻ to LHS
+→ 8H⁺ + MnO₄⁻ + 5e⁻ → Mn²⁺ + 4H₂O
+→ Fe²⁺ → Fe³⁺
+2+ 3+
+Add 1e⁻ to RHS
+→ Fe²⁺ → Fe³⁺ + e⁻
+Multiplying (Fe²⁺ → Fe³⁺ + e⁻) to 5. to cancel out electrons
+→ 5Fe²⁺ → 5Fe³⁺ + 5e⁻
+Step-5 Add both
+8H⁺ + MnO₄⁻ + 5Fe²⁺ + 5e⁻ → Mn²⁺ + 4H₂O + 5Fe³⁺ + 5e⁻
+MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O
+This is balanced This is balanced eqⁿ
+Question 21: i) Zn + CuSO₄ -> ZnSO₄ + Cu
+ii) Bcz zinc is more reactive and SO₄ attach with Zinc. Copper solution fades away after lossing SO₄.
+iii) Zinc metal acts as the reducing agent and CuSO₄ ion acts as oxidising agent.
+Question 22: i) oxidation number of Oxygen is in most compounds like (H₂O or CO₂) are -2.
+ii) Oxidation number of oxygen in peroxides like H₂O₂ are -1.
+iii) .NO₃⁻ => x+3(-2)=-1
+x-6=-1
+x=6-1
+x=5
+CO₃²⁻ => x+3(-2)=-2
+x-6=-2
+x=6-2
+x=4
+Question 23: a) Combination Reaction := When two or more than two Compounds combine to form an molecule is known as combination Reaction.
+ex C + O₂ -> CO₂
+b) Decomposition Reaction := when one compounds split into two or more compounds when heated this reaction is known as decomposition Reaction.
+ex => 2H₂O₂ -> 2H₂O + O₂
+c) Displacement reaction := In this reaction, when two compounds combine atoms gets displaced or more reactive metal and products changed.
+ex Zn + CuSO₄ -> ZnSO₄ + Cu
+d) Disproportion reaction =>
+ex P₄ -> PCl₃ + PCl₄
+Question 24: a) MnO₄⁻ + C₂O₄²⁻ → Mn²⁺ + CO₂
+→ MnO₄⁻ → Mn²⁺
+→ C₂O₄²⁻ → 2CO₂
+MnO₄⁻
+x+4(-2)=-1
+x=7
+CO₂
+x+2(-2)=0
+x=4
+C₂O₄²⁻
+2x+4(-2)=-2
+x=3
+ON changes +7 → +2 = Decrease 5 O.N
++3 → +4 = Increase 1 O.N
+To equilise O.N charges multiply C₂O₄²⁻ → 2CO₂ by 5
+5C₂O₄²⁻ → 10CO₂
+20H⁺ + 5C₂O₄²⁻ → 10CO₂ + 10H₂O
+8H⁺ + MnO₄⁻ → Mn²⁺ + 4H₂O
+Balance O,H and other atoms
+Add
+5C₂O₄²⁻ + MnO₄⁻ + 28H⁺ → Mn²⁺ + 10CO₂ + 14H₂O
+b) MnO₄⁻ + I⁻ → MnO₂ + I₂
+→ MnO₄⁻ → MnO₂
+→ 2I⁻ → I₂⁰
+MnO₄⁻
+x+4(-2)=-1
+x=7
+MnO₂
+x+2(-2)=0
+x=4
+Now
+4H⁺ + MnO₄⁺⁷ → MnO₂⁺⁴ + 2H₂O
+2I⁻ → I₂⁰
+O.N changes +7 → +4 => dec. +3
+-1 → 0 => Inc. 1
+Multiply .2I⁻ → I₂⁰ by 3 => 6I⁻ → 3I₂⁰
+Add
+MnO₄⁺⁷ + 6I⁻ → MnO₂⁺⁴ + 3I₂⁰
+charge on LHS. = -7 and on RHS. 0 So add 7OH⁻ to RHS
+MnO₄⁺⁷ + 6I⁻ → MnO₂⁺⁴ + 3I₂⁰ + 7OH⁻
+Question 25: a) H₃PO₄
+3(1)+x+4(-2)=0
+3+x-8=0
+x=8-3
+x=5
+b) KClO₃
+-1+x+3(-2)=0
+x=6+1
+x=7
+c) SO₄²⁻
+x+4(-2)=-2
+x=8-2
+x=6
+d) NH₄⁺
+x+4(1)=1
+x=1-4
+x=-3
+e) CO₂
+x+2(-2)=0
+x-4=0
+x=4
+Question 26: e) Salt bridge allow the continuity of current and also manage the neutrality if the all.
+a) electron flows from anode to cathode.
+a) Zn -> Zn²⁺ occuring at anode
+b) Cu²⁺ -> Cu occuring at cathode.

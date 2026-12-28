@@ -1,0 +1,161 @@
+Question 1: ⓐ 10π
+Question 2: ⓑ (2, ∞)
+Question 3: ⓓ 126
+Question 4: ⓑ strictly increasing on R
+Question 5: ⓐ 80π cm²/s
+Question 6: ⓑ (π/2, π)
+Question 7: ⓐ 2, 3
+Question 8: ⓐ
+Question 9: ⓐ
+Question 10: ⓐ
+Question 11: dr/dt = 3 cm/s [radius of circle increasing uniformly]
+r = 10cm
+Area of circle = πr²
+diffrenciate both side
+dA/dt = 2πr dr/dt
+2 x π x 10 x 3
+30x2xπ
+60π cm³/s
+Question 12: f(x) = 2x² - 3x
+f'(x) = 4x - 3
+x = 3/4
+Strictly increasing = [3/4, ∞)
+Strictly decreasing = (-∞, 3/4]
+Question 13: Radius = 10cm
+Volume of sphere = 4/3 πr³
+dv/dt = 4/3 x π 3r²
+4πr²
+4π x 100
+400π cm³/s
+Question 14: f(x) = Log (Cosx)
+f'(x) = 1/Cosx x sinx
+f'(x) = tanx +
+as tan 0° and tan 90°
+strickly decreases on (0, π/2)
+Question 15: 6y = x³ + 2 [8y=x]
+diff d.w.r.t x
+6 . dy/dx = 3x²
+6 . dy/dx = 3(8y)²
+dy/dx = (3 x 64y²)/6
+dy/dx = 32y²
+Question 16: f(x) = 2x³ - 3x² - 36x + 7
+6x² - 6x - 36
+6(x² - x - 6)
+6(x² + 2x - 3x - 6)
+6[x(x+2) - 3(x+2)]
+6(x-3)(x+2)
+x=3 x=-2
+strickly increasing (-∞, -2) U (3, ∞)
+strickly decreasing (-2, 3)
+Question 17: dx/dt = -5cm/min
+x = 8cm
+dy/dt = 4cm/min
+y = 6cm
+(i) perimeter
+2(x+y)
+2(dx/dt + dy/dt)
+2(-5+4)
+2(-1) = -2cm/min
+(ii) Area = xy
+xy' + yx'
+x dy/dt + y dx/dt
+8(4) + 6(-5)
+32-30
+= 2 cm³/min
+Question 18: dv/dt = 12 cm³/s
+height = 4cm
+h = 1/6 r
+6h=r
+Volume of cone = 1/3 πr²h
+dv/dt x dr/dt = 12
+dv/dr = 12
+12 = 1/3 π 2(6h) 4
+(3 * 12 * 3) / (4 * 2 * π * 6) = h²
+3/π = h
+3/(4π) = h
+(3 * 6 * 3)/(4π * 2) = 9/(2π) cm/s r
+Question 19: f(x) = x³ - 3x² + 4x
+3x² - 6x + 4
+(3x² - 6x + 3) + 1
+3(x² - 2x + 1) + 1
+3(x² - 1x - 1x + 1) + 1
+3[x(x-1) - 1(x-1)] + 1
+3[(x-1)(x-1)] + 1
+x=1
+as f(x) > 0
+function is strinckly increasing
+Question 20: [Diagram of a right-angled triangle with legs x and y, and hypotenuse 5cm]
+dx/dt = 2m/s
+x² + y² = 5²
+2x . dx/dt + 2y . dy/dt = 0
+(-2(x) dx/dt) + 2y dy/dt = 0
+2y dy/dt = -2x dx/dt
+y dy/dt = -2x
+x²+y²=5²
+x²+4²=25
+[x=3]
+4 dy/dt = -2(3)
+dy/dt = -6/4 = -3/2
+dy/dt = -3/2 m/s
+Question 21: f(x) = (x+1)³(x-3)³
+d.w.r.t x
+(x+1)³ d/dx(x-3)³ + d/dx(x+1)³(x-3)³
+(x+1)³ 3(x-3)² + 3(x+1)²(x-3)³
+[x³+1³+3(x)²(1)+3x(1)²] [3(3x)² + 3² + 2x]
+[x³+1+3x²+3x] [9x²+9+2x]
+Question 22: f(x) = sin 3x
+f'(x) = 3cos3x
+x ∈ [0, π/2]
+f'(x) = 3Cos3x
+is strinckly increase one [0, π/3]
+and strickly decrease on [π/5, π]
+[Number line diagram with points 0, π/3, π/5, π marked]
+Question 23: C(x) = 2x² + 15x + 10
+(ii) C'(x) = 4x+15
+4(5)+15
+20+15
+= 35
+(i) 6x+36
+6(5)+36
+35+36 = 71
+(iii) R'(x) = 6x+36
+6(10)+36
+60+36
+96
+C'(x) = 4x+15
+4(10)+15
+40+15
+55
+R(x) - C(x)
+96-55
+= 41
+Question 24: Case study
+P(t) = -t³ + 9t² - 15t + 20
+(i) P'(t) = -3t² + 18t - 15
+(ii) -3(t² - 6t + 5)
+-3(t² - 5t - 1t + 5)
+-3[t(t-5)-1(t-5)]
+-3(t-1)(t-5)
+t=1 t=5
+domain (1,5)
+(iii) strickly increasing (∞, 1) U (5, ∞)
+strickly decrease = (1,5)
+Question 25: Case study
+dv/dt = 3cm³/min
+θ = 30°
+(i) dv/dt = 1/3 πr²h
+3x3/πh = r²
+9/πh = r²
+√(9/πh) = r
+3/√(πh) = r
+(ii) dv/dt = 1/3 πr²h
+dv/dt = 1/3 x 2πrh
+dv/dt = 1/3 x π x 3/√(πh) x h
+dv/dt = (πh/√(πh)) x (√(πh)/√(πh))
+dv/dt = πh(√(πh))/(√(πh))²
+dv/dt = πh√(πh)/πh
+dv/dt = √(πh)
+(iii) dv/dt = 1/3 x 2πr x 2
+√(πh) = 1/3 x 2 x 3/√(πh) x 2 . dy/dt
+(√(πh) x √(πh)) / 4
+πh/4 = dr/dt
