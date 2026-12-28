@@ -471,7 +471,7 @@ function readExtractedAnswerFile(relPath) {
 }
 
 const students = db.prepare(`
-  SELECT s.id, s.roll_no, s.name, s.admitted_subjects_json, s.subjects, b.name AS cls
+  SELECT s.id, s.batch_id, s.roll_no, s.name, s.admitted_subjects_json, s.subjects, b.name AS cls
   FROM students s
   JOIN batches b ON b.id = s.batch_id
   WHERE s.status = 'active' AND COALESCE(s.app_access_enabled, 1) = 1
@@ -502,7 +502,8 @@ const hasScheduledTestsTbl = Boolean(
 );
 const scheduledTestsStmt = hasScheduledTestsTbl
   ? db.prepare(`
-      SELECT id, class_tab, subject, chapters_json, title, test_date, test_time, max_marks, test_mode, notes, status
+      SELECT id, linked_test_id, class_tab, subject, chapters_json, title, test_date, test_time, max_marks, test_mode, notes, status,
+             COALESCE(mcq_slug, '') AS mcq_slug, COALESCE(mcq_url, '') AS mcq_url
       FROM scheduled_tests
       WHERE batch_id = ? AND status = 'scheduled'
       ORDER BY test_date ASC, id DESC
@@ -1106,6 +1107,18 @@ for (const s of students) {
     overall: classRank || null,
   };
 
+  const computeUnlockAtIso = (testDate, testTime = '') => {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(testDate || ''))) return '';
+    const m = String(testTime || '').trim().match(/(\d{1,2}):(\d{2})\s*(am|pm)?/i);
+    if (!m) return `${testDate}T00:00:00+05:30`;
+    let hh = Number(m[1]);
+    const mm = Number(m[2]);
+    const ap = (m[3] || '').toLowerCase();
+    if (ap === 'pm' && hh < 12) hh += 12;
+    if (ap === 'am' && hh === 12) hh = 0;
+    return `${testDate}T${String(Math.max(0, Math.min(23, hh))).padStart(2, '0')}:${String(Math.max(0, Math.min(59, mm))).padStart(2, '0')}:00+05:30`;
+  };
+
   const scheduledTests = scheduledTestsStmt
     ? scheduledTestsStmt.all(s.batch_id).map((st) => ({
         id: st.id,
@@ -1118,6 +1131,9 @@ for (const s of students) {
         time: st.test_time || '',
         maxMarks: st.max_marks,
         mode: st.test_mode === 'online_mcq' ? 'Online MCQ' : 'Offline',
+        mcqSlug: st.mcq_slug || '',
+        mcqUrl: st.mcq_url || '',
+        unlockAtIso: computeUnlockAtIso(st.test_date, st.test_time),
         notes: st.notes || '',
         status: st.status,
       }))
