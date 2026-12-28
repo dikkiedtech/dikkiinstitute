@@ -1135,6 +1135,97 @@ export default function App() {
                             )}
                           </button>
                         )}
+
+                        {/* Today's Test & Upcoming Tests (Synced from Schedule Test) */}
+                        {(() => {
+                          const nowD = new Date();
+                          const todayKey = `${nowD.getFullYear()}-${String(nowD.getMonth() + 1).padStart(2, '0')}-${String(nowD.getDate()).padStart(2, '0')}`;
+                          const enrolled = Array.isArray(hubReport?.subjects)
+                            ? hubReport.subjects.map((x) => String(x || '').toLowerCase())
+                            : [];
+                          const schedList = (Array.isArray(hubReport?.scheduledTests) ? hubReport.scheduledTests : [])
+                            .filter((t) => {
+                              const st = String(t.status || 'scheduled').toLowerCase();
+                              if (st === 'cancelled' || st === 'completed') return false;
+                              if (!t.date || t.date < todayKey) return false;
+                              if (enrolled.length > 0 && t.subject) {
+                                const tSub = String(t.subject).toLowerCase();
+                                const matches = enrolled.some((es) => es === tSub || es.includes(tSub) || tSub.includes(es));
+                                if (!matches) return false;
+                              }
+                              return true;
+                            })
+                            .sort((a, b) => String(a.date).localeCompare(String(b.date)));
+
+                          if (schedList.length === 0) return null;
+                          const todaysTests = schedList.filter((t) => t.date === todayKey);
+                          const upcomingTests = schedList.filter((t) => t.date > todayKey).slice(0, 4);
+
+                          const renderSchedCard = (t, isToday) => (
+                            <div
+                              key={`st-${t.id || `${t.date}-${t.title}`}`}
+                              className={`rounded-2xl border p-3 sm:p-3.5 space-y-1.5 ${
+                                isToday
+                                  ? 'bg-gradient-to-br from-amber-50 to-orange-50/60 border-amber-300 shadow-xs'
+                                  : 'bg-white border-indigo-200/80'
+                              }`}
+                            >
+                              <div className="flex flex-wrap items-center justify-between gap-1.5">
+                                <div className="flex flex-wrap items-center gap-1.5">
+                                  <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wide ${
+                                    isToday ? 'bg-amber-600 text-white' : 'bg-indigo-100 text-indigo-800'
+                                  }`}>
+                                    {isToday ? "Today's Test" : fmtShortDate(t.date)}
+                                  </span>
+                                  {t.subject && (
+                                    <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white border border-slate-200 text-slate-700">
+                                      {t.subject}
+                                    </span>
+                                  )}
+                                  {t.mode && (
+                                    <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-600">
+                                      {t.mode}
+                                    </span>
+                                  )}
+                                </div>
+                                <span className="text-[10.5px] font-extrabold text-slate-700 tabular-nums">
+                                  {t.time ? `${t.time} · ` : ''}{t.maxMarks ? `${t.maxMarks} Marks` : ''}
+                                </span>
+                              </div>
+                              <div className="text-xs sm:text-sm font-extrabold text-slate-900 leading-snug">
+                                {t.title}
+                              </div>
+                              {Array.isArray(t.chapters) && t.chapters.length > 0 && (
+                                <div className="text-[11px] text-slate-600 leading-snug">
+                                  <strong className="text-slate-800">Chapters:</strong> {t.chapters.join(', ')}
+                                </div>
+                              )}
+                              {t.notes && (
+                                <div className="text-[11px] text-indigo-900 bg-indigo-50/70 border border-indigo-100 rounded-lg px-2.5 py-1 leading-snug">
+                                  {t.notes}
+                                </div>
+                              )}
+                            </div>
+                          );
+
+                          return (
+                            <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-3 sm:p-4 space-y-2.5">
+                              <div className="flex items-center justify-between gap-2">
+                                <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-slate-800">
+                                  <Calendar className="w-3.5 h-3.5 text-indigo-600" />
+                                  {todaysTests.length > 0 ? "Today's Test & Upcoming Tests" : 'Upcoming Tests'}
+                                </span>
+                                <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-white border border-slate-200 text-slate-600">
+                                  {schedList.length} Scheduled
+                                </span>
+                              </div>
+                              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                {todaysTests.map((t) => renderSchedCard(t, true))}
+                                {upcomingTests.map((t) => renderSchedCard(t, false))}
+                              </div>
+                            </div>
+                          );
+                        })()}
                       </div>
                     );
                   })()}
