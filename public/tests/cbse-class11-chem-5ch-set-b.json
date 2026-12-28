@@ -1,0 +1,845 @@
+{
+  "id": "cbse-class11-chem-5ch-set-b",
+  "institute": "DIKKI INSTITUTE",
+  "title": "Class 11 Chemistry — 5 Chapters (CBSE 2026–27, Set B)",
+  "subtitle": "Some Basic Concepts • Atom • Periodicity • Chemical Bonding • Thermodynamics",
+  "examType": "CBSE / School Practice",
+  "classLevel": "Class 11",
+  "subject": "Chemistry",
+  "config": {
+    "timeMinutes": 120,
+    "positiveMarks": 4,
+    "negativeMarks": 0,
+    "allowInstantCheck": false,
+    "requireStudentInfo": true
+  },
+  "topics": [
+    {
+      "id": 1,
+      "short": "T1",
+      "name": "Some Basic Concepts"
+    },
+    {
+      "id": 2,
+      "short": "T2",
+      "name": "Structure of Atom"
+    },
+    {
+      "id": 3,
+      "short": "T3",
+      "name": "Classification of Elements"
+    },
+    {
+      "id": 4,
+      "short": "T4",
+      "name": "Chemical Bonding"
+    },
+    {
+      "id": 5,
+      "short": "T5",
+      "name": "Thermodynamics"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "topic": "Some Basic Concepts",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "How many **significant figures** are present in the measurement `$0.004050\\text{ g}$`?",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$6$"
+      ],
+      "correct": 2,
+      "explanation": "Leading zeros (`0.00`) are not significant, while the captive zero between `4` and `5` and the trailing zero after the decimal point (`0`) **are** significant. Hence `4, 0, 5, 0` give **4 significant figures**."
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "topic": "Some Basic Concepts",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "What is the **molarity** of an aqueous solution containing `$4.9\\text{ g}$` of `$\\text{H}_2\\text{SO}_4$` (molar mass `$= 98\\text{ g mol}^{-1}$`) dissolved in `$250\\text{ mL}$` of solution?",
+      "options": [
+        "$0.10\\text{ M}$",
+        "$0.20\\text{ M}$",
+        "$0.40\\text{ M}$",
+        "$0.50\\text{ M}$"
+      ],
+      "correct": 1,
+      "explanation": "**Given:** $m = 4.9\\text{ g}$, $M = 98\\text{ g mol}^{-1}$, $V = 250\\text{ mL} = 0.25\\text{ L}$.\\n**Moles:** $n = \\dfrac{4.9}{98} = 0.05\\text{ mol}$.\\n**Molarity:** $M = \\dfrac{n}{V} = \\dfrac{0.05}{0.25} = \\mathbf{0.20\\text{ M}}$."
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "topic": "Some Basic Concepts",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 Competency",
+      "text": "For the reaction `$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g)$`, if `$2.8\\text{ g}$` of `$\\text{N}_2$` reacts with `$0.8\\text{ g}$` of `$\\text{H}_2$`, the **limiting reagent** and maximum mass of `$\\text{NH}_3$` formed are:",
+      "options": [
+        "$\\text{H}_2$, $3.4\\text{ g}$",
+        "$\\text{N}_2$, $3.4\\text{ g}$",
+        "$\\text{N}_2$, $6.8\\text{ g}$",
+        "$\\text{H}_2$, $4.5\\text{ g}$"
+      ],
+      "correct": 1,
+      "explanation": "Moles of $\\text{N}_2 = \\dfrac{2.8}{28} = 0.1\\text{ mol}$. Moles of $\\text{H}_2 = \\dfrac{0.8}{2} = 0.4\\text{ mol}$.\\n$0.1\\text{ mol } \\text{N}_2$ requires $0.3\\text{ mol } \\text{H}_2$ (available: $0.4\\text{ mol}$). So **$\\text{N}_2$ is the limiting reagent**.\\nMoles of $\\text{NH}_3 = 2 \\times 0.1 = 0.2\\text{ mol} \\Rightarrow m = 0.2 \\times 17 = \\mathbf{3.4\\text{ g}}$."
+    },
+    {
+      "id": 4,
+      "topicId": 1,
+      "topic": "Some Basic Concepts",
+      "difficulty": "Medium",
+      "pyqTag": "NCERT Exemplar Pattern",
+      "text": "An organic compound contains `$40\\%$` C, `$6.67\\%$` H, and `$53.33\\%$` O by mass. What is its **empirical formula**?",
+      "options": [
+        "$\\text{CH}_4\\text{O}$",
+        "$\\text{C}_2\\text{H}_4\\text{O}_2$",
+        "$\\text{CH}_2\\text{O}$",
+        "$\\text{CHO}$"
+      ],
+      "correct": 2,
+      "explanation": "Moles ratio: $\\text{C} = \\dfrac{40}{12} = 3.33$, $\\text{H} = \\dfrac{6.67}{1} = 6.67$, $\\text{O} = \\dfrac{53.33}{16} = 3.33$.\\nDividing by the smallest ($3.33$) gives $1 : 2 : 1 \\Rightarrow$ **$\\text{CH}_2\\text{O}$**."
+    },
+    {
+      "id": 5,
+      "topicId": 1,
+      "topic": "Some Basic Concepts",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Calculate the number of **molecules** present in `$4.5\\text{ g}$` of water (`$\\text{H}_2\\text{O}$`, `$M = 18\\text{ g mol}^{-1}$`).",
+      "options": [
+        "$1.505 \\times 10^{23}$",
+        "$3.011 \\times 10^{23}$",
+        "$6.022 \\times 10^{23}$",
+        "$1.204 \\times 10^{24}$"
+      ],
+      "correct": 0,
+      "explanation": "Moles of water $= \\dfrac{4.5}{18} = 0.25\\text{ mol}$.\\nNumber of molecules $= 0.25 \\times 6.022 \\times 10^{23} = \\mathbf{1.505 \\times 10^{23}}$."
+    },
+    {
+      "id": 6,
+      "topicId": 1,
+      "topic": "Some Basic Concepts",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Find the **molality** of a solution prepared by dissolving `$18\\text{ g}$` of glucose (`$\\text{C}_6\\text{H}_{12}\\text{O}_6$`, `$M = 180\\text{ g mol}^{-1}$`) in `$500\\text{ g}$` of pure water.",
+      "options": [
+        "$0.10\\text{ m}$",
+        "$0.20\\text{ m}$",
+        "$0.40\\text{ m}$",
+        "$0.50\\text{ m}$"
+      ],
+      "correct": 1,
+      "explanation": "Moles of glucose $= \\dfrac{18}{180} = 0.1\\text{ mol}$. Mass of solvent $= 500\\text{ g} = 0.5\\text{ kg}$.\\n**Molality** $m = \\dfrac{0.1}{0.5} = \\mathbf{0.20\\text{ m}}$."
+    },
+    {
+      "id": 7,
+      "topicId": 1,
+      "topic": "Some Basic Concepts",
+      "difficulty": "Medium",
+      "pyqTag": "NCERT Exemplar Pattern",
+      "text": "The total number of **electrons** present in `$1.8\\text{ g}$` of water (`$\\text{H}_2\\text{O}$`) is:",
+      "options": [
+        "$6.022 \\times 10^{22}$",
+        "$1.204 \\times 10^{23}$",
+        "$6.022 \\times 10^{23}$",
+        "$1.806 \\times 10^{24}$"
+      ],
+      "correct": 2,
+      "explanation": "Moles of $\\text{H}_2\\text{O} = \\dfrac{1.8}{18} = 0.1\\text{ mol}$. Each molecule has $2(1)+8 = 10$ electrons.\\nTotal moles of electrons $= 0.1 \\times 10 = 1\\text{ mol} = \\mathbf{6.022 \\times 10^{23}}$."
+    },
+    {
+      "id": 8,
+      "topicId": 1,
+      "topic": "Some Basic Concepts",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which concentration term is **temperature-independent**?",
+      "options": [
+        "Molarity ($M$)",
+        "Normality ($N$)",
+        "Molality ($m$)",
+        "Volume percentage ($v/V$)"
+      ],
+      "correct": 2,
+      "explanation": "**Molality** depends only on **moles of solute** and **mass of solvent** (both independent of temperature), unlike molarity/normality which depend on volume."
+    },
+    {
+      "id": 9,
+      "topicId": 1,
+      "topic": "Some Basic Concepts",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "What is the **mass percentage of sulphur** in `$\\text{SO}_2$` (atomic mass: S `$= 32$`, O `$= 16$`)?",
+      "options": [
+        "$25\\%$",
+        "$33.3\\%$",
+        "$50\\%$",
+        "$66.7\\%$"
+      ],
+      "correct": 2,
+      "explanation": "Molar mass of $\\text{SO}_2 = 32 + 2(16) = 64\\text{ g mol}^{-1}$.\\n$\\%\\text{ S} = \\dfrac{32}{64} \\times 100 = \\mathbf{50\\%}$."
+    },
+    {
+      "id": 10,
+      "topicId": 1,
+      "topic": "Some Basic Concepts",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Assertion–Reason",
+      "text": "**Assertion (A):** One mole of `$\\text{SO}_2$` and one mole of `$\\text{CO}_2$` occupy the same volume at STP.\\n**Reason (R):** Equal volumes of all gases under identical temperature and pressure contain an equal number of molecules (Avogadro's Law).",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correct": 0,
+      "explanation": "By **Avogadro's Law**, $1\\text{ mol}$ of any ideal gas at STP occupies the same molar volume ($22.4\\text{ L}$ at $273\\text{ K}, 1\\text{ atm}$). Both A and R are true and R correctly explains A."
+    },
+    {
+      "id": 11,
+      "topicId": 2,
+      "topic": "Structure of Atom",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Using Bohr's model (`$r_n = 52.9\\,\\dfrac{n^2}{Z}\\text{ pm}$`), what is the radius of the **second orbit (`$n=2$`) of `$\\text{He}^+$` (`$Z=2$`)**?",
+      "options": [
+        "$26.45\\text{ pm}$",
+        "$52.9\\text{ pm}$",
+        "$105.8\\text{ pm}$",
+        "$211.6\\text{ pm}$"
+      ],
+      "correct": 2,
+      "explanation": "$r_2(\\text{He}^+) = 52.9 \\times \\dfrac{2^2}{2} = 52.9 \\times 2 = \\mathbf{105.8\\text{ pm}}$."
+    },
+    {
+      "id": 12,
+      "topicId": 2,
+      "topic": "Structure of Atom",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "What is the **energy of an electron** in the `$n = 2$` state of `$\\text{He}^+$` (`$Z = 2$`)?",
+      "options": [
+        "$-3.4\\text{ eV}$",
+        "$-6.8\\text{ eV}$",
+        "$-13.6\\text{ eV}$",
+        "$-54.4\\text{ eV}$"
+      ],
+      "correct": 2,
+      "explanation": "$E_n = -13.6\\,\\dfrac{Z^2}{n^2}\\text{ eV} = -13.6 \\times \\dfrac{4}{4} = \\mathbf{-13.6\\text{ eV}}$."
+    },
+    {
+      "id": 13,
+      "topicId": 2,
+      "topic": "Structure of Atom",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which set of quantum numbers (`$n, l, m_l, m_s$`) is **NOT permissible** for an electron in an atom?",
+      "options": [
+        "$(3, 2, -2, +\\frac{1}{2})$",
+        "$(4, 1, 0, -\\frac{1}{2})$",
+        "$(2, 2, 0, +\\frac{1}{2})$",
+        "$(3, 0, 0, -\\frac{1}{2})$"
+      ],
+      "correct": 2,
+      "explanation": "For a given principal quantum number $n$, $l$ can only take values $0, 1, \\dots, (n-1)$. For $n = 2$, $l = 2$ is **impossible**."
+    },
+    {
+      "id": 14,
+      "topicId": 2,
+      "topic": "Structure of Atom",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "The number of **radial nodes** and **angular nodes** in a `$4p$` orbital are respectively:",
+      "options": [
+        "$2, 1$",
+        "$1, 2$",
+        "$3, 1$",
+        "$2, 0$"
+      ],
+      "correct": 0,
+      "explanation": "For $4p$: $n = 4, l = 1$.\\nRadial nodes $= n - l - 1 = 4 - 1 - 1 = \\mathbf{2}$.\\nAngular nodes $= l = \\mathbf{1}$."
+    },
+    {
+      "id": 15,
+      "topicId": 2,
+      "topic": "Structure of Atom",
+      "difficulty": "Medium",
+      "pyqTag": "NCERT Exemplar Pattern",
+      "text": "According to **de Broglie's relation**, the wavelength associated with a ball of mass `$100\\text{ g}$` moving at `$10\\text{ m s}^{-1}$` (`$h = 6.626 \\times 10^{-34}\\text{ J s}$`) is:",
+      "options": [
+        "$6.626 \\times 10^{-33}\\text{ m}$",
+        "$6.626 \\times 10^{-34}\\text{ m}$",
+        "$6.626 \\times 10^{-35}\\text{ m}$",
+        "$6.626 \\times 10^{-32}\\text{ m}$"
+      ],
+      "correct": 1,
+      "explanation": "Mass $m = 100\\text{ g} = 0.1\\text{ kg}$, velocity $v = 10\\text{ m s}^{-1} \\Rightarrow mv = 1.0\\text{ kg m s}^{-1}$.\\n$\\lambda = \\dfrac{h}{mv} = \\dfrac{6.626 \\times 10^{-34}}{1.0} = \\mathbf{6.626 \\times 10^{-34}\\text{ m}}$."
+    },
+    {
+      "id": 16,
+      "topicId": 2,
+      "topic": "Structure of Atom",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which rule explains why the three `$2p$` electrons in nitrogen (`$Z = 7$`) remain **unpaired with parallel spins**?",
+      "options": [
+        "Aufbau Principle",
+        "Pauli Exclusion Principle",
+        "Hund's Rule of Maximum Multiplicity",
+        "Heisenberg Uncertainty Principle"
+      ],
+      "correct": 2,
+      "explanation": "**Hund's Rule** states that pairing in degenerate orbitals ($p, d, f$) does not begin until each orbital is singly occupied with parallel spins."
+    },
+    {
+      "id": 17,
+      "topicId": 2,
+      "topic": "Structure of Atom",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "The **ground-state electronic configuration** of chromium (`$\\text{Cr}, Z = 24$`) is:",
+      "options": [
+        "$[\\text{Ar}]\\,3d^4 4s^2$",
+        "$[\\text{Ar}]\\,3d^5 4s^1$",
+        "$[\\text{Ar}]\\,3d^6 4s^0$",
+        "$[\\text{Ar}]\\,3d^3 4s^2 4p^1$"
+      ],
+      "correct": 1,
+      "explanation": "A **half-filled $3d^5$ subshell** offers extra stability due to symmetry and maximum exchange energy. Hence $\\text{Cr}$ is **$[\\text{Ar}]\\,3d^5 4s^1$**."
+    },
+    {
+      "id": 18,
+      "topicId": 2,
+      "topic": "Structure of Atom",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which spectral series of the hydrogen atom lies in the **visible region** of the electromagnetic spectrum?",
+      "options": [
+        "Lyman series",
+        "Balmer series",
+        "Paschen series",
+        "Brackett series"
+      ],
+      "correct": 1,
+      "explanation": "Transitions ending at $n_1 = 2$ constitute the **Balmer series**, which lies in the visible region."
+    },
+    {
+      "id": 19,
+      "topicId": 2,
+      "topic": "Structure of Atom",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which of the following is the correct mathematical form of **Heisenberg's Uncertainty Principle**?",
+      "options": [
+        "$\\Delta x \\cdot \\Delta p \\ge \\dfrac{h}{4\\pi}$",
+        "$\\Delta x \\cdot \\Delta p \\le \\dfrac{h}{2\\pi}$",
+        "$\\Delta x \\cdot \\Delta v = \\dfrac{h}{4\\pi m}$",
+        "$\\Delta x \\cdot \\Delta p = h$"
+      ],
+      "correct": 0,
+      "explanation": "It is impossible to determine simultaneously the exact position and momentum: **$\\Delta x \\cdot \\Delta p \\ge \\dfrac{h}{4\\pi}$**."
+    },
+    {
+      "id": 20,
+      "topicId": 2,
+      "topic": "Structure of Atom",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 Competency",
+      "text": "Arrange the subshells **`$4s, 3d, 4p, 5s$`** in **increasing order of energy** using the **`$(n + l)$` rule**:",
+      "options": [
+        "$3d < 4s < 4p < 5s$",
+        "$4s < 3d < 4p < 5s$",
+        "$4s < 4p < 3d < 5s$",
+        "$3d < 4p < 4s < 5s$"
+      ],
+      "correct": 1,
+      "explanation": "$(n+l)$ values: $4s = 4+0 = 4$; $3d = 3+2 = 5$; $4p = 4+1 = 5$; $5s = 5+0 = 5$. When $(n+l)$ is equal, lower $n$ fills first $\\Rightarrow$ **$4s < 3d < 4p < 5s$**."
+    },
+    {
+      "id": 21,
+      "topicId": 3,
+      "topic": "Classification of Elements",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which of the following represents the correct order of **first ionisation enthalpy (`$\\Delta_i H_1$`)** for Period 2 elements?",
+      "options": [
+        "$\\text{B} < \\text{Be} < \\text{O} < \\text{N}$",
+        "$\\text{Be} < \\text{B} < \\text{N} < \\text{O}$",
+        "$\\text{B} < \\text{Be} < \\text{N} < \\text{O}$",
+        "$\\text{Be} < \\text{B} < \\text{O} < \\text{N}$"
+      ],
+      "correct": 0,
+      "explanation": "$\text{Be}$ ($2s^2$, fully filled) $>$ $\text{B}$ ($2s^2 2p^1$), and $\text{N}$ ($2p^3$, half-filled) $>$ $\text{O}$ ($2p^4$). Hence **$\\text{B} < \\text{Be} < \\text{O} < \\text{N}$**."
+    },
+    {
+      "id": 22,
+      "topicId": 3,
+      "topic": "Classification of Elements",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Which element has the **most negative electron gain enthalpy** (`$\\Delta_{eg} H$`) in the entire periodic table?",
+      "options": [
+        "Fluorine ($\\text{F}$)",
+        "Chlorine ($\\text{Cl}$)",
+        "Oxygen ($\\text{O}$)",
+        "Sulphur ($\\text{S}$)"
+      ],
+      "correct": 1,
+      "explanation": "Due to **compact size and strong inter-electronic repulsion** in fluorine's $2p$ subshell, **chlorine ($\\text{Cl}$)** has the most negative $\\Delta_{eg} H$."
+    },
+    {
+      "id": 23,
+      "topicId": 3,
+      "topic": "Classification of Elements",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Arrange the **isoelectronic species** `$\\text{N}^{3-}, \\text{O}^{2-}, \\text{F}^{-}, \\text{Na}^{+}, \\text{Mg}^{2+}$` in **increasing order of ionic radius**:",
+      "options": [
+        "$\\text{N}^{3-} < \\text{O}^{2-} < \\text{F}^- < \\text{Na}^+ < \\text{Mg}^{2+}$",
+        "$\\text{Mg}^{2+} < \\text{Na}^+ < \\text{F}^- < \\text{O}^{2-} < \\text{N}^{3-}$",
+        "$\\text{F}^- < \\text{O}^{2-} < \\text{N}^{3-} < \\text{Mg}^{2+} < \\text{Na}^+$",
+        "$\\text{Na}^+ < \\text{Mg}^{2+} < \\text{F}^- < \\text{O}^{2-} < \\text{N}^{3-}$"
+      ],
+      "correct": 1,
+      "explanation": "All five ions have $10$ electrons. Higher nuclear charge ($Z$) pulls electrons closer $\\Rightarrow$ **$\\text{Mg}^{2+} < \\text{Na}^+ < \\text{F}^- < \\text{O}^{2-} < \\text{N}^{3-}$**."
+    },
+    {
+      "id": 24,
+      "topicId": 3,
+      "topic": "Classification of Elements",
+      "difficulty": "Easy",
+      "pyqTag": "NCERT Board Pattern",
+      "text": "Which pair shows **amphoteric oxide** behaviour?",
+      "options": [
+        "$\\text{Na}_2\\text{O}$ and $\\text{CaO}$",
+        "$\\text{Al}_2\\text{O}_3$ and $\\text{As}_2\\text{O}_3$",
+        "$\\text{CO}_2$ and $\\text{SO}_3$",
+        "$\\text{CO}$ and $\\text{NO}$"
+      ],
+      "correct": 1,
+      "explanation": "**$\\text{Al}_2\\text{O}_3$** and **$\\text{As}_2\\text{O}_3$** (also $\\text{ZnO}$) react with both acids and bases, so they are amphoteric."
+    },
+    {
+      "id": 25,
+      "topicId": 3,
+      "topic": "Classification of Elements",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "What is the **IUPAC name and symbol** for the element with atomic number **`$Z = 114$`**?",
+      "options": [
+        "Ununquadium ($\\text{Uuq}$)",
+        "Ununbium ($\\text{Uub}$)",
+        "Ununpentium ($\\text{Uup}$)",
+        "Ununtrium ($\\text{Uut}$)"
+      ],
+      "correct": 0,
+      "explanation": "`1 = un`, `1 = un`, `4 = quad` + `-ium` $\\Rightarrow$ **Ununquadium (`Uuq`)** (officially Flerovium, Fl)."
+    },
+    {
+      "id": 26,
+      "topicId": 3,
+      "topic": "Classification of Elements",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which element has the **diagonal relationship** with **beryllium (`$\\text{Be}$`)**?",
+      "options": [
+        "Magnesium ($\\text{Mg}$)",
+        "Aluminium ($\\text{Al}$)",
+        "Silicon ($\\text{Si}$)",
+        "Boron ($\\text{B}$)"
+      ],
+      "correct": 1,
+      "explanation": "**$\\text{Be}$** (Period 2, Group 2) shows a diagonal relationship with **$\\text{Al}$** (Period 3, Group 13) due to similar charge/radius ratio."
+    },
+    {
+      "id": 27,
+      "topicId": 3,
+      "topic": "Classification of Elements",
+      "difficulty": "Medium",
+      "pyqTag": "NCERT Exemplar Pattern",
+      "text": "In the modern periodic table, the **general outer electronic configuration of d-block elements** is:",
+      "options": [
+        "$(n-1)d^{1-10} ns^{0-2}$",
+        "$(n-2)f^{1-14}(n-1)d^{0-1} ns^2$",
+        "$ns^2 np^{1-6}$",
+        "$ns^{1-2}$"
+      ],
+      "correct": 0,
+      "explanation": "Transition ($d$-block) elements fill the penultimate $(n-1)d$ subshell: **$(n-1)d^{1-10} ns^{0-2}$**."
+    },
+    {
+      "id": 28,
+      "topicId": 3,
+      "topic": "Classification of Elements",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which of the following is a **neutral oxide**?",
+      "options": [
+        "$\\text{NO}_2$",
+        "$\\text{N}_2\\text{O}$",
+        "$\\text{SO}_2$",
+        "$\\text{P}_4\\text{O}_{10}$"
+      ],
+      "correct": 1,
+      "explanation": "**$\\text{CO}, \\text{NO},$ and $\\text{N}_2\\text{O}$** are neutral oxides (neither acidic nor basic)."
+    },
+    {
+      "id": 29,
+      "topicId": 3,
+      "topic": "Classification of Elements",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Statement I/II",
+      "text": "**Statement I:** Across a period from left to right, atomic radius generally decreases.\\n**Statement II:** Electrons are added to the same principal shell while nuclear charge increases.",
+      "options": [
+        "Both Statement I and II are true",
+        "Both Statement I and II are false",
+        "Statement I is true, Statement II is false",
+        "Statement I is false, Statement II is true"
+      ],
+      "correct": 0,
+      "explanation": "Adding electrons to the same shell gives weak shielding against increasing $Z_{\\text{eff}}$, pulling the outer shell inward. Both statements are **true**."
+    },
+    {
+      "id": 30,
+      "topicId": 3,
+      "topic": "Classification of Elements",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which element is the **most electronegative** on the Pauling scale?",
+      "options": [
+        "Oxygen ($\\text{O}$)",
+        "Chlorine ($\\text{Cl}$)",
+        "Fluorine ($\\text{F}$)",
+        "Nitrogen ($\\text{N}$)"
+      ],
+      "correct": 2,
+      "explanation": "**Fluorine ($\\text{F}$)** has the highest electronegativity (**$4.0$** on the Pauling scale)."
+    },
+    {
+      "id": 31,
+      "topicId": 4,
+      "topic": "Chemical Bonding",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "According to **VSEPR theory**, what is the molecular geometry (shape) of **`$\\text{SF}_4$`**?",
+      "options": [
+        "Tetrahedral",
+        "Square planar",
+        "See-saw",
+        "Trigonal pyramidal"
+      ],
+      "correct": 2,
+      "explanation": "$\\text{SF}_4$ has $4$ bond pairs + $1$ lone pair ($sp^3d$ hybridisation). The lone pair occupies an equatorial position, giving a **see-saw** shape."
+    },
+    {
+      "id": 32,
+      "topicId": 4,
+      "topic": "Chemical Bonding",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Using **Molecular Orbital Theory (MOT)**, arrange **`$\\text{O}_2, \\text{O}_2^+, \\text{O}_2^-$`** in increasing order of **bond order**:",
+      "options": [
+        "$\\text{O}_2^+ < \\text{O}_2 < \\text{O}_2^-$",
+        "$\\text{O}_2^- < \\text{O}_2 < \\text{O}_2^+$",
+        "$\\text{O}_2 < \\text{O}_2^- < \\text{O}_2^+$",
+        "$\\text{O}_2^- < \\text{O}_2^+ < \\text{O}_2$"
+      ],
+      "correct": 1,
+      "explanation": "Bond orders: $\\text{O}_2^- = \\dfrac{10-7}{2} = 1.5$; $\\text{O}_2 = \\dfrac{10-6}{2} = 2.0$; $\\text{O}_2^+ = \\dfrac{10-5}{2} = 2.5$. Hence **$\\text{O}_2^- < \\text{O}_2 < \\text{O}_2^+$**."
+    },
+    {
+      "id": 33,
+      "topicId": 4,
+      "topic": "Chemical Bonding",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which of the following molecules has **zero net dipole moment (`$\\mu = 0$`)**?",
+      "options": [
+        "$\\text{NH}_3$",
+        "$\\text{H}_2\\text{O}$",
+        "$\\text{BF}_3$",
+        "$\\text{SO}_2$"
+      ],
+      "correct": 2,
+      "explanation": "**$\\text{BF}_3$** is symmetrical trigonal planar ($120^\\circ$), so the three $\\text{B–F}$ bond dipoles cancel exactly to give **$\\mu = 0$**."
+    },
+    {
+      "id": 34,
+      "topicId": 4,
+      "topic": "Chemical Bonding",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "The hybridisation of the central carbon atoms in **ethyne (`$\\text{HC}\\equiv\\text{CH}$`)** and **ethene (`$\\text{H}_2\\text{C}=\\text{CH}_2$`)** are respectively:",
+      "options": [
+        "$sp^2$ and $sp^3$",
+        "$sp$ and $sp^2$",
+        "$sp^3$ and $sp$",
+        "$sp$ and $sp^3$"
+      ],
+      "correct": 1,
+      "explanation": "Ethyne (linear, $180^\\circ$) has **$sp$** hybridisation; ethene (trigonal planar, $120^\\circ$) has **$sp^2$** hybridisation."
+    },
+    {
+      "id": 35,
+      "topicId": 4,
+      "topic": "Chemical Bonding",
+      "difficulty": "Easy",
+      "pyqTag": "NCERT Exemplar Pattern",
+      "text": "Which species is **paramagnetic** according to MOT?",
+      "options": [
+        "$\\text{N}_2$",
+        "$\\text{CO}$",
+        "$\\text{O}_2$",
+        "$\\text{F}_2$"
+      ],
+      "correct": 2,
+      "explanation": "**$\\text{O}_2$** has **2 unpaired electrons** in degenerate $\\pi^*2p_x$ and $\\pi^*2p_y$ antibonding orbitals, making it paramagnetic."
+    },
+    {
+      "id": 36,
+      "topicId": 4,
+      "topic": "Chemical Bonding",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which type of **hydrogen bonding** exists in **ortho-nitrophenol**?",
+      "options": [
+        "Intermolecular H-bonding",
+        "Intramolecular H-bonding",
+        "No H-bonding",
+        "Ionic bonding"
+      ],
+      "correct": 1,
+      "explanation": "In *o*-nitrophenol, the $-\\text{OH}$ and $-\\text{NO}_2$ groups are adjacent, forming **intramolecular H-bonding** (making it more volatile than the *para* isomer)."
+    },
+    {
+      "id": 37,
+      "topicId": 4,
+      "topic": "Chemical Bonding",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "How many **`$\\sigma$` (sigma) and `$\\pi$` (pi) bonds** are present in a molecule of **benzene (`$\\text{C}_6\\text{H}_6$`)**?",
+      "options": [
+        "$6\\sigma, 3\\pi$",
+        "$12\\sigma, 3\\pi$",
+        "$12\\sigma, 6\\pi$",
+        "$9\\sigma, 3\\pi$"
+      ],
+      "correct": 1,
+      "explanation": "Benzene has $6\\text{ C–C }\\sigma$ bonds + $6\\text{ C–H }\\sigma$ bonds = **$12\\sigma$ bonds**, and $3$ alternating $\\text{C=C}$ double bonds give **$3\\pi$ bonds**."
+    },
+    {
+      "id": 38,
+      "topicId": 4,
+      "topic": "Chemical Bonding",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 Competency",
+      "text": "According to **Fajans' rules**, which of the following compounds has the **highest covalent character**?",
+      "options": [
+        "$\\text{NaCl}$",
+        "$\\text{MgCl}_2$",
+        "$\\text{AlCl}_3$",
+        "$\\text{KCl}$"
+      ],
+      "correct": 2,
+      "explanation": "Smaller cation size and higher positive charge increase polarising power. $\\text{Al}^{3+}$ polarises $\\text{Cl}^-$ strongly, giving **$\\text{AlCl}_3$** the highest covalent character."
+    },
+    {
+      "id": 39,
+      "topicId": 4,
+      "topic": "Chemical Bonding",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "The **H–O–H bond angle** in water (`$\\approx 104.5^\\circ$`) is smaller than the **H–N–H bond angle** in ammonia (`$\\approx 107^\\circ$`) because:",
+      "options": [
+        "Oxygen is larger than nitrogen",
+        "Water has 2 lone pairs causing stronger lp–lp repulsion",
+        "Ammonia has 2 lone pairs",
+        "Water is linear"
+      ],
+      "correct": 1,
+      "explanation": "VSEPR repulsion order: $\\text{lp–lp} > \\text{lp–bp} > \\text{bp–bp}$. Water's **2 lone pairs** compress the bond angle more than ammonia's 1 lone pair."
+    },
+    {
+      "id": 40,
+      "topicId": 4,
+      "topic": "Chemical Bonding",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "What is the **formal charge** on the **central oxygen atom** in ozone (`$\\text{O}=\\text{O}^+-\\text{O}^-$`)?",
+      "options": [
+        "$-1$",
+        "$0$",
+        "$+1$",
+        "$+2$"
+      ],
+      "correct": 2,
+      "explanation": "$\\text{FC} = V - L - \\dfrac{B}{2} = 6 - 2 - \\dfrac{6}{2} = \\mathbf{+1}$."
+    },
+    {
+      "id": 41,
+      "topicId": 5,
+      "topic": "Thermodynamics",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "A system absorbs **`$500\\text{ J}$` of heat** and performs **`$200\\text{ J}$` of work** on the surroundings. What is the change in **internal energy (`$\\Delta U$`)**?",
+      "options": [
+        "$+700\\text{ J}$",
+        "$+300\\text{ J}$",
+        "$-300\\text{ J}$",
+        "$-700\\text{ J}$"
+      ],
+      "correct": 1,
+      "explanation": "First Law (IUPAC sign convention): $q = +500\\text{ J}$, $w = -200\\text{ J}$.\\n$\\Delta U = q + w = 500 + (-200) = \\mathbf{+300\\text{ J}}$."
+    },
+    {
+      "id": 42,
+      "topicId": 5,
+      "topic": "Thermodynamics",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which of the following is an **intensive property**?",
+      "options": [
+        "Mass",
+        "Volume",
+        "Enthalpy",
+        "Temperature"
+      ],
+      "correct": 3,
+      "explanation": "**Temperature** does not depend on the amount of matter present, so it is an **intensive property**."
+    },
+    {
+      "id": 43,
+      "topicId": 5,
+      "topic": "Thermodynamics",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "For an **adiabatic process** (`$q = 0$`), the First Law of Thermodynamics reduces to:",
+      "options": [
+        "$\\Delta U = q$",
+        "$\\Delta U = w_{\\text{ad}}$",
+        "$q = -w$",
+        "$\\Delta H = 0$"
+      ],
+      "correct": 1,
+      "explanation": "When no heat enters or leaves ($q = 0$), $\\Delta U = q + w$ becomes **$\\Delta U = w_{\\text{ad}}$**."
+    },
+    {
+      "id": 44,
+      "topicId": 5,
+      "topic": "Thermodynamics",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "What is the relation between **`$\\Delta H$` and `$\\Delta U$`** for the reaction `$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g)$`?",
+      "options": [
+        "$\\Delta H = \\Delta U$",
+        "$\\Delta H = \\Delta U + 2RT$",
+        "$\\Delta H = \\Delta U - 2RT$",
+        "$\\Delta H = \\Delta U - RT$"
+      ],
+      "correct": 2,
+      "explanation": "$\\Delta n_g = n_{\\text{products}} - n_{\\text{reactants}} = 2 - (1+3) = -2$.\\n$\\Delta H = \\Delta U + \\Delta n_g RT = \\mathbf{\\Delta U - 2RT}$."
+    },
+    {
+      "id": 45,
+      "topicId": 5,
+      "topic": "Thermodynamics",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 PYQ Pattern",
+      "text": "Given standard combustion enthalpies: `$\\Delta_c H^\\circ(\\text{C}) = -393.5$`, `$\\Delta_c H^\\circ(\\text{H}_2) = -285.8$`, and `$\\Delta_c H^\\circ(\\text{CH}_4) = -890.3\\text{ kJ mol}^{-1}$`. Find **`$\\Delta_f H^\\circ(\\text{CH}_4)$`**:",
+      "options": [
+        "$-74.8\\text{ kJ mol}^{-1}$",
+        "$+74.8\\text{ kJ mol}^{-1}$",
+        "$-152.6\\text{ kJ mol}^{-1}$",
+        "$-210.4\\text{ kJ mol}^{-1}$"
+      ],
+      "correct": 0,
+      "explanation": "By **Hess's Law**: $\\Delta_f H^\\circ(\\text{CH}_4) = \\Delta_c H^\\circ(\\text{C}) + 2\\Delta_c H^\\circ(\\text{H}_2) - \\Delta_c H^\\circ(\\text{CH}_4)$\\n$= -393.5 + 2(-285.8) - (-890.3) = -965.1 + 890.3 = \\mathbf{-74.8\\text{ kJ mol}^{-1}}$."
+    },
+    {
+      "id": 46,
+      "topicId": 5,
+      "topic": "Thermodynamics",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "A process is **always spontaneous at ALL temperatures** when:",
+      "options": [
+        "$\\Delta H < 0$ and $\\Delta S > 0$",
+        "$\\Delta H > 0$ and $\\Delta S < 0$",
+        "$\\Delta H < 0$ and $\\Delta S < 0$",
+        "$\\Delta H > 0$ and $\\Delta S > 0$"
+      ],
+      "correct": 0,
+      "explanation": "Since $\\Delta G = \\Delta H - T\\Delta S$, when **$\\Delta H < 0$** and **$\\Delta S > 0$**, $\\Delta G$ is **negative at every temperature**."
+    },
+    {
+      "id": 47,
+      "topicId": 5,
+      "topic": "Thermodynamics",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "If `$\\Delta H = -200\\text{ kJ}$` and `$\\Delta S = -0.5\\text{ kJ K}^{-1}$` at `$T = 300\\text{ K}$`, what is **`$\\Delta G$`**?",
+      "options": [
+        "$-350\\text{ kJ}$",
+        "$-50\\text{ kJ}$",
+        "$+50\\text{ kJ}$",
+        "$+150\\text{ kJ}$"
+      ],
+      "correct": 1,
+      "explanation": "$\\Delta G = \\Delta H - T\\Delta S = -200 - 300(-0.5) = -200 + 150 = \\mathbf{-50\\text{ kJ}}$."
+    },
+    {
+      "id": 48,
+      "topicId": 5,
+      "topic": "Thermodynamics",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Competency",
+      "text": "For a reaction, `$\\Delta H = -100\\text{ kJ}$` and `$\\Delta S = -250\\text{ J K}^{-1}$`. At what **equilibrium temperature** is `$\\Delta G = 0$`?",
+      "options": [
+        "$200\\text{ K}$",
+        "$300\\text{ K}$",
+        "$400\\text{ K}$",
+        "$500\\text{ K}$"
+      ],
+      "correct": 2,
+      "explanation": "Convert $\\Delta S = -250\\text{ J K}^{-1} = -0.25\\text{ kJ K}^{-1}$.\\nAt equilibrium ($\\Delta G = 0$): $T = \\dfrac{\\Delta H}{\\Delta S} = \\dfrac{-100}{-0.25} = \\mathbf{400\\text{ K}}$."
+    },
+    {
+      "id": 49,
+      "topicId": 5,
+      "topic": "Thermodynamics",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "What is the sign of **`$\\Delta S$`** when **liquid water freezes into ice**?",
+      "options": [
+        "$\\Delta S > 0$",
+        "$\\Delta S < 0$",
+        "$\\Delta S = 0$",
+        "Cannot be predicted"
+      ],
+      "correct": 1,
+      "explanation": "Ice is a much more ordered solid than liquid water, so randomness decreases and **$\\Delta S < 0$**."
+    },
+    {
+      "id": 50,
+      "topicId": 5,
+      "topic": "Thermodynamics",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 Board Pattern",
+      "text": "Which of the following is a **path function**?",
+      "options": [
+        "Internal energy ($U$)",
+        "Enthalpy ($H$)",
+        "Entropy ($S$)",
+        "Work ($w$)"
+      ],
+      "correct": 3,
+      "explanation": "**Heat ($q$) and Work ($w$)** depend on the path taken during a change, so they are **path functions** ($U, H, S, G$ are state functions)."
+    }
+  ]
+}
