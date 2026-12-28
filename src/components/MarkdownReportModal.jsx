@@ -255,6 +255,70 @@ export default function MarkdownReportModal({
     return { intro: intro.join('\n').trim(), summary, map, order };
   };
 
+  // Extract actual Question Paper stems (before the Answer Key / Marking Scheme split)
+  const parseQuestionPaperSections = (rawMd) => {
+    const map = new Map();
+    if (!rawMd) return map;
+    let text = String(rawMd).replace(/\r\n/g, '\n');
+    const splitMatch = text.search(/^#{1,4}\s*[\*_\s]*(?:answer\s*key|marking\s*scheme|detailed\s*solutions|solutions\s*&|step[- ]wise\s*marking)/im);
+    if (splitMatch !== -1) text = text.slice(0, splitMatch);
+
+    const lines = text.split('\n');
+    let currentNum = null;
+    let buf = [];
+    const flush = () => {
+      if (currentNum !== null) {
+        const body = buf.join('\n').trim();
+        if (body) {
+          map.set(currentNum, map.has(currentNum) ? `${map.get(currentNum)}\n\n${body}` : body);
+        }
+      }
+      buf = [];
+    };
+
+    for (let i = 0; i < lines.length; i++) {
+      const raw = lines[i];
+      const trimmed = raw.trim();
+      if (!trimmed) {
+        if (currentNum !== null && buf.length > 0) buf.push('');
+        continue;
+      }
+      if (/^#{1,4}\s*[\*_\s]*(?:section|general\s*instructions|blueprint|chapter[- ]wise|exclusion\s*audit)/i.test(trimmed) || /^-{3,}$/.test(trimmed)) {
+        flush();
+        currentNum = null;
+        continue;
+      }
+      // Match "**Q1.** ...", "Q1: ...", "Question 1.", "**1.** ...", "1. ..."
+      const plain = trimmed.replace(/^#{1,4}\s*/, '').replace(/^\*{1,2}/, '').trim();
+      const qm = plain.match(/^(?:(?:Question|Q\.?)\s*(\d+)|(\d+)\s*[.)])\s*(?:\*{0,2})\s*(?:[:.)—–-]|\*{1,2}|$)\s*(.*)$/i);
+      if (qm) {
+        const n = Number(qm[1] || qm[2]);
+        // Only treat realistic sequential question numbers (1..60) and ignore tiny inline list items like "(a)"
+        const isExplicitQ = Boolean(qm[1]);
+        const looksLikeQuestion = isExplicitQ || trimmed.startsWith('**') || /^\d+[.)]\s+[A-Z"“‘'(]/.test(trimmed);
+        if (n >= 1 && n <= 60 && looksLikeQuestion) {
+          // Ignore blueprint/instruction bullets before Section A unless explicit Q<N>
+          if (currentNum !== null && !isExplicitQ && Number(currentNum) >= n && n <= 5 && buf.join(' ').length < 220) {
+            buf.push(raw);
+            continue;
+          }
+          flush();
+          currentNum = String(n);
+          let rest = String(qm[3] || '').replace(/^\*{1,2}/, '').replace(/^[:—–-]\s*/, '').trim();
+          const stars = (rest.match(/\*\*/g) || []).length;
+          if (stars % 2 === 1 && rest.endsWith('**')) rest = rest.slice(0, -2).trim();
+          if (rest) buf.push(rest);
+          continue;
+        }
+      }
+      if (currentNum !== null) {
+        buf.push(raw);
+      }
+    }
+    flush();
+    return map;
+  };
+
   const getScoreBadge = (evalBody) => {
     const m = String(evalBody || '').match(/Marks\s*Awarded\*{0,2}\s*:\s*\*{0,2}\s*([\d.]+)\s*\/\s*([\d.]+)/i);
     if (!m) return null;
@@ -689,7 +753,8 @@ export default function MarkdownReportModal({
                 const evalParsed = parseQuestionSections(content, false);
                 const stuParsed = extractedText ? parseQuestionSections(extractedText, false) : { map: new Map() };
                 const keyParsed = (keyMd && answerKeyType === 'md') ? parseQuestionSections(keyMd, true) : { map: new Map() };
-                const useUnified = evalParsed.order.length >= 2 && (stuParsed.map.size > 0 || keyParsed.map.size > 0 || answerKeyPath);
+                const qPaperMap = (keyMd && answerKeyType === 'md') ? parseQuestionPaperSections(keyMd) : new Map();
+                const useUnified = evalParsed.order.length >= 2 && (stuParsed.map.size > 0 || keyParsed.map.size > 0 || qPaperMap.size > 0 || answerKeyPath);
                 if (!useUnified) {
                   return <div className="space-y-1">{renderMarkdown(content)}</div>;
                 }
@@ -697,9 +762,12 @@ export default function MarkdownReportModal({
                   <div className="space-y-4">
                     <div className="rounded-xl bg-slate-50 border border-slate-200 px-3.5 py-2.5 flex flex-wrap items-center gap-2 text-[11px] font-semibold text-slate-700">
                       <span className="text-slate-900 font-bold">Unified Question View:</span>
-                      <span className="px-2 py-0.5 rounded-full bg-white border border-slate-300 text-slate-700">1. Evaluation</span>
-                      <span className="px-2 py-0.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800">2. What You Wrote</span>
-                      <span className="px-2 py-0.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800">3. Answer Key &amp; Marking Scheme</span>
+                      {qPaperMap.size > 0 && (
+                        <span className="px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900">1. Question</span>
+                      )}
+                      <span className="px-2 py-0.5 rounded-full bg-white border border-slate-300 text-slate-700">{qPaperMap.size > 0 ? '2.' : '1.'} Feedback &amp; Evaluation</span>
+                      <span className="px-2 py-0.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800">{qPaperMap.size > 0 ? '3.' : '2.'} What You Wrote</span>
+                      <span className="px-2 py-0.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800">{qPaperMap.size > 0 ? '4.' : '3.'} Correct Answer &amp; Marking Scheme</span>
                     </div>
                     {evalParsed.intro && (
                       <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-1 text-xs sm:text-sm">
@@ -707,6 +775,7 @@ export default function MarkdownReportModal({
                       </div>
                     )}
                     {evalParsed.order.map((qNum) => {
+                      const qText = qPaperMap.get(qNum) || '';
                       const evalBody = evalParsed.map.get(qNum) || '';
                       const stuBody = stuParsed.map.get(qNum) || '';
                       const keyBody = keyParsed.map.get(qNum) || '';
@@ -722,6 +791,14 @@ export default function MarkdownReportModal({
                             )}
                           </div>
                           <div className="divide-y divide-slate-200">
+                            {qText && (
+                              <div className="p-4 space-y-1 bg-amber-50/60">
+                                <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-amber-900 mb-1">
+                                  Question
+                                </div>
+                                {renderMarkdown(qText)}
+                              </div>
+                            )}
                             <div className="p-4 space-y-1 bg-white">
                               <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-slate-500 mb-1">
                                 Evaluation &amp; Feedback
@@ -739,7 +816,7 @@ export default function MarkdownReportModal({
                             {keyBody ? (
                               <div className="p-4 space-y-1 bg-indigo-50/40">
                                 <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-indigo-800 mb-1">
-                                  Answer Key &amp; Marking Scheme
+                                  Correct Answer &amp; Marking Scheme
                                 </div>
                                 {renderMarkdown(keyBody)}
                               </div>
