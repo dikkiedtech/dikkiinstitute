@@ -3232,7 +3232,11 @@ export default function App() {
         setVerifyError(`This test is for ${testData.classLevel} only. Your Roll Number "${verified.rollNo}" is registered in ${verified.classLevel}.`);
         return;
       }
-      if (verified.subjects.length > 0 && !verified.subjects.includes(normSubj(testData.subject))) {
+      const testSubjNorm = normSubj(testData.subject);
+      const isAllowedSubject =
+        verified.subjects.includes(testSubjNorm) ||
+        (testSubjNorm === 'English Communicative' && verified.subjects.includes('English'));
+      if (verified.subjects.length > 0 && !isAllowedSubject) {
         setVerifyError(`You are not enrolled in ${testData.subject} (your subjects: ${verified.subjects.join(', ')}).`);
         return;
       }
