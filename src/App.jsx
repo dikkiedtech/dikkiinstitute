@@ -441,11 +441,13 @@ export default function App() {
     data.questions.forEach((origQ) => {
       let q = origQ;
       if (canShuffleOptions(origQ)) {
-        const indexed = origQ.options.map((text, idx) => ({ text, isCorrect: idx === origQ.correct }));
+        const indexed = origQ.options.map((text, idx) => ({ text, origIdx: idx, isCorrect: idx === origQ.correct }));
         const mixed = fisherYates(indexed);
         q = {
           ...origQ,
           options: mixed.map((o) => o.text),
+          optionOrigIndex: mixed.map((o) => o.origIdx),
+          origCorrect: origQ.correct,
           correct: mixed.findIndex((o) => o.isCorrect),
         };
       }
@@ -556,11 +558,15 @@ export default function App() {
       if (picked === undefined) {
         unattempted += 1;
         entry.skipped += 1;
+        const origCorrectIdx = Array.isArray(q.optionOrigIndex)
+          ? q.optionOrigIndex[q.correct] ?? q.origCorrect ?? q.correct
+          : q.correct;
         unattemptedQuestions.push({
           id: q.id,
           topic: q.topic,
           pyqTag: q.pyqTag || '',
-          correct: OPT_LABELS[q.correct] || String(q.correct),
+          correct: OPT_LABELS[origCorrectIdx] || String(origCorrectIdx),
+          correctText: q.options?.[q.correct] || '',
         });
       } else if (picked === q.correct) {
         correct += 1;
@@ -568,12 +574,18 @@ export default function App() {
       } else {
         wrong += 1;
         entry.wrong += 1;
+        const origPickedIdx = Array.isArray(q.optionOrigIndex) ? q.optionOrigIndex[picked] ?? picked : picked;
+        const origCorrectIdx = Array.isArray(q.optionOrigIndex)
+          ? q.optionOrigIndex[q.correct] ?? q.origCorrect ?? q.correct
+          : q.correct;
         wrongQuestions.push({
           id: q.id,
           topic: q.topic,
           pyqTag: q.pyqTag || '',
-          chosen: OPT_LABELS[picked] || String(picked),
-          correct: OPT_LABELS[q.correct] || String(q.correct),
+          chosen: OPT_LABELS[origPickedIdx] || String(origPickedIdx),
+          correct: OPT_LABELS[origCorrectIdx] || String(origCorrectIdx),
+          chosenText: q.options?.[picked] || '',
+          correctText: q.options?.[q.correct] || '',
         });
       }
       byTopic.set(q.topic, entry);
@@ -668,12 +680,20 @@ export default function App() {
       .then((raw) => {
         const data = normalizeTest(raw);
         const OPT = { A: 0, B: 1, C: 2, D: 3 };
-        const wrongMap = new Map((rep.wrongQuestions || []).map((w) => [w.id, OPT[w.chosen]]));
+        const wrongEntryMap = new Map((rep.wrongQuestions || []).map((w) => [w.id, w]));
         const skipSet = new Set((rep.unattemptedQuestions || []).map((u) => u.id));
         const reconstructed = {};
         data.questions.forEach((q) => {
-          if (wrongMap.has(q.id) && wrongMap.get(q.id) !== undefined) {
-            reconstructed[q.id] = wrongMap.get(q.id);
+          if (wrongEntryMap.has(q.id)) {
+            const w = wrongEntryMap.get(q.id);
+            let pickedIdx = w.chosenText && Array.isArray(q.options) ? q.options.indexOf(w.chosenText) : -1;
+            if (pickedIdx < 0 && OPT[w.chosen] !== undefined) pickedIdx = OPT[w.chosen];
+            // Legacy safety: never let a wrong question collide with q.correct and inflate the Review score
+            if (pickedIdx < 0 || pickedIdx === q.correct) {
+              reconstructed[q.id] = -1;
+            } else {
+              reconstructed[q.id] = pickedIdx;
+            }
           } else if (!skipSet.has(q.id)) {
             reconstructed[q.id] = q.correct;
           }
