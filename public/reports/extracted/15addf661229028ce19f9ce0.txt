@@ -1,0 +1,223 @@
+Question 1: O is the point where, x & y axis meet. (coordinates - (0,0))
+Question 2: 3x-12
+Put, x=4
+=3(4)-12
+=12-12
+=0
+Question 3: $\sqrt{7}$ is an irrational no. because no. which have root are called irrational no.
+Question 4: $103^2$
+$=(100+3)^2$
+$=(100+3)^2$
+$=(a+b)^2=a^2+2ab+b^2$
+$=(100)^2+2\times 100\times 3+(3)^2$
+$=10000+600+9$
+$=10609$
+Question 5: radius=7cm
+length=?
+
+Length of the longest chord = $2r$
+$=2\times 7$
+$=14\text{cm}$
+$\therefore\text{ length is }14\text{cm}$
+Question 6: base=12cm
+height=9cm
+
+$$\text{Area of triangle}=\frac{1}{2}\times b\times h$$
+$$=\frac{1}{2}\times 12\times 9$$
+$$=54\text{cm}^2$$
+Question 7: Die-1, 2, 3, 4, 5, 6
+$$\text{Probability (Even no.)}=\frac{3}{6}$$
+$$=\frac{1}{2}$$
+Question 8: $6^{\text{th}}\text{ term}$
+
+$$t_n=4n+3$$
+$$t_6=4(6)+3$$
+$$t_6=24+3$$
+$$t_6=27$$
+Question 9: 
+a) $P(3, 2)$
+$Q(-2, -1)$
+$R(-2, 2)$
+$S(2, -2)$
+b) Quadrant II - R.
+Quadrant IV - S
+Question 10: $p(x)=2x+7$
+i) $p(3)$
+$$=2(3)+7$$
+$$=6+7$$
+$$=13$$
+ii) $p(-2)$
+$$=2(-2)+7$$
+$$=-4+7$$
+$$=3$$
+Question 11: $(\sqrt{7}+\sqrt{3})(\sqrt{7}-\sqrt{3})$
+$(a+b)(a-b)=a^2+b^2$  [Note: student wrote $a^2+b^2$ as slip of pen, but solved correctly below]
+$a=\sqrt{7}$
+$b=\sqrt{3}$
+$(\sqrt{5})^2+(\sqrt{3})^2$
+$=7+3$
+$=10$
+Question 12: $(2a+3b)^2$
+$(a+b)^2=a^2+2ab+b^2$
+$(2a)^2+2\times 2a\times 3b+(3b)^2$
+$4a^2+12ab+9b^2$
+OR
+$x^2-49$
+$a^2-b^2=(a+b)(a-b)$
+$(x)^2-(7)^2$
+$=(x+7)(x-7)$
+Question 13: length=16cm
+Perpendicular=6cm
+radius=?
+$AB=\frac{1}{2}AB$ [Note: crossed/modified text]
+$=8\text{cm}$
+$$\text{By Pythagorean Theorem}$$
+$$H^2=P^2+B^2$$
+$$AC^2=OD^2+OA^2$$ [Note: working uses diagram labels]
+$$AC^2=(6)^2+(8)^2$$
+$$AC^2=36+64$$
+$$AC^2=100$$
+$$AC=10\text{cm}$$
+$$\therefore\text{ radius}=AC=10\text{cm}$$
+Question 14: Red-4
+Blue-6
+Green-2
+
+i) a blue ball -
+$$\text{Probability (blue ball)}=\frac{6}{12}$$
+$$=\frac{1}{2}$$
+ii) a ball that is not green -
+$$\text{Probability (non green)}=\frac{10}{12}$$
+$$=\frac{5}{6}$$
+Question 15: 
+ii) [Note: labeled as ii) by student] Distance formula
+$$\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$$
+$$\sqrt{(5-1)^2+(2-5)^2}$$
+$$\sqrt{(4)^2+(-3)^2}$$
+$$\sqrt{16+9}$$
+$$\sqrt{25}=5\text{cm}$$
+i) [Note: labeled as i) by student] $\text{Midpoint}=\frac{x_1+x_2}{2}$
+$$=\frac{1+5}{2}$$
+$$=\frac{6}{2}$$
+$$=3\text{cm}$$
+Question 16: $\frac{3}{\sqrt{5}-\sqrt{2}}$
+$$\frac{3}{\sqrt{5}-\sqrt{2}}\times\frac{\sqrt{5}+\sqrt{2}}{\sqrt{5}+\sqrt{2}}$$
+$$=\frac{3\sqrt{5}+3\sqrt{2}}{5-2}$$
+$$=\frac{3\sqrt{5}+3\sqrt{2}}{3}$$
+$$=\frac{3(\sqrt{5}+\sqrt{2})}{3}$$
+$$=\sqrt{5}+\sqrt{2}$$
+Question 17: 
+a) $98^2$
+$=(100-2)^2$
+$=(a-b)^2=a^2-2ab+b^2$
+$=(100)^2-2\times 100\times 2+(2)^2$
+$=10000-400+4$
+$=10000-396$
+$=9604$
+b) $104\times 96$
+$=(100+4)(100-4)$
+$(a+b)(a-b)=a^2-b^2$
+$=(100)^2-(4)^2$
+$=10000+16$  [Note: arithmetic slip for $10000-16=9984$, student wrote $10060+16$ or similar]
+$=10016$
+Question 18: 
+a) By Pythagorean theorem
+b) $\text{Length of }AM=\frac{1}{2}AB$
+$$=\frac{1}{2}\times 24$$
+$$=12\text{cm}$$
+c) By Pythagorean Theorem
+$$H^2=P^2+B^2$$
+$$13^2=d^2+12^2$$
+$$169=d^2+144$$
+$$d^2=169-144$$
+$$d^2=25$$
+$$d=5\text{cm}$$
+Question 19: 1st side=13m
+IInd side=14m
+IIIrd side=15m
+
+$$\text{Perimeter}=\text{Sum of all sides}$$
+$$=13+14+15$$
+$$=42$$
+
+$$s=\frac{\text{Perimeter}}{2}$$
+$$=\frac{42}{2}$$
+$$=21$$
+$$\text{Heron's Formula} = \sqrt{s(s-a)(s-b)(s-c)}$$
+$$=\sqrt{21(21-13)(21-14)(21-15)}$$
+$$=\sqrt{21\times 8\times 7\times 5}$$
+$$=\sqrt{7\times 3\times 8\times 7\times 5}$$
+$$=7\sqrt{3\times 8\times 5}$$
+$$=7\sqrt{120}$$
+Question 20: 
+a) $a=6$
+$d=11-6$
+$=5$
+b) $n_n = a + (n-1)d$ [Note: written as $a_n$]
+$$a_{15}=6+(15-1)\times 5$$
+$$a_{15}=6+14\times 5$$
+$$a_{15}=6+70$$
+$$a_{15}=76$$
+c) $10^{\text{th}}\text{ term}$ [Note: student computed sum $S_{10}$]
+$$S_n = \frac{n\times n+1}{2}$$ [Note: formula slip]
+$$=\frac{10\times(10+1)}{2}$$
+$$=\frac{10\times 11}{2}$$
+$$=\frac{110}{2}$$
+$$=55$$
+Question 21: (ii) $27x^3+64y^3$ [Note: student numbered as ii)]
+$$a^3+b^3=(a+b)(a^2-2ab+b^2)$$ [Note: student wrote $-2ab$, standard is $-ab$]
+$$a=3, b=4$$ [Note: missing variables $x$ and $y$]
+$$=(3+4)(3^2+2\times 3\times 4+4^2)$$
+$$=7\times(9+24+16)$$
+$$=7\times(25+24)$$
+$$=7\times 49$$
+$$=343$$
+ii) 993 [Note: student wrote 993, referring to $99^3$]
+$$=(100-1)^3$$
+$$=a^3-b^3-3ab(a-b)$$
+$$a=100, b=1$$
+$$=(100)^3-(1)^3-3\times 100\times 1(100-1)$$
+$$=1000000-1-300(99)$$
+$$=999999-300(99)$$
+$$=999999-29700$$
+$$=970200$$
+Question 22: 1st Side = 26m
+IInd Side = 28m
+IIIrd Side = 30m
+
+$$\text{Perimeter}=26+28+30$$
+$$=84$$
+
+$$s=\frac{\text{Perimeter}}{2}$$
+$$=\frac{84}{2}$$
+$$=42$$
+$$=\sqrt{42(42-26)(42-28)(42-30)}$$
+$$=\sqrt{42\times 16\times 14\times 12}$$
+$$=\sqrt{7\times 6\times 3\times 5\times 7\times 2\times 2\times 6}$$
+$$=7\times 6\times 2\sqrt{3\times 5}$$
+$$=84\sqrt{15}$$
+Question 23: 
+a) $C(h)=20(h)+3$ [Note: formula given in question is $20h+30$, student wrote $+3$]
+$h=0$
+$C(0)=20(0)+3$
+$=0+3$
+$C=3$
+b) $C(h)=20(h)+3$
+$C(4)=20(4)+3$
+$C(4)=80+3$
+$C(4)=83$
+c) $150(h)=20(h)+3$ [Note: student misread part c)]
+$150(h)=...$
+$$2h=\frac{150}{...}$$
+$$2h=\frac{5}{2}$$
+$$n=\frac{5}{4}$$
+Question 24: 
+a) $r=10\text{cm}$
+$d=2\times r$
+$d=2\times 10$
+$d=20\text{cm}$
+b) NO ANSWER PROVIDED
+Question 25: 
+a) $\text{Probability (Red)}=\frac{18}{50} = \frac{9}{25}$
+b) $\text{Probability (Green)}=\frac{10}{50}=\frac{1}{5}$
+c) $\text{Probability (Red or Blue)}=\frac{18+14}{50}=\frac{32}{50}$

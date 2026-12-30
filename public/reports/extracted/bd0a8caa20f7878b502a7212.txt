@@ -1,0 +1,77 @@
+Question 1: (c) Triploid (3n).
+Question 2: (d) Tapetum.
+Question 3: (b) LH surge.
+Question 4: (c) Ribosome.
+Question 5: (c) Multiload 375.
+Question 6: (c) Zygote or early embryo upto 8 blastomeres.
+Question 7: (b) Antirrhinum (Snapdragon).
+Question 8: (c) X-linked recessive.
+Question 9: (a) AUG.
+Question 10: (c) DNA ligase.
+Question 11: (d) A is false but R is true because the DNA is structurally more stable but chemically not more stable than RNA.
+Question 12: (a) Both (A) and (R) are true and (R) is the correct explanation of (A).
+Question 13: Differentiate between cleistogamous and chasmogamous flowers are:
+- Cleistogamous flowers: Cleistogamous flowers never open at all to expose their stamens and stigmas for cross pollination.
+- Chasmogamous flower: Chasmogamous flowers are those bisexual flowers which open at maturity and expose the stamens and stigma.
+Question 14: • Leydig (interstitial) cells: These cells are found in interstitial spaces outside the seminiferous tubules, they synthesise and secrete testicular hormones called androgens, e.g. testosterone in human males.
+• Sertoli (Nurse) cells: Lining inside the seminiferous tubules of the human males, these cells gives nourishment to the developing germ cells and inhibin the cells.
+Question 15: Distinguish between vasectomy and tubectomy are:
+- Vasectomy (in males): In this method of contraception, the vas deferens is removed or tied up through an incision in males for block transport of sperms into the fertilisation site.
+- Tubectomy (in females): In this method of contraception, the fallopian tube is removed or tied up through an incision in females for block egg transport into the fallopian tube.
+Question 16: Percentage of Adenine = 20%
+∵ Percentage of Adenine = Percentage of Thymine
+So, percentage of Thymine = 20%
+Total percentage of Adenine and Thymine = 20 + 20 = 40%
+∵ Percentage of Guanine = Percentage of cytosine
+= 100 - 40 = 60
+Percentage of Cytosine = $\frac{60}{3}$ = 20%
+Question 17: Double fertilisation: In this process of fertilisation, there is one polar nuclei and one male gamete is produced, so $n + n \rightarrow (2n)$.
+• Two fusion events are: (i) At first fusion events one male gamete (n) and one polar nuclei (n) fused, then $n + n \rightarrow (2n)$ Diploid Zygote is produced and they fuse to form a diploid Secondary nucleus.
+(ii) At Second fusion event when two polar nuclei ($n+n$) and one male gamete (n) fused then triploid Primary endosperm nucleus (PEN) ($(n+n)+n \rightarrow 3n$) is produced.
+• Ploidy: • Zygote $\rightarrow (2n)$
+• (PEN) Primary Endosperm nucleus $\rightarrow (3n)$
+Question 18: The three phases of the human menstrual cycle are:
+(i) Follicular Phase (Day 6 to 19): In this phase primary and secondary follicles are produced, for the reproduction.
+(ii) Ovulatory phase (Day 14): In this phase, ovulation begins for the reproduction. LH surge hormone responsible for triggering ovulation during menstrual cycle.
+(iii) Luteal phase (Day 15-21): In this phase of menstrual cycle, the (FSH) Follicle stimulating hormone) increasing at the peak.
+Question 19: • Co-dominance: Co-dominance is defined as the phenomenon in which the two alleles of a gene expressing itself. For Example: AB blood group in human, the alleles $I^A$ and $I^B$ of genes express itself.
+• Multiple Allelism: Multiple allelism is defined as the phenomenon in which the alleles of a gene are similar for the both. For example: O blood group (ii).
+Genotypes of blood groups: AB: $I^A I^B$
+O: $ii$
+Question 20: NO ANSWER PROVIDED
+Question 21: (a) Diagram of a mature 7-celled, 8-nucleate embryo sac:
+[Drawing of embryo sac showing Antipodal cells at Chalazal end, central cell with Polar nuclei, egg, synergids, and Filiform Apparatus at Micropylar end]
+(b) Function of filiform apparatus: Filiform apparatus is a fimbria like structure. Its function is that filiform apparatus to nourishes the synergids.
+• After fertilisation synergids, there are two synergids at the micropylar end and one egg present at the micropylar end and at the chalazal end, there are three antipodal cells.
+Question 22: (a) • Spermatogenesis: (i) Spermatogenesis is the process of tunic connective tissue of spermatogenesis / germinal epithelium.
+(ii) Spermatogenesis / germinal epithelium consists of two types:
+(a) Sertoli cells,
+(b) Germ cells,
+(iii) Sertoli cells are large and coulmanar, in which the it gives nourishment to the germ cells.
+• Oogenesis: Oogenesis is the defined as the process in which the ovulated ova is produced for the reproduction.
+(b) Implantation occurs when the embryo with upto 8 blastomeres is not produced for reproduction in the female.
+• Role of placenta: Placenta as endocrine tissue keeps safe the foetus from the waste products which foetus mother eat or drink.
+Question 23: Mendel's law of independent Assortment:
+$$\text{Homozygous Round-yellow} \times \text{Homozygous wrinkled-green}$$
+$$\text{(RRYY)} \quad \times \quad \text{(rryy)}$$
+Gametes: $(RRYY) \times (rryy)$
+$\mathrm{F_1}$ generation: $RrYy$
+In $\mathrm{F_1}$ generation all round-yellow are found in a cross.
+Selfing $\mathrm{F_1}$ generation:
+$$RrYy \times RrYy$$
+[Crossed-out Punnett square draft]
+when selfing of $\mathrm{F_1}$ generation takes places, then the result of cross is $9 \text{ (Round yellow)} : 3 \text{ (Wrinkled yellow)} : 3 \text{ (Round green)} : 1 \text{ (Wrinkled green)}$.
+Its phenotypic and genotypic ratios are the same.
+• Two chromosomal disorders are:
+(a) Down's syndrome: This chromosomal disorder is because of the one additional copy of chromosome 21.
+(b) Turner's syndrome: This chromosomal disorder is because of the absence of one X-chromosome from the female and chromosomes in this disorder is $XO$. Its changes like feminine characters, high voice, some characters like male and some like females.
+Question 24: (a) In the absence of Lactose (Switch off): In the absence of Lactose (switch off), there is no $\beta$-galactosidase is produced and permease are not also produced in the absence of Lactose and promoter and inducer not work because there is $\beta$-galactosidase and permease are not produced.
+(b) In the presence of Lactose (switch on): In the presence of Lactose (switch on), there is $\beta$-galactosidase and permease is produced and promoter ar inducer will work for the regulation of gene expression in $E. coli$.
+Question 25: (i) Infertility is defined as the inability to concise children from some reasons like reproduction problems.
+(ii) (ICSI) Intra cytoplasmic sperm injection is a most suitable ART procedure for this couple, in this method sperms is collected from husband / health donor and injected into the female's vagina or the uterus for the fertilisation.
+(iii) Because many people used it illegaly to find the sex of the child is female foeticide or male, if female they kill the foetus by abortions.
+Question 26: (i) Because the type of sperm fertilised the ovum determined the sex of the child.
+(ii) Homogametic Female (XX) $\times$ Heterogametic Male (XY)
+[Punnett square: X, Y (father) across; X, X (mother) down. Cells: XX, XY, XX, XY]
+$100\%$ chances that their fourth child will be a boy.
+(iii) In humans male chromosomes are $XY$ whereas females has $XX$ but in the case of birds there is a change female has $ZW$ whereas male has $ZZ$ chromosomes.
