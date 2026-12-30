@@ -1,0 +1,850 @@
+{
+  "id": "cbse-class11-phy-mechanical-properties-of-solids-easy",
+  "institute": "DIKKI INSTITUTE",
+  "title": "Class 11 Physics — 6 Chapters (Easy / Confidence Builder, CBSE 2026–27)",
+  "subtitle": "Solids • Fluids & Surface Tension • Thermal Properties • Thermodynamics • KTG • Oscillations & Damping",
+  "examType": "CBSE / School Practice",
+  "classLevel": "Class 11",
+  "subject": "Physics",
+  "config": {
+    "timeMinutes": 120,
+    "positiveMarks": 4,
+    "negativeMarks": 0,
+    "allowInstantCheck": false,
+    "requireStudentInfo": true
+  },
+  "topics": [
+    {
+      "id": 1,
+      "short": "T1",
+      "name": "Mechanical Properties of Solids"
+    },
+    {
+      "id": 2,
+      "short": "T2",
+      "name": "Mechanical Properties of Fluids"
+    },
+    {
+      "id": 3,
+      "short": "T3",
+      "name": "Thermal Properties of Matter"
+    },
+    {
+      "id": 4,
+      "short": "T4",
+      "name": "Thermodynamics"
+    },
+    {
+      "id": 5,
+      "short": "T5",
+      "name": "Kinetic Theory"
+    },
+    {
+      "id": 6,
+      "short": "T6",
+      "name": "Oscillations"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "topic": "Mechanical Properties of Solids",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **SI unit of stress** is:",
+      "options": [
+        "$\\text{N m}$",
+        "$\\text{N m}^{-2}$ (or $\\text{Pa}$)",
+        "$\\text{N m}^{-1}$",
+        "Dimensionless"
+      ],
+      "correct": 1,
+      "explanation": "Stress is force per unit area ($\\sigma = F/A$), so its SI unit is $\\text{N m}^{-2}$, called **pascal (Pa)**."
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "topic": "Mechanical Properties of Solids",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "Within the **elastic limit**, Hooke's law states that:",
+      "options": [
+        "Young's modulus is zero",
+        "Stress is inversely proportional to strain",
+        "Stress is directly proportional to strain",
+        "Strain is independent of stress"
+      ],
+      "correct": 2,
+      "explanation": "By Hooke's law, within the proportional/elastic limit, **$\\text{Stress} \\propto \\text{Strain}$**."
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "topic": "Mechanical Properties of Solids",
+      "difficulty": "Easy",
+      "pyqTag": "NCERT Exemplar",
+      "text": "Which of the following materials is the **most elastic**?",
+      "options": [
+        "Glass",
+        "Clay",
+        "Rubber",
+        "Steel"
+      ],
+      "correct": 3,
+      "explanation": "**Steel** has a much higher Young's modulus ($\\sim 2\\times 10^{11}\\text{ Pa}$) than rubber, so it regains its shape more completely under stress."
+    },
+    {
+      "id": 4,
+      "topicId": 1,
+      "topic": "Mechanical Properties of Solids",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **dimensional formula of strain** is:",
+      "options": [
+        "$[M^1 L^{-1} T^{-2}]$",
+        "$[M^0 L^0 T^0]$ (dimensionless)",
+        "$[M^0 L^1 T^0]$",
+        "$[M^1 L^1 T^{-2}]$"
+      ],
+      "correct": 1,
+      "explanation": "Strain is the ratio of change in dimension to original dimension, hence it is **dimensionless** ($[M^0 L^0 T^0]$)."
+    },
+    {
+      "id": 5,
+      "topicId": 1,
+      "topic": "Mechanical Properties of Solids",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 Pattern",
+      "text": "The **bulk modulus** of a **perfectly rigid body** is:",
+      "options": [
+        "Zero",
+        "One",
+        "Infinity",
+        "Negative"
+      ],
+      "correct": 2,
+      "explanation": "A perfectly rigid body undergoes zero volume strain ($\\Delta V = 0$), so $B = -P/(\\Delta V/V) = \\infty$."
+    },
+    {
+      "id": 6,
+      "topicId": 1,
+      "topic": "Mechanical Properties of Solids",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "A hydraulic pressure of $1.0\\times 10^7\\text{ Pa}$ reduces the volume of a metal block by $0.05\\%$. Its **bulk modulus** is:",
+      "options": [
+        "$5.0\\times 10^9\\text{ Pa}$",
+        "$2.0\\times 10^{10}\\text{ Pa}$",
+        "$5.0\\times 10^{10}\\text{ Pa}$",
+        "$2.0\\times 10^9\\text{ Pa}$"
+      ],
+      "correct": 1,
+      "explanation": "$\\Delta V/V = -5\\times 10^{-4}$, so $B = 1.0\\times 10^7 / (5\\times 10^{-4}) = \\mathbf{2.0\\times 10^{10}\\text{ Pa}}$."
+    },
+    {
+      "id": 7,
+      "topicId": 1,
+      "topic": "Mechanical Properties of Solids",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "A wire of length $2.0\\text{ m}$ and area $1.0\\times 10^{-6}\\text{ m}^2$ stretches by $1.0\\text{ mm}$ under a $100\\text{ N}$ load. Its **Young's modulus** is:",
+      "options": [
+        "$1.0\\times 10^{11}\\text{ Pa}$",
+        "$4.0\\times 10^{11}\\text{ Pa}$",
+        "$2.0\\times 10^{10}\\text{ Pa}$",
+        "$2.0\\times 10^{11}\\text{ Pa}$"
+      ],
+      "correct": 3,
+      "explanation": "$Y = FL/(A\\Delta L) = (100\\times 2)/(10^{-6}\\times 10^{-3}) = \\mathbf{2.0\\times 10^{11}\\text{ Pa}}$."
+    },
+    {
+      "id": 8,
+      "topicId": 1,
+      "topic": "Mechanical Properties of Solids",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 Pattern",
+      "text": "The **elastic potential energy per unit volume** (energy density) of a stretched wire is:",
+      "options": [
+        "$\\frac{1}{2} \\times \\text{Stress} \\times \\text{Strain}$",
+        "$\\frac{1}{2} Y \\times \\text{Stress}$",
+        "$2 \\times \\text{Stress} \\times \\text{Strain}$",
+        "$\\text{Stress} \\times \\text{Strain}$"
+      ],
+      "correct": 0,
+      "explanation": "Integrating $dW = (YA/L)x\\,dx$ and dividing by volume $AL$ gives $u = \\mathbf{\\frac{1}{2} \\times \\text{Stress} \\times \\text{Strain}}$."
+    },
+    {
+      "id": 9,
+      "topicId": 2,
+      "topic": "Mechanical Properties of Fluids",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **SI unit of surface tension** is:",
+      "options": [
+        "$\\text{N m}^{-1}$ (or $\\text{J m}^{-2}$)",
+        "$\\text{N m}^{-2}$",
+        "$\\text{Pa s}$",
+        "$\\text{N m}$"
+      ],
+      "correct": 0,
+      "explanation": "Surface tension is force per unit length ($S = F/l$), so its SI unit is **$\\text{N m}^{-1}$** (equivalent to $\\text{J m}^{-2}$)."
+    },
+    {
+      "id": 10,
+      "topicId": 2,
+      "topic": "Mechanical Properties of Fluids",
+      "difficulty": "Easy",
+      "pyqTag": "Surface Tension",
+      "text": "Why do small **raindrops** and **mercury drops** naturally take a **spherical shape**?",
+      "options": [
+        "Due to atmospheric pressure",
+        "Due to viscosity",
+        "Due to surface tension minimising surface area",
+        "Due to gravity"
+      ],
+      "correct": 2,
+      "explanation": "For a given volume, a sphere has the **minimum surface area**; surface tension pulls the surface inward to minimise surface energy."
+    },
+    {
+      "id": 11,
+      "topicId": 2,
+      "topic": "Mechanical Properties of Fluids",
+      "difficulty": "Easy",
+      "pyqTag": "Surface Tension",
+      "text": "As the **temperature** of a liquid increases, its **surface tension**:",
+      "options": [
+        "Becomes infinite",
+        "Increases",
+        "Decreases",
+        "Remains constant"
+      ],
+      "correct": 2,
+      "explanation": "Higher temperature increases thermal agitation and weakens intermolecular cohesion, so **surface tension decreases**."
+    },
+    {
+      "id": 12,
+      "topicId": 2,
+      "topic": "Mechanical Properties of Fluids",
+      "difficulty": "Easy",
+      "pyqTag": "Surface Tension",
+      "text": "Adding **detergent / soap** to water helps wash clothes better because it:",
+      "options": [
+        "Increases viscosity of water",
+        "Freezes oil droplets",
+        "Increases surface tension of water",
+        "Decreases surface tension of water"
+      ],
+      "correct": 3,
+      "explanation": "Soap lowers the **surface tension** of water, letting it spread easily and penetrate tiny fabric pores to lift grease."
+    },
+    {
+      "id": 13,
+      "topicId": 2,
+      "topic": "Mechanical Properties of Fluids",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "**Pascal's Law** is the working principle of:",
+      "options": [
+        "Venturi meter",
+        "Atomiser / sprayer",
+        "Bunsen burner",
+        "Hydraulic lift and hydraulic brakes"
+      ],
+      "correct": 3,
+      "explanation": "Hydraulic lifts and brakes apply **Pascal's Law**: pressure applied to an enclosed fluid is transmitted undiminished in all directions."
+    },
+    {
+      "id": 14,
+      "topicId": 2,
+      "topic": "Mechanical Properties of Fluids",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **SI unit of coefficient of viscosity ($\\eta$)** is:",
+      "options": [
+        "$\\text{N m}^{-1}$",
+        "$\\text{Pa s}$ (or $\\text{kg m}^{-1}\\text{s}^{-1}$)",
+        "$\\text{J m}^{-2}$",
+        "$\\text{N s}$"
+      ],
+      "correct": 1,
+      "explanation": "From $F = -\\eta A (dv/dx)$, the SI unit of $\\eta$ is **$\\text{Pa s}$** (or $\\text{N s m}^{-2}$)."
+    },
+    {
+      "id": 15,
+      "topicId": 2,
+      "topic": "Mechanical Properties of Fluids",
+      "difficulty": "Medium",
+      "pyqTag": "Surface Tension",
+      "text": "The **excess pressure** inside a **soap bubble** of radius $2.0\\text{ cm}$ and surface tension $0.03\\text{ N m}^{-1}$ is:",
+      "options": [
+        "$1.5\\text{ Pa}$",
+        "$3.0\\text{ Pa}$",
+        "$6.0\\text{ Pa}$",
+        "$12.0\\text{ Pa}$"
+      ],
+      "correct": 2,
+      "explanation": "A soap bubble has **two** free surfaces: $\\Delta P = 4S/r = 4(0.03)/0.02 = \\mathbf{6.0\\text{ Pa}}$."
+    },
+    {
+      "id": 16,
+      "topicId": 2,
+      "topic": "Mechanical Properties of Fluids",
+      "difficulty": "Medium",
+      "pyqTag": "Surface Tension",
+      "text": "The **excess pressure** inside a **water droplet** of radius $1.0\\text{ mm}$ ($S = 0.072\\text{ N m}^{-1}$) is:",
+      "options": [
+        "$288\\text{ Pa}$",
+        "$36\\text{ Pa}$",
+        "$72\\text{ Pa}$",
+        "$144\\text{ Pa}$"
+      ],
+      "correct": 3,
+      "explanation": "A liquid drop has **one** free surface: $\\Delta P = 2S/r = 2(0.072)/0.001 = \\mathbf{144\\text{ Pa}}$."
+    },
+    {
+      "id": 17,
+      "topicId": 2,
+      "topic": "Mechanical Properties of Fluids",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "In a hydraulic lift, piston areas are $2\\text{ cm}^2$ and $100\\text{ cm}^2$. Applying $20\\text{ N}$ on the small piston lifts a load of:",
+      "options": [
+        "$1000\\text{ N}$",
+        "$2000\\text{ N}$",
+        "$200\\text{ N}$",
+        "$500\\text{ N}$"
+      ],
+      "correct": 0,
+      "explanation": "$F_2 = F_1(A_2/A_1) = 20 \\times (100/2) = \\mathbf{1000\\text{ N}}$."
+    },
+    {
+      "id": 18,
+      "topicId": 3,
+      "topic": "Thermal Properties of Matter",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **continuity equation** for incompressible fluid in a pipe narrowing from $10\\text{ cm}^2$ ($v_1=2\\text{ m/s}$) to $4\\text{ cm}^2$ gives $v_2$ equal to:",
+      "options": [
+        "$2.5\\text{ m/s}$",
+        "$5.0\\text{ m/s}$",
+        "$8.0\\text{ m/s}$",
+        "$0.8\\text{ m/s}$"
+      ],
+      "correct": 1,
+      "explanation": "$A_1 v_1 = A_2 v_2 \\Rightarrow v_2 = (10 \\times 2)/4 = \\mathbf{5.0\\text{ m/s}}$."
+    },
+    {
+      "id": 19,
+      "topicId": 3,
+      "topic": "Thermal Properties of Matter",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "In Q18 (water, $\\rho=1000\\text{ kg m}^{-3}$), the horizontal **pressure drop** $P_1 - P_2$ between the wide and narrow sections is:",
+      "options": [
+        "$4.5\\text{ kPa}$",
+        "$10.5\\text{ kPa}$",
+        "$21.0\\text{ kPa}$",
+        "$2.5\\text{ kPa}$"
+      ],
+      "correct": 1,
+      "explanation": "By Bernoulli's equation, $P_1 - P_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 500(25-4) = \\mathbf{10.5\\text{ kPa}}$."
+    },
+    {
+      "id": 20,
+      "topicId": 3,
+      "topic": "Thermal Properties of Matter",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **SI unit of specific heat capacity ($c$)** is:",
+      "options": [
+        "$\\text{J kg}^{-1}$",
+        "$\\text{J kg}^{-1}\\text{K}^{-1}$",
+        "$\\text{J K}^{-1}$",
+        "$\\text{W m}^{-1}\\text{K}^{-1}$"
+      ],
+      "correct": 1,
+      "explanation": "From $Q = mc\\Delta T$, $c = Q/(m\\Delta T)$ has SI unit **$\\text{J kg}^{-1}\\text{K}^{-1}$**."
+    },
+    {
+      "id": 21,
+      "topicId": 3,
+      "topic": "Thermal Properties of Matter",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "Which mode of heat transfer requires **no material medium**?",
+      "options": [
+        "Radiation",
+        "All of these",
+        "Conduction",
+        "Convection"
+      ],
+      "correct": 0,
+      "explanation": "**Radiation** travels as electromagnetic waves and requires no medium (e.g., sunlight reaching Earth)."
+    },
+    {
+      "id": 22,
+      "topicId": 3,
+      "topic": "Thermal Properties of Matter",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The temperature at which **Celsius** and **Fahrenheit** scales read the exact same value is:",
+      "options": [
+        "$-32^\\circ$",
+        "$-40^\\circ$",
+        "$+40^\\circ$",
+        "$0^\\circ$"
+      ],
+      "correct": 1,
+      "explanation": "Setting $C = F$ in $F = \\frac{9}{5}C + 32$ gives $-\\frac{4}{5}C = 32 \\Rightarrow \\mathbf{C = F = -40^\\circ}$."
+    },
+    {
+      "id": 23,
+      "topicId": 3,
+      "topic": "Thermal Properties of Matter",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **anomalous expansion of water** occurs between:",
+      "options": [
+        "$0^\\circ\\text{C}$ and $4^\\circ\\text{C}$",
+        "$4^\\circ\\text{C}$ and $10^\\circ\\text{C}$",
+        "$10^\\circ\\text{C}$ and $100^\\circ\\text{C}$",
+        "$-4^\\circ\\text{C}$ and $0^\\circ\\text{C}$"
+      ],
+      "correct": 0,
+      "explanation": "Water contracts on heating from **$0^\\circ\\text{C}$ to $4^\\circ\\text{C}$**, reaching maximum density at $4^\\circ\\text{C}$."
+    },
+    {
+      "id": 24,
+      "topicId": 3,
+      "topic": "Thermal Properties of Matter",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **SI unit of thermal conductivity ($k$)** is:",
+      "options": [
+        "$\\text{W m}^{-2}\\text{K}^{-1}$",
+        "$\\text{W m}^{-1}\\text{K}^{-1}$",
+        "$\\text{W m K}^{-1}$",
+        "$\\text{J m}^{-1}\\text{K}^{-1}$"
+      ],
+      "correct": 1,
+      "explanation": "From $H = kA\\Delta T/L$, the SI unit of $k$ is **$\\text{W m}^{-1}\\text{K}^{-1}$**."
+    },
+    {
+      "id": 25,
+      "topicId": 3,
+      "topic": "Thermal Properties of Matter",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "Using **Wien's displacement law** ($b = 2.9\\times 10^{-3}\\text{ m K}$), a star at $5800\\text{ K}$ emits maximum intensity at:",
+      "options": [
+        "$580\\text{ nm}$",
+        "$1000\\text{ nm}$",
+        "$250\\text{ nm}$",
+        "$500\\text{ nm}$"
+      ],
+      "correct": 3,
+      "explanation": "$\\lambda_m = b/T = 2.9\\times 10^{-3}/5800 = 5.0\\times 10^{-7}\\text{ m} = \\mathbf{500\\text{ nm}}$."
+    },
+    {
+      "id": 26,
+      "topicId": 4,
+      "topic": "Thermodynamics",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "Heat needed to raise $2\\text{ kg}$ of water ($c = 4200\\text{ J kg}^{-1}\\text{K}^{-1}$) by $30^\\circ\\text{C}$ is:",
+      "options": [
+        "$420\\text{ kJ}$",
+        "$84\\text{ kJ}$",
+        "$126\\text{ kJ}$",
+        "$252\\text{ kJ}$"
+      ],
+      "correct": 3,
+      "explanation": "$Q = mc\\Delta T = 2 \\times 4200 \\times 30 = 252{,}000\\text{ J} = \\mathbf{252\\text{ kJ}}$."
+    },
+    {
+      "id": 27,
+      "topicId": 4,
+      "topic": "Thermodynamics",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "Steady-state heat flow through a rod ($k=200$, $A=0.01\\text{ m}^2$, $L=0.4\\text{ m}$, $\\Delta T=80\\text{ K}$) is:",
+      "options": [
+        "$400\\text{ W}$",
+        "$800\\text{ W}$",
+        "$160\\text{ W}$",
+        "$200\\text{ W}$"
+      ],
+      "correct": 0,
+      "explanation": "$H = kA\\Delta T/L = (200\\times 0.01\\times 80)/0.4 = \\mathbf{400\\text{ W}}$."
+    },
+    {
+      "id": 28,
+      "topicId": 4,
+      "topic": "Thermodynamics",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **Zeroth Law of Thermodynamics** defines the concept of:",
+      "options": [
+        "Heat",
+        "Internal energy",
+        "Temperature",
+        "Entropy"
+      ],
+      "correct": 2,
+      "explanation": "Systems in thermal equilibrium with a third system share the same **temperature**."
+    },
+    {
+      "id": 29,
+      "topicId": 4,
+      "topic": "Thermodynamics",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **First Law of Thermodynamics** ($\\Delta Q = \\Delta U + \\Delta W$) is a statement of conservation of:",
+      "options": [
+        "Entropy",
+        "Mass",
+        "Momentum",
+        "Energy"
+      ],
+      "correct": 3,
+      "explanation": "It is simply the **law of conservation of energy** applied to thermodynamic systems."
+    },
+    {
+      "id": 30,
+      "topicId": 4,
+      "topic": "Thermodynamics",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "In an **isothermal process** for an ideal gas, which quantity remains constant?",
+      "options": [
+        "Temperature ($\\Delta T = 0$)",
+        "Work done",
+        "Pressure",
+        "Volume"
+      ],
+      "correct": 0,
+      "explanation": "By definition, **temperature** stays constant ($\\Delta T = 0 \\Rightarrow \\Delta U = 0$)."
+    },
+    {
+      "id": 31,
+      "topicId": 4,
+      "topic": "Thermodynamics",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "In an **adiabatic process**, there is no exchange of:",
+      "options": [
+        "Heat ($\\Delta Q = 0$)",
+        "Temperature",
+        "Pressure",
+        "Work"
+      ],
+      "correct": 0,
+      "explanation": "In an adiabatic process, **no heat enters or leaves** the system ($\\Delta Q = 0$)."
+    },
+    {
+      "id": 32,
+      "topicId": 4,
+      "topic": "Thermodynamics",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **work done** during an **isochoric** (constant-volume) process is:",
+      "options": [
+        "$P\\Delta V$",
+        "Zero",
+        "$nRT\\ln(V_2/V_1)$",
+        "Infinite"
+      ],
+      "correct": 1,
+      "explanation": "Since $\\Delta V = 0$, $W = \\int P\\,dV = \\mathbf{0}$."
+    },
+    {
+      "id": 33,
+      "topicId": 4,
+      "topic": "Thermodynamics",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "A **Carnot engine** works between $600\\text{ K}$ and $300\\text{ K}$. Its maximum theoretical **efficiency** is:",
+      "options": [
+        "$100\\%$",
+        "$25\\%$",
+        "$50\\%$",
+        "$75\\%$"
+      ],
+      "correct": 2,
+      "explanation": "$\\eta = 1 - T_2/T_1 = 1 - 300/600 = 0.5 = \\mathbf{50\\%}$."
+    },
+    {
+      "id": 34,
+      "topicId": 5,
+      "topic": "Kinetic Theory",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "**Mayer's relation** for $1\\text{ mol}$ of an ideal gas is:",
+      "options": [
+        "$C_v - C_p = R$",
+        "$C_p + C_v = R$",
+        "$C_p - C_v = R$",
+        "$C_p / C_v = R$"
+      ],
+      "correct": 2,
+      "explanation": "For $1\\text{ mol}$ of an ideal gas, **$C_p - C_v = R$**."
+    },
+    {
+      "id": 35,
+      "topicId": 5,
+      "topic": "Kinetic Theory",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The number of **degrees of freedom** of a **monoatomic gas** molecule (like $\\text{He}$ or $\\text{Ar}$) is:",
+      "options": [
+        "$5$",
+        "$6$",
+        "$2$",
+        "$3$"
+      ],
+      "correct": 3,
+      "explanation": "A monoatomic gas molecule has **$3$** purely translational degrees of freedom."
+    },
+    {
+      "id": 36,
+      "topicId": 5,
+      "topic": "Kinetic Theory",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **average translational kinetic energy** per molecule of an ideal gas at absolute temperature $T$ is:",
+      "options": [
+        "$k_B T$",
+        "$\\frac{3}{2}k_B T$",
+        "$\\frac{5}{2}k_B T$",
+        "$\\frac{1}{2}k_B T$"
+      ],
+      "correct": 1,
+      "explanation": "By equipartition of energy across $3$ translational modes, $\\text{KE}_{\\text{avg}} = \\mathbf{\\frac{3}{2}k_B T}$."
+    },
+    {
+      "id": 37,
+      "topicId": 5,
+      "topic": "Kinetic Theory",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **adiabatic index $\\gamma = C_p/C_v$** for a **monoatomic gas** is:",
+      "options": [
+        "$1.33$",
+        "$1.40$",
+        "$1.67$",
+        "$2.00$"
+      ],
+      "correct": 2,
+      "explanation": "$C_v = 3R/2,\\ C_p = 5R/2 \\Rightarrow \\gamma = 5/3 \\approx \\mathbf{1.67}$."
+    },
+    {
+      "id": 38,
+      "topicId": 5,
+      "topic": "Kinetic Theory",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **adiabatic index $\\gamma$** for a rigid **diatomic gas** (like $\\text{O}_2$ or $\\text{N}_2$) is:",
+      "options": [
+        "$1.20$",
+        "$1.33$",
+        "$1.40$",
+        "$1.67$"
+      ],
+      "correct": 2,
+      "explanation": "$C_v = 5R/2,\\ C_p = 7R/2 \\Rightarrow \\gamma = 7/5 = \\mathbf{1.40}$."
+    },
+    {
+      "id": 39,
+      "topicId": 5,
+      "topic": "Kinetic Theory",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "According to **Boyle's Law** at constant temperature, for a fixed mass of ideal gas:",
+      "options": [
+        "$P \\propto T$",
+        "$V \\propto T$",
+        "$P \\propto V$",
+        "$P \\propto 1/V$"
+      ],
+      "correct": 3,
+      "explanation": "At constant $T$, $PV = \\text{constant} \\Rightarrow \\mathbf{P \\propto 1/V}$."
+    },
+    {
+      "id": 40,
+      "topicId": 5,
+      "topic": "Kinetic Theory",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "If the **absolute temperature ($T$)** of an ideal gas is quadrupled, its **rms speed** becomes:",
+      "options": [
+        "Double",
+        "Four times",
+        "Eight times",
+        "Half"
+      ],
+      "correct": 0,
+      "explanation": "Since $v_{\\text{rms}} \\propto \\sqrt{T}$, quadrupling $T$ makes $v_{\\text{rms}}$ **double** ($\\sqrt{4}=2$)."
+    },
+    {
+      "id": 41,
+      "topicId": 5,
+      "topic": "Kinetic Theory",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The ratio of **rms speeds** of $\\text{H}_2$ ($M=2$) to $\\text{O}_2$ ($M=32$) at the same temperature is:",
+      "options": [
+        "$1:4$",
+        "$4:1$",
+        "$16:1$",
+        "$2:1$"
+      ],
+      "correct": 1,
+      "explanation": "$v_{\\text{H}_2}/v_{\\text{O}_2} = \\sqrt{32/2} = \\sqrt{16} = \\mathbf{4:1}$."
+    },
+    {
+      "id": 42,
+      "topicId": 6,
+      "topic": "Oscillations",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "In **Simple Harmonic Motion (SHM)**, acceleration $a$ is related to displacement $x$ by:",
+      "options": [
+        "$a = +\\omega^2 x$",
+        "$a = -\\omega^2 x$",
+        "$a = -\\omega x$",
+        "$a = \\text{constant}$"
+      ],
+      "correct": 1,
+      "explanation": "Restoring acceleration is always directed opposite to displacement: **$a = -\\omega^2 x$**."
+    },
+    {
+      "id": 43,
+      "topicId": 6,
+      "topic": "Oscillations",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **phase difference** between displacement and acceleration in SHM is:",
+      "options": [
+        "$2\\pi$",
+        "$0$",
+        "$\\pi/2$",
+        "$\\pi$"
+      ],
+      "correct": 3,
+      "explanation": "Because $a = -\\omega^2 x$, acceleration is always opposite in phase to displacement (**$\\pi\\text{ rad}$ or $180^\\circ$**)."
+    },
+    {
+      "id": 44,
+      "topicId": 6,
+      "topic": "Oscillations",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "At the **mean position ($x = 0$)** of a particle executing SHM:",
+      "options": [
+        "Acceleration is maximum",
+        "Both KE and PE are zero",
+        "Speed is minimum and PE is maximum",
+        "Speed is maximum and KE is maximum"
+      ],
+      "correct": 3,
+      "explanation": "At $x = 0$, $v = v_{\\max} = A\\omega$, so **KE is maximum** and PE is minimum ($0$)."
+    },
+    {
+      "id": 45,
+      "topicId": 6,
+      "topic": "Oscillations",
+      "difficulty": "Easy",
+      "pyqTag": "Damping",
+      "text": "In **damped oscillations**, the **amplitude** of the oscillator over time:",
+      "options": [
+        "Decreases exponentially",
+        "Remains constant",
+        "Becomes infinite immediately",
+        "Increases exponentially"
+      ],
+      "correct": 0,
+      "explanation": "Resistive forces (friction/air drag) dissipate energy, causing amplitude to **decrease exponentially** ($A(t) = A_0 e^{-bt/2m}$)."
+    },
+    {
+      "id": 46,
+      "topicId": 6,
+      "topic": "Oscillations",
+      "difficulty": "Easy",
+      "pyqTag": "Damping",
+      "text": "A **simple pendulum swinging in air** gradually comes to rest because of:",
+      "options": [
+        "Restoring gravity",
+        "Air resistance (damping force)",
+        "Resonance",
+        "Conservation of energy"
+      ],
+      "correct": 1,
+      "explanation": "**Air resistance (damping force)** continuously removes mechanical energy until the bob stops."
+    },
+    {
+      "id": 47,
+      "topicId": 6,
+      "topic": "Oscillations",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **time period** of a simple pendulum of length $1.0\\text{ m}$ ($g = 9.8\\text{ m s}^{-2}$) is approximately:",
+      "options": [
+        "$4.00\\text{ s}$",
+        "$1.00\\text{ s}$",
+        "$2.01\\text{ s}$",
+        "$3.14\\text{ s}$"
+      ],
+      "correct": 2,
+      "explanation": "$T = 2\\pi\\sqrt{L/g} = 2\\pi\\sqrt{1.0/9.8} \\approx \\mathbf{2.01\\text{ s}}$ (seconds pendulum)."
+    },
+    {
+      "id": 48,
+      "topicId": 6,
+      "topic": "Oscillations",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "A block of mass $0.5\\text{ kg}$ attached to a spring ($k = 200\\text{ N m}^{-1}$) has time period:",
+      "options": [
+        "$0.628\\text{ s}$",
+        "$1.256\\text{ s}$",
+        "$0.157\\text{ s}$",
+        "$0.314\\text{ s}$"
+      ],
+      "correct": 3,
+      "explanation": "$T = 2\\pi\\sqrt{m/k} = 2\\pi\\sqrt{0.5/200} = 2\\pi/20 = \\mathbf{0.314\\text{ s}}$."
+    },
+    {
+      "id": 49,
+      "topicId": 6,
+      "topic": "Oscillations",
+      "difficulty": "Easy",
+      "pyqTag": "Damping",
+      "text": "When the driving frequency equals the **natural frequency** of an oscillator, the phenomenon of maximum amplitude is called:",
+      "options": [
+        "Resonance",
+        "Beat formation",
+        "Diffraction",
+        "Damping"
+      ],
+      "correct": 0,
+      "explanation": "Matching the external driving frequency to the natural frequency produces **resonance** (maximum energy transfer and amplitude)."
+    },
+    {
+      "id": 50,
+      "topicId": 6,
+      "topic": "Oscillations",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 Pattern",
+      "text": "In SHM of amplitude $A$, the displacement $x$ at which **kinetic energy equals potential energy** is:",
+      "options": [
+        "$\\pm A/2$",
+        "$\\pm A/\\sqrt{2}$",
+        "$\\pm A/4$",
+        "$\\pm \\sqrt{3}A/2$"
+      ],
+      "correct": 1,
+      "explanation": "Setting $\\frac{1}{2}k(A^2 - x^2) = \\frac{1}{2}kx^2 \\Rightarrow 2x^2 = A^2 \\Rightarrow \\mathbf{x = \\pm A/\\sqrt{2}}$."
+    }
+  ]
+}
