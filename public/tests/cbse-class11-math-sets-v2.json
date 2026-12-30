@@ -1,0 +1,855 @@
+{
+  "id": "cbse-class11-math-sets-v2",
+  "institute": "DIKKI INSTITUTE",
+  "title": "Class 11 Mathematics — 7 Chapters (CBSE 2026–27, Clean v2)",
+  "subtitle": "Sets • Trig Functions • Complex Numbers • Linear Inequalities • P&C • Binomial • Sequences",
+  "examType": "CBSE / School Practice",
+  "classLevel": "Class 11",
+  "subject": "Mathematics",
+  "config": {
+    "timeMinutes": 120,
+    "positiveMarks": 4,
+    "negativeMarks": 0,
+    "allowInstantCheck": false,
+    "requireStudentInfo": true
+  },
+  "topics": [
+    {
+      "id": 1,
+      "short": "T1",
+      "name": "Sets"
+    },
+    {
+      "id": 2,
+      "short": "T2",
+      "name": "Trigonometric Functions"
+    },
+    {
+      "id": 3,
+      "short": "T3",
+      "name": "Complex Numbers"
+    },
+    {
+      "id": 4,
+      "short": "T4",
+      "name": "Linear Inequalities"
+    },
+    {
+      "id": 5,
+      "short": "T5",
+      "name": "Permutations and Combinations"
+    },
+    {
+      "id": 6,
+      "short": "T6",
+      "name": "Binomial Theorem"
+    },
+    {
+      "id": 7,
+      "short": "T7",
+      "name": "Sequences and Series"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "topic": "Sets",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "If a set $A$ has $4$ elements, the number of **subsets** of $A$ is:",
+      "options": [
+        "$8$",
+        "$16$",
+        "$12$",
+        "$4$"
+      ],
+      "correct": 1,
+      "explanation": "A set with $n$ elements has $2^n$ subsets: $2^4 = \\mathbf{16}$."
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "topic": "Sets",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The number of **proper subsets** of a set having $3$ elements is:",
+      "options": [
+        "$3$",
+        "$6$",
+        "$7$",
+        "$8$"
+      ],
+      "correct": 2,
+      "explanation": "Proper subsets exclude the set itself: $2^3 - 1 = 8 - 1 = \\mathbf{7}$."
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "topic": "Sets",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "If $A = \\{1, 2, 3\\}$ and $B = \\{3, 4, 5\\}$, then $A \\cap B$ is:",
+      "options": [
+        "$\\{1, 2, 3, 4, 5\\}$",
+        "$\\varnothing$",
+        "$\\{1, 2\\}$",
+        "$\\{3\\}$"
+      ],
+      "correct": 3,
+      "explanation": "The intersection contains only common elements: $A \\cap B = \\mathbf{\\{3\\}}$."
+    },
+    {
+      "id": 4,
+      "topicId": 1,
+      "topic": "Sets",
+      "difficulty": "Easy",
+      "pyqTag": "NCERT Exemplar",
+      "text": "The empty set $\\varnothing$ is a subset of:",
+      "options": [
+        "Only finite sets",
+        "Every set",
+        "No set",
+        "Only the universal set"
+      ],
+      "correct": 1,
+      "explanation": "By definition, $\\varnothing \\subseteq A$ for **every set $A$**."
+    },
+    {
+      "id": 5,
+      "topicId": 1,
+      "topic": "Sets",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "If $n(A) = 20$, $n(B) = 30$, and $n(A \\cup B) = 40$, then $n(A \\cap B)$ equals:",
+      "options": [
+        "$10$",
+        "$15$",
+        "$20$",
+        "$50$"
+      ],
+      "correct": 0,
+      "explanation": "$n(A \\cap B) = n(A) + n(B) - n(A \\cup B) = 20 + 30 - 40 = \\mathbf{10}$."
+    },
+    {
+      "id": 6,
+      "topicId": 1,
+      "topic": "Sets",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "According to **De Morgan's Law**, $(A \\cup B)'$ equals:",
+      "options": [
+        "$A - B$",
+        "$A' \\cup B'$",
+        "$A' \\cap B'$",
+        "$A \\cap B$"
+      ],
+      "correct": 2,
+      "explanation": "By De Morgan's Law, the complement of a union is the intersection of complements: **$(A \\cup B)' = A' \\cap B'$**."
+    },
+    {
+      "id": 7,
+      "topicId": 1,
+      "topic": "Sets",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 Pattern",
+      "text": "If $A = \\{x \\in \\mathbb{R} : x^2 = 9\\}$ and $B = \\{x \\in \\mathbb{R} : x + 3 = 0\\}$, then $A - B$ is:",
+      "options": [
+        "$\\{-3, 3\\}$",
+        "$\\varnothing$",
+        "$\\{3\\}$",
+        "$\\{-3\\}$"
+      ],
+      "correct": 2,
+      "explanation": "$A = \\{-3, 3\\}$ and $B = \\{-3\\}$, so $A - B = \\mathbf{\\{3\\}}$."
+    },
+    {
+      "id": 8,
+      "topicId": 2,
+      "topic": "Trigonometric Functions",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **radian measure** corresponding to $135^\\circ$ is:",
+      "options": [
+        "$\\dfrac{3\\pi}{4}$",
+        "$\\dfrac{5\\pi}{6}$",
+        "$\\dfrac{\\pi}{4}$",
+        "$\\dfrac{2\\pi}{3}$"
+      ],
+      "correct": 0,
+      "explanation": "$135^\\circ \\times \\dfrac{\\pi}{180^\\circ} = \\mathbf{\\dfrac{3\\pi}{4}\\text{ rad}}$."
+    },
+    {
+      "id": 9,
+      "topicId": 2,
+      "topic": "Trigonometric Functions",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The exact value of $\\sin 135^\\circ$ is:",
+      "options": [
+        "$\\dfrac{1}{\\sqrt{2}}$",
+        "$\\dfrac{\\sqrt{3}}{2}$",
+        "$\\dfrac{1}{2}$",
+        "$-\\dfrac{1}{\\sqrt{2}}$"
+      ],
+      "correct": 0,
+      "explanation": "$\\sin 135^\\circ = \\sin(180^\\circ - 45^\\circ) = \\sin 45^\\circ = \\mathbf{\\dfrac{1}{\\sqrt{2}}}$."
+    },
+    {
+      "id": 10,
+      "topicId": 2,
+      "topic": "Trigonometric Functions",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The exact value of $2\\sin 15^\\circ \\cos 15^\\circ$ is:",
+      "options": [
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{\\sqrt{3}}{2}$",
+        "$1$"
+      ],
+      "correct": 1,
+      "explanation": "Using the double-angle identity $2\\sin\\theta\\cos\\theta = \\sin 2\\theta$, we get $\\sin 30^\\circ = \\mathbf{\\dfrac{1}{2}}$."
+    },
+    {
+      "id": 11,
+      "topicId": 2,
+      "topic": "Trigonometric Functions",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The exact value of $\\cos(-60^\\circ)$ is:",
+      "options": [
+        "$\\dfrac{\\sqrt{3}}{2}$",
+        "$-\\dfrac{1}{2}$",
+        "$\\dfrac{1}{2}$",
+        "$-\\dfrac{\\sqrt{3}}{2}$"
+      ],
+      "correct": 2,
+      "explanation": "Since cosine is an even function, $\\cos(-60^\\circ) = \\cos 60^\\circ = \\mathbf{\\dfrac{1}{2}}$."
+    },
+    {
+      "id": 12,
+      "topicId": 2,
+      "topic": "Trigonometric Functions",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The exact value of $\\sin 75^\\circ$ is:",
+      "options": [
+        "$\\dfrac{\\sqrt{3}}{2}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{\\sqrt{6}-\\sqrt{2}}{4}$",
+        "$\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}$"
+      ],
+      "correct": 3,
+      "explanation": "$\\sin(45^\\circ + 30^\\circ) = \\sin 45^\\circ\\cos 30^\\circ + \\cos 45^\\circ\\sin 30^\\circ = \\mathbf{\\dfrac{\\sqrt{6}+\\sqrt{2}}{4}}$."
+    },
+    {
+      "id": 13,
+      "topicId": 2,
+      "topic": "Trigonometric Functions",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "If $\\cos x = -\\dfrac{3}{5}$ and $x$ lies in Quadrant III, then $\\tan x$ equals:",
+      "options": [
+        "$\\dfrac{4}{3}$",
+        "$\\dfrac{3}{4}$",
+        "$-\\dfrac{3}{4}$",
+        "$-\\dfrac{4}{3}$"
+      ],
+      "correct": 0,
+      "explanation": "In Q III, $\\sin x = -4/5$, so $\\tan x = \\dfrac{-4/5}{-3/5} = \\mathbf{\\dfrac{4}{3}}$."
+    },
+    {
+      "id": 14,
+      "topicId": 2,
+      "topic": "Trigonometric Functions",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The maximum value of $3\\sin x + 4\\cos x$ for real $x$ is:",
+      "options": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$7$"
+      ],
+      "correct": 2,
+      "explanation": "Maximum of $a\\sin x + b\\cos x$ is $\\sqrt{a^2 + b^2} = \\sqrt{9 + 16} = \\mathbf{5}$."
+    },
+    {
+      "id": 15,
+      "topicId": 3,
+      "topic": "Complex Numbers",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The value of $i^{29}$ (where $i = \\sqrt{-1}$) is:",
+      "options": [
+        "$1$",
+        "$-1$",
+        "$i$",
+        "$-i$"
+      ],
+      "correct": 2,
+      "explanation": "$29 = 4(7) + 1 \\Rightarrow i^{29} = (i^4)^7 \\cdot i = \\mathbf{i}$."
+    },
+    {
+      "id": 16,
+      "topicId": 3,
+      "topic": "Complex Numbers",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **modulus** of the complex number $z = 3 + 4i$ is:",
+      "options": [
+        "$1$",
+        "$7$",
+        "$5$",
+        "$25$"
+      ],
+      "correct": 2,
+      "explanation": "$|z| = \\sqrt{3^2 + 4^2} = \\sqrt{25} = \\mathbf{5}$."
+    },
+    {
+      "id": 17,
+      "topicId": 3,
+      "topic": "Complex Numbers",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **conjugate** of $z = -2 + 5i$ is:",
+      "options": [
+        "$2 + 5i$",
+        "$5 - 2i$",
+        "$2 - 5i$",
+        "$-2 - 5i$"
+      ],
+      "correct": 3,
+      "explanation": "Changing the sign of the imaginary part gives $\\bar{z} = \\mathbf{-2 - 5i}$."
+    },
+    {
+      "id": 18,
+      "topicId": 3,
+      "topic": "Complex Numbers",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **multiplicative inverse** of $z = 3 + 4i$ is:",
+      "options": [
+        "$\\dfrac{3 + 4i}{25}$",
+        "$\\dfrac{3 - 4i}{5}$",
+        "$\\dfrac{4 - 3i}{25}$",
+        "$\\dfrac{3 - 4i}{25}$"
+      ],
+      "correct": 3,
+      "explanation": "$z^{-1} = \\bar{z}/|z|^2 = \\mathbf{\\dfrac{3 - 4i}{25}}$."
+    },
+    {
+      "id": 19,
+      "topicId": 3,
+      "topic": "Complex Numbers",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The standard form $a + ib$ of $\\dfrac{1 + i}{1 - i}$ is:",
+      "options": [
+        "$1$",
+        "$-1$",
+        "$i$",
+        "$-i$"
+      ],
+      "correct": 2,
+      "explanation": "Multiply top & bottom by $(1+i)$: $\\dfrac{1 + 2i - 1}{1 + 1} = \\dfrac{2i}{2} = \\mathbf{i}$."
+    },
+    {
+      "id": 20,
+      "topicId": 3,
+      "topic": "Complex Numbers",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The value of $i^{-35}$ (where $i = \\sqrt{-1}$) is:",
+      "options": [
+        "$-1$",
+        "$1$",
+        "$i$",
+        "$-i$"
+      ],
+      "correct": 2,
+      "explanation": "$i^{-35} = \\dfrac{1}{i^{35}} = \\dfrac{i^{36}}{i^{35}} = \\mathbf{i}$ (since $i^4 = 1$)."
+    },
+    {
+      "id": 21,
+      "topicId": 3,
+      "topic": "Complex Numbers",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The product $(2 + 3i)(2 - 3i)$ equals:",
+      "options": [
+        "$4 - 9i$",
+        "$4 + 6i$",
+        "$5$",
+        "$13$"
+      ],
+      "correct": 3,
+      "explanation": "For any complex number $z = a + ib$, $z\\bar{z} = a^2 + b^2 = 2^2 + 3^2 = \\mathbf{13}$."
+    },
+    {
+      "id": 22,
+      "topicId": 3,
+      "topic": "Complex Numbers",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The value of $(1 - i)^4$ is:",
+      "options": [
+        "$-4$",
+        "$4i$",
+        "$-4i$",
+        "$4$"
+      ],
+      "correct": 0,
+      "explanation": "$(1 - i)^2 = 1 - 2i - 1 = -2i \\Rightarrow (-2i)^2 = 4i^2 = \\mathbf{-4}$."
+    },
+    {
+      "id": 23,
+      "topicId": 4,
+      "topic": "Linear Inequalities",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "If $-2x < 6$, then which of the following is true?",
+      "options": [
+        "$x > -3$",
+        "$x < 3$",
+        "$x > 3$",
+        "$x < -3$"
+      ],
+      "correct": 0,
+      "explanation": "Dividing by a **negative** number reverses the inequality sign: $x > -3$."
+    },
+    {
+      "id": 24,
+      "topicId": 4,
+      "topic": "Linear Inequalities",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The solution of $3x - 7 < 5x - 1$ for real $x$ is:",
+      "options": [
+        "$(-\\infty, -3)$",
+        "$(-3, \\infty)$",
+        "$[-3, \\infty)$",
+        "$(3, \\infty)$"
+      ],
+      "correct": 1,
+      "explanation": "$-6 < 2x \\Rightarrow x > -3$, i.e., **$(-3, \\infty)$**."
+    },
+    {
+      "id": 25,
+      "topicId": 4,
+      "topic": "Linear Inequalities",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "If $4x + 3 < 5x + 7$, then $x$ belongs to:",
+      "options": [
+        "$(4, \\infty)$",
+        "$(-4, \\infty)$",
+        "$(-\\infty, -4)$",
+        "$[-4, \\infty)$"
+      ],
+      "correct": 1,
+      "explanation": "$3 - 7 < 5x - 4x \\Rightarrow -4 < x \\Rightarrow x \\in \\mathbf{(-4, \\infty)}$."
+    },
+    {
+      "id": 26,
+      "topicId": 4,
+      "topic": "Linear Inequalities",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "How many **natural number** solutions satisfy $24x < 100$?",
+      "options": [
+        "$5$",
+        "$6$",
+        "$3$",
+        "$4$"
+      ],
+      "correct": 3,
+      "explanation": "$x < 100/24 = 4.167$. Natural numbers are $\\{1, 2, 3, 4\\}$ → **$4$ solutions**."
+    },
+    {
+      "id": 27,
+      "topicId": 4,
+      "topic": "Linear Inequalities",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The solution set of $\\dfrac{3x - 4}{2} \\ge \\dfrac{x + 1}{4} - 1$ is:",
+      "options": [
+        "$(1, \\infty)$",
+        "$(-\\infty, 1]$",
+        "$[-1, \\infty)$",
+        "$[1, \\infty)$"
+      ],
+      "correct": 3,
+      "explanation": "Multiplying by $4$: $6x - 8 \\ge x - 3 \\Rightarrow 5x \\ge 5 \\Rightarrow x \\ge 1$, i.e., **$[1, \\infty)$**."
+    },
+    {
+      "id": 28,
+      "topicId": 4,
+      "topic": "Linear Inequalities",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "A student scored $70$ and $75$ in two tests. The **minimum marks** needed in the 3rd test for an average of at least $60$ is:",
+      "options": [
+        "$30$",
+        "$35$",
+        "$40$",
+        "$45$"
+      ],
+      "correct": 1,
+      "explanation": "$(145 + x)/3 \\ge 60 \\Rightarrow 145 + x \\ge 180 \\Rightarrow \\mathbf{x \\ge 35}$."
+    },
+    {
+      "id": 29,
+      "topicId": 4,
+      "topic": "Linear Inequalities",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 Pattern",
+      "text": "The solution of $|x - 2| \\le 3$ for real $x$ is:",
+      "options": [
+        "$[2, 5]$",
+        "$[-1, 5]$",
+        "$(-1, 5)$",
+        "$[-5, 1]$"
+      ],
+      "correct": 1,
+      "explanation": "$-3 \\le x - 2 \\le 3 \\Rightarrow \\mathbf{-1 \\le x \\le 5}$, i.e., $[-1, 5]$."
+    },
+    {
+      "id": 30,
+      "topicId": 5,
+      "topic": "Permutations and Combinations",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The value of $0!$ is:",
+      "options": [
+        "$-1$",
+        "$0$",
+        "$1$",
+        "Undefined"
+      ],
+      "correct": 2,
+      "explanation": "By definition, **$0! = 1$**."
+    },
+    {
+      "id": 31,
+      "topicId": 5,
+      "topic": "Permutations and Combinations",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The value of ${^8P_3}$ is:",
+      "options": [
+        "$336$",
+        "$512$",
+        "$56$",
+        "$168$"
+      ],
+      "correct": 0,
+      "explanation": "${^8P_3} = 8 \\times 7 \\times 6 = \\mathbf{336}$."
+    },
+    {
+      "id": 32,
+      "topicId": 5,
+      "topic": "Permutations and Combinations",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The value of ${^8C_3}$ is:",
+      "options": [
+        "$56$",
+        "$112$",
+        "$336$",
+        "$24$"
+      ],
+      "correct": 0,
+      "explanation": "${^8C_3} = \\dfrac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = \\mathbf{56}$."
+    },
+    {
+      "id": 33,
+      "topicId": 5,
+      "topic": "Permutations and Combinations",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "If ${^nC_8} = {^nC_2}$, then $n$ equals:",
+      "options": [
+        "$6$",
+        "$8$",
+        "$10$",
+        "$16$"
+      ],
+      "correct": 2,
+      "explanation": "If ${^nC_a} = {^nC_b}$ ($a \\ne b$), then $n = a + b = 8 + 2 = \\mathbf{10}$."
+    },
+    {
+      "id": 34,
+      "topicId": 5,
+      "topic": "Permutations and Combinations",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "How many distinct words can be formed using all the letters of **APPLE**?",
+      "options": [
+        "$30$",
+        "$120$",
+        "$60$",
+        "$24$"
+      ],
+      "correct": 2,
+      "explanation": "There are $5$ letters with `P` repeated twice: $5!/2! = 120/2 = \\mathbf{60}$."
+    },
+    {
+      "id": 35,
+      "topicId": 5,
+      "topic": "Permutations and Combinations",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "How many **3-digit even numbers** can be formed using digits $\\{1, 2, 3, 4, 5\\}$ without repetition?",
+      "options": [
+        "$48$",
+        "$60$",
+        "$24$",
+        "$36$"
+      ],
+      "correct": 2,
+      "explanation": "Units digit: $2$ choices (`2` or `4`). Remaining 2 places: ${^4P_2} = 12$. Total $= 2 \\times 12 = \\mathbf{24}$."
+    },
+    {
+      "id": 36,
+      "topicId": 5,
+      "topic": "Permutations and Combinations",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "A committee of $3$ is chosen from $5$ boys and $4$ girls. Ways to have **exactly $2$ boys and $1$ girl**:",
+      "options": [
+        "$30$",
+        "$40$",
+        "$84$",
+        "$20$"
+      ],
+      "correct": 1,
+      "explanation": "${^5C_2} \\times {^4C_1} = 10 \\times 4 = \\mathbf{40}$."
+    },
+    {
+      "id": 37,
+      "topicId": 6,
+      "topic": "Binomial Theorem",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **total number of terms** in the expansion of $(a + b)^8$ is:",
+      "options": [
+        "$8$",
+        "$9$",
+        "$10$",
+        "$7$"
+      ],
+      "correct": 1,
+      "explanation": "An expansion of degree $n$ has **$n + 1$** terms: $8 + 1 = \\mathbf{9}$."
+    },
+    {
+      "id": 38,
+      "topicId": 6,
+      "topic": "Binomial Theorem",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The sum of all binomial coefficients ${^nC_0} + {^nC_1} + \\dots + {^nC_n}$ equals:",
+      "options": [
+        "$n^2$",
+        "$2n$",
+        "$2^n$",
+        "$n!$"
+      ],
+      "correct": 2,
+      "explanation": "Putting $a = b = 1$ in $(a + b)^n$ yields **$2^n$**."
+    },
+    {
+      "id": 39,
+      "topicId": 6,
+      "topic": "Binomial Theorem",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "In the expansion of $(x + y)^5$, the coefficient of $x^3 y^2$ is:",
+      "options": [
+        "$20$",
+        "$5$",
+        "$10$",
+        "$15$"
+      ],
+      "correct": 2,
+      "explanation": "${^5C_2} = \\dfrac{5 \\times 4}{2} = \\mathbf{10}$."
+    },
+    {
+      "id": 40,
+      "topicId": 6,
+      "topic": "Binomial Theorem",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **$4\\text{th}$ term** in the expansion of $(x + 2)^6$ is:",
+      "options": [
+        "$160x^3$",
+        "$240x^3$",
+        "$80x^3$",
+        "$120x^3$"
+      ],
+      "correct": 0,
+      "explanation": "$T_4 = {^6C_3} x^3 (2)^3 = 20 \\times 8\\,x^3 = \\mathbf{160x^3}$."
+    },
+    {
+      "id": 41,
+      "topicId": 6,
+      "topic": "Binomial Theorem",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **middle term** position in the expansion of $(a + b)^{10}$ is:",
+      "options": [
+        "$6\\text{th}$ term",
+        "$7\\text{th}$ term",
+        "$5\\text{th}$ and $6\\text{th}$",
+        "$5\\text{th}$ term"
+      ],
+      "correct": 0,
+      "explanation": "For even $n = 10$, the single middle term is $\\left(\\frac{n}{2} + 1\\right)\\text{th} = \\mathbf{6\\text{th}}$ term."
+    },
+    {
+      "id": 42,
+      "topicId": 6,
+      "topic": "Binomial Theorem",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "Using binomial expansion, the exact value of $(101)^3$ is:",
+      "options": [
+        "$1{,}030{,}301$",
+        "$1{,}003{,}001$",
+        "$1{,}030{,}001$",
+        "$1{,}303{,}001$"
+      ],
+      "correct": 0,
+      "explanation": "$(100+1)^3 = 10^6 + 3(10^4) + 3(10^2) + 1 = \\mathbf{1{,}030{,}301}$."
+    },
+    {
+      "id": 43,
+      "topicId": 6,
+      "topic": "Binomial Theorem",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 Pattern",
+      "text": "The value of ${^6C_0} + {^6C_1} + {^6C_2} + \\dots + {^6C_6}$ is:",
+      "options": [
+        "$128$",
+        "$32$",
+        "$63$",
+        "$64$"
+      ],
+      "correct": 3,
+      "explanation": "Total sum $= 2^6 = \\mathbf{64}$."
+    },
+    {
+      "id": 44,
+      "topicId": 7,
+      "topic": "Sequences and Series",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **$7\\text{th}$ term** of the G.P. $3, 6, 12, \\dots$ is:",
+      "options": [
+        "$384$",
+        "$96$",
+        "$128$",
+        "$192$"
+      ],
+      "correct": 3,
+      "explanation": "$a_7 = ar^6 = 3 \\times 2^6 = 3 \\times 64 = \\mathbf{192}$."
+    },
+    {
+      "id": 45,
+      "topicId": 7,
+      "topic": "Sequences and Series",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **Geometric Mean (G.M.)** of $4$ and $9$ is:",
+      "options": [
+        "$13$",
+        "$36$",
+        "$6$",
+        "$6.5$"
+      ],
+      "correct": 2,
+      "explanation": "$\\text{G.M.} = \\sqrt{ab} = \\sqrt{4 \\times 9} = \\sqrt{36} = \\mathbf{6}$."
+    },
+    {
+      "id": 46,
+      "topicId": 7,
+      "topic": "Sequences and Series",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The **Arithmetic Mean (A.M.)** of $12$ and $20$ is:",
+      "options": [
+        "$15$",
+        "$16$",
+        "$18$",
+        "$14$"
+      ],
+      "correct": 1,
+      "explanation": "$\\text{A.M.} = (12 + 20)/2 = \\mathbf{16}$."
+    },
+    {
+      "id": 47,
+      "topicId": 7,
+      "topic": "Sequences and Series",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "For any two positive real numbers $a$ and $b$, the relation between A.M. and G.M. is:",
+      "options": [
+        "$\\text{A.M.} < \\text{G.M.}$",
+        "$\\text{A.M.} \\ge \\text{G.M.}$",
+        "$\\text{A.M.} \\le \\text{G.M.}$",
+        "$\\text{A.M.} = \\text{G.M.}$ always"
+      ],
+      "correct": 1,
+      "explanation": "By the AM–GM inequality, for positive $a, b$, **$\\text{A.M.} \\ge \\text{G.M.}$**."
+    },
+    {
+      "id": 48,
+      "topicId": 7,
+      "topic": "Sequences and Series",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The sum of the first $5$ terms of the G.P. $10, 20, 40, \\dots$ is:",
+      "options": [
+        "$630$",
+        "$150$",
+        "$300$",
+        "$310$"
+      ],
+      "correct": 3,
+      "explanation": "$S_5 = 10(2^5 - 1)/(2 - 1) = 10(31) = \\mathbf{310}$."
+    },
+    {
+      "id": 49,
+      "topicId": 7,
+      "topic": "Sequences and Series",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "The sum of the infinite G.P. $1 + \\dfrac{1}{2} + \\dfrac{1}{4} + \\dfrac{1}{8} + \\dots$ is:",
+      "options": [
+        "$3$",
+        "$\\infty$",
+        "$1.5$",
+        "$2$"
+      ],
+      "correct": 3,
+      "explanation": "$S_\\infty = \\dfrac{a}{1 - r} = \\dfrac{1}{1 - 1/2} = \\mathbf{2}$."
+    },
+    {
+      "id": 50,
+      "topicId": 7,
+      "topic": "Sequences and Series",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE Class 11 PYQ",
+      "text": "If $x, 6, 18$ are in G.P., then the value of $x$ is:",
+      "options": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$1$"
+      ],
+      "correct": 0,
+      "explanation": "For G.P., $6^2 = x \\cdot 18 \\Rightarrow 36 = 18x \\Rightarrow \\mathbf{x = 2}$."
+    }
+  ]
+}

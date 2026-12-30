@@ -2,7 +2,7 @@
   "id": "cbse-class11-math-sets",
   "institute": "DIKKI INSTITUTE",
   "title": "Class 11 Mathematics — 7 Chapters (CBSE 2026–27, Board Level)",
-  "subtitle": "Sets • Trig Functions • Complex Numbers • Linear Inequalities • P&C • Binomial • Sequences",
+  "subtitle": "Sets • Trig Functions • Complex & Quadratic • Linear Inequalities • P&C • Binomial • Sequences",
   "examType": "CBSE / School Practice",
   "classLevel": "Class 11",
   "subject": "Mathematics",
@@ -27,7 +27,7 @@
     {
       "id": 3,
       "short": "T3",
-      "name": "Complex Numbers"
+      "name": "Complex Numbers & Quadratic Equations"
     },
     {
       "id": 4,
@@ -201,15 +201,15 @@
       "topic": "Trigonometric Functions",
       "difficulty": "Easy",
       "pyqTag": "CBSE Class 11 PYQ",
-      "text": "The exact value of $2\\sin 15^\\circ \\cos 15^\\circ$ is:",
+      "text": "The **range** of the function $f(x) = \\cos x$ for $x \\in \\mathbb{R}$ is:",
       "options": [
-        "$\\dfrac{1}{4}$",
-        "$\\dfrac{1}{2}$",
-        "$\\dfrac{\\sqrt{3}}{2}$",
-        "$1$"
+        "$(-\\infty, \\infty)$",
+        "$[-1, 1]$",
+        "$[0, 1]$",
+        "$(-1, 1)$"
       ],
       "correct": 1,
-      "explanation": "Using the double-angle identity $2\\sin\\theta\\cos\\theta = \\sin 2\\theta$, we get $\\sin 30^\\circ = \\mathbf{\\dfrac{1}{2}}$."
+      "explanation": "For all real $x$, $-1 \\le \\cos x \\le 1$, so the range is **$[-1, 1]$**."
     },
     {
       "id": 11,
@@ -278,7 +278,7 @@
     {
       "id": 15,
       "topicId": 3,
-      "topic": "Complex Numbers",
+      "topic": "Complex Numbers & Quadratic Equations",
       "difficulty": "Easy",
       "pyqTag": "CBSE Class 11 PYQ",
       "text": "The value of $i^{29}$ (where $i = \\sqrt{-1}$) is:",
@@ -294,7 +294,7 @@
     {
       "id": 16,
       "topicId": 3,
-      "topic": "Complex Numbers",
+      "topic": "Complex Numbers & Quadratic Equations",
       "difficulty": "Easy",
       "pyqTag": "CBSE Class 11 PYQ",
       "text": "The **modulus** of the complex number $z = 3 + 4i$ is:",
@@ -310,7 +310,7 @@
     {
       "id": 17,
       "topicId": 3,
-      "topic": "Complex Numbers",
+      "topic": "Complex Numbers & Quadratic Equations",
       "difficulty": "Easy",
       "pyqTag": "CBSE Class 11 PYQ",
       "text": "The **conjugate** of $z = -2 + 5i$ is:",
@@ -326,7 +326,7 @@
     {
       "id": 18,
       "topicId": 3,
-      "topic": "Complex Numbers",
+      "topic": "Complex Numbers & Quadratic Equations",
       "difficulty": "Medium",
       "pyqTag": "CBSE Class 11 PYQ",
       "text": "The **multiplicative inverse** of $z = 3 + 4i$ is:",
@@ -342,7 +342,7 @@
     {
       "id": 19,
       "topicId": 3,
-      "topic": "Complex Numbers",
+      "topic": "Complex Numbers & Quadratic Equations",
       "difficulty": "Medium",
       "pyqTag": "CBSE Class 11 PYQ",
       "text": "The standard form $a + ib$ of $\\dfrac{1 + i}{1 - i}$ is:",
@@ -358,39 +358,39 @@
     {
       "id": 20,
       "topicId": 3,
-      "topic": "Complex Numbers",
+      "topic": "Complex Numbers & Quadratic Equations",
       "difficulty": "Medium",
-      "pyqTag": "CBSE Class 11 PYQ",
-      "text": "The value of $i^{-35}$ (where $i = \\sqrt{-1}$) is:",
+      "pyqTag": "Quadratic Equations",
+      "text": "The roots of the quadratic equation $x^2 + 4 = 0$ are:",
       "options": [
-        "$-1$",
-        "$1$",
-        "$i$",
-        "$-i$"
+        "$0, -4$",
+        "$\\pm 2$",
+        "$\\pm 2i$",
+        "$\\pm 4i$"
       ],
       "correct": 2,
-      "explanation": "$i^{-35} = \\dfrac{1}{i^{35}} = \\dfrac{i^{36}}{i^{35}} = \\mathbf{i}$ (since $i^4 = 1$)."
+      "explanation": "$x^2 = -4 \\Rightarrow x = \\sqrt{-4} = \\mathbf{\\pm 2i}$."
     },
     {
       "id": 21,
       "topicId": 3,
-      "topic": "Complex Numbers",
+      "topic": "Complex Numbers & Quadratic Equations",
       "difficulty": "Medium",
-      "pyqTag": "CBSE Class 11 PYQ",
-      "text": "The product $(2 + 3i)(2 - 3i)$ equals:",
+      "pyqTag": "Quadratic Equations",
+      "text": "The **discriminant** of $x^2 + x + 1 = 0$ is $-3$. Its roots are:",
       "options": [
-        "$4 - 9i$",
-        "$4 + 6i$",
-        "$5$",
-        "$13$"
+        "Non-real complex conjugates",
+        "Rational",
+        "Real and equal",
+        "Real and distinct"
       ],
-      "correct": 3,
-      "explanation": "For any complex number $z = a + ib$, $z\\bar{z} = a^2 + b^2 = 2^2 + 3^2 = \\mathbf{13}$."
+      "correct": 0,
+      "explanation": "Since $D = -3 < 0$, the equation has **non-real complex conjugate roots** $\\dfrac{-1 \\pm i\\sqrt{3}}{2}$."
     },
     {
       "id": 22,
       "topicId": 3,
-      "topic": "Complex Numbers",
+      "topic": "Complex Numbers & Quadratic Equations",
       "difficulty": "Hard",
       "pyqTag": "CBSE Class 11 PYQ",
       "text": "The value of $(1 - i)^4$ is:",
