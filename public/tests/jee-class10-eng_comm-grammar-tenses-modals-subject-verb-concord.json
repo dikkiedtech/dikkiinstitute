@@ -1,0 +1,900 @@
+{
+  "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+  "institute": "DIKKI INSTITUTE",
+  "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+  "subtitle": "Tenses • Modals • Concord • Reported Speech • Clauses • Determiners • 6 Fiction • 6 Poetry • 2 Drama",
+  "examType": "JEE Mains",
+  "classLevel": "Class 10",
+  "subject": "English Communicative",
+  "config": {
+    "timeMinutes": 120,
+    "positiveMarks": 4,
+    "negativeMarks": 1,
+    "allowInstantCheck": false,
+    "requireStudentInfo": true
+  },
+  "topics": [
+    {
+      "id": 1,
+      "short": "T1",
+      "name": "Grammar: Tenses, Modals & Subject-Verb Concord"
+    },
+    {
+      "id": 2,
+      "short": "T2",
+      "name": "Grammar: Reported Speech, Clauses & Determiners"
+    },
+    {
+      "id": 3,
+      "short": "T3",
+      "name": "Fiction 1: Two Gentlemen of Verona"
+    },
+    {
+      "id": 4,
+      "short": "T4",
+      "name": "Fiction 2: Mrs. Packletide’s Tiger"
+    },
+    {
+      "id": 5,
+      "short": "T5",
+      "name": "Fiction 3: The Letter"
+    },
+    {
+      "id": 6,
+      "short": "T6",
+      "name": "Fiction 4: A Shady Plot"
+    },
+    {
+      "id": 7,
+      "short": "T7",
+      "name": "Fiction 5: Patol Babu, Film Star"
+    },
+    {
+      "id": 8,
+      "short": "T8",
+      "name": "Fiction 6: Virtually True"
+    },
+    {
+      "id": 9,
+      "short": "T9",
+      "name": "Poetry 1: The Frog and the Nightingale"
+    },
+    {
+      "id": 10,
+      "short": "T10",
+      "name": "Poetry 2: Mirror"
+    },
+    {
+      "id": 11,
+      "short": "T11",
+      "name": "Poetry 3: Not Marble, nor the Gilded Monuments"
+    },
+    {
+      "id": 12,
+      "short": "T12",
+      "name": "Poetry 4: Ozymandias"
+    },
+    {
+      "id": 13,
+      "short": "T13",
+      "name": "Poetry 5: The Rime of the Ancient Mariner"
+    },
+    {
+      "id": 14,
+      "short": "T14",
+      "name": "Poetry 6: Snake"
+    },
+    {
+      "id": 15,
+      "short": "T15",
+      "name": "Drama 1: The Dear Departed"
+    },
+    {
+      "id": 16,
+      "short": "T16",
+      "name": "Drama 2: Julius Caesar"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "topic": "Grammar: Tenses, Modals & Subject-Verb Concord",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE 101 Grammar",
+      "text": "Choose the correct option to complete the sentence: **\"Neither the teacher nor the students ____ ready for the surprise quiz.\"**",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "has been"
+      ],
+      "correct": 1,
+      "explanation": "By the **rule of proximity** with *neither...nor*, the verb agrees with the nearest subject (*students*, plural), so **are** is correct."
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "topic": "Grammar: Tenses, Modals & Subject-Verb Concord",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE 101 Grammar",
+      "text": "By the time the rescue team reached the ridge, the hikers ____ for nearly twelve hours in the blizzard.",
+      "options": [
+        "will have been missing",
+        "had been missing",
+        "have been missing",
+        "are missing"
+      ],
+      "correct": 1,
+      "explanation": "An action continuing **up to a point in the past** (*reached*) requires the **past perfect continuous tense**: **had been missing**."
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "topic": "Grammar: Tenses, Modals & Subject-Verb Concord",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE 101 Grammar",
+      "text": "Select the most appropriate **modal** expressing logical deduction about a past event: **\"The road is completely flooded; it ____ heavily last night.\"**",
+      "options": [
+        "would rain",
+        "might rain",
+        "must have rained",
+        "should rain"
+      ],
+      "correct": 2,
+      "explanation": "Strong logical certainty/deduction about a **past** action uses **must have + past participle** → **must have rained**."
+    },
+    {
+      "id": 4,
+      "topicId": 1,
+      "topic": "Grammar: Tenses, Modals & Subject-Verb Concord",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE 101 Editing Trap",
+      "text": "Identify the **grammatically CORRECT** sentence among the following (check subject–verb concord & tense carefully):",
+      "options": [
+        "The jury were divided in its verdict on the crucial clause.",
+        "Ten kilometres is too long a distance to walk without water.",
+        "One of the players who was injured are returning today.",
+        "Each of the committee members have submitted their report yesterday."
+      ],
+      "correct": 1,
+      "explanation": "**Distances, sums, and periods** taken as a single unit take a **singular verb** (*Ten kilometres **is***). The other options err in concord or tense (*Each... has*, *jury were... their*, *who were... is*)."
+    },
+    {
+      "id": 5,
+      "topicId": 2,
+      "topic": "Grammar: Reported Speech, Clauses & Determiners",
+      "difficulty": "Easy",
+      "pyqTag": "CBSE 101 Grammar",
+      "text": "Fill in the blank with the correct **determiner**: **\"There is ____ milk left in the jug, just enough for one cup of tea.\"**",
+      "options": [
+        "a little",
+        "few",
+        "a few",
+        "little"
+      ],
+      "correct": 0,
+      "explanation": "*Milk* is uncountable, and *just enough* gives a **positive** sense of a small quantity → **a little** (whereas *little* means almost none)."
+    },
+    {
+      "id": 6,
+      "topicId": 2,
+      "topic": "Grammar: Reported Speech, Clauses & Determiners",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE 101 Grammar",
+      "text": "Change into **indirect (reported) speech**: *He said to me, \"Please do not leave the laboratory unlocked.\"*",
+      "options": [
+        "He ordered me to not leave the laboratory unlocked.",
+        "He requested me not to leave the laboratory unlocked.",
+        "He told me that please do not leave the laboratory unlocked.",
+        "He asked me if I did not leave the laboratory unlocked."
+      ],
+      "correct": 1,
+      "explanation": "A polite negative **request** (*Please do not...*) converts to **requested + object + not to + V1** → **He requested me not to leave the laboratory unlocked.**"
+    },
+    {
+      "id": 7,
+      "topicId": 2,
+      "topic": "Grammar: Reported Speech, Clauses & Determiners",
+      "difficulty": "Medium",
+      "pyqTag": "CBSE 101 Grammar",
+      "text": "Identify the **type of subordinate clause** underlined in: *\"I still remember the quiet lane **where we used to play cricket**.\"*",
+      "options": [
+        "Independent clause",
+        "Noun clause",
+        "Relative (Adjective) clause",
+        "Adverb clause of place"
+      ],
+      "correct": 2,
+      "explanation": "The clause modifies the noun **lane** and is introduced by the relative adverb *where*, making it a **Relative (Adjective) clause** (not an adverb clause, which would modify a verb directly)."
+    },
+    {
+      "id": 8,
+      "topicId": 2,
+      "topic": "Grammar: Reported Speech, Clauses & Determiners",
+      "difficulty": "Hard",
+      "pyqTag": "CBSE 101 Transformation",
+      "text": "Choose the accurate **indirect speech** rendering of: *Maya asked Rohan, \"Have you checked whether the train leaves before dawn?\"*",
+      "options": [
+        "Maya asked Rohan if he has checked whether the train leaves before dawn.",
+        "Maya asked Rohan had he checked whether the train left before dawn.",
+        "Maya asked Rohan if he had checked whether the train left before dawn.",
+        "Maya asked Rohan whether he checked if the train had left before dawn."
+      ],
+      "correct": 2,
+      "explanation": "In reported yes/no questions, use statement word order (*he had checked*) and backshift both tenses (*Have checked → had checked*, *leaves → left*)."
+    },
+    {
+      "id": 9,
+      "topicId": 3,
+      "topic": "Fiction 1: Two Gentlemen of Verona",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — F1",
+      "text": "In *Two Gentlemen of Verona*, why did Nicola and Jacopo work tirelessly doing odd jobs in Verona?",
+      "options": [
+        "To rebuild their bombed house in the city centre",
+        "To buy a new bicycle for delivering newspapers",
+        "To save money to emigrate to America",
+        "To pay for their sister Lucia's tuberculosis treatment at Poleta"
+      ],
+      "correct": 3,
+      "explanation": "The boys worked day and night solely to pay the weekly hospital bills for their elder sister **Lucia**, who suffered from **tuberculosis of the spine**."
+    },
+    {
+      "id": 10,
+      "topicId": 3,
+      "topic": "Fiction 1: Two Gentlemen of Verona",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — F1",
+      "text": "Why did Nicola initially feel **reluctant** to let the narrator drive them to Poleta on Sunday?",
+      "options": [
+        "He guarded the brothers' dignity and did not want charity or pity",
+        "Lucia had forbidden visitors from meeting her",
+        "They planned to take a train to another town instead",
+        "He feared the narrator would charge a high fare"
+      ],
+      "correct": 0,
+      "explanation": "Nicola and Jacopo were intensely **self-respecting**; they never sought sympathy or financial help, preferring to bear their burden silently and independently."
+    },
+    {
+      "id": 11,
+      "topicId": 3,
+      "topic": "Fiction 1: Two Gentlemen of Verona",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — F1",
+      "text": "What **irony** underlies the narrator's observation that the boys' shabby appearance was **\"at variance with\"** the title *Two Gentlemen of Verona*?",
+      "options": [
+        "They were actually wealthy heirs disguised as beggars",
+        "True gentlemanliness lies in selfless sacrifice and nobility, not fine clothes",
+        "They were rude to tourists despite looking polite",
+        "They worked only on weekends to deceive the narrator"
+      ],
+      "correct": 1,
+      "explanation": "The narrator (and Shakespearean echo) defines *gentlemen* through **character, responsibility, and silent sacrifice**, contrasting sharply with their worn-out clothing."
+    },
+    {
+      "id": 12,
+      "topicId": 4,
+      "topic": "Fiction 2: Mrs. Packletide’s Tiger",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — F2",
+      "text": "What primarily motivated Mrs. Packletide to plan a **tiger-shooting expedition** in India?",
+      "options": [
+        "A genuine desire to protect Indian villagers from a man-eater",
+        "Her petty rivalry and jealousy toward Loona Bimberton's publicity",
+        "An invitation from a museum seeking a tiger specimen",
+        "Her fascination with wildlife photography"
+      ],
+      "correct": 1,
+      "explanation": "Mrs. Packletide acted purely out of **vanity and jealousy** to outshine **Loona Bimberton**, who had recently been carried eleven miles in an aeroplane by an Algerian aviator."
+    },
+    {
+      "id": 13,
+      "topicId": 4,
+      "topic": "Fiction 2: Mrs. Packletide’s Tiger",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — F2",
+      "text": "How did the **tiger actually die** during Mrs. Packletide's carefully staged hunt?",
+      "options": [
+        "It fell from the machan after attacking the tethered goat",
+        "Mrs. Packletide's rifle bullet struck it straight through the heart",
+        "It died of **heart failure** triggered by the sudden noise of the rifle shot",
+        "Louisa Mebbin poisoned its drinking water beforehand"
+      ],
+      "correct": 2,
+      "explanation": "The bullet actually **missed** the tiger and killed the tethered goat; the ancient, frail tiger collapsed from **heart failure** caused by the loud report of the rifle."
+    },
+    {
+      "id": 14,
+      "topicId": 4,
+      "topic": "Fiction 2: Mrs. Packletide’s Tiger",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — F2",
+      "text": "What **satirical purpose** does **Louisa Mebbin** serve in Saki's story?",
+      "options": [
+        "She acts as a loyal confidante who protects Mrs. Packletide's secret freely",
+        "She proves that hunting is cheaper than owning a weekend cottage",
+        "She represents genuine courage and conservation ethics",
+        "She embodies calculated, mercenary hypocrisy that ironically punishes vanity"
+      ],
+      "correct": 3,
+      "explanation": "Mebbin's pseudo-moral frugality (*\"saving the goat\"*) masks ruthless **blackmail** — buying her cottage (*Les Fauves*) with Mrs. Packletide's hush money."
+    },
+    {
+      "id": 15,
+      "topicId": 5,
+      "topic": "Fiction 3: The Letter",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — F3",
+      "text": "Who was **Coachman Ali** before old age transformed him into a patient visitor at the post office?",
+      "options": [
+        "A postmaster transferred from another district",
+        "A village postman who delivered letters on foot",
+        "A retired schoolteacher who taught poetry",
+        "A celebrated shikari (hunter) famed for his sharp sight and skill"
+      ],
+      "correct": 3,
+      "explanation": "In his youth, Ali was a **renowned shikari** whose keen eyes could spot a partridge hidden in tall grass — a stark contrast to his later fragile humility."
+    },
+    {
+      "id": 16,
+      "topicId": 5,
+      "topic": "Fiction 3: The Letter",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — F3",
+      "text": "Which personal event finally forces the **postmaster** to truly empathise with Coachman Ali's silent grief?",
+      "options": [
+        "Waiting anxiously overnight for news of his own **ill daughter**",
+        "Finding Ali's lost money inside the old mailbox",
+        "Receiving a promotion letter from the government",
+        "Being scolded by the post office superintendent for laziness"
+      ],
+      "correct": 0,
+      "explanation": "When his own daughter lay ill in another town and no letter arrived, the postmaster experienced the same **anguish and helplessness** Ali had endured for five years."
+    },
+    {
+      "id": 17,
+      "topicId": 5,
+      "topic": "Fiction 3: The Letter",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — F3",
+      "text": "Why did Ali ask **Lakshmi Das** to place Miriam's letter on his **grave** and offer him **five golden guineas**?",
+      "options": [
+        "He wanted to bribe the clerk into writing a fake letter",
+        "He knew death was near, yet his fatherly faith remained unshaken beyond life",
+        "He intended to donate his savings to renovate the post office",
+        "He distrusted the postmaster to keep the letter safe"
+      ],
+      "correct": 1,
+      "explanation": "Ali's dying act exemplifies **unconditional paternal love and steadfast faith** — trusting that even in death, he would receive word from his daughter Miriam."
+    },
+    {
+      "id": 18,
+      "topicId": 6,
+      "topic": "Fiction 4: A Shady Plot",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — F4",
+      "text": "Why did **Helen the ghost** appear to John Hallock in his study?",
+      "options": [
+        "To demand royalty payments for his published ghost stories",
+        "To warn him to stop people from using **Ouija boards**, as ghosts were exhausted",
+        "To scare his wife Lavinia out of the house permanently",
+        "To help him win a literary prize from Jenkins"
+      ],
+      "correct": 1,
+      "explanation": "Helen explained that the **Writer's Inspiration Bureau** ghosts had gone on strike because incessant Ouija-board questioning left them no time to inspire writers."
+    },
+    {
+      "id": 19,
+      "topicId": 6,
+      "topic": "Fiction 4: A Shady Plot",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — F4",
+      "text": "In the climax of *A Shady Plot*, why did **Lavinia** suddenly lose her anger and reconcile with John?",
+      "options": [
+        "She won first prize at the Book Club meeting",
+        "She discovered that John had destroyed the Ouija board",
+        "She thought Helen was a real woman until seeing she was merely a **ghost**",
+        "Jenkins paid John a huge advance for his next story"
+      ],
+      "correct": 2,
+      "explanation": "Lavinia had feared John was secretly meeting a human rival (*\"Helen\"*). Learning that Helen was only a **harmless ghost** brought her immense relief and laughter."
+    },
+    {
+      "id": 20,
+      "topicId": 6,
+      "topic": "Fiction 4: A Shady Plot",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — F4",
+      "text": "Which literary device does Elsie Brown chiefly exploit in the **title *A Shady Plot***?",
+      "options": [
+        "Alliteration highlighting John's stuttering speech",
+        "Allegory representing World War I diplomacy",
+        "Oxymoron contrasting light and darkness",
+        "Pun playing on both a *suspicious scheme* and a *ghostly/shadowy* storyline"
+      ],
+      "correct": 3,
+      "explanation": "The pun works on two levels: (1) a **ghostly ('shady') story plot** demanded by Jenkins, and (2) the **suspicious intrigue** surrounding Ouija boards and marital misunderstanding."
+    },
+    {
+      "id": 21,
+      "topicId": 7,
+      "topic": "Fiction 5: Patol Babu, Film Star",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — F5",
+      "text": "What exact **dialogue** was Patol Babu assigned to deliver in Baren Mullick's film?",
+      "options": [
+        "\"Excuse me!\"",
+        "\"Stop there!\"",
+        "\"Watch out!\"",
+        "\"Oh!\""
+      ],
+      "correct": 3,
+      "explanation": "Despite having waited eagerly for a comeback role, Patol Babu's entire spoken line was the single monosyllable **\"Oh!\"**."
+    },
+    {
+      "id": 22,
+      "topicId": 7,
+      "topic": "Fiction 5: Patol Babu, Film Star",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — F5",
+      "text": "Whose wise words lifted Patol Babu out of his disappointment and inspired him to perfect his single-syllable role?",
+      "options": [
+        "His former mentor **Gogon Pakrashi**",
+        "The film director Baren Mullick",
+        "The lead actor Chanchal Kumar",
+        "His neighbour Nishikanto Ghosh"
+      ],
+      "correct": 0,
+      "explanation": "He recalled his mentor **Gogon Pakrashi's** advice: no role is beneath an artist's dignity — every syllable must be delivered with complete sincerity and nuance."
+    },
+    {
+      "id": 23,
+      "topicId": 7,
+      "topic": "Fiction 5: Patol Babu, Film Star",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — F5",
+      "text": "Why did Patol Babu **slip away without collecting his payment** of twenty rupees after filming the shot?",
+      "options": [
+        "He was furious at being insulted by the director",
+        "He felt a priceless **inner artistic satisfaction** that money would cheapen",
+        "He feared his wife would spend the money unnecessarily",
+        "Sosanko forgot to list his name on the payroll"
+      ],
+      "correct": 1,
+      "explanation": "For a true craftsman, the thrill of **flawless artistic execution** far outweighed the paltry twenty-rupee fee, making the story a tribute to **intrinsic pride in work**."
+    },
+    {
+      "id": 24,
+      "topicId": 8,
+      "topic": "Fiction 6: Virtually True",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — F6",
+      "text": "What was the name of the **boy trapped inside virtual reality** games in *Virtually True*?",
+      "options": [
+        "Michael Dawson",
+        "Sebastian Shultz",
+        "Sheriff Dawson",
+        "Christopher Nolan"
+      ],
+      "correct": 1,
+      "explanation": "**Sebastian Shultz**, a fourteen-year-old who had slipped into a coma after a car accident while plugged into his laptop, existed as memory inside the games."
+    },
+    {
+      "id": 25,
+      "topicId": 8,
+      "topic": "Fiction 6: Virtually True",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — F6",
+      "text": "Which **fourth and final game** finally succeeded in rescuing Sebastian Shultz from the virtual world?",
+      "options": [
+        "Warzone",
+        "Wild West",
+        "Dragonquest",
+        "Jailbreak"
+      ],
+      "correct": 0,
+      "explanation": "After narrow misses in *Wild West*, *Dragonquest*, and *Jailbreak*, Michael finally rescued Sebastian in the **fourth** game, **Warzone**, by escaping on the helicopter."
+    },
+    {
+      "id": 26,
+      "topicId": 8,
+      "topic": "Fiction 6: Virtually True",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — F6",
+      "text": "How did **Michael's dad's laptop** unexpectedly end up containing Sebastian Shultz's stored memory?",
+      "options": [
+        "Michael hacked into the hospital's central mainframe",
+        "The games were built by Michael's father as a birthday gift",
+        "Sebastian secretly emailed his memory file to Michael",
+        "Sebastian's games were **stolen** and resold at the Computer Fair after his accident"
+      ],
+      "correct": 3,
+      "explanation": "During Sebastian's accident, his laptop memory was saved onto the game discs, which were later **stolen from the hospital** and purchased by Michael's dad at the Computer Fair."
+    },
+    {
+      "id": 27,
+      "topicId": 9,
+      "topic": "Poetry 1: The Frog and the Nightingale",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — P1",
+      "text": "In *The Frog and the Nightingale*, which trait of the **nightingale** allowed the cunning frog to exploit her?",
+      "options": [
+        "Her inability to sing in tune at night",
+        "Her jealousy toward the owl and ducks of Bingle Bog",
+        "Her greed for fame and royal titles",
+        "Her lack of **self-confidence** and desperate eagerness to please critics"
+      ],
+      "correct": 3,
+      "explanation": "Though gifted, the nightingale lacked **self-belief** (*\"poor gullible bird\"*), letting the mediocre frog crush her confidence and control her art for profit."
+    },
+    {
+      "id": 28,
+      "topicId": 9,
+      "topic": "Poetry 1: The Frog and the Nightingale",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — P1",
+      "text": "What **poetic device** is used when the frog charges admission fees, conducts 'training', and exploits the nightingale like a shrewd manager?",
+      "options": [
+        "Simile",
+        "Apostrophe",
+        "Oxymoron",
+        "Allegory / Satire"
+      ],
+      "correct": 3,
+      "explanation": "Vikram Seth's fable acts as a sharp **satire/allegory** exposing ruthless **commercial exploitation of genuine talent** by self-appointed critics and managers."
+    },
+    {
+      "id": 29,
+      "topicId": 9,
+      "topic": "Poetry 1: The Frog and the Nightingale",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — P1",
+      "text": "What makes the frog's **final comment** (*\"She was far too prone to influence\"*) deeply ironic?",
+      "options": [
+        "The frog himself had genuinely tried to protect her voice",
+        "He shamelessly blames the **victim** for the very flaw he deliberately manipulated",
+        "The nightingale had refused to follow any of his vocal lessons",
+        "The bog animals immediately arrested the frog for murder"
+      ],
+      "correct": 1,
+      "explanation": "The frog twists the tragedy into self-justification — condemning the nightingale's gullibility when **he himself** bullied, overtaxed, and destroyed her."
+    },
+    {
+      "id": 30,
+      "topicId": 10,
+      "topic": "Poetry 2: Mirror",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — P2",
+      "text": "Why does the mirror call itself **\"the eye of a little god, four-cornered\"** in Sylvia Plath's poem?",
+      "options": [
+        "Because it glows brightly in the dark room",
+        "Because it is **unprejudiced, exact, and sees objectively** without emotion",
+        "Because it can predict the woman's future happiness",
+        "Because it hangs above a temple altar"
+      ],
+      "correct": 1,
+      "explanation": "Just like an impartial deity, the mirror is **truthful and unclouded** by love or dislike — reflecting exactly what stands before it."
+    },
+    {
+      "id": 31,
+      "topicId": 10,
+      "topic": "Poetry 2: Mirror",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — P2",
+      "text": "Why does the woman turn away from the mirror to **\"those liars, the candles or the moon\"**?",
+      "options": [
+        "The mirror has stopped reflecting her image completely",
+        "She wants better lighting to read her diary",
+        "Their soft, dim glow **flatters her** and hides the harsh signs of ageing",
+        "She is afraid of shattering the silver mirror"
+      ],
+      "correct": 2,
+      "explanation": "Unlike the candid lake/mirror, candles and moonlight cast deceptive shadows that temporarily **soften wrinkles** and comfort her vanity."
+    },
+    {
+      "id": 32,
+      "topicId": 10,
+      "topic": "Poetry 2: Mirror",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — P2",
+      "text": "In the final metaphor (*\"rises toward her day after day, like a terrible fish\"*), what does the **terrible fish** symbolise?",
+      "options": [
+        "The woman's forgotten childhood memories",
+        "The mirror's secret hatred for human beings",
+        "A literal nightmare about drowning in the lake",
+        "The inescapable, frightening reality of **inevitable ageing and lost youth**"
+      ],
+      "correct": 3,
+      "explanation": "The simile compares the woman's ageing self emerging from the depths of the lake to a **terrible fish**, capturing her **dread of time and mortality**."
+    },
+    {
+      "id": 33,
+      "topicId": 11,
+      "topic": "Poetry 3: Not Marble, nor the Gilded Monuments",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — P3",
+      "text": "In Sonnet 55, what does Shakespeare claim will **outlive** marble statues and gilded monuments of princes?",
+      "options": [
+        "Golden palaces",
+        "Stone temples",
+        "Imperial armies",
+        "His **powerful rhyme (poetry)**"
+      ],
+      "correct": 3,
+      "explanation": "The poet asserts that his **living verse** (*this powerful rhyme*) will preserve his friend's memory far longer than physical monuments eroded by time."
+    },
+    {
+      "id": 34,
+      "topicId": 11,
+      "topic": "Poetry 3: Not Marble, nor the Gilded Monuments",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — P3",
+      "text": "What does the epithet **\"sluttish time\"** imply about the passage of time in Shakespeare's sonnet?",
+      "options": [
+        "Time is **careless, fickle, and indiscriminate** — tarnishing everything material",
+        "Time moves slowly only for poets",
+        "Time restores broken marble statues naturally",
+        "Time is generous and preserves great architecture"
+      ],
+      "correct": 0,
+      "explanation": "Shakespeare **personifies** time as untidy and indiscriminate (*sluttish*), showing how it besmears and ruins even the proudest gilded monuments."
+    },
+    {
+      "id": 35,
+      "topicId": 11,
+      "topic": "Poetry 3: Not Marble, nor the Gilded Monuments",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — P3",
+      "text": "In the concluding couplet, until **when** will the poet's beloved live on in human memory?",
+      "options": [
+        "Until the next war destroys the city",
+        "Until **Judgment Day**, when the beloved rises again",
+        "Until the poet writes another sonnet",
+        "Only during the poet's own lifetime"
+      ],
+      "correct": 1,
+      "explanation": "The sonnet concludes: *\"So, till the judgment that yourself arise, / You live in this, and dwell in lovers' eyes\"* — granting near-eternal **immortality through poetry**."
+    },
+    {
+      "id": 36,
+      "topicId": 12,
+      "topic": "Poetry 4: Ozymandias",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — P4",
+      "text": "What remains of the once-mighty king **Ozymandias's** statue in the desert?",
+      "options": [
+        "A towering intact pyramid surrounded by gardens",
+        "Two **trunkless stone legs**, a **shattered visage**, and a pedestal amid bare sands",
+        "A golden crown guarded by royal soldiers",
+        "A marble palace overlooking the Nile"
+      ],
+      "correct": 1,
+      "explanation": "Shelley describes only the **colossal ruin** — two vast trunkless legs, a half-sunk shattered face, and the ironic pedestal amid boundless desert sands."
+    },
+    {
+      "id": 37,
+      "topicId": 12,
+      "topic": "Poetry 4: Ozymandias",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — P4",
+      "text": "What does the phrase **\"the hand that mocked them\"** reveal about the **sculptor** of Ozymandias?",
+      "options": [
+        "He worshipped Ozymandias as a gentle god",
+        "He carved the king clumsily out of anger",
+        "He skillfully **captured and subtly mocked** the king's cruel pride in stone",
+        "He refused to finish the statue's arms"
+      ],
+      "correct": 2,
+      "explanation": "The sculptor both **imitated** (*mocked* in the archaic sense) and **satirised** Ozymandias's sneering arrogance — his art outliving the tyrant's empire."
+    },
+    {
+      "id": 38,
+      "topicId": 12,
+      "topic": "Poetry 4: Ozymandias",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — P4",
+      "text": "Why is the pedestal inscription (*\"Look on my works, ye Mighty, and despair!\"*) the **central irony** of the poem?",
+      "options": [
+        "No traveller ever discovered the pedestal",
+        "The inscription warns readers against sculpting stone",
+        "The works were actually built by his rival king",
+        "It boasts of unstoppable glory, yet **nothing remains** around it but endless empty desert"
+      ],
+      "correct": 3,
+      "explanation": "Intended to terrify rival kings with Ozymandias's greatness, the boast now provokes reflection on **impermanence and the hubris of absolute power**."
+    },
+    {
+      "id": 39,
+      "topicId": 13,
+      "topic": "Poetry 5: The Rime of the Ancient Mariner",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — P5",
+      "text": "Why did the **other sailors** repeatedly change their opinion about the Mariner's killing of the **albatross**?",
+      "options": [
+        "They wanted to protect the Mariner from the Wedding-Guest",
+        "They feared the bird would sink the ship directly",
+        "They believed the bird was secretly poisoned",
+        "They were **fickle and superstitious**, judging the act solely by immediate weather luck"
+      ],
+      "correct": 3,
+      "explanation": "First they **condemned** him for killing the good-omen bird; when the fog cleared, they **praised** him — exposing their shallow, superstitious opportunism."
+    },
+    {
+      "id": 40,
+      "topicId": 13,
+      "topic": "Poetry 5: The Rime of the Ancient Mariner",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — P5",
+      "text": "Identify the **poetic device** in: *\"Water, water, every where, / Nor any drop to drink.\"*",
+      "options": [
+        "Irony (and repetition)",
+        "Simile",
+        "Onomatopoeia",
+        "Personification"
+      ],
+      "correct": 0,
+      "explanation": "Surrounded by an ocean yet dying of thirst highlights bitter **situational irony**, sharpened by the repetition of *water*."
+    },
+    {
+      "id": 41,
+      "topicId": 13,
+      "topic": "Poetry 5: The Rime of the Ancient Mariner",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — P5",
+      "text": "What **symbolic punishment** did the crew impose upon the Ancient Mariner after the ship became stranded on the silent sea?",
+      "options": [
+        "They threw him overboard in chains",
+        "They **hung the dead albatross around his neck** in place of the Christian cross",
+        "They locked him beneath the deck without water",
+        "They forced him to row the ship single-handedly"
+      ],
+      "correct": 1,
+      "explanation": "Replacing the sacred **cross** with the **dead albatross** visually marks his **spiritual guilt** and alienation from nature and God."
+    },
+    {
+      "id": 42,
+      "topicId": 14,
+      "topic": "Poetry 6: Snake",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — P6",
+      "text": "Why did the poet feel **\"honoured\"** when the golden snake came to drink at his water-trough?",
+      "options": [
+        "He planned to capture and sell the rare reptile",
+        "He revered the snake as a **majestic, godlike guest** arriving before him in Sicilian heat",
+        "He believed the snake would kill garden pests",
+        "He wanted to impress his neighbours with his bravery"
+      ],
+      "correct": 1,
+      "explanation": "Lawrence instinctively admires the snake's quiet, regal dignity (*\"like a king in exile\"*), feeling humbled to wait as a **second-comer** at the trough."
+    },
+    {
+      "id": 43,
+      "topicId": 14,
+      "topic": "Poetry 6: Snake",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — P6",
+      "text": "What caused the **inner conflict** that made the poet hurl a clumsy log at the departing snake?",
+      "options": [
+        "A neighbour shouted for him to strike quickly",
+        "The snake suddenly hissed and lunged toward him",
+        "The **voice of his human education** urged him to kill a venomous yellow-brown snake",
+        "He slipped on the wet stone near the carob tree"
+      ],
+      "correct": 2,
+      "explanation": "Society's **conditioned prejudice** (*\"voices of my accursed human education\"*) clashed with his natural **instinct of reverence** and hospitality."
+    },
+    {
+      "id": 44,
+      "topicId": 14,
+      "topic": "Poetry 6: Snake",
+      "difficulty": "Hard",
+      "pyqTag": "Literature Reader — P6",
+      "text": "To which famous poem does D.H. Lawrence allude when he immediately **regrets** throwing the log (*\"I thought of the albatross\"*)?",
+      "options": [
+        "Shakespeare's *Sonnet 55*",
+        "Vikram Seth's *The Frog and the Nightingale*",
+        "Coleridge's *The Rime of the Ancient Mariner*",
+        "Shelley's *Ozymandias*"
+      ],
+      "correct": 2,
+      "explanation": "The **albatross allusion** links his senseless, impulsive violence directly to the Ancient Mariner's guilt over harming an innocent creature of nature."
+    },
+    {
+      "id": 45,
+      "topicId": 15,
+      "topic": "Drama 1: The Dear Departed",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — D1",
+      "text": "In *The Dear Departed*, what item do **Amelia and Henry Slater** hurriedly carry downstairs from Grandfather's room before Elizabeth arrives?",
+      "options": [
+        "His wedding album",
+        "His library bookshelf",
+        "His silver pocket watch",
+        "His **bureau** (chest of drawers)"
+      ],
+      "correct": 3,
+      "explanation": "Driven by greed, Amelia forces Henry to move **Abel's bureau** (and also wears his slippers/grabs the clock) so Elizabeth cannot claim it."
+    },
+    {
+      "id": 46,
+      "topicId": 15,
+      "topic": "Drama 1: The Dear Departed",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — D1",
+      "text": "Which **single character** in the play shows genuine affection for **Abel Merryweather** and exposes the adults' hypocrisy?",
+      "options": [
+        "Ben Jordan",
+        "**Victoria Slater** (the granddaughter)",
+        "Mrs. Elizabeth Jordan",
+        "Henry Slater"
+      ],
+      "correct": 1,
+      "explanation": "Young **Victoria** innocently questions her parents' greed (*\"Are you pinching it?\"*), serving as the play's **moral foil**."
+    },
+    {
+      "id": 47,
+      "topicId": 15,
+      "topic": "Drama 1: The Dear Departed",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — D1",
+      "text": "What **three unexpected decisions** does Abel Merryweather announce at the end of the play?",
+      "options": [
+        "Sell his house, move to London, and forgive his daughters",
+        "Pay his insurance premium, **make a new will**, and **marry Mrs. John Shorrocks**",
+        "Gift the bureau to Elizabeth and live with Amelia",
+        "Donate his fortune to charity and join the army"
+      ],
+      "correct": 1,
+      "explanation": "Disgusted by his daughters' callousness, Abel leaves his wealth to **Mrs. John Shorrocks**, landlady of the *Ring-o'-Bells*, whom he plans to marry on Monday."
+    },
+    {
+      "id": 48,
+      "topicId": 16,
+      "topic": "Drama 2: Julius Caesar",
+      "difficulty": "Easy",
+      "pyqTag": "Literature Reader — D2",
+      "text": "Why does **Calpurnia** beg Julius Caesar not to go to the Senate House on the Ides of March?",
+      "options": [
+        "She predicts a severe storm will flood Rome",
+        "She had ominous **nightmares** of Caesar's statue spouting blood and frightening omens",
+        "Brutus warned her secretly about the plot",
+        "Caesar was too feverish to walk safely"
+      ],
+      "correct": 1,
+      "explanation": "Calpurnia recounts terrifying omens (lions whelping in streets, graves opening) and a dream of Romans bathing their hands in **Caesar's bleeding statue**."
+    },
+    {
+      "id": 49,
+      "topicId": 16,
+      "topic": "Drama 2: Julius Caesar",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — D2",
+      "text": "How does **Decius Brutus** persuade Caesar to ignore Calpurnia's warning and attend the Senate?",
+      "options": [
+        "He claims the Senate meeting has been moved outside Rome",
+        "He threatens Caesar with a dagger in his own home",
+        "He **reinterprets the blood dream** as Rome drawing reviving strength from Caesar — and appeals to Caesar's pride",
+        "He brings a message signed by Mark Antony"
+      ],
+      "correct": 2,
+      "explanation": "Decius cleverly flatters Caesar's **vanity**, twisting the blood vision into a symbol of glory and hinting the Senate may mock him as cowardly."
+    },
+    {
+      "id": 50,
+      "topicId": 16,
+      "topic": "Drama 2: Julius Caesar",
+      "difficulty": "Medium",
+      "pyqTag": "Literature Reader — D2",
+      "text": "What **fatal strategic mistake** did Brutus commit regarding **Mark Antony** after Caesar's assassination?",
+      "options": [
+        "Reading Caesar's will himself before the Senate",
+        "Naming Antony co-ruler of Rome immediately",
+        "Allowing Antony to **deliver the funeral speech** to the Roman mob",
+        "Banishing Antony to Egypt without a guard"
+      ],
+      "correct": 2,
+      "explanation": "Overruling Cassius's caution, Brutus naively let Antony address the crowd *after* him — enabling Antony's masterfully ironic oration (*\"Brutus is an honourable man\"*) to ignite **mutiny**."
+    }
+  ]
+}

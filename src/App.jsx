@@ -314,6 +314,7 @@ export default function App() {
     if (low.includes('chem')) return 'Chemistry';
     if (low.includes('bio')) return 'Biology';
     if (low.includes('sci')) return 'Science';
+    if (low.includes('communicative') || low.includes('eng comm') || low.includes('eng_comm')) return 'English Communicative';
     if (low.includes('eng')) return 'English';
     if (low.includes('sst') || low.includes('social')) return 'Social Science';
     return String(s || '').trim();
