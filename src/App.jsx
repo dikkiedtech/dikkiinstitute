@@ -731,14 +731,24 @@ export default function App() {
       ? catalog.filter((t) => {
           if (t.classLevel !== verifiedStudent.classLevel) return false;
           if (verifiedStudent.subjects.length > 0) {
-            return verifiedStudent.subjects.includes(normSubj(t.subject));
+            const tSubj = normSubj(t.subject);
+            if (verifiedStudent.subjects.includes(tSubj)) return true;
+            if (tSubj === 'English Communicative' && verifiedStudent.subjects.includes('English')) return true;
+            return false;
           }
           return true;
         })
       : [];
 
     const visibleTests = verifiedStudent
-      ? studentTests.filter((t) => catalogSubject === 'all' || normSubj(t.subject) === catalogSubject)
+      ? studentTests.filter((t) => {
+          const tSubj = normSubj(t.subject);
+          return (
+            catalogSubject === 'all' ||
+            tSubj === catalogSubject ||
+            (catalogSubject === 'English' && tSubj === 'English Communicative')
+          );
+        })
       : [];
 
     return (
