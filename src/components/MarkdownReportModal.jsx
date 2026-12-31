@@ -1,6 +1,81 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, BookOpen, ExternalLink, FileText, Printer, TrendingUp, X } from 'lucide-react';
+import {
+  AlertTriangle,
+  ArrowLeft,
+  BookOpen,
+  Eye,
+  EyeOff,
+  ExternalLink,
+  FileText,
+  Flag,
+  Lightbulb,
+  Moon,
+  Printer,
+  Sigma,
+  Sun,
+  TrendingUp,
+  X,
+  Zap,
+} from 'lucide-react';
 import MathText from './MathText.jsx';
+
+const READER_PREFS_KEY = 'dikki_reader_prefs_v1';
+const DOUBTS_PREFIX = 'dikki_doubts_v1::';
+
+const readJsonLS = (k, fallback) => {
+  try {
+    const raw = localStorage.getItem(k);
+    return raw ? JSON.parse(raw) : fallback;
+  } catch {
+    return fallback;
+  }
+};
+
+const writeJsonLS = (k, v) => {
+  try { localStorage.setItem(k, JSON.stringify(v)); } catch {}
+};
+
+const CALLOUT_STYLES = {
+  FORMULA: {
+    label: 'Formula Vault',
+    Icon: Sigma,
+    box: 'border-indigo-300 bg-indigo-50/80 text-indigo-950',
+    head: 'text-indigo-800',
+    darkBox: 'border-indigo-700/70 bg-indigo-950/60 text-indigo-100',
+    darkHead: 'text-indigo-300',
+  },
+  TRAP: {
+    label: 'Exam Trap Alert',
+    Icon: AlertTriangle,
+    box: 'border-amber-300 bg-amber-50/85 text-amber-950',
+    head: 'text-amber-800',
+    darkBox: 'border-amber-700/70 bg-amber-950/50 text-amber-100',
+    darkHead: 'text-amber-300',
+  },
+  EXAMPLE: {
+    label: 'Worked Example',
+    Icon: Lightbulb,
+    box: 'border-emerald-300 bg-emerald-50/80 text-emerald-950',
+    head: 'text-emerald-800',
+    darkBox: 'border-emerald-700/70 bg-emerald-950/50 text-emerald-100',
+    darkHead: 'text-emerald-300',
+  },
+  SHORTCUT: {
+    label: '1-Line Memory Hook',
+    Icon: Zap,
+    box: 'border-violet-300 bg-violet-50/80 text-violet-950',
+    head: 'text-violet-800',
+    darkBox: 'border-violet-700/70 bg-violet-950/55 text-violet-100',
+    darkHead: 'text-violet-300',
+  },
+};
+
+const slugHeading = (s) =>
+  String(s || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 40);
 
 // 3-Tab Typora-style Modal:
 // - Tab 1: Performance (Remarks, Strengths, Revise / Fix, Mapped Skills)
@@ -38,7 +113,53 @@ export default function MarkdownReportModal({
   const [extractedText, setExtractedText] = useState('');
   const [loadingExtracted, setLoadingExtracted] = useState(false);
   const [activeJumpQ, setActiveJumpQ] = useState('');
+  const [readerPrefs, setReaderPrefs] = useState(() => readJsonLS(READER_PREFS_KEY, { size: 'sm', theme: 'light' }));
+  const doubtStorageKey = `${DOUBTS_PREFIX}${String(title || 'doc').trim().toLowerCase()}`;
+  const [flaggedDoubts, setFlaggedDoubts] = useState(() => readJsonLS(doubtStorageKey, {}));
+  const [onlyDoubts, setOnlyDoubts] = useState(false);
+  const [revealedAns, setRevealedAns] = useState({});
   const scrollBodyRef = useRef(null);
+
+  useEffect(() => {
+    setFlaggedDoubts(readJsonLS(doubtStorageKey, {}));
+    setOnlyDoubts(false);
+    setRevealedAns({});
+  }, [doubtStorageKey]);
+
+  const updateReaderPref = (patch) => {
+    setReaderPrefs((prev) => {
+      const next = { ...prev, ...patch };
+      writeJsonLS(READER_PREFS_KEY, next);
+      return next;
+    });
+  };
+
+  const toggleDoubt = (qKey) => {
+    const k = String(qKey);
+    setFlaggedDoubts((prev) => {
+      const next = { ...prev };
+      if (next[k]) delete next[k];
+      else next[k] = true;
+      writeJsonLS(doubtStorageKey, next);
+      return next;
+    });
+  };
+
+  const toggleReveal = (ansKey) => {
+    setRevealedAns((prev) => ({ ...prev, [ansKey]: !prev[ansKey] }));
+  };
+
+  const doubtCount = Object.keys(flaggedDoubts).length;
+  const isDark = readerPrefs.theme === 'dark';
+  const isWarm = readerPrefs.theme === 'warm';
+  const surfaceCls = isDark
+    ? 'bg-slate-950 text-slate-100'
+    : isWarm
+      ? 'bg-[#fbf6ec] text-stone-900'
+      : 'bg-white text-slate-900';
+  const bodyTextCls = readerPrefs.size === 'lg' ? 'text-[16px]' : readerPrefs.size === 'base' ? 'text-[15px]' : 'text-sm';
+  const headingTextCls = isDark ? 'text-slate-100 border-slate-700' : 'text-slate-900 border-slate-200';
+  const subTextCls = isDark ? 'text-slate-200' : 'text-slate-800';
 
   const jumpToQuestion = (qNum) => {
     setActiveJumpQ(String(qNum));
@@ -404,6 +525,51 @@ export default function MarkdownReportModal({
         continue;
       }
 
+      // 0. Tap-to-Reveal Solution Block (<!-- ANS_START --> ... <!-- ANS_END -->)
+      if (line === '<!-- ANS_START -->') {
+        const ansLines = [];
+        let j = i + 1;
+        while (j < lines.length && lines[j].trim() !== '<!-- ANS_END -->') {
+          ansLines.push(lines[j]);
+          j++;
+        }
+        const ansKey = `ans-${i}`;
+        const isOpen = Boolean(revealedAns[ansKey]);
+        const innerMd = ansLines.join('\n').trim();
+        nodes.push(
+          <div key={ansKey} className="my-2">
+            <button
+              type="button"
+              onClick={() => toggleReveal(ansKey)}
+              className={`no-print inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer ${
+                isOpen
+                  ? isDark
+                    ? 'bg-slate-800 border-slate-600 text-slate-200'
+                    : 'bg-slate-100 border-slate-300 text-slate-700'
+                  : 'bg-indigo-600 border-indigo-600 text-white hover:bg-indigo-700'
+              }`}
+            >
+              {isOpen ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
+              {isOpen ? 'Hide Answer' : 'Reveal Answer'}
+            </button>
+            <div
+              className={`${isOpen ? 'block' : 'hidden'} print:block mt-1.5 pl-3.5 pr-3 py-2 border-l-3 rounded-r-xl ${
+                isDark
+                  ? 'border-indigo-400 bg-slate-900/90 text-slate-100'
+                  : isWarm
+                    ? 'border-indigo-500 bg-[#f5efe2] text-stone-900'
+                    : 'border-indigo-400 bg-indigo-50/50 text-slate-800'
+              }`}
+            >
+              {renderMarkdown(innerMd)}
+            </div>
+          </div>
+        );
+        i = j;
+        continue;
+      }
+      if (line === '<!-- ANS_END -->') continue;
+
       // 1. Multi-line or single-line inline <svg>...</svg>
       if (line.startsWith('<svg')) {
         let svgBuf = lines[i];
@@ -414,7 +580,7 @@ export default function MarkdownReportModal({
         nodes.push(
           <div
             key={`svg-${i}`}
-            className="my-3 flex justify-center overflow-x-auto"
+            className="my-3 flex justify-center overflow-x-auto [&>svg]:max-w-[420px] [&>svg]:max-h-[240px] [&>svg]:w-full [&>svg]:h-auto"
             dangerouslySetInnerHTML={{ __html: svgBuf }}
           />
         );
@@ -505,35 +671,111 @@ export default function MarkdownReportModal({
         nodes.push(<hr key={i} className="border-slate-200 my-3" />);
         continue;
       }
+      // 4. Standardized Callout Blockquotes: > [!FORMULA], > [!TRAP], > [!EXAMPLE], > [!SHORTCUT]
+      const calloutMatch = line.match(/^>\s*\[!(FORMULA|TRAP|EXAMPLE|SHORTCUT)\]\s*(.*)$/i);
+      if (calloutMatch) {
+        const kind = calloutMatch[1].toUpperCase();
+        const meta = CALLOUT_STYLES[kind];
+        const Icon = meta.Icon;
+        const bodyLines = [];
+        if (calloutMatch[2].trim()) bodyLines.push(calloutMatch[2].trim());
+        let j = i + 1;
+        while (j < lines.length && lines[j].trim().startsWith('>')) {
+          bodyLines.push(lines[j].trim().replace(/^>\s?/, ''));
+          j++;
+        }
+        nodes.push(
+          <div
+            key={`co-${i}`}
+            className={`my-2.5 rounded-xl border border-l-4 px-3.5 py-2.5 break-inside-avoid ${
+              isDark ? meta.darkBox : meta.box
+            }`}
+          >
+            <div className={`flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider mb-1 ${isDark ? meta.darkHead : meta.head}`}>
+              <Icon className="w-3.5 h-3.5 shrink-0" />
+              <span>{meta.label}</span>
+            </div>
+            <div className={`${bodyTextCls} leading-relaxed space-y-1`}>
+              {bodyLines.map((bl, bi) =>
+                bl ? (
+                  <p key={bi}><MathText text={bl} /></p>
+                ) : (
+                  <div key={bi} className="h-1" />
+                )
+              )}
+            </div>
+          </div>
+        );
+        i = j - 1;
+        continue;
+      }
       if (line.startsWith('> ')) {
         nodes.push(
-          <div key={i} className="my-1.5 pl-3.5 py-1.5 border-l-3 border-indigo-400 bg-indigo-50/50 rounded-r-lg text-sm text-slate-800 leading-relaxed">
+          <div
+            key={i}
+            className={`my-1.5 pl-3.5 py-1.5 border-l-3 rounded-r-lg ${bodyTextCls} leading-relaxed ${
+              isDark
+                ? 'border-indigo-400 bg-slate-900/70 text-slate-200'
+                : 'border-indigo-400 bg-indigo-50/50 text-slate-800'
+            }`}
+          >
             <MathText text={line.slice(2)} />
           </div>
         );
         continue;
       }
       if (line.startsWith('### ')) {
+        const hText = line.slice(4);
         nodes.push(
-          <h3 key={i} className="text-base font-extrabold text-indigo-900 pt-3 pb-1 border-b border-indigo-100">
-            <MathText text={line.slice(4)} />
+          <h3 key={i} id={`note-sec-${slugHeading(hText)}`} className={`scroll-mt-24 text-base font-extrabold pt-3 pb-1 border-b ${isDark ? 'text-indigo-300 border-slate-700' : 'text-indigo-900 border-indigo-100'}`}>
+            <MathText text={hText} />
           </h3>
         );
         continue;
       }
       if (line.startsWith('## ')) {
+        const hText = line.slice(3);
         nodes.push(
-          <h2 key={i} className="text-lg font-extrabold text-slate-900 pt-3 pb-1 border-b border-slate-200">
-            <MathText text={line.slice(3)} />
+          <h2 key={i} id={`note-sec-${slugHeading(hText)}`} className={`scroll-mt-24 text-lg font-extrabold pt-3 pb-1 border-b ${headingTextCls}`}>
+            <MathText text={hText} />
           </h2>
         );
         continue;
       }
       if (line.startsWith('# ')) {
         nodes.push(
-          <h1 key={i} className="text-xl font-extrabold text-slate-900 pt-2 pb-1">
+          <h1 key={i} className={`text-xl font-extrabold pt-2 pb-1 ${isDark ? 'text-white' : 'text-slate-900'}`}>
             <MathText text={line.slice(2)} />
           </h1>
+        );
+        continue;
+      }
+      // Inline **Q<N>.** question row with Flag Doubt toggle
+      const inlineQm = line.match(/^\*\*Q(\d+)\.\*\*\s*(.*)$/);
+      if (inlineQm) {
+        const qNum = inlineQm[1];
+        const isFlagged = Boolean(flaggedDoubts[qNum]);
+        nodes.push(
+          <div key={i} id={`report-q-${qNum}`} className="scroll-mt-24 mt-3.5 pt-2 border-t border-slate-200/70 flex items-start justify-between gap-2">
+            <div className={`${bodyTextCls} ${subTextCls} leading-relaxed flex-1 min-w-0`}>
+              <MathText text={line} />
+            </div>
+            <button
+              type="button"
+              onClick={() => toggleDoubt(qNum)}
+              title={isFlagged ? 'Remove doubt flag' : 'Flag as doubt'}
+              className={`no-print shrink-0 p-1.5 rounded-lg border transition cursor-pointer ${
+                isFlagged
+                  ? 'bg-amber-100 border-amber-400 text-amber-700'
+                  : isDark
+                    ? 'bg-slate-900 border-slate-700 text-slate-400 hover:text-amber-300'
+                    : 'bg-white border-slate-200 text-slate-400 hover:text-amber-600'
+              }`}
+              aria-label={`Flag Q${qNum} as doubt`}
+            >
+              <Flag className={`w-3.5 h-3.5 ${isFlagged ? 'fill-current' : ''}`} />
+            </button>
+          </div>
         );
         continue;
       }
@@ -575,7 +817,7 @@ export default function MarkdownReportModal({
         continue;
       }
       nodes.push(
-        <p key={i} className="text-sm text-slate-800 leading-relaxed">
+        <p key={i} className={`${bodyTextCls} ${subTextCls} leading-relaxed`}>
           <MathText text={line} />
         </p>
       );
@@ -707,7 +949,68 @@ export default function MarkdownReportModal({
         </div>
 
         {/* Full-Page Scrollable Body */}
-        <div ref={scrollBodyRef} className="dikki-modal-body flex-1 overflow-y-auto overscroll-contain bg-white touch-pan-y">
+        <div ref={scrollBodyRef} className={`dikki-modal-body flex-1 overflow-y-auto overscroll-contain touch-pan-y transition-colors ${surfaceCls}`}>
+          {/* Slim Comfort Reader Toolbar (A-/A+, Light/Warm/Dark, Flagged Doubts) */}
+          {(activeTab === 'report' || activeTab === 'key') && (
+            <div className={`no-print px-3 sm:px-6 py-1.5 border-b flex items-center justify-between gap-2 overflow-x-auto whitespace-nowrap ${
+              isDark ? 'bg-slate-900 border-slate-800 text-slate-300' : isWarm ? 'bg-[#f4ecdc] border-[#e2d6be] text-stone-700' : 'bg-slate-50/90 border-slate-200 text-slate-600'
+            }`}>
+              <div className="flex items-center gap-1 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => updateReaderPref({ size: readerPrefs.size === 'lg' ? 'base' : 'sm' })}
+                  className="px-2 py-0.5 rounded-md text-[11px] font-bold border border-current/20 hover:bg-black/5 cursor-pointer"
+                  aria-label="Decrease font size"
+                >
+                  A-
+                </button>
+                <button
+                  type="button"
+                  onClick={() => updateReaderPref({ size: readerPrefs.size === 'sm' ? 'base' : 'lg' })}
+                  className="px-2 py-0.5 rounded-md text-[11px] font-bold border border-current/20 hover:bg-black/5 cursor-pointer"
+                  aria-label="Increase font size"
+                >
+                  A+
+                </button>
+              </div>
+              <div className="flex items-center gap-1 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => updateReaderPref({ theme: 'light' })}
+                  className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold border cursor-pointer ${readerPrefs.theme === 'light' ? 'bg-white text-slate-900 border-slate-400' : 'border-current/20'}`}
+                >
+                  <Sun className="w-3 h-3" /> Light
+                </button>
+                <button
+                  type="button"
+                  onClick={() => updateReaderPref({ theme: 'warm' })}
+                  className={`px-2 py-0.5 rounded-md text-[11px] font-semibold border cursor-pointer ${readerPrefs.theme === 'warm' ? 'bg-[#fbf6ec] text-stone-900 border-amber-500' : 'border-current/20'}`}
+                >
+                  Warm
+                </button>
+                <button
+                  type="button"
+                  onClick={() => updateReaderPref({ theme: 'dark' })}
+                  className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold border cursor-pointer ${readerPrefs.theme === 'dark' ? 'bg-slate-800 text-white border-slate-500' : 'border-current/20'}`}
+                >
+                  <Moon className="w-3 h-3" /> Dark
+                </button>
+              </div>
+              {doubtCount > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setOnlyDoubts((v) => !v)}
+                  className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold border cursor-pointer shrink-0 ${
+                    onlyDoubts
+                      ? 'bg-amber-500 text-white border-amber-500'
+                      : 'bg-amber-50 text-amber-800 border-amber-300'
+                  }`}
+                >
+                  <Flag className="w-3 h-3 fill-current" /> Doubts ({doubtCount})
+                </button>
+              )}
+            </div>
+          )}
           {activeTab === 'extracted' ? (
             <div className="max-w-5xl mx-auto p-3 sm:p-6 lg:p-8 space-y-2">
               {loadingExtracted ? (
@@ -836,9 +1139,49 @@ export default function MarkdownReportModal({
                   </div>
                 ) : null;
                 if (!useUnified) {
+                  // Auto-generate sticky section jump strip for Notes/Worksheets when headings exist
+                  const secHeadings = String(content || '')
+                    .replace(/\r\n/g, '\n')
+                    .split('\n')
+                    .map((l) => l.trim().match(/^##\s+(.+)$/))
+                    .filter(Boolean)
+                    .map((m) => m[1].replace(/\*+/g, '').trim())
+                    .filter((h) => h.length > 0 && h.length <= 42)
+                    .slice(0, 8);
+                  const noteJumpBar = secHeadings.length >= 2 ? (
+                    <div className={`no-print sticky top-0 z-20 -mx-3 sm:-mx-6 lg:-mx-8 px-3 sm:px-6 lg:px-8 py-2 backdrop-blur border-b flex items-center gap-1.5 overflow-x-auto whitespace-nowrap ${
+                      isDark ? 'bg-slate-900/95 border-slate-800' : isWarm ? 'bg-[#fbf6ec]/95 border-[#e2d6be]' : 'bg-white/95 border-slate-200'
+                    }`}>
+                      <span className="text-[10.5px] font-extrabold uppercase tracking-wider opacity-60 mr-1 shrink-0">Jump:</span>
+                      {secHeadings.map((h) => (
+                        <button
+                          key={`nh-${h}`}
+                          type="button"
+                          onClick={() => {
+                            const el = document.getElementById(`note-sec-${slugHeading(h)}`);
+                            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                          }}
+                          className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition cursor-pointer shrink-0 ${
+                            isDark ? 'bg-slate-800 text-slate-200 border-slate-700 hover:bg-slate-700' : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+                          }`}
+                        >
+                          {h.length > 18 ? `${h.slice(0, 17)}…` : h}
+                        </button>
+                      ))}
+                      <button
+                        type="button"
+                        onClick={jumpToTop}
+                        className={`ml-auto px-2.5 py-1 rounded-lg text-[11px] font-bold border cursor-pointer shrink-0 ${
+                          isDark ? 'bg-slate-800 text-slate-200 border-slate-700' : 'bg-slate-100 text-slate-700 border-slate-200'
+                        }`}
+                      >
+                        Top
+                      </button>
+                    </div>
+                  ) : null;
                   return (
                     <div className="space-y-2">
-                      {jumpBar}
+                      {jumpBar || noteJumpBar}
                       <div className="space-y-1">{renderMarkdown(content)}</div>
                     </div>
                   );
@@ -860,12 +1203,15 @@ export default function MarkdownReportModal({
                         {renderMarkdown(evalParsed.intro)}
                       </div>
                     )}
-                    {evalParsed.order.map((qNum) => {
+                    {evalParsed.order
+                      .filter((qNum) => !onlyDoubts || Boolean(flaggedDoubts[String(qNum)]))
+                      .map((qNum) => {
                       const qText = qPaperMap.get(qNum) || '';
                       const evalBody = evalParsed.map.get(qNum) || '';
                       const stuBody = stuParsed.map.get(qNum) || '';
                       const keyBody = keyParsed.map.get(qNum) || '';
                       const badge = getScoreBadge(evalBody);
+                      const isFlagged = Boolean(flaggedDoubts[String(qNum)]);
                       return (
                         <div
                           key={`uq-${qNum}`}
@@ -873,16 +1219,33 @@ export default function MarkdownReportModal({
                           className={`scroll-mt-16 rounded-2xl border bg-white overflow-hidden shadow-xs transition ${
                             activeJumpQ === String(qNum)
                               ? 'border-indigo-500 ring-2 ring-indigo-300'
-                              : 'border-slate-200'
+                              : isFlagged
+                                ? 'border-amber-400'
+                                : 'border-slate-200'
                           }`}
                         >
                           <div className="px-4 py-2.5 bg-slate-900 text-white flex items-center justify-between gap-2">
                             <span className="text-sm font-extrabold tracking-tight">Question {qNum}</span>
-                            {badge && (
-                              <span className={`px-2.5 py-0.5 rounded-full text-xs font-extrabold border ${badge.cls}`}>
-                                {badge.label}
-                              </span>
-                            )}
+                            <div className="flex items-center gap-2">
+                              <button
+                                type="button"
+                                onClick={() => toggleDoubt(qNum)}
+                                className={`no-print inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10.5px] font-bold border transition cursor-pointer ${
+                                  isFlagged
+                                    ? 'bg-amber-500 text-white border-amber-400'
+                                    : 'bg-white/10 text-slate-200 border-white/20 hover:bg-white/20'
+                                }`}
+                                aria-label={`Flag Question ${qNum} as doubt`}
+                              >
+                                <Flag className={`w-3 h-3 ${isFlagged ? 'fill-current' : ''}`} />
+                                {isFlagged ? 'Flagged' : 'Doubt'}
+                              </button>
+                              {badge && (
+                                <span className={`px-2.5 py-0.5 rounded-full text-xs font-extrabold border ${badge.cls}`}>
+                                  {badge.label}
+                                </span>
+                              )}
+                            </div>
                           </div>
                           <div className="divide-y divide-slate-200">
                             {qText && (

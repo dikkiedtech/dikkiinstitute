@@ -18,6 +18,17 @@ const DONE_KEY = 'dikki_study_hub_done_v1';
 const LAST_KEY = 'dikki_study_hub_last_v1';
 const CACHE_PREFIX = 'dikki_md_cache_';
 
+const getDoubtCount = (docTitle) => {
+  try {
+    const raw = localStorage.getItem(`dikki_doubts_v1::${String(docTitle || '').trim().toLowerCase()}`);
+    if (!raw) return 0;
+    const obj = JSON.parse(raw);
+    return obj && typeof obj === 'object' ? Object.keys(obj).length : 0;
+  } catch {
+    return 0;
+  }
+};
+
 const slugify = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
 const readJsonLS = (key, fallback) => {
@@ -553,9 +564,13 @@ export default function StudyHub({
               w.sourceType || '',
               formatShortDate(w.date),
             ].filter(Boolean).join(' · ');
-            const tag = w.visibility === 'assigned'
-              ? 'For You'
-              : (w.multiChapterCount > 1 ? `${w.multiChapterCount}-Ch Mix` : '');
+            const dCnt = getDoubtCount(w.title);
+            const tag = [
+              w.visibility === 'assigned'
+                ? 'For You'
+                : (w.multiChapterCount > 1 ? `${w.multiChapterCount}-Ch Mix` : ''),
+              dCnt > 0 ? `${dCnt} Doubt${dCnt > 1 ? 's' : ''}` : '',
+            ].filter(Boolean).join(' · ');
             return renderActionRow({
               key: w.id,
               id: w.id,

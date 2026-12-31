@@ -1,33 +1,64 @@
 {
   "id": "jee-class12-phy-wave-optics",
   "institute": "DIKKI INSTITUTE",
-  "title": "Class 12 Physics — Wave Optics (JEE Mains PYQ Test)",
-  "subtitle": "Strictly Aligned with JEE Mains 2026–27 Rationalised Syllabus",
+  "title": "Class 12 Physics — Wave Optics (JEE Mains NTA Pattern Test)",
+  "subtitle": "Strictly Aligned with NTA 2025–26 Rationalised Syllabus",
   "examType": "JEE Mains",
   "classLevel": "Class 12",
   "subject": "Physics",
+  "availableFrom": "2027-01-02T14:00:00+05:30",
+  "availableUntil": "2027-01-02T18:00:00+05:30",
   "config": {
-    "timeMinutes": 60,
+    "timeMinutes": 120,
     "positiveMarks": 4,
     "negativeMarks": 1,
     "allowInstantCheck": false,
-    "requireStudentInfo": true
+    "requireStudentInfo": true,
+    "sections": [
+      { "id": "A", "name": "Section A — MCQs", "questionType": "mcq", "mandatory": true },
+      { "id": "B", "name": "Section B — Numerical Value Type (Mandatory, +4/-1)", "questionType": "numerical", "mandatory": true }
+    ]
   },
   "topics": [
-    { "id": 1, "short": "T1", "name": "Huygens Principle & Wavefronts" }
+    { "id": 1, "short": "T1", "name": "Huygens Principle & Interference" }
   ],
   "questions": [
     {
       "id": 1,
+      "section": "A",
+      "questionType": "mcq",
       "topicId": 1,
-      "topic": "Huygens Principle & Wavefronts",
-      "pyqTag": "JEE Main 2024 (Jan S1) | Notes Creator",
-      "text": "Question stem with clean Unicode symbols (H₂O, 10⁻⁶, Δx, θ, λ, →).",
+      "topic": "Huygens Principle & Interference",
+      "difficulty": "medium",
+      "archetype": "multi_numerical",
+      "sourceType": "pyq",
+      "pyqTag": "JEE Main 2024 (Jan S1) | reference-bank",
+      "conceptsTested": ["YDSE Fringe Width", "Thin Slab Path Difference"],
+      "idealTimeSec": 90,
+      "text": "Question stem with clean KaTeX LaTeX ($\\lambda = 600\\text{ nm}$, $\\mu = 1.5$).",
       "svg": "<svg viewBox='0 0 280 120' xmlns='http://www.w3.org/2000/svg'>...</svg>",
       "image": "/images/optional-diagram.png",
       "options": ["Option A", "Option B", "Option C", "Option D"],
       "correct": 1,
-      "explanation": "Concise step-by-step verified explanation."
+      "explanation": "Concept: Thin slab introduces extra optical path (μ - 1)t. Fast Method: Shift Δy = (μ - 1)tD/d. Trap Alert: Option A forgets to subtract 1 from μ (uses μt instead of (μ - 1)t)."
+    },
+    {
+      "id": 2,
+      "section": "B",
+      "questionType": "numerical",
+      "topicId": 1,
+      "topic": "Huygens Principle & Interference",
+      "difficulty": "hard",
+      "archetype": "multi_numerical",
+      "sourceType": "nta_pattern_original",
+      "pyqTag": "JEE Main NTA Pattern Original",
+      "conceptsTested": ["Intensity Ratio", "Coherent Sources"],
+      "idealTimeSec": 120,
+      "text": "Mandatory NVT question stem. Answer in nearest integer.",
+      "correctAnswer": 9,
+      "tolerance": 0,
+      "unit": "dimensionless",
+      "explanation": "Concept: I_max/I_min = ((√r + 1)/(√r - 1))². Fast Method: For r = 4, ((2+1)/(2-1))² = 9. Trap Alert: Students often forget the square root on the intensity ratio r and compute ((4+1)/(4-1))²."
     }
   ]
 }

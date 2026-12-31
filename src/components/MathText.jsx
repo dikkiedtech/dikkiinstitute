@@ -1,5 +1,6 @@
 import React from 'react';
 import katex from 'katex';
+import 'katex/dist/contrib/mhchem.mjs';
 
 // Renders Typora-style LaTeX ($$...$$ and $...$) plus **bold**, *italic*, and `code` cleanly.
 const MATH_REGEX = /(\$\$[\s\S]+?\$\$|\$(?!\$)(?:\\.|[^$\\])+\$)/g;
