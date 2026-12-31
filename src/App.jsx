@@ -14,6 +14,7 @@ import {
   GraduationCap,
   Hash,
   LayoutGrid,
+  Layers,
   ListChecks,
   MessageSquare,
   Play,
@@ -185,6 +186,40 @@ export default function App() {
   const [hubReport, setHubReport] = useState(null);
   const [loadingHubReport, setLoadingHubReport] = useState(false);
   const [offlineModal, setOfflineModal] = useState(null); // { title, subject, date, marks, maxMarks, pct, content, loading }
+  const [worksheets, setWorksheets] = useState([]);
+  const [wsSubject, setWsSubject] = useState('all');
+  const [wsSource, setWsSource] = useState('all');
+  const [wsSearch, setWsSearch] = useState('');
+
+  const openWorksheet = (w) => {
+    setOfflineModal({
+      title: w.title,
+      subject: w.subject,
+      date: w.date,
+      marks: null,
+      maxMarks: w.totalMarks || null,
+      pct: null,
+      remarks: '',
+      strengths: [],
+      improvements: [],
+      mappedSkills: null,
+      hasReport: true,
+      extractedTextPath: '',
+      initialTab: 'report',
+      answerKeyPath: '',
+      answerKeyType: '',
+      content: '',
+      loading: true,
+    });
+    fetch(`${w.filePath}?t=${Date.now()}`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.text() : ''))
+      .then((txt) => {
+        setOfflineModal((prev) => (prev ? { ...prev, content: txt, loading: false } : null));
+      })
+      .catch(() => {
+        setOfflineModal((prev) => (prev ? { ...prev, content: '', loading: false } : null));
+      });
+  };
 
   const openOfflineReport = (t, startTab = 'report') => {
     const hasPerf = Boolean(
@@ -295,6 +330,12 @@ export default function App() {
         if (Array.isArray(list)) setCatalog(list);
       })
       .catch(() => {});
+    fetch(`/worksheets/index.json?t=${bust}`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((list) => {
+        if (Array.isArray(list)) setWorksheets(list);
+      })
+      .catch(() => {});
   };
 
   useEffect(() => {
@@ -302,6 +343,12 @@ export default function App() {
     fetch(`/tests/roster-verify.json?t=${bust}`, { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => { if (data) setRosterMap(data); })
+      .catch(() => {});
+    fetch(`/worksheets/index.json?t=${bust}`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((list) => {
+        if (Array.isArray(list)) setWorksheets(list);
+      })
       .catch(() => {});
   }, []);
 
@@ -734,6 +781,22 @@ export default function App() {
             const tSubj = normSubj(t.subject);
             if (verifiedStudent.subjects.includes(tSubj)) return true;
             if (tSubj === 'English Communicative' && verifiedStudent.subjects.includes('English')) return true;
+            return false;
+          }
+          return true;
+        })
+      : [];
+
+    const studentWorksheets = verifiedStudent
+      ? worksheets.filter((w) => {
+          if (w.classLevel !== verifiedStudent.classLevel) return false;
+          if (w.visibility === 'assigned' && Array.isArray(w.assignedRolls) && w.assignedRolls.length > 0) {
+            return w.assignedRolls.includes(normRoll(verifiedStudent.rollNo));
+          }
+          if (verifiedStudent.subjects.length > 0) {
+            const wSubj = normSubj(w.subject);
+            if (verifiedStudent.subjects.includes(wSubj)) return true;
+            if (wSubj === 'English Communicative' && verifiedStudent.subjects.includes('English')) return true;
             return false;
           }
           return true;
@@ -1339,6 +1402,17 @@ export default function App() {
                             <span className="truncate">Tests ({onlineCount + offlineCount})</span>
                           </button>
                           <button
+                            onClick={() => setHomeTab('worksheets')}
+                            className={`inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2.5 sm:py-2 rounded-xl text-[11.5px] sm:text-xs font-extrabold transition-all cursor-pointer ${
+                              homeTab === 'worksheets'
+                                ? 'bg-indigo-600 text-white shadow-sm'
+                                : 'text-slate-700 hover:bg-white/80 hover:text-indigo-800'
+                            }`}
+                          >
+                            <Layers className="w-3.5 h-3.5 shrink-0" />
+                            <span className="truncate">Worksheets ({studentWorksheets.length})</span>
+                          </button>
+                          <button
                             onClick={() => setHomeTab('performance')}
                             className={`inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2.5 sm:py-2 rounded-xl text-[11.5px] sm:text-xs font-extrabold transition-all cursor-pointer ${
                               homeTab === 'performance'
@@ -1505,7 +1579,190 @@ export default function App() {
                     </div>
                   ) : null}
 
-                  {homeTab === 'tests' ? (
+                  {homeTab === 'worksheets' ? (() => {
+                    const wsSubjects = [...new Set(studentWorksheets.map((w) => normSubj(w.subject)))].sort();
+                    const wsSources = [...new Set(studentWorksheets.map((w) => w.sourceType).filter(Boolean))].sort();
+                    const qLow = wsSearch.trim().toLowerCase();
+                    const filteredWs = studentWorksheets.filter((w) => {
+                      if (wsSubject !== 'all' && normSubj(w.subject) !== wsSubject) return false;
+                      if (wsSource !== 'all' && w.sourceType !== wsSource) return false;
+                      if (qLow) {
+                        const hay = `${w.title} ${w.subject} ${w.sourceType} ${(w.chapters || []).join(' ')}`.toLowerCase();
+                        if (!hay.includes(qLow)) return false;
+                      }
+                      return true;
+                    });
+                    const todayIso = new Date().toISOString().slice(0, 10);
+                    const yestIso = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+                    const weekIso = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
+                    const groups = [
+                      { key: 'today', label: 'Today', items: [] },
+                      { key: 'yesterday', label: 'Yesterday', items: [] },
+                      { key: 'week', label: 'This Week', items: [] },
+                      { key: 'earlier', label: 'Earlier', items: [] },
+                    ];
+                    filteredWs.forEach((w) => {
+                      const d = String(w.date || '');
+                      if (d === todayIso) groups[0].items.push(w);
+                      else if (d === yestIso) groups[1].items.push(w);
+                      else if (d >= weekIso) groups[2].items.push(w);
+                      else groups[3].items.push(w);
+                    });
+                    const fmtMix = (bd) => {
+                      if (!bd) return '';
+                      const parts = [];
+                      if (bd.vsa1) parts.push(`${bd.vsa1}×1M`);
+                      if (bd.sa2) parts.push(`${bd.sa2}×2M`);
+                      if (bd.sa3) parts.push(`${bd.sa3}×3M`);
+                      if (bd.case4) parts.push(`${bd.case4}×4M`);
+                      if (bd.la5) parts.push(`${bd.la5}×5M`);
+                      return parts.join(' · ');
+                    };
+                    return (
+                      <div className="space-y-4">
+                        <div className="rounded-2xl border border-indigo-200/80 bg-indigo-50/50 p-3.5 space-y-2.5">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <div className="text-xs font-extrabold text-indigo-950">
+                              Class Worksheets — Sorted Date-Wise ({filteredWs.length} of {studentWorksheets.length})
+                            </div>
+                            <input
+                              type="text"
+                              value={wsSearch}
+                              onChange={(e) => setWsSearch(e.target.value)}
+                              placeholder="Search chapter or topic..."
+                              className="w-full sm:w-56 px-3 py-1.5 rounded-xl border border-indigo-200 bg-white text-xs text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+                            />
+                          </div>
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            <button
+                              type="button"
+                              onClick={() => setWsSubject('all')}
+                              className={`px-2.5 py-1 rounded-full text-[11px] font-bold border cursor-pointer transition ${
+                                wsSubject === 'all' ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-100'
+                              }`}
+                            >
+                              All Subjects
+                            </button>
+                            {wsSubjects.map((sb) => (
+                              <button
+                                key={sb}
+                                type="button"
+                                onClick={() => setWsSubject(sb)}
+                                className={`px-2.5 py-1 rounded-full text-[11px] font-bold border cursor-pointer transition ${
+                                  wsSubject === sb ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-indigo-700 border-indigo-200 hover:bg-indigo-50'
+                                }`}
+                              >
+                                {sb}
+                              </button>
+                            ))}
+                            {wsSources.length > 1 && (
+                              <span className="mx-1 text-slate-300">|</span>
+                            )}
+                            {wsSources.length > 1 && (
+                              <button
+                                type="button"
+                                onClick={() => setWsSource('all')}
+                                className={`px-2.5 py-1 rounded-full text-[11px] font-bold border cursor-pointer transition ${
+                                  wsSource === 'all' ? 'bg-teal-700 text-white border-teal-700' : 'bg-white text-teal-700 border-teal-200 hover:bg-teal-50'
+                                }`}
+                              >
+                                All Sources
+                              </button>
+                            )}
+                            {wsSources.length > 1 && wsSources.map((src) => (
+                              <button
+                                key={src}
+                                type="button"
+                                onClick={() => setWsSource(src)}
+                                className={`px-2.5 py-1 rounded-full text-[11px] font-bold border cursor-pointer transition ${
+                                  wsSource === src ? 'bg-teal-600 text-white border-teal-600' : 'bg-white text-teal-700 border-teal-200 hover:bg-teal-50'
+                                }`}
+                              >
+                                {src}
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+
+                        {filteredWs.length === 0 ? (
+                          <div className="rounded-2xl border border-dashed border-slate-300 bg-slate-50 p-8 text-center text-sm text-slate-500">
+                            No worksheets match this filter yet.
+                          </div>
+                        ) : (
+                          groups.filter((g) => g.items.length > 0).map((grp) => (
+                            <div key={grp.key} className="space-y-2.5">
+                              <div className="flex items-center gap-2">
+                                <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-600">{grp.label}</h3>
+                                <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-200 text-slate-700">{grp.items.length}</span>
+                                <div className="flex-1 h-px bg-slate-200" />
+                              </div>
+                              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                {grp.items.map((w) => {
+                                  const mix = fmtMix(w.breakdown);
+                                  const shownCh = (w.chapters || []).slice(0, 4);
+                                  const extraCh = Math.max(0, (w.chapters || []).length - shownCh.length);
+                                  return (
+                                    <div
+                                      key={w.id}
+                                      className="rounded-2xl border border-slate-200 bg-white hover:border-indigo-300 hover:shadow-md transition p-4 flex flex-col justify-between gap-3"
+                                    >
+                                      <div className="space-y-2">
+                                        <div className="flex flex-wrap items-center gap-1.5 text-[10.5px] font-bold">
+                                          <span className="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-800 border border-indigo-200">{w.subject}</span>
+                                          <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200">{w.date}</span>
+                                          <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">{w.sourceType}</span>
+                                          <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">{w.difficulty}</span>
+                                          {w.visibility === 'assigned' && (
+                                            <span className="px-2 py-0.5 rounded-full bg-rose-50 text-rose-800 border border-rose-200">For You</span>
+                                          )}
+                                        </div>
+                                        <div className="text-sm font-extrabold text-slate-900 leading-snug">{w.title}</div>
+                                        <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-slate-700">
+                                          <span className="px-2 py-0.5 rounded-lg bg-slate-100">{w.chapterCount} {w.chapterCount === 1 ? 'Chapter' : 'Chapters'}</span>
+                                          <span className="px-2 py-0.5 rounded-lg bg-slate-100">{w.questionCount} Qs</span>
+                                          {w.totalMarks > 0 && <span className="px-2 py-0.5 rounded-lg bg-slate-100">{w.totalMarks} Marks</span>}
+                                          {w.setLabel && <span className="px-2 py-0.5 rounded-lg bg-indigo-50 text-indigo-700">{w.setLabel}</span>}
+                                        </div>
+                                        {mix && (
+                                          <div className="text-[11px] font-semibold text-slate-500">{mix}</div>
+                                        )}
+                                        {shownCh.length > 0 && (
+                                          <div className="flex flex-wrap gap-1 pt-0.5">
+                                            {shownCh.map((ch, idx) => (
+                                              <span key={idx} className="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-[10.5px] font-medium text-slate-600">
+                                                {ch}
+                                              </span>
+                                            ))}
+                                            {extraCh > 0 && (
+                                              <span className="px-2 py-0.5 rounded-md bg-slate-100 text-[10.5px] font-bold text-slate-600">
+                                                +{extraCh} more
+                                              </span>
+                                            )}
+                                          </div>
+                                        )}
+                                      </div>
+                                      <div className="pt-2 border-t border-slate-100 flex items-center justify-between gap-2">
+                                        <div className="text-[10.5px] font-semibold text-slate-500">
+                                          {w.hasQuickKey ? 'Quick Key + Solutions' : (w.hasSolutions ? 'Includes Solutions' : 'Practice Sheet')}
+                                        </div>
+                                        <button
+                                          type="button"
+                                          onClick={() => openWorksheet(w)}
+                                          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-indigo-700 text-white text-xs font-bold transition cursor-pointer"
+                                        >
+                                          <BookOpen className="w-3.5 h-3.5" /> Open Worksheet
+                                        </button>
+                                      </div>
+                                    </div>
+                                  );
+                                })}
+                              </div>
+                            </div>
+                          ))
+                        )}
+                      </div>
+                    );
+                  })() : homeTab === 'tests' ? (
                     <div className="space-y-6">
                       {/* Upcoming / Available Online Tests */}
                       <div className="space-y-3">
