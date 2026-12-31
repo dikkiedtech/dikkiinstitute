@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, BookOpen, ExternalLink, FileText, Printer, TrendingUp, X } from 'lucide-react';
 import MathText from './MathText.jsx';
 
@@ -37,6 +37,31 @@ export default function MarkdownReportModal({
   const [loadingKey, setLoadingKey] = useState(false);
   const [extractedText, setExtractedText] = useState('');
   const [loadingExtracted, setLoadingExtracted] = useState(false);
+  const [activeJumpQ, setActiveJumpQ] = useState('');
+  const scrollBodyRef = useRef(null);
+
+  const jumpToQuestion = (qNum) => {
+    setActiveJumpQ(String(qNum));
+    const el = document.getElementById(`report-q-${qNum}`);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  const jumpToTop = () => {
+    setActiveJumpQ('');
+    if (scrollBodyRef.current) {
+      scrollBodyRef.current.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
+  const jumpToSummary = () => {
+    setActiveJumpQ('summary');
+    const el = document.getElementById('report-summary-card');
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
 
   useEffect(() => {
     const prevOverflow = document.body.style.overflow;
@@ -56,6 +81,7 @@ export default function MarkdownReportModal({
 
   useEffect(() => {
     setActiveTab(initialTab || 'report');
+    setActiveJumpQ('');
     setKeyMd('');
     if (answerKeyPath && answerKeyType === 'md') {
       setLoadingKey(true);
@@ -512,8 +538,10 @@ export default function MarkdownReportModal({
         continue;
       }
       if (/^\*\*Question\s+\d+[:.]?\*\*$/i.test(line) || /^Question\s+\d+[:.]?$/i.test(line)) {
+        const qm = line.match(/Question\s+(\d+)/i);
+        const qAnchor = qm ? `report-q-${qm[1]}` : undefined;
         nodes.push(
-          <div key={i} className="mt-4 pt-2 border-t border-slate-100 text-sm font-extrabold text-indigo-800">
+          <div key={i} id={qAnchor} className="scroll-mt-20 mt-4 pt-2 border-t border-slate-100 text-sm font-extrabold text-indigo-800">
             <MathText text={line} />
           </div>
         );
@@ -679,7 +707,7 @@ export default function MarkdownReportModal({
         </div>
 
         {/* Full-Page Scrollable Body */}
-        <div className="dikki-modal-body flex-1 overflow-y-auto overscroll-contain bg-white touch-pan-y">
+        <div ref={scrollBodyRef} className="dikki-modal-body flex-1 overflow-y-auto overscroll-contain bg-white touch-pan-y">
           {activeTab === 'extracted' ? (
             <div className="max-w-5xl mx-auto p-3 sm:p-6 lg:p-8 space-y-2">
               {loadingExtracted ? (
@@ -755,11 +783,69 @@ export default function MarkdownReportModal({
                 const keyParsed = (keyMd && answerKeyType === 'md') ? parseQuestionSections(keyMd, true) : { map: new Map() };
                 const qPaperMap = (keyMd && answerKeyType === 'md') ? parseQuestionPaperSections(keyMd) : new Map();
                 const useUnified = evalParsed.order.length >= 2 && (stuParsed.map.size > 0 || keyParsed.map.size > 0 || qPaperMap.size > 0 || answerKeyPath);
+                const getPillCls = (evalBody, qNum) => {
+                  const isAct = activeJumpQ === String(qNum);
+                  const base = 'px-2.5 py-1 rounded-lg text-[11px] font-extrabold border transition cursor-pointer shrink-0 ';
+                  if (isAct) return base + 'bg-slate-900 text-white border-slate-900 shadow-xs';
+                  const m = String(evalBody || '').match(/Marks\s*Awarded\*{0,2}\s*:\s*\*{0,2}\s*([\d.]+)\s*\/\s*([\d.]+)/i);
+                  if (m) {
+                    const got = Number(m[1]);
+                    const max = Number(m[2]);
+                    if (Number.isFinite(got) && Number.isFinite(max) && max > 0) {
+                      if (got >= max) return base + 'bg-emerald-50 text-emerald-800 border-emerald-200 hover:bg-emerald-100';
+                      if (got > 0) return base + 'bg-amber-50 text-amber-800 border-amber-200 hover:bg-amber-100';
+                      return base + 'bg-rose-50 text-rose-800 border-rose-200 hover:bg-rose-100';
+                    }
+                  }
+                  return base + 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100';
+                };
+                const jumpBar = evalParsed.order.length >= 2 ? (
+                  <div className="no-print sticky top-0 z-20 -mx-3 sm:-mx-6 lg:-mx-8 px-3 sm:px-6 lg:px-8 py-2 bg-white/95 backdrop-blur border-b border-slate-200 shadow-2xs flex items-center gap-1.5 overflow-x-auto whitespace-nowrap">
+                    <span className="text-[10.5px] font-extrabold uppercase tracking-wider text-slate-500 mr-1 shrink-0">Jump:</span>
+                    {evalParsed.order.map((qNum) => (
+                      <button
+                        key={`jmp-${qNum}`}
+                        type="button"
+                        onClick={() => jumpToQuestion(qNum)}
+                        className={getPillCls(evalParsed.map.get(qNum), qNum)}
+                        title={`Jump to Question ${qNum}`}
+                      >
+                        Q{qNum}
+                      </button>
+                    ))}
+                    {evalParsed.summary && (
+                      <button
+                        type="button"
+                        onClick={jumpToSummary}
+                        className={`px-2.5 py-1 rounded-lg text-[11px] font-extrabold border transition cursor-pointer shrink-0 ${
+                          activeJumpQ === 'summary'
+                            ? 'bg-slate-900 text-white border-slate-900'
+                            : 'bg-indigo-50 text-indigo-800 border-indigo-200 hover:bg-indigo-100'
+                        }`}
+                      >
+                        Summary
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      onClick={jumpToTop}
+                      className="ml-auto px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 cursor-pointer shrink-0"
+                    >
+                      ↑ Top
+                    </button>
+                  </div>
+                ) : null;
                 if (!useUnified) {
-                  return <div className="space-y-1">{renderMarkdown(content)}</div>;
+                  return (
+                    <div className="space-y-2">
+                      {jumpBar}
+                      <div className="space-y-1">{renderMarkdown(content)}</div>
+                    </div>
+                  );
                 }
                 return (
                   <div className="space-y-4">
+                    {jumpBar}
                     <div className="rounded-xl bg-slate-50 border border-slate-200 px-3.5 py-2.5 flex flex-wrap items-center gap-2 text-[11px] font-semibold text-slate-700">
                       <span className="text-slate-900 font-bold">Unified Question View:</span>
                       {qPaperMap.size > 0 && (
@@ -781,7 +867,15 @@ export default function MarkdownReportModal({
                       const keyBody = keyParsed.map.get(qNum) || '';
                       const badge = getScoreBadge(evalBody);
                       return (
-                        <div key={`uq-${qNum}`} className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-xs">
+                        <div
+                          key={`uq-${qNum}`}
+                          id={`report-q-${qNum}`}
+                          className={`scroll-mt-16 rounded-2xl border bg-white overflow-hidden shadow-xs transition ${
+                            activeJumpQ === String(qNum)
+                              ? 'border-indigo-500 ring-2 ring-indigo-300'
+                              : 'border-slate-200'
+                          }`}
+                        >
                           <div className="px-4 py-2.5 bg-slate-900 text-white flex items-center justify-between gap-2">
                             <span className="text-sm font-extrabold tracking-tight">Question {qNum}</span>
                             {badge && (
@@ -839,7 +933,7 @@ export default function MarkdownReportModal({
                       );
                     })}
                     {evalParsed.summary && (
-                      <div className="rounded-2xl border border-slate-300 bg-slate-50/90 p-5 space-y-1.5 shadow-xs">
+                      <div id="report-summary-card" className="scroll-mt-16 rounded-2xl border border-slate-300 bg-slate-50/90 p-5 space-y-1.5 shadow-xs">
                         <div className="text-[11px] font-extrabold uppercase tracking-wider text-slate-700 mb-1">
                           Final Tally &amp; Overall Summary
                         </div>
