@@ -8,7 +8,8 @@
     "questionCount": 50,
     "timeMinutes": 120,
     "audience": "online",
-    "createdAt": "2026-12-31"
+    "createdAt": "2026-12-31",
+    "availableFrom": "2027-01-01T09:00:00+05:30"
   },
   {
     "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",

@@ -8,6 +8,7 @@
   "subject": "Physics",
   "audience": "online",
   "createdAt": "2026-12-31",
+  "availableFrom": "2027-01-01T09:00:00+05:30",
   "config": {
     "timeMinutes": 120,
     "positiveMarks": 4,

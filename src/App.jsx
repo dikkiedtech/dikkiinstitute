@@ -74,8 +74,56 @@ function normalizeTest(raw) {
     positiveMarks,
     negativeMarks: negSigned,
     allowInstantCheck,
+    availableFrom: raw.availableFrom || cfg.availableFrom || '',
+    availableUntil: raw.availableUntil || cfg.availableUntil || '',
     questions,
   };
+}
+
+function getTestScheduleState(item, nowMs = Date.now()) {
+  const fromRaw = item?.availableFrom || item?.config?.availableFrom || '';
+  const untilRaw = item?.availableUntil || item?.config?.availableUntil || '';
+  const fromMs = fromRaw ? Date.parse(fromRaw) : NaN;
+  const untilMs = untilRaw ? Date.parse(untilRaw) : NaN;
+  if (Number.isFinite(fromMs) && nowMs < fromMs) {
+    return { status: 'upcoming', fromMs, untilMs: Number.isFinite(untilMs) ? untilMs : null, remainingMs: fromMs - nowMs };
+  }
+  if (Number.isFinite(untilMs) && nowMs > untilMs) {
+    return { status: 'closed', fromMs: Number.isFinite(fromMs) ? fromMs : null, untilMs, remainingMs: 0 };
+  }
+  return {
+    status: 'open',
+    fromMs: Number.isFinite(fromMs) ? fromMs : null,
+    untilMs: Number.isFinite(untilMs) ? untilMs : null,
+    remainingMs: Number.isFinite(untilMs) ? Math.max(0, untilMs - nowMs) : null,
+  };
+}
+
+function formatIstShort(ms) {
+  if (!Number.isFinite(ms)) return '';
+  try {
+    return new Intl.DateTimeFormat('en-IN', {
+      timeZone: 'Asia/Kolkata',
+      day: 'numeric',
+      month: 'short',
+      hour: 'numeric',
+      minute: '2-digit',
+      hour12: true,
+    }).format(new Date(ms));
+  } catch {
+    return new Date(ms).toLocaleString();
+  }
+}
+
+function formatCountdown(ms) {
+  const s = Math.max(0, Math.floor(ms / 1000));
+  const d = Math.floor(s / 86400);
+  const h = Math.floor((s % 86400) / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  const sec = s % 60;
+  if (d > 0) return `${d}d ${h}h ${m}m`;
+  if (h > 0) return `${h}h ${m}m ${sec}s`;
+  return `${m}m ${sec}s`;
 }
 
 export default function App() {
@@ -83,6 +131,7 @@ export default function App() {
   const [loadingCatalog, setLoadingCatalog] = useState(true);
   const [testData, setTestData] = useState(null);
   const [loadingTest, setLoadingTest] = useState(false);
+  const [nowMs, setNowMs] = useState(() => Date.now());
 
   // Screen & Student state
   const [studentName, setStudentName] = useState('');
@@ -548,6 +597,15 @@ export default function App() {
     });
     return { ...data, questions: shuffledQuestions };
   };
+
+  useEffect(() => {
+    const hasUpcoming =
+      (testData && getTestScheduleState(testData, nowMs).status === 'upcoming') ||
+      catalog.some((c) => getTestScheduleState(c, nowMs).status === 'upcoming');
+    if (!hasUpcoming) return undefined;
+    const id = setInterval(() => setNowMs(Date.now()), 1000);
+    return () => clearInterval(id);
+  }, [catalog, testData, nowMs]);
 
   const loadTest = (id) => {
     setLoadingTest(true);
@@ -1386,13 +1444,28 @@ export default function App() {
                                     {t.notes}
                                   </div>
                                 )}
-                                {isOnline && (
-                                  <div className="pt-1 flex items-center justify-end">
-                                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-[10.5px] font-extrabold">
-                                      Attempt Online &rarr;
-                                    </span>
-                                  </div>
-                                )}
+                                {isOnline && (() => {
+                                  const tId = String(t.linkedTestId || '');
+                                  const linkedCat = catalog.find((c) => c.id === tId);
+                                  const sc = linkedCat ? getTestScheduleState(linkedCat, nowMs) : { status: 'open' };
+                                  return (
+                                    <div className="pt-1 flex items-center justify-end">
+                                      <span className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[10.5px] font-extrabold ${
+                                        sc.status === 'upcoming'
+                                          ? 'bg-amber-100 text-amber-800 border border-amber-300'
+                                          : sc.status === 'closed'
+                                            ? 'bg-slate-200 text-slate-600'
+                                            : 'bg-indigo-600 text-white'
+                                      }`}>
+                                        {sc.status === 'upcoming'
+                                          ? `Opens ${formatIstShort(sc.fromMs)} · ${formatCountdown(sc.remainingMs)}`
+                                          : sc.status === 'closed'
+                                            ? 'Closed'
+                                            : 'Attempt Online →'}
+                                      </span>
+                                    </div>
+                                  );
+                                })()}
                               </div>
                             );
                           };
@@ -2257,7 +2330,7 @@ export default function App() {
                             <div className="space-y-4">
                               {expired && (
                                 <div className="rounded-2xl border border-amber-300 bg-amber-50 px-4 py-3 text-xs font-semibold text-amber-900">
-                                  Your Online plan expired{activeStudent?.accessUntil ? ` on ${activeStudent.accessUntil}` : ''} — contact Dikki Institute on WhatsApp (+91-9466436046) to renew for new tests &amp; worksheets.
+                                  Your Online plan expired{activeStudent?.accessUntil ? ` on ${activeStudent.accessUntil}` : ''} — contact Dikki Institute on WhatsApp (+91-9468114036) to renew for new tests &amp; worksheets.
                                 </div>
                               )}
                               <div className="rounded-2xl border border-indigo-200 bg-indigo-50/50 p-5 space-y-3">
@@ -3638,7 +3711,29 @@ export default function App() {
       studentClass.trim().length > 0 &&
       rollNo.trim().length > 0;
 
+    const activeSched = getTestScheduleState(
+      testData?.availableFrom || testData?.availableUntil
+        ? testData
+        : catalog.find((c) => c.id === testData?.id) || testData,
+      nowMs
+    );
+    const isSchedLocked = activeSched.status === 'upcoming' || activeSched.status === 'closed';
+
     const verifyAndStart = async () => {
+      const liveSched = getTestScheduleState(
+        testData?.availableFrom || testData?.availableUntil
+          ? testData
+          : catalog.find((c) => c.id === testData?.id) || testData,
+        Date.now()
+      );
+      if (liveSched.status === 'upcoming') {
+        setVerifyError(`This test opens on ${formatIstShort(liveSched.fromMs)} IST.`);
+        return;
+      }
+      if (liveSched.status === 'closed') {
+        setVerifyError(`This test closed on ${formatIstShort(liveSched.untilMs)} IST.`);
+        return;
+      }
       const verified = await verifyStudentIdentity();
       if (!verified) return;
       if (verified.classLevel !== testData.classLevel) {
@@ -3792,14 +3887,44 @@ export default function App() {
                 )}
               </div>
 
+              {/* Schedule Window Banner (if scheduled) */}
+              {activeSched.status === 'upcoming' && (
+                <div className="rounded-2xl border border-amber-300 bg-amber-50 p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                  <div>
+                    <div className="text-xs font-extrabold uppercase tracking-wider text-amber-800">Scheduled Test — Not Open Yet</div>
+                    <div className="text-sm font-semibold text-amber-950">Opens on {formatIstShort(activeSched.fromMs)} IST</div>
+                  </div>
+                  <div className="px-3.5 py-2 rounded-xl bg-amber-600 text-white text-sm font-extrabold tabular-nums text-center shrink-0">
+                    Starts in {formatCountdown(activeSched.remainingMs)}
+                  </div>
+                </div>
+              )}
+              {activeSched.status === 'closed' && (
+                <div className="rounded-2xl border border-slate-300 bg-slate-100 p-4">
+                  <div className="text-xs font-extrabold uppercase tracking-wider text-slate-600">Test Window Closed</div>
+                  <div className="text-sm font-semibold text-slate-800">Closed on {formatIstShort(activeSched.untilMs)} IST</div>
+                </div>
+              )}
+              {activeSched.status === 'open' && activeSched.untilMs && (
+                <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs font-bold text-emerald-800">
+                  Live now · Closes on {formatIstShort(activeSched.untilMs)} IST
+                </div>
+              )}
+
               {/* Start Button */}
               <button
-                disabled={!canStart}
+                disabled={!canStart || isSchedLocked}
                 onClick={verifyAndStart}
                 className="w-full inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold text-lg py-4 rounded-2xl shadow-lg transition cursor-pointer"
               >
                 <Play className="w-5 h-5 fill-current" />
-                {canStart ? 'Verify & Start Examination' : 'Enter Name, Class & Roll Number to Start'}
+                {activeSched.status === 'upcoming'
+                  ? `Opens ${formatIstShort(activeSched.fromMs)} IST`
+                  : activeSched.status === 'closed'
+                    ? 'Test Window Closed'
+                    : canStart
+                      ? 'Verify & Start Examination'
+                      : 'Enter Name, Class & Roll Number to Start'}
               </button>
             </div>
           </div>
