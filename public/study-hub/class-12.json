@@ -1,0 +1,539 @@
+{
+  "classLevel": "Class 12",
+  "updatedAt": "2026-12-31",
+  "subjects": {
+    "Physics": {
+      "subject": "Physics",
+      "chapters": [
+        {
+          "id": "ch01-electric-charges-and-fields",
+          "index": 1,
+          "title": "Electric Charges and Fields",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-electrostatic-potential-and-capacitance",
+          "index": 2,
+          "title": "Electrostatic Potential and Capacitance",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-current-electricity",
+          "index": 3,
+          "title": "Current Electricity",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-moving-charges-and-magnetism",
+          "index": 4,
+          "title": "Moving Charges and Magnetism",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch05-magnetism-and-matter",
+          "index": 5,
+          "title": "Magnetism and Matter",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch06-electromagnetic-induction",
+          "index": 6,
+          "title": "Electromagnetic Induction",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch07-alternating-current",
+          "index": 7,
+          "title": "Alternating Current",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch08-electromagnetic-waves",
+          "index": 8,
+          "title": "Electromagnetic Waves",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch09-ray-optics-optical-instruments",
+          "index": 9,
+          "title": "Ray Optics & Optical Instruments",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch10-wave-optics",
+          "index": 10,
+          "title": "Wave Optics",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch11-dual-nature-of-radiation-matter",
+          "index": 11,
+          "title": "Dual Nature of Radiation & Matter",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch12-atoms",
+          "index": 12,
+          "title": "Atoms",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch13-nuclei",
+          "index": 13,
+          "title": "Nuclei",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch14-semiconductor-electronics",
+          "index": 14,
+          "title": "Semiconductor Electronics",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "Chemistry": {
+      "subject": "Chemistry",
+      "chapters": [
+        {
+          "id": "ch01-solutions",
+          "index": 1,
+          "title": "Solutions",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "class12-chem-solutions-board",
+              "kind": "online_test",
+              "title": "Class 12 Chemistry — Solutions (CBSE Board MCQ Test)",
+              "date": "2026-12-24",
+              "level": "CBSE Board",
+              "questionCount": 45,
+              "timeMinutes": 60,
+              "multiChapterCount": 1
+            }
+          ]
+        },
+        {
+          "id": "ch02-electrochemistry",
+          "index": 2,
+          "title": "Electrochemistry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-chemical-kinetics",
+          "index": 3,
+          "title": "Chemical Kinetics",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-d-and-f-block-elements",
+          "index": 4,
+          "title": "d- and f-Block Elements",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch05-coordination-compounds",
+          "index": 5,
+          "title": "Coordination Compounds",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class12-chem-coordination-compounds",
+              "kind": "online_test",
+              "title": "Class 12 Chemistry — Coordination Compounds (JEE Mains)",
+              "date": "2026-12-24",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 1
+            }
+          ]
+        },
+        {
+          "id": "ch06-haloalkanes-and-haloarenes",
+          "index": 6,
+          "title": "Haloalkanes and Haloarenes",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch07-alcohols-phenols-and-ethers",
+          "index": 7,
+          "title": "Alcohols, Phenols and Ethers",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch08-aldehydes-ketones-and-carboxylic-acids",
+          "index": 8,
+          "title": "Aldehydes, Ketones and Carboxylic Acids",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch09-amines",
+          "index": 9,
+          "title": "Amines",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch10-biomolecules",
+          "index": 10,
+          "title": "Biomolecules",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "Mathematics": {
+      "subject": "Mathematics",
+      "chapters": [
+        {
+          "id": "ch01-relations-and-functions",
+          "index": 1,
+          "title": "Relations and Functions",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-inverse-trigonometric-functions",
+          "index": 2,
+          "title": "Inverse Trigonometric Functions",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-matrices",
+          "index": 3,
+          "title": "Matrices",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-determinants",
+          "index": 4,
+          "title": "Determinants",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch05-continuity-and-differentiability",
+          "index": 5,
+          "title": "Continuity and Differentiability",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch06-application-of-derivatives",
+          "index": 6,
+          "title": "Application of Derivatives",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch07-integrals",
+          "index": 7,
+          "title": "Integrals",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch08-application-of-integrals",
+          "index": 8,
+          "title": "Application of Integrals",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch09-differential-equations",
+          "index": 9,
+          "title": "Differential Equations",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch10-vector-algebra",
+          "index": 10,
+          "title": "Vector Algebra",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch11-three-dimensional-geometry",
+          "index": 11,
+          "title": "Three-Dimensional Geometry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch12-linear-programming",
+          "index": 12,
+          "title": "Linear Programming",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch13-probability",
+          "index": 13,
+          "title": "Probability",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "Biology": {
+      "subject": "Biology",
+      "chapters": [
+        {
+          "id": "ch01-sexual-reproduction-in-flowering-plants",
+          "index": 1,
+          "title": "Sexual Reproduction in Flowering Plants",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-human-reproduction",
+          "index": 2,
+          "title": "Human Reproduction",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-reproductive-health",
+          "index": 3,
+          "title": "Reproductive Health",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-principles-of-inheritance-variation",
+          "index": 4,
+          "title": "Principles of Inheritance & Variation",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch05-molecular-basis-of-inheritance",
+          "index": 5,
+          "title": "Molecular Basis of Inheritance",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch06-evolution",
+          "index": 6,
+          "title": "Evolution",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch07-human-health-and-disease",
+          "index": 7,
+          "title": "Human Health and Disease",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch08-microbes-in-human-welfare",
+          "index": 8,
+          "title": "Microbes in Human Welfare",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch09-biotechnology-principles-processes",
+          "index": 9,
+          "title": "Biotechnology: Principles & Processes",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch10-biotechnology-and-its-applications",
+          "index": 10,
+          "title": "Biotechnology and its Applications",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch11-organisms-and-populations",
+          "index": 11,
+          "title": "Organisms and Populations",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch12-ecosystem",
+          "index": 12,
+          "title": "Ecosystem",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch13-biodiversity-and-conservation",
+          "index": 13,
+          "title": "Biodiversity and Conservation",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "English": {
+      "subject": "English",
+      "chapters": [
+        {
+          "id": "ch01-reading-creative-writing",
+          "index": 1,
+          "title": "Reading & Creative Writing",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-flamingo-prose",
+          "index": 2,
+          "title": "Flamingo — Prose",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-flamingo-poetry",
+          "index": 3,
+          "title": "Flamingo — Poetry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-vistas-supplementary",
+          "index": 4,
+          "title": "Vistas — Supplementary",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    }
+  }
+}

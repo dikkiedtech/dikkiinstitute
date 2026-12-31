@@ -1,0 +1,601 @@
+{
+  "classLevel": "Class 9",
+  "updatedAt": "2026-12-31",
+  "subjects": {
+    "Mathematics": {
+      "subject": "Mathematics",
+      "chapters": [
+        {
+          "id": "ch01-orienting-yourself",
+          "index": 1,
+          "title": "Orienting Yourself",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-linear-polynomials",
+          "index": 2,
+          "title": "Linear Polynomials",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-world-of-numbers",
+          "index": 3,
+          "title": "World of Numbers",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "684d6797cc2b956615e13321",
+              "kind": "worksheet",
+              "title": "Class 9 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch04-algebraic-identities",
+          "index": 4,
+          "title": "Algebraic Identities",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch05-circles",
+          "index": 5,
+          "title": "Circles",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "684d6797cc2b956615e13321",
+              "kind": "worksheet",
+              "title": "Class 9 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch06-measuring-space",
+          "index": 6,
+          "title": "Measuring Space",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch07-mathematics-of-maybe-probability",
+          "index": 7,
+          "title": "Mathematics of Maybe (Probability)",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "684d6797cc2b956615e13321",
+              "kind": "worksheet",
+              "title": "Class 9 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch08-sequences-progressions",
+          "index": 8,
+          "title": "Sequences & Progressions",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "684d6797cc2b956615e13321",
+              "kind": "worksheet",
+              "title": "Class 9 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch09-propositions-converses",
+          "index": 9,
+          "title": "Propositions & Converses",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch10-understanding-data",
+          "index": 10,
+          "title": "Understanding Data",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch11-world-of-algorithms",
+          "index": 11,
+          "title": "World of Algorithms",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch12-quadrilaterals",
+          "index": 12,
+          "title": "Quadrilaterals",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch13-two-variables-one-line",
+          "index": 13,
+          "title": "Two Variables, One Line",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "684d6797cc2b956615e13321",
+              "kind": "worksheet",
+              "title": "Class 9 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch14-surface-area-volume",
+          "index": 14,
+          "title": "Surface Area & Volume",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "684d6797cc2b956615e13321",
+              "kind": "worksheet",
+              "title": "Class 9 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": []
+        }
+      ]
+    },
+    "Science": {
+      "subject": "Science",
+      "chapters": [
+        {
+          "id": "ch01-exploration-world-of-secondary-science",
+          "index": 1,
+          "title": "Exploration — World of Secondary Science",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-cell-building-block-of-life",
+          "index": 2,
+          "title": "Cell — Building Block of Life",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "8fcd40b72a97838e88b5b4ab",
+              "kind": "worksheet",
+              "title": "Class 09 Science Ch 2 Cell Building Block of Life plus 11 Ch Mix Worksheet",
+              "date": "2026-12-24",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 23,
+              "totalMarks": 67,
+              "hasQuickKey": false,
+              "hasSolutions": false,
+              "filePath": "/worksheets/files/8fcd40b72a97838e88b5b4ab.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch03-tissues-in-action",
+          "index": 3,
+          "title": "Tissues in Action",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-describing-motion-around-us",
+          "index": 4,
+          "title": "Describing Motion Around Us",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "bbb18a4b6b08a5572414dce5",
+              "kind": "worksheet",
+              "title": "Class 9 Science — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/bbb18a4b6b08a5572414dce5.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch05-exploring-mixtures-and-their-separation",
+          "index": 5,
+          "title": "Exploring Mixtures and their Separation",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch06-how-forces-affect-motion",
+          "index": 6,
+          "title": "How Forces Affect Motion",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch07-work-energy-and-simple-machines",
+          "index": 7,
+          "title": "Work, Energy and Simple Machines",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch08-journey-inside-the-atom",
+          "index": 8,
+          "title": "Journey Inside the Atom",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "bbb18a4b6b08a5572414dce5",
+              "kind": "worksheet",
+              "title": "Class 9 Science — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/bbb18a4b6b08a5572414dce5.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch09-atomic-foundations-of-matter",
+          "index": 9,
+          "title": "Atomic Foundations of Matter",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "bbb18a4b6b08a5572414dce5",
+              "kind": "worksheet",
+              "title": "Class 9 Science — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/bbb18a4b6b08a5572414dce5.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch10-sound-waves",
+          "index": 10,
+          "title": "Sound Waves",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "bbb18a4b6b08a5572414dce5",
+              "kind": "worksheet",
+              "title": "Class 9 Science — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/bbb18a4b6b08a5572414dce5.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch11-reproduction-how-life-continues",
+          "index": 11,
+          "title": "Reproduction — How Life Continues",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch12-patterns-in-life-diversity",
+          "index": 12,
+          "title": "Patterns in Life — Diversity",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "bbb18a4b6b08a5572414dce5",
+              "kind": "worksheet",
+              "title": "Class 9 Science — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/bbb18a4b6b08a5572414dce5.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            },
+            {
+              "id": "8fcd40b72a97838e88b5b4ab",
+              "kind": "worksheet",
+              "title": "Class 09 Science Ch 2 Cell Building Block of Life plus 11 Ch Mix Worksheet",
+              "date": "2026-12-24",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 23,
+              "totalMarks": 67,
+              "hasQuickKey": false,
+              "hasSolutions": false,
+              "filePath": "/worksheets/files/8fcd40b72a97838e88b5b4ab.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch13-earth-as-a-system",
+          "index": 13,
+          "title": "Earth as a System",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "8fcd40b72a97838e88b5b4ab",
+              "kind": "worksheet",
+              "title": "Class 09 Science Ch 2 Cell Building Block of Life plus 11 Ch Mix Worksheet",
+              "date": "2026-12-24",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 23,
+              "totalMarks": 67,
+              "hasQuickKey": false,
+              "hasSolutions": false,
+              "filePath": "/worksheets/files/8fcd40b72a97838e88b5b4ab.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            }
+          ],
+          "tests": []
+        }
+      ]
+    },
+    "English": {
+      "subject": "English",
+      "chapters": [
+        {
+          "id": "ch01-reading-comprehension",
+          "index": 1,
+          "title": "Reading Comprehension",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-prose-literature-reader",
+          "index": 2,
+          "title": "Prose / Literature Reader",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-poetry",
+          "index": 3,
+          "title": "Poetry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-supplementary-reader-moments",
+          "index": 4,
+          "title": "Supplementary Reader (Moments)",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch05-grammar-writing",
+          "index": 5,
+          "title": "Grammar & Writing",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "Social Science": {
+      "subject": "Social Science",
+      "chapters": [
+        {
+          "id": "ch01-history",
+          "index": 1,
+          "title": "History",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-geography",
+          "index": 2,
+          "title": "Geography",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-political-science-civics",
+          "index": 3,
+          "title": "Political Science (Civics)",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-economics",
+          "index": 4,
+          "title": "Economics",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    }
+  }
+}

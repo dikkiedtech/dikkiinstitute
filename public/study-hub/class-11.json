@@ -1,0 +1,1678 @@
+{
+  "classLevel": "Class 11",
+  "updatedAt": "2026-12-31",
+  "subjects": {
+    "Physics": {
+      "subject": "Physics",
+      "chapters": [
+        {
+          "id": "ch01-units-and-measurements",
+          "index": 1,
+          "title": "Units and Measurements",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "ad8ec7ebdda2646cc040ad9c",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 7-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ad8ec7ebdda2646cc040ad9c.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch02-motion-in-a-straight-line",
+          "index": 2,
+          "title": "Motion in a Straight Line",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-motion-in-a-plane",
+          "index": 3,
+          "title": "Motion in a Plane",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-laws-of-motion",
+          "index": 4,
+          "title": "Laws of Motion",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch05-work-energy-and-power",
+          "index": 5,
+          "title": "Work, Energy and Power",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch06-system-of-particles-rotational-motion",
+          "index": 6,
+          "title": "System of Particles & Rotational Motion",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "4cecc894e578fd7723112977",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — System of Particles & Rotational Motion (Board Level)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/4cecc894e578fd7723112977.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 1
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch07-gravitation",
+          "index": 7,
+          "title": "Gravitation",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch08-mechanical-properties-of-solids",
+          "index": 8,
+          "title": "Mechanical Properties of Solids",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "ca02d80a1a8849f80cd9576d",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — Solids, Fluids & Thermal Properties (Set C)",
+              "date": "2026-12-30",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 50,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ca02d80a1a8849f80cd9576d.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            },
+            {
+              "id": "c470bd97a057d02b849f6c15",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 6-Chapter Learning Worksheet (Board Level, Set B)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/c470bd97a057d02b849f6c15.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "ad8ec7ebdda2646cc040ad9c",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 7-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ad8ec7ebdda2646cc040ad9c.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-phy-mechanical-properties-of-solids-easy",
+              "kind": "online_test",
+              "title": "Class 11 Physics — 6 Chapters (Easy / Confidence Builder, CBSE 2026–27)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 6
+            }
+          ]
+        },
+        {
+          "id": "ch09-mechanical-properties-of-fluids",
+          "index": 9,
+          "title": "Mechanical Properties of Fluids",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "ca02d80a1a8849f80cd9576d",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — Solids, Fluids & Thermal Properties (Set C)",
+              "date": "2026-12-30",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 50,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ca02d80a1a8849f80cd9576d.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            },
+            {
+              "id": "c470bd97a057d02b849f6c15",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 6-Chapter Learning Worksheet (Board Level, Set B)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/c470bd97a057d02b849f6c15.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "ad8ec7ebdda2646cc040ad9c",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 7-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ad8ec7ebdda2646cc040ad9c.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-phy-mechanical-properties-of-solids-easy",
+              "kind": "online_test",
+              "title": "Class 11 Physics — 6 Chapters (Easy / Confidence Builder, CBSE 2026–27)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 6
+            }
+          ]
+        },
+        {
+          "id": "ch10-thermal-properties-of-matter",
+          "index": 10,
+          "title": "Thermal Properties of Matter",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "ca02d80a1a8849f80cd9576d",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — Solids, Fluids & Thermal Properties (Set C)",
+              "date": "2026-12-30",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 50,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ca02d80a1a8849f80cd9576d.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            },
+            {
+              "id": "c470bd97a057d02b849f6c15",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 6-Chapter Learning Worksheet (Board Level, Set B)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/c470bd97a057d02b849f6c15.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "ad8ec7ebdda2646cc040ad9c",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 7-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ad8ec7ebdda2646cc040ad9c.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-phy-mechanical-properties-of-solids-easy",
+              "kind": "online_test",
+              "title": "Class 11 Physics — 6 Chapters (Easy / Confidence Builder, CBSE 2026–27)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 6
+            }
+          ]
+        },
+        {
+          "id": "ch11-thermodynamics",
+          "index": 11,
+          "title": "Thermodynamics",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "c470bd97a057d02b849f6c15",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 6-Chapter Learning Worksheet (Board Level, Set B)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/c470bd97a057d02b849f6c15.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "ad8ec7ebdda2646cc040ad9c",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 7-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ad8ec7ebdda2646cc040ad9c.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-phy-mechanical-properties-of-solids-easy",
+              "kind": "online_test",
+              "title": "Class 11 Physics — 6 Chapters (Easy / Confidence Builder, CBSE 2026–27)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 6
+            }
+          ]
+        },
+        {
+          "id": "ch12-kinetic-theory",
+          "index": 12,
+          "title": "Kinetic Theory",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "c470bd97a057d02b849f6c15",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 6-Chapter Learning Worksheet (Board Level, Set B)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/c470bd97a057d02b849f6c15.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "ad8ec7ebdda2646cc040ad9c",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 7-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ad8ec7ebdda2646cc040ad9c.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-phy-mechanical-properties-of-solids-easy",
+              "kind": "online_test",
+              "title": "Class 11 Physics — 6 Chapters (Easy / Confidence Builder, CBSE 2026–27)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 6
+            }
+          ]
+        },
+        {
+          "id": "ch13-oscillations",
+          "index": 13,
+          "title": "Oscillations",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "c470bd97a057d02b849f6c15",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 6-Chapter Learning Worksheet (Board Level, Set B)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/c470bd97a057d02b849f6c15.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "ad8ec7ebdda2646cc040ad9c",
+              "kind": "worksheet",
+              "title": "Class 11 Physics — 7-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ad8ec7ebdda2646cc040ad9c.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-phy-mechanical-properties-of-solids-easy",
+              "kind": "online_test",
+              "title": "Class 11 Physics — 6 Chapters (Easy / Confidence Builder, CBSE 2026–27)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 6
+            }
+          ]
+        },
+        {
+          "id": "ch14-waves",
+          "index": 14,
+          "title": "Waves",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "Chemistry": {
+      "subject": "Chemistry",
+      "chapters": [
+        {
+          "id": "ch01-some-basic-concepts-of-chemistry",
+          "index": 1,
+          "title": "Some Basic Concepts of Chemistry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "486bc4a8a62d0aeb3ed88664",
+              "kind": "worksheet",
+              "title": "Class 11 Chemistry — 5-Chapter Learning Worksheet (Basic Level, Set B)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/486bc4a8a62d0aeb3ed88664.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-chem-5ch-set-b",
+              "kind": "online_test",
+              "title": "Class 11 Chemistry — 5 Chapters (CBSE 2026–27, Set B)",
+              "date": "2026-12-28",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 5
+            },
+            {
+              "id": "cbse-class11-chem-some-basic-concepts",
+              "kind": "online_test",
+              "title": "Class 11 Chemistry — Some Basic Concepts & Structure of Atom (CBSE)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 2
+            },
+            {
+              "id": "jee-class11-chem-some-basic-concepts",
+              "kind": "online_test",
+              "title": "Class 11 Chemistry — Basic Concepts, Atomic Structure & Periodicity (JEE Mains)",
+              "date": "2026-12-24",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 1
+            }
+          ]
+        },
+        {
+          "id": "ch02-structure-of-atom",
+          "index": 2,
+          "title": "Structure of Atom",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "486bc4a8a62d0aeb3ed88664",
+              "kind": "worksheet",
+              "title": "Class 11 Chemistry — 5-Chapter Learning Worksheet (Basic Level, Set B)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/486bc4a8a62d0aeb3ed88664.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-chem-5ch-set-b",
+              "kind": "online_test",
+              "title": "Class 11 Chemistry — 5 Chapters (CBSE 2026–27, Set B)",
+              "date": "2026-12-28",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 5
+            },
+            {
+              "id": "cbse-class11-chem-some-basic-concepts",
+              "kind": "online_test",
+              "title": "Class 11 Chemistry — Some Basic Concepts & Structure of Atom (CBSE)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 2
+            }
+          ]
+        },
+        {
+          "id": "ch03-classification-of-elements",
+          "index": 3,
+          "title": "Classification of Elements",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "486bc4a8a62d0aeb3ed88664",
+              "kind": "worksheet",
+              "title": "Class 11 Chemistry — 5-Chapter Learning Worksheet (Basic Level, Set B)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/486bc4a8a62d0aeb3ed88664.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-chem-5ch-set-b",
+              "kind": "online_test",
+              "title": "Class 11 Chemistry — 5 Chapters (CBSE 2026–27, Set B)",
+              "date": "2026-12-28",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 5
+            }
+          ]
+        },
+        {
+          "id": "ch04-chemical-bonding",
+          "index": 4,
+          "title": "Chemical Bonding",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "486bc4a8a62d0aeb3ed88664",
+              "kind": "worksheet",
+              "title": "Class 11 Chemistry — 5-Chapter Learning Worksheet (Basic Level, Set B)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/486bc4a8a62d0aeb3ed88664.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-chem-5ch-set-b",
+              "kind": "online_test",
+              "title": "Class 11 Chemistry — 5 Chapters (CBSE 2026–27, Set B)",
+              "date": "2026-12-28",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 5
+            }
+          ]
+        },
+        {
+          "id": "ch05-thermodynamics",
+          "index": 5,
+          "title": "Thermodynamics",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "486bc4a8a62d0aeb3ed88664",
+              "kind": "worksheet",
+              "title": "Class 11 Chemistry — 5-Chapter Learning Worksheet (Basic Level, Set B)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 55,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/486bc4a8a62d0aeb3ed88664.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-chem-5ch-set-b",
+              "kind": "online_test",
+              "title": "Class 11 Chemistry — 5 Chapters (CBSE 2026–27, Set B)",
+              "date": "2026-12-28",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 5
+            }
+          ]
+        },
+        {
+          "id": "ch06-equilibrium",
+          "index": 6,
+          "title": "Equilibrium",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch07-redox-reactions",
+          "index": 7,
+          "title": "Redox Reactions",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch08-organic-chemistry-basic-principles-techniques",
+          "index": 8,
+          "title": "Organic Chemistry — Basic Principles & Techniques",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch09-hydrocarbons",
+          "index": 9,
+          "title": "Hydrocarbons",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "Mathematics": {
+      "subject": "Mathematics",
+      "chapters": [
+        {
+          "id": "ch01-sets",
+          "index": 1,
+          "title": "Sets",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "7d61a03613c25fd1f1b9de9a",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics NCERT Practice Worksheet & Solutions",
+              "date": "2026-12-31",
+              "sourceType": "NCERT Only",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 50,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/7d61a03613c25fd1f1b9de9a.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            },
+            {
+              "id": "24846932513745395bbe41d6",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 26,
+              "totalMarks": 64,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/24846932513745395bbe41d6.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-math-sets-v2",
+              "kind": "online_test",
+              "title": "Class 11 Mathematics — 7 Chapters (CBSE 2026–27, Clean v2)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 7
+            }
+          ]
+        },
+        {
+          "id": "ch02-relations-and-functions",
+          "index": 2,
+          "title": "Relations and Functions",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-trigonometric-functions",
+          "index": 3,
+          "title": "Trigonometric Functions",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "7d61a03613c25fd1f1b9de9a",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics NCERT Practice Worksheet & Solutions",
+              "date": "2026-12-31",
+              "sourceType": "NCERT Only",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 50,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/7d61a03613c25fd1f1b9de9a.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            },
+            {
+              "id": "cddce6c580463f1fb98e1105",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/cddce6c580463f1fb98e1105.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-math-sets-v2",
+              "kind": "online_test",
+              "title": "Class 11 Mathematics — 7 Chapters (CBSE 2026–27, Clean v2)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 7
+            }
+          ]
+        },
+        {
+          "id": "ch04-complex-numbers-quadratic-equations",
+          "index": 4,
+          "title": "Complex Numbers & Quadratic Equations",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "7d61a03613c25fd1f1b9de9a",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics NCERT Practice Worksheet & Solutions",
+              "date": "2026-12-31",
+              "sourceType": "NCERT Only",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 50,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/7d61a03613c25fd1f1b9de9a.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            },
+            {
+              "id": "24846932513745395bbe41d6",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 26,
+              "totalMarks": 64,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/24846932513745395bbe41d6.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "cddce6c580463f1fb98e1105",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/cddce6c580463f1fb98e1105.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-math-sets-v2",
+              "kind": "online_test",
+              "title": "Class 11 Mathematics — 7 Chapters (CBSE 2026–27, Clean v2)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 7
+            }
+          ]
+        },
+        {
+          "id": "ch05-linear-inequalities",
+          "index": 5,
+          "title": "Linear Inequalities",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "7d61a03613c25fd1f1b9de9a",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics NCERT Practice Worksheet & Solutions",
+              "date": "2026-12-31",
+              "sourceType": "NCERT Only",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 50,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/7d61a03613c25fd1f1b9de9a.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            },
+            {
+              "id": "24846932513745395bbe41d6",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 26,
+              "totalMarks": 64,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/24846932513745395bbe41d6.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "cddce6c580463f1fb98e1105",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/cddce6c580463f1fb98e1105.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-math-sets-v2",
+              "kind": "online_test",
+              "title": "Class 11 Mathematics — 7 Chapters (CBSE 2026–27, Clean v2)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 7
+            }
+          ]
+        },
+        {
+          "id": "ch06-permutations-and-combinations",
+          "index": 6,
+          "title": "Permutations and Combinations",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "7d61a03613c25fd1f1b9de9a",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics NCERT Practice Worksheet & Solutions",
+              "date": "2026-12-31",
+              "sourceType": "NCERT Only",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 50,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/7d61a03613c25fd1f1b9de9a.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            },
+            {
+              "id": "24846932513745395bbe41d6",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 26,
+              "totalMarks": 64,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/24846932513745395bbe41d6.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "cddce6c580463f1fb98e1105",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/cddce6c580463f1fb98e1105.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-math-sets-v2",
+              "kind": "online_test",
+              "title": "Class 11 Mathematics — 7 Chapters (CBSE 2026–27, Clean v2)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 7
+            }
+          ]
+        },
+        {
+          "id": "ch07-binomial-theorem",
+          "index": 7,
+          "title": "Binomial Theorem",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "7d61a03613c25fd1f1b9de9a",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics NCERT Practice Worksheet & Solutions",
+              "date": "2026-12-31",
+              "sourceType": "NCERT Only",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 50,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/7d61a03613c25fd1f1b9de9a.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            },
+            {
+              "id": "24846932513745395bbe41d6",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 26,
+              "totalMarks": 64,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/24846932513745395bbe41d6.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "cddce6c580463f1fb98e1105",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/cddce6c580463f1fb98e1105.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-math-sets-v2",
+              "kind": "online_test",
+              "title": "Class 11 Mathematics — 7 Chapters (CBSE 2026–27, Clean v2)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 7
+            }
+          ]
+        },
+        {
+          "id": "ch08-sequences-and-series",
+          "index": 8,
+          "title": "Sequences and Series",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "7d61a03613c25fd1f1b9de9a",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics NCERT Practice Worksheet & Solutions",
+              "date": "2026-12-31",
+              "sourceType": "NCERT Only",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 50,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/7d61a03613c25fd1f1b9de9a.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 7
+            },
+            {
+              "id": "24846932513745395bbe41d6",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 26,
+              "totalMarks": 64,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/24846932513745395bbe41d6.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            },
+            {
+              "id": "cddce6c580463f1fb98e1105",
+              "kind": "worksheet",
+              "title": "Class 11 Mathematics — 6-Chapter Learning Worksheet (Basic Level)",
+              "date": "2026-12-28",
+              "sourceType": "Mixed",
+              "difficulty": "Basic",
+              "setLabel": "Set A",
+              "questionCount": 15,
+              "totalMarks": 49,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/cddce6c580463f1fb98e1105.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 6
+            }
+          ],
+          "tests": [
+            {
+              "id": "cbse-class11-math-sets-v2",
+              "kind": "online_test",
+              "title": "Class 11 Mathematics — 7 Chapters (CBSE 2026–27, Clean v2)",
+              "date": "2026-12-30",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 7
+            }
+          ]
+        },
+        {
+          "id": "ch09-straight-lines",
+          "index": 9,
+          "title": "Straight Lines",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch10-conic-sections",
+          "index": 10,
+          "title": "Conic Sections",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch11-introduction-to-3d-geometry",
+          "index": 11,
+          "title": "Introduction to 3D Geometry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch12-limits-and-derivatives",
+          "index": 12,
+          "title": "Limits and Derivatives",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch13-statistics",
+          "index": 13,
+          "title": "Statistics",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch14-probability",
+          "index": 14,
+          "title": "Probability",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "Biology": {
+      "subject": "Biology",
+      "chapters": [
+        {
+          "id": "ch01-the-living-world",
+          "index": 1,
+          "title": "The Living World",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "22b0d614ee51cb773ddca1b2",
+              "kind": "worksheet",
+              "title": "Class 11 Biology Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 22,
+              "totalMarks": 60,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/22b0d614ee51cb773ddca1b2.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 9
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch02-biological-classification",
+          "index": 2,
+          "title": "Biological Classification",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "22b0d614ee51cb773ddca1b2",
+              "kind": "worksheet",
+              "title": "Class 11 Biology Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 22,
+              "totalMarks": 60,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/22b0d614ee51cb773ddca1b2.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 9
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch03-plant-kingdom",
+          "index": 3,
+          "title": "Plant Kingdom",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "22b0d614ee51cb773ddca1b2",
+              "kind": "worksheet",
+              "title": "Class 11 Biology Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 22,
+              "totalMarks": 60,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/22b0d614ee51cb773ddca1b2.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 9
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch04-animal-kingdom",
+          "index": 4,
+          "title": "Animal Kingdom",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "22b0d614ee51cb773ddca1b2",
+              "kind": "worksheet",
+              "title": "Class 11 Biology Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 22,
+              "totalMarks": 60,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/22b0d614ee51cb773ddca1b2.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 9
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch05-morphology-of-flowering-plants",
+          "index": 5,
+          "title": "Morphology of Flowering Plants",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "22b0d614ee51cb773ddca1b2",
+              "kind": "worksheet",
+              "title": "Class 11 Biology Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 22,
+              "totalMarks": 60,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/22b0d614ee51cb773ddca1b2.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 9
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch06-anatomy-of-flowering-plants",
+          "index": 6,
+          "title": "Anatomy of Flowering Plants",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "22b0d614ee51cb773ddca1b2",
+              "kind": "worksheet",
+              "title": "Class 11 Biology Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 22,
+              "totalMarks": 60,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/22b0d614ee51cb773ddca1b2.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 9
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch07-structural-organisation-in-animals-frog",
+          "index": 7,
+          "title": "Structural Organisation in Animals (Frog)",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "22b0d614ee51cb773ddca1b2",
+              "kind": "worksheet",
+              "title": "Class 11 Biology Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 22,
+              "totalMarks": 60,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/22b0d614ee51cb773ddca1b2.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 9
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch08-cell-the-unit-of-life",
+          "index": 8,
+          "title": "Cell — The Unit of Life",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "22b0d614ee51cb773ddca1b2",
+              "kind": "worksheet",
+              "title": "Class 11 Biology Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 22,
+              "totalMarks": 60,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/22b0d614ee51cb773ddca1b2.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 9
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch09-biomolecules",
+          "index": 9,
+          "title": "Biomolecules",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch10-cell-cycle-and-cell-division",
+          "index": 10,
+          "title": "Cell Cycle and Cell Division",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "22b0d614ee51cb773ddca1b2",
+              "kind": "worksheet",
+              "title": "Class 11 Biology Learning Worksheet & Complete Solutions",
+              "date": "2026-12-30",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 22,
+              "totalMarks": 60,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/22b0d614ee51cb773ddca1b2.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 9
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch11-photosynthesis-in-higher-plants",
+          "index": 11,
+          "title": "Photosynthesis in Higher Plants",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch12-respiration-in-plants",
+          "index": 12,
+          "title": "Respiration in Plants",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch13-plant-growth-and-development",
+          "index": 13,
+          "title": "Plant Growth and Development",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch14-breathing-and-exchange-of-gases",
+          "index": 14,
+          "title": "Breathing and Exchange of Gases",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch15-body-fluids-and-circulation",
+          "index": 15,
+          "title": "Body Fluids and Circulation",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch16-excretory-products-elimination",
+          "index": 16,
+          "title": "Excretory Products & Elimination",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch17-locomotion-and-movement",
+          "index": 17,
+          "title": "Locomotion and Movement",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch18-neural-control-and-coordination",
+          "index": 18,
+          "title": "Neural Control and Coordination",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch19-chemical-coordination-integration",
+          "index": 19,
+          "title": "Chemical Coordination & Integration",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "English": {
+      "subject": "English",
+      "chapters": [
+        {
+          "id": "ch01-reading-grammar",
+          "index": 1,
+          "title": "Reading & Grammar",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-writing-skills",
+          "index": 2,
+          "title": "Writing Skills",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-hornbill-prose-poetry",
+          "index": 3,
+          "title": "Hornbill — Prose & Poetry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-snapshots-supplementary",
+          "index": 4,
+          "title": "Snapshots — Supplementary",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    }
+  }
+}

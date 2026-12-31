@@ -1,0 +1,991 @@
+{
+  "classLevel": "Class 10",
+  "updatedAt": "2026-12-31",
+  "subjects": {
+    "Mathematics": {
+      "subject": "Mathematics",
+      "chapters": [
+        {
+          "id": "ch01-real-numbers",
+          "index": 1,
+          "title": "Real Numbers",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch02-polynomials",
+          "index": 2,
+          "title": "Polynomials",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch03-pair-of-linear-equations",
+          "index": 3,
+          "title": "Pair of Linear Equations",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch04-quadratic-equations",
+          "index": 4,
+          "title": "Quadratic Equations",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch05-arithmetic-progressions",
+          "index": 5,
+          "title": "Arithmetic Progressions",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch06-triangles",
+          "index": 6,
+          "title": "Triangles",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch07-coordinate-geometry",
+          "index": 7,
+          "title": "Coordinate Geometry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch08-introduction-to-trigonometry",
+          "index": 8,
+          "title": "Introduction to Trigonometry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch09-some-applications-of-trigonometry",
+          "index": 9,
+          "title": "Some Applications of Trigonometry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch10-circles",
+          "index": 10,
+          "title": "Circles",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch11-areas-related-to-circles",
+          "index": 11,
+          "title": "Areas Related to Circles",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch12-surface-areas-and-volumes",
+          "index": 12,
+          "title": "Surface Areas and Volumes",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch13-statistics",
+          "index": 13,
+          "title": "Statistics",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        },
+        {
+          "id": "ch14-probability",
+          "index": 14,
+          "title": "Probability",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "cbse-class10-math-ch-1-real-numbers",
+              "kind": "online_test",
+              "title": "Class 10 Mathematics — Full Syllabus (All 14 Chapters, CBSE Board)",
+              "date": "2026-12-24",
+              "level": "CBSE / School Practice",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 14
+            }
+          ]
+        }
+      ]
+    },
+    "Science": {
+      "subject": "Science",
+      "chapters": [
+        {
+          "id": "ch01-chemical-reactions-equations",
+          "index": 1,
+          "title": "Chemical Reactions & Equations",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-acids-bases-and-salts",
+          "index": 2,
+          "title": "Acids, Bases and Salts",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-metals-and-non-metals",
+          "index": 3,
+          "title": "Metals and Non-metals",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-carbon-and-its-compounds",
+          "index": 4,
+          "title": "Carbon and its Compounds",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch05-life-processes",
+          "index": 5,
+          "title": "Life Processes",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch06-control-and-coordination",
+          "index": 6,
+          "title": "Control and Coordination",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch07-how-do-organisms-reproduce",
+          "index": 7,
+          "title": "How do Organisms Reproduce?",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch08-heredity",
+          "index": 8,
+          "title": "Heredity",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch09-light-reflection-refraction",
+          "index": 9,
+          "title": "Light: Reflection & Refraction",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch10-human-eye-colourful-world",
+          "index": 10,
+          "title": "Human Eye & Colourful World",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch11-electricity",
+          "index": 11,
+          "title": "Electricity",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch12-magnetic-effects-of-electric-current",
+          "index": 12,
+          "title": "Magnetic Effects of Electric Current",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch13-our-environment",
+          "index": 13,
+          "title": "Our Environment",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "Social Science": {
+      "subject": "Social Science",
+      "chapters": [
+        {
+          "id": "ch01-nationalism-in-europe",
+          "index": 1,
+          "title": "Nationalism in Europe",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-nationalism-in-india",
+          "index": 2,
+          "title": "Nationalism in India",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-global-world-print-culture",
+          "index": 3,
+          "title": "Global World & Print Culture",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch04-resources-development",
+          "index": 4,
+          "title": "Resources & Development",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch05-forest-wildlife-water",
+          "index": 5,
+          "title": "Forest, Wildlife & Water",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch06-agriculture-minerals-manufacturing",
+          "index": 6,
+          "title": "Agriculture, Minerals & Manufacturing",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch07-power-sharing-federalism",
+          "index": 7,
+          "title": "Power-Sharing & Federalism",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch08-political-parties-democracy",
+          "index": 8,
+          "title": "Political Parties & Democracy",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch09-development-sectors",
+          "index": 9,
+          "title": "Development & Sectors",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch10-money-credit-globalisation",
+          "index": 10,
+          "title": "Money, Credit & Globalisation",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        }
+      ]
+    },
+    "English": {
+      "subject": "English",
+      "chapters": [
+        {
+          "id": "ch01-reading-grammar",
+          "index": 1,
+          "title": "Reading & Grammar",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "df4638e6dcbdd2f89b2e8505",
+              "kind": "worksheet",
+              "title": "Class 10 English (Language & Literature) — Learning Worksheet (Board Level)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 17,
+              "totalMarks": 45,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/df4638e6dcbdd2f89b2e8505.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch02-writing-skills",
+          "index": 2,
+          "title": "Writing Skills",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "df4638e6dcbdd2f89b2e8505",
+              "kind": "worksheet",
+              "title": "Class 10 English (Language & Literature) — Learning Worksheet (Board Level)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 17,
+              "totalMarks": 45,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/df4638e6dcbdd2f89b2e8505.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch03-first-flight-prose",
+          "index": 3,
+          "title": "First Flight — Prose",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "df4638e6dcbdd2f89b2e8505",
+              "kind": "worksheet",
+              "title": "Class 10 English (Language & Literature) — Learning Worksheet (Board Level)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 17,
+              "totalMarks": 45,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/df4638e6dcbdd2f89b2e8505.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch04-first-flight-poetry",
+          "index": 4,
+          "title": "First Flight — Poetry",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "df4638e6dcbdd2f89b2e8505",
+              "kind": "worksheet",
+              "title": "Class 10 English (Language & Literature) — Learning Worksheet (Board Level)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 17,
+              "totalMarks": 45,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/df4638e6dcbdd2f89b2e8505.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": []
+        },
+        {
+          "id": "ch05-footprints-without-feet",
+          "index": 5,
+          "title": "Footprints Without Feet",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [
+            {
+              "id": "df4638e6dcbdd2f89b2e8505",
+              "kind": "worksheet",
+              "title": "Class 10 English (Language & Literature) — Learning Worksheet (Board Level)",
+              "date": "2026-12-29",
+              "sourceType": "Mixed",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 17,
+              "totalMarks": 45,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/df4638e6dcbdd2f89b2e8505.md",
+              "visibility": "class",
+              "assignedRolls": [],
+              "multiChapterCount": 5
+            }
+          ],
+          "tests": []
+        }
+      ]
+    },
+    "English Communicative": {
+      "subject": "English Communicative",
+      "chapters": [
+        {
+          "id": "ch01-reading-skills-mcb-themes",
+          "index": 1,
+          "title": "Reading Skills (MCB Themes)",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch02-writing-skills",
+          "index": 2,
+          "title": "Writing Skills",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": []
+        },
+        {
+          "id": "ch03-grammar-tenses-modals-concord",
+          "index": 3,
+          "title": "Grammar: Tenses, Modals & Concord",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch04-grammar-reported-speech-clauses-determiners",
+          "index": 4,
+          "title": "Grammar: Reported Speech, Clauses & Determiners",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch05-two-gentlemen-of-verona",
+          "index": 5,
+          "title": "Two Gentlemen of Verona",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch06-mrs-packletide-s-tiger",
+          "index": 6,
+          "title": "Mrs. Packletide's Tiger",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch07-the-letter",
+          "index": 7,
+          "title": "The Letter",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch08-a-shady-plot",
+          "index": 8,
+          "title": "A Shady Plot",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch09-patol-babu-film-star",
+          "index": 9,
+          "title": "Patol Babu, Film Star",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch10-virtually-true",
+          "index": 10,
+          "title": "Virtually True",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch11-the-frog-and-the-nightingale",
+          "index": 11,
+          "title": "The Frog and the Nightingale",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch12-mirror",
+          "index": 12,
+          "title": "Mirror",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch13-not-marble-nor-the-gilded-monuments",
+          "index": 13,
+          "title": "Not Marble, nor the Gilded Monuments",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch14-ozymandias",
+          "index": 14,
+          "title": "Ozymandias",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch15-the-rime-of-the-ancient-mariner",
+          "index": 15,
+          "title": "The Rime of the Ancient Mariner",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch16-snake",
+          "index": 16,
+          "title": "Snake",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch17-the-dear-departed",
+          "index": 17,
+          "title": "The Dear Departed",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        },
+        {
+          "id": "ch18-julius-caesar",
+          "index": 18,
+          "title": "Julius Caesar",
+          "notes": [],
+          "assignments": [],
+          "worksheets": [],
+          "tests": [
+            {
+              "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
+              "kind": "online_test",
+              "title": "Class 10 English Communicative (101) — Grammar & Complete Literature Reader (JEE Mains Pattern)",
+              "date": "2026-12-30",
+              "level": "JEE Mains",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "multiChapterCount": 16
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
