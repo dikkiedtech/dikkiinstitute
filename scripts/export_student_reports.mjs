@@ -216,12 +216,21 @@ function addCandidate(absPath, cls, subj, label, priority = 2) {
   if (rawExt !== 'md' && rawExt !== 'markdown' && rawExt !== 'pdf' && rawExt !== '') return;
   const ext = rawExt === 'pdf' ? 'pdf' : 'md';
   const relLabel = label || path.basename(absPath);
+  let fileDate = '';
+  const dm = `${absPath} ${relLabel}`.match(/(\d{4}-\d{2}-\d{2})/);
+  if (dm) {
+    fileDate = dm[1];
+  } else {
+    try { fileDate = fs.statSync(absPath).mtime.toISOString().slice(0, 10); } catch {}
+  }
   keyCandidates.push({
     absPath,
     ext,
     cls: cls || '',
     subj: normSubj(subj || ''),
     priority, // 4 = grading_jobs exact, 3 = 04_Tests, 2 = Solution pdfs, 1 = 03_Worksheets/02_Topic_Practice/Numericals
+    isGDrive: /GoogleDrive|CloudStorage/i.test(absPath),
+    fileDate,
     tokens: tokenize(relLabel),
     rawText: `${relLabel} ${absPath}`.toLowerCase(),
     tags: extractTags(`${absPath} ${relLabel}`),
@@ -315,13 +324,17 @@ function exportKeyFile(absPath) {
   }
 }
 
-function findAnswerKeyForTest(cls, subj, title, directKeyPath = '', directKeyName = '') {
+function findAnswerKeyForTest(cls, subj, title, directKeyPath = '', directKeyName = '', testDate = '') {
+  const testDateStr = String(testDate || '').slice(0, 10);
+  const isStaleGDrive = (c) =>
+    c.isGDrive && c.priority < 4 && testDateStr && /^\d{4}-\d{2}-\d{2}$/.test(testDateStr) && c.fileDate && c.fileDate < testDateStr;
   // 0a. HIGHEST PRIORITY: Exact filename stem match from `tests.answer_key_name`
   // (preferring the live `.md` source in Academics/ so per-question Marking Scheme + SVGs render inline!)
   if (directKeyName) {
     const cleanStem = path.basename(String(directKeyName)).replace(/\.(pdf|md|markdown)$/i, '').toLowerCase().trim();
     if (cleanStem) {
       const exactMatches = keyCandidates.filter((c) => {
+        if (isStaleGDrive(c)) return false;
         const cStem = path.basename(String(c.absPath || '')).replace(/\.(pdf|md|markdown)$/i, '').toLowerCase().trim();
         return cStem === cleanStem;
       });
@@ -360,6 +373,8 @@ function findAnswerKeyForTest(cls, subj, title, directKeyPath = '', directKeyNam
   for (const cand of keyCandidates) {
     if (cand.cls && cand.cls !== cls) continue;
     if (cand.subj && normSub && cand.subj !== normSub) continue;
+    // HARD GUARD: Never pick a Google Drive file dated BEFORE the test's creation/exam date!
+    if (isStaleGDrive(cand)) continue;
     if (!cand.tokens.length && !cand.tags.isFullSyllabus && !cand.tags.isMidTerm) continue;
 
     let inter = 0;
@@ -934,7 +949,7 @@ for (const s of students) {
     }
     const { answerKeyPath, answerKeyType } = tr.source === 'online_mcq'
       ? { answerKeyPath: '', answerKeyType: '' }
-      : findAnswerKeyForTest(s.cls, tr.subject, tr.title, tr.answer_key_path || '', tr.answer_key_name || '');
+      : findAnswerKeyForTest(s.cls, tr.subject, tr.title, tr.answer_key_path || '', tr.answer_key_name || '', tr.date || '');
     const tRankMap = perTestRanks.get(tr.test_id);
     const testRank = (!tr.is_absent && tr.marks !== null && tRankMap) ? (tRankMap.get(s.id) || null) : null;
 
@@ -1161,10 +1176,20 @@ for (const s of students) {
 
   const subjectModes = safeJson(s.subject_modes_json, {});
   const batchTimingRow = db.prepare("SELECT COALESCE(start_time,'') AS startTime, COALESCE(end_time,'') AS endTime FROM batches WHERE id = ?").get(s.batch_id) || { startTime: '', endTime: '' };
+  const studyMode = String(s.study_mode || 'OFFLINE').toUpperCase() === 'ONLINE' ? 'ONLINE' : 'OFFLINE';
+  const doj = String(s.doj || s.joining_date || '').trim().slice(0, 10);
+  const accessFromDate = String(s.access_from_date || '').trim().slice(0, 10);
+  const accessUntil = String(s.access_until || '').trim().slice(0, 10);
+  const accessStatus = String(s.access_status || 'ACTIVE').trim().toUpperCase();
   const payload = {
     classLevel: s.cls,
     subjects: subjList,
     subjectModes,
+    studyMode,
+    doj,
+    accessFromDate,
+    accessUntil,
+    accessStatus,
     batchTiming: batchTimingRow,
     updatedAt: new Date().toISOString().slice(0, 10),
     classRank,

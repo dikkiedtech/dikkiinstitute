@@ -366,6 +366,9 @@ for (const cDir of classDirs) {
         hasSolutions,
         requestedBy,
         visibility: assignedSet.size > 0 ? 'assigned' : 'class',
+        audience: ['OFFLINE', 'ONLINE', 'BOTH'].includes(String(meta.audience || 'OFFLINE').trim().toUpperCase())
+          ? String(meta.audience || 'OFFLINE').trim().toUpperCase()
+          : 'OFFLINE',
         assignedRolls: [...assignedSet],
         filePath: `/worksheets/files/${fileHash}.md`,
       });

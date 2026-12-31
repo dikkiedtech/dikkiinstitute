@@ -44,6 +44,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 6
             }
@@ -80,6 +81,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 6
             }
@@ -116,6 +118,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 6
             }
@@ -143,6 +146,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 6
             }
@@ -206,6 +210,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 6
             }
@@ -233,6 +238,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/684d6797cc2b956615e13321.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 6
             }
@@ -274,6 +280,7 @@
               "hasSolutions": false,
               "filePath": "/worksheets/files/8fcd40b72a97838e88b5b4ab.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 3
             }
@@ -310,6 +317,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/bbb18a4b6b08a5572414dce5.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 5
             }
@@ -340,7 +348,26 @@
           "title": "Work, Energy and Simple Machines",
           "notes": [],
           "assignments": [],
-          "worksheets": [],
+          "worksheets": [
+            {
+              "id": "ca1e1558307c874b0a83cd38",
+              "kind": "worksheet",
+              "title": "Class 9 Science Worksheet (CBSE 2026–27)",
+              "date": "2026-12-31",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 63,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ca1e1558307c874b0a83cd38.md",
+              "visibility": "class",
+              "audience": "OFFLINE",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            }
+          ],
           "tests": []
         },
         {
@@ -364,6 +391,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/bbb18a4b6b08a5572414dce5.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 5
             }
@@ -378,6 +406,24 @@
           "assignments": [],
           "worksheets": [
             {
+              "id": "ca1e1558307c874b0a83cd38",
+              "kind": "worksheet",
+              "title": "Class 9 Science Worksheet (CBSE 2026–27)",
+              "date": "2026-12-31",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 63,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ca1e1558307c874b0a83cd38.md",
+              "visibility": "class",
+              "audience": "OFFLINE",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            },
+            {
               "id": "bbb18a4b6b08a5572414dce5",
               "kind": "worksheet",
               "title": "Class 9 Science — 6-Chapter Learning Worksheet (Basic Level)",
@@ -391,6 +437,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/bbb18a4b6b08a5572414dce5.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 5
             }
@@ -418,6 +465,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/bbb18a4b6b08a5572414dce5.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 5
             }
@@ -430,7 +478,26 @@
           "title": "Reproduction — How Life Continues",
           "notes": [],
           "assignments": [],
-          "worksheets": [],
+          "worksheets": [
+            {
+              "id": "ca1e1558307c874b0a83cd38",
+              "kind": "worksheet",
+              "title": "Class 9 Science Worksheet (CBSE 2026–27)",
+              "date": "2026-12-31",
+              "sourceType": "PYQ + High-Prob",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 63,
+              "hasQuickKey": false,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ca1e1558307c874b0a83cd38.md",
+              "visibility": "class",
+              "audience": "OFFLINE",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            }
+          ],
           "tests": []
         },
         {
@@ -454,6 +521,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/bbb18a4b6b08a5572414dce5.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 5
             },
@@ -471,6 +539,7 @@
               "hasSolutions": false,
               "filePath": "/worksheets/files/8fcd40b72a97838e88b5b4ab.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 3
             }
@@ -498,6 +567,7 @@
               "hasSolutions": false,
               "filePath": "/worksheets/files/8fcd40b72a97838e88b5b4ab.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 3
             }

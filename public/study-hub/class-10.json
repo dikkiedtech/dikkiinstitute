@@ -21,6 +21,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -41,6 +43,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -61,6 +65,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -81,6 +87,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -101,6 +109,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -121,6 +131,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -141,6 +153,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -151,7 +165,26 @@
           "title": "Introduction to Trigonometry",
           "notes": [],
           "assignments": [],
-          "worksheets": [],
+          "worksheets": [
+            {
+              "id": "ab0408a0bb48295895615e34",
+              "kind": "worksheet",
+              "title": "Class 10 Mathematics NCERT Worksheet & Complete Solutions",
+              "date": "2026-12-31",
+              "sourceType": "NCERT Only",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 50,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ab0408a0bb48295895615e34.md",
+              "visibility": "class",
+              "audience": "OFFLINE",
+              "assignedRolls": [],
+              "multiChapterCount": 2
+            }
+          ],
           "tests": [
             {
               "id": "cbse-class10-math-ch-1-real-numbers",
@@ -161,6 +194,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -171,7 +206,26 @@
           "title": "Some Applications of Trigonometry",
           "notes": [],
           "assignments": [],
-          "worksheets": [],
+          "worksheets": [
+            {
+              "id": "ab0408a0bb48295895615e34",
+              "kind": "worksheet",
+              "title": "Class 10 Mathematics NCERT Worksheet & Complete Solutions",
+              "date": "2026-12-31",
+              "sourceType": "NCERT Only",
+              "difficulty": "Board Level",
+              "setLabel": "Set A",
+              "questionCount": 20,
+              "totalMarks": 50,
+              "hasQuickKey": true,
+              "hasSolutions": true,
+              "filePath": "/worksheets/files/ab0408a0bb48295895615e34.md",
+              "visibility": "class",
+              "audience": "OFFLINE",
+              "assignedRolls": [],
+              "multiChapterCount": 2
+            }
+          ],
           "tests": [
             {
               "id": "cbse-class10-math-ch-1-real-numbers",
@@ -181,6 +235,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -201,6 +257,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -221,6 +279,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -241,6 +301,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -261,6 +323,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -281,6 +345,8 @@
               "level": "CBSE / School Practice",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 14
             }
           ]
@@ -528,6 +594,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/df4638e6dcbdd2f89b2e8505.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 5
             }
@@ -555,6 +622,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/df4638e6dcbdd2f89b2e8505.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 5
             }
@@ -582,6 +650,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/df4638e6dcbdd2f89b2e8505.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 5
             }
@@ -609,6 +678,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/df4638e6dcbdd2f89b2e8505.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 5
             }
@@ -636,6 +706,7 @@
               "hasSolutions": true,
               "filePath": "/worksheets/files/df4638e6dcbdd2f89b2e8505.md",
               "visibility": "class",
+              "audience": "OFFLINE",
               "assignedRolls": [],
               "multiChapterCount": 5
             }
@@ -681,6 +752,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -701,6 +774,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -721,6 +796,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -741,6 +818,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -761,6 +840,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -781,6 +862,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -801,6 +884,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -821,6 +906,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -841,6 +928,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -861,6 +950,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -881,6 +972,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -901,6 +994,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -921,6 +1016,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -941,6 +1038,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -961,6 +1060,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]
@@ -981,6 +1082,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 16
             }
           ]

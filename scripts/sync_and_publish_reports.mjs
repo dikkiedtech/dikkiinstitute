@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 const PORTAL_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const EXPORTER = path.join(PORTAL_ROOT, 'scripts', 'export_student_reports.mjs');
 const WS_EXPORTER = path.join(PORTAL_ROOT, 'scripts', 'export_student_worksheets.mjs');
+const HUB_EXPORTER = path.join(PORTAL_ROOT, 'scripts', 'export_study_hub.mjs');
 const LOCK_PATH = '/tmp/dikki_portal_publish.lock';
 const DIRTY_PATH = '/tmp/dikki_portal_publish.dirty';
 const LAST_PUSH_PATH = '/tmp/dikki_portal_last_push.ts';
@@ -102,10 +103,24 @@ try {
       log(`WS EXPORT SKIP: ${String(wsErr?.message || wsErr).slice(0, 180)}`);
     }
 
-    // Step 2: Check git changes in report & worksheet artifacts only
+    // Step 1c: Sync class-partitioned Study Hub indexes
+    try {
+      const hubOut = execFileSync(process.execPath, [HUB_EXPORTER], {
+        cwd: PORTAL_ROOT,
+        encoding: 'utf8',
+        timeout: 60000,
+        env: childEnv,
+        stdio: ['ignore', 'pipe', 'pipe'],
+      });
+      log(`HUB EXPORT OK: ${hubOut.trim().replace(/\s+/g, ' ')}`);
+    } catch (hubErr) {
+      log(`HUB EXPORT SKIP: ${String(hubErr?.message || hubErr).slice(0, 180)}`);
+    }
+
+    // Step 2: Check git changes in report, worksheet & study-hub artifacts only
     const statusOut = execFileSync(
       'git',
-      ['status', '--porcelain', '--', 'public/reports', 'public/worksheets', 'public/tests/roster-verify.json'],
+      ['status', '--porcelain', '--', 'public/reports', 'public/worksheets', 'public/study-hub', 'public/tests/roster-verify.json'],
       { cwd: PORTAL_ROOT, encoding: 'utf8', timeout: 30000, env: childEnv }
     ).trim();
 
@@ -113,7 +128,7 @@ try {
       log('DONE: No report changes to publish.');
     } else {
       // Step 3: Stage, commit & push
-      execFileSync('git', ['add', '--', 'public/reports', 'public/worksheets', 'public/tests/roster-verify.json'], {
+      execFileSync('git', ['add', '--', 'public/reports', 'public/worksheets', 'public/study-hub', 'public/tests/roster-verify.json'], {
         cwd: PORTAL_ROOT,
         timeout: 30000,
         env: childEnv,

@@ -152,6 +152,8 @@
               "level": "CBSE Board",
               "questionCount": 45,
               "timeMinutes": 60,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 1
             }
           ]
@@ -199,6 +201,8 @@
               "level": "JEE Mains",
               "questionCount": 50,
               "timeMinutes": 120,
+              "audience": "OFFLINE",
+              "assignedRolls": [],
               "multiChapterCount": 1
             }
           ]
