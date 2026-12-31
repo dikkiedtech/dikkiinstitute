@@ -60,6 +60,15 @@ fs.mkdirSync(DETAIL_DIR, { recursive: true });
 fs.mkdirSync(KEYS_DIR, { recursive: true });
 fs.mkdirSync(EXTRACTED_DIR, { recursive: true });
 
+// SAFETY GUARD: Never wipe exported detail reports if Desktop/Drive report roots are inaccessible (e.g. sandboxed shell).
+const readableRoots = OFFLINE_REPORTS_ROOTS.filter((p) => {
+  try { fs.readdirSync(p); return true; } catch { return false; }
+});
+if (!readableRoots.length) {
+  console.error('SAFETY ABORT: None of OFFLINE_REPORTS_ROOTS are readable. Refusing to wipe public/reports/detail/ and publish empty reportDetailKey values.');
+  process.exit(2);
+}
+
 // Clean old exported report JSONs, detail MDs, keys & extracted TXTs so stale hashes don't linger
 for (const f of fs.readdirSync(REPORTS_DIR)) {
   if (f.endsWith('.json')) fs.unlinkSync(path.join(REPORTS_DIR, f));
