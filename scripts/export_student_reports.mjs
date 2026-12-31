@@ -495,7 +495,10 @@ function readExtractedAnswerFile(relPath) {
 }
 
 const students = db.prepare(`
-  SELECT s.id, s.batch_id, s.roll_no, s.name, s.admitted_subjects_json, s.subjects, b.name AS cls
+  SELECT s.id, s.batch_id, s.roll_no, s.name, s.admitted_subjects_json, s.subjects,
+         s.subject_modes_json, s.study_mode, s.doj, s.joining_date,
+         s.access_from_date, s.access_until, s.access_status,
+         b.name AS cls
   FROM students s
   JOIN batches b ON b.id = s.batch_id
   WHERE s.status = 'active' AND COALESCE(s.app_access_enabled, 1) = 1
@@ -1181,6 +1184,20 @@ for (const s of students) {
   const accessFromDate = String(s.access_from_date || '').trim().slice(0, 10);
   const accessUntil = String(s.access_until || '').trim().slice(0, 10);
   const accessStatus = String(s.access_status || 'ACTIVE').trim().toUpperCase();
+  const isOnlineStudent = studyMode === 'ONLINE';
+  const onlineStartCutoff = accessFromDate || doj;
+  const inOnlineWindow = (dStr) => {
+    const d = String(dStr || '').trim().slice(0, 10);
+    if (!isOnlineStudent) return true;
+    if (!d) return false;
+    if (onlineStartCutoff && d < onlineStartCutoff) return false;
+    if (accessUntil && d > accessUntil) return false;
+    return true;
+  };
+  const filteredScheduledTests = isOnlineStudent ? scheduledTests.filter((x) => inOnlineWindow(x.testDate || x.date)) : scheduledTests;
+  const filteredAssignedSubj = isOnlineStudent ? assignedSubjectiveTests.filter((x) => inOnlineWindow(x.testDate || x.date)) : assignedSubjectiveTests;
+  const filteredRecentTopics = isOnlineStudent ? recentTopics.filter((x) => inOnlineWindow(x.date)) : recentTopics;
+  const filteredSubjTests = isOnlineStudent ? subjectiveTests.filter((x) => inOnlineWindow(x.date)) : subjectiveTests;
   const payload = {
     classLevel: s.cls,
     subjects: subjList,
@@ -1192,15 +1209,15 @@ for (const s of students) {
     accessStatus,
     batchTiming: batchTimingRow,
     updatedAt: new Date().toISOString().slice(0, 10),
-    classRank,
-    classRankPeriod,
+    classRank: isOnlineStudent ? null : classRank,
+    classRankPeriod: isOnlineStudent ? '' : classRankPeriod,
     feeSummary,
-    scheduledTests,
-    assignedSubjectiveTests,
-    recentTopics,
-    attendance,
-    attendanceSummary,
-    attendanceLog,
+    scheduledTests: filteredScheduledTests,
+    assignedSubjectiveTests: filteredAssignedSubj,
+    recentTopics: filteredRecentTopics,
+    attendance: isOnlineStudent ? { overall: { total: 0, present: 0, absent: 0, late: 0, leftEarly: 0, pct: 0 }, records: [], weekly: [], monthly: [], yearly: [] } : attendance,
+    attendanceSummary: isOnlineStudent ? { total: 0, present: 0, absent: 0, late: 0, leftEarly: 0, pct: 0 } : attendanceSummary,
+    attendanceLog: isOnlineStudent ? [] : attendanceLog,
     analysis: plan ? {
       testsAnalyzed: plan.tests_analyzed,
       overallAvg: plan.overall_avg !== null ? Math.round(plan.overall_avg * 10) / 10 : null,
@@ -1215,7 +1232,7 @@ for (const s of students) {
     } : null,
     weeklyFunnels: funnels,
     skillIssues,
-    subjectiveTests,
+    subjectiveTests: filteredSubjTests,
   };
 
   fs.writeFileSync(path.join(REPORTS_DIR, `${reportKey}.json`), JSON.stringify(payload));
