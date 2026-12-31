@@ -1,0 +1,102 @@
+Question 1: (C) at exact midpoint
+Question 2: (D) remains constant
+Question 3: (B) $\text{rad/s}$
+Question 4: (D) $r\omega=v$
+Question 5: (A) $\text{Nm}$
+Question 6: (C) $\text{Kg m}^2\text{s}^{-1}$
+Question 7: (b) both net force & net torque is zero
+Question 8: (B) $\text{kg m}^2$
+Question 9: (B) $MR^2$
+Question 10: (a) both A & R are true and R is correct explanation of A
+Question 11: (a) both A & R are true, R is correct explanation of A
+Question 12: (d) A is false, but R is true
+Question 13: $m_1=2\text{ Kg}, m_2=3\text{ kg}$
+$x_1=0, x_2=5$
+$\text{COM} = \frac{m_1x_1+m_2x_2}{m_1+m_2} = \frac{2\times0+3\times5}{2+3} = \frac{15}{5} = \boxed{3}$
+[Additional handwritten text on page 2 under centre of mass definition and formulas:]
+Centre of mass of system of particles states that all the forces of body acts on a point which is called centre of mass
+Formula for COM is:-
+$\text{COM}_x = \frac{m_1x_1+m_2x_2+\dots+m_nx_n}{m_1+m_2+\dots+m_n}$
+where $m$ is mass of body, $x$ is the $x$-axis of the body
+$\text{lly } \text{COM}_y = \frac{m_1y_1+m_2y_2+\dots+m_ny_n}{m_1+m_2+\dots+m_n}$
+$y = y$-axis of the body
+$\text{lly } \text{COM}_z = \frac{m_1z_1+m_2z_2+\dots+m_nz_n}{m_1+m_2+\dots+m_n}$
+$z = z$-axis of the body
+Question 14: Right hand thumb rule states that the curling of fingers from one position to another (from $v_1$ to $v_2$) therefore the thumb indicates the direction of vector.
+One property of vector product is that it can be $-\text{ve}, +\text{ve}$ or zero
+Question 15: Torque is rotation force applied on a body
+$\vec{\tau} = \vec{r}\times\vec{F}$
+or $\tau = rf\sin\theta$
+where $r = \text{radius}$
+$F = \text{force applied}$
+One common example of torque is hinges on doors which helps it to move to open the door
+Dimensional Formula:
+$\text{SI unit} = L\times MLT^{-2} = ML^2T^{-2}$
+$\text{SI unit} = \text{Nm}$
+Force $= 40\text{ N}, l = 0.5\text{ m}$
+$\tau = F\times d = 40\times0.5 = 20\text{ Nm}$
+Question 16: Radius of gyration states that it is square root of square of distance b/w $2$ axis by no. of radius
+$\text{Radius of gyration} = \sqrt{\frac{r_1^2+r_2^2+\dots+r_n^2}{n}}$
+$R = \sqrt{\frac{I}{K}}$ [Draft note: $R = \sqrt{I/M}$ or similar attempted forms]
+$m=2, r=0.5\text{ m}$
+$I = MR^2 = 2\times(0.5)^2 = 2\times\frac{25}{100} = \frac{1}{2} = 0.5\text{ kg m}^2$
+Moment of Inertia of thin uniform ring is $0.5\text{ kg m}^2$
+Question 17: $m_1=1\text{ Kg}, m_2=2\text{ Kg}, m_3=3\text{ Kg}$
+$(0,0) \quad (3\text{m},0) \quad (0,4\text{m})$
+$\text{COM}_x = \frac{m_1x_1+m_2x_2+m_3x_3}{m_1+m_2+m_3} = \frac{(1)(0)+(2)(3)+3(0)}{1+2+3} = \frac{6}{6} = 1\text{ cm}$ [Note: unit written as cm by student]
+$\text{COM}_y = \frac{m_1y_1+m_2y_2+m_3y_3}{m_1+m_2+m_3} = \frac{(1)(0)+(2)(0)+3(4)}{1+2+3} = \frac{12}{6} = 2\text{ cm}$
+$\therefore \text{COM} = (1, 2)$
+Question 18: Torque is the rotational force applied on a body
+$\text{SI unit} = \text{Nm}, \text{Dimension} = ML^2T^{-2}$
+Torque in vector forms helps to tell us both magnitude & direction.
+$\vec{\tau} = \vec{r}\times\vec{F} \text{ or } \tau = rf\sin\theta$
+$\vec{F} = (4\hat{i}-\hat{j})\text{ N}, r = (2\hat{i}+3\hat{j})\text{ m}$
+$\vec{\tau} = (4\hat{i}-\hat{j})\times(2\hat{i}+3\hat{j})$
+$= \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 4 & -1 & 0 \\ 2 & 3 & 0 \end{vmatrix}$
+$\vec{\tau} = [(4)(3) + (-1)(2)]\hat{k}\text{ Nm} = (12 - 2)\hat{k}\text{ Nm} = 10\hat{k}\text{ Nm}$
+Question 19: 
+(a) $MR^2$
+(b) $\frac{2}{5}MR^2$
+(c) $\frac{ML^2}{12}$
+Question 20: $m=4\text{ kg}, r=0.5\text{ m}, \tau=2\text{ Nm}$
+(a) $I = MR^2 = 4\times(0.5)^2 = 4\times\frac{25}{100} = 1\text{ kg m}^2$
+(b) $\omega_0=0, \omega=?, \alpha=?, \theta=?$
+$\tau = r\times m\times \alpha \implies \tau = 0.5\times 4\times \alpha \implies \alpha = 2\text{ m/s}^2$ [with side rough work]
+(c) $\omega=?, \omega_0=0, t=3\text{ sec}, \alpha=2\text{ m/s}^2$ [using their computed $\alpha$]
+$\omega = \omega_0 + \alpha t = 0 + (2)(3) = 6\text{ m/s}$ [or corresponding substitution steps]
+Question 21:
+(a) Angular momentum is defined as the product of position vector & the linear momentum.
+(b) $\frac{d\vec{L}}{dt} = \frac{d\vec{r}}{dt}\times\vec{p} + \vec{r}\times\frac{d\vec{p}}{dt} = \vec{v}\times m\vec{v} + \vec{r}\times\vec{F} = (\vec{v}\times\vec{v})m + \vec{r}\times\vec{F} = (0)m + \vec{r}\times\vec{F}$
+$\frac{d\vec{L}}{dt} = \vec{r}\times\vec{F} \implies \frac{d\vec{L}}{dt} = \vec{\tau}$
+(c) Exampe: See-Saw
+Question 22:
+(a) Three Kinematics Equations:
+1st: $\omega = \omega_0 + \alpha t$
+2nd: $\theta = \omega_0t + \frac{1}{2}\alpha t^2$
+3rd: $\omega^2 - \omega_0^2 = 2\alpha\theta$
+where $\omega = \text{final velocity}, \omega_0 = \text{initial velocity}, \alpha = \text{acceleration}, \theta = \text{distance}, t = \text{time}$
+(b) Derive relation b/w Torque & angular acc$^n$: $\tau = I\alpha$
+(c)
+\begin{tabular}{|c|c|c|}
+\hline
+displacement & $s$ & $\theta$ \\
+\hline
+mass & $M$ & $M$ \\
+\hline
+Force & $F$ & $F$ \\
+\hline
+\end{tabular}
+Question 23: $I_1 = 4\text{ kg m}^2, \omega_1 = 3\text{ rad/s}, I_2 = 1.5\text{ kg}^2, \omega_2=?$ [Note: units as written]
+(i) Angular momentum
+(ii) $12\text{ Kg}$ [Note: student's shorthand for $12\text{ kg m}^2\text{s}^{-1}$]
+(iii) $I_1\omega_1 = I_2\omega_2$ (by conservation of momentum)
+$4\times 3 = 1.5\times\omega_2 \implies \omega_2 = \frac{12}{1.5} = 8\text{ rad/s}$
+She will move faster
+Question 24: $m_1 = 200\text{g}$ at $20\text{ cm}$, $d_1 = 30$
+(i) Principle of Moments
+(ii) $F = m\times a$, $m = 200\text{g} = 0.2\text{ kg}$, $a = 9.8 \approx 10\text{ m/s}^2 \implies F = 2\text{ N}$
+The direction is clockwise.
+(iii) [Diagram drawn at top of page 10 showing pivot, $200\text{g}$ mass at left $30\text{ cm}$ distance, and $300\text{g}$ mass at $d_2$]
+$-m_1d_1 = m_2d_2$ [ignoring sign for magnitude]
+$200\times 30 = 300\times d_2 \implies d_2 = \frac{200\times 30}{300} = 20\text{ cm}$
+$\therefore$ at distance $d_2 = 20\text{ cm}$ to the right of pivot must be $300\text{g}$ mass is to be hung
