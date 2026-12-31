@@ -1,0 +1,116 @@
+Question 1: (c)
+Question 2: (c)
+Question 3: (c)
+Question 4: (d)
+Question 5: (b)
+Question 6: (b)
+Question 7: (a)
+Question 8: (d)
+Question 9: (a)
+Question 10: (c)
+Question 11: (a)
+Question 12: (d)
+Question 13: 
+$\tan^{-1}(1) + \cos^{-1}\left(-\frac{1}{2}\right) + \sin^{-1}\left(-\frac{1}{2}\right)$
+$\frac{\pi}{4} + \pi - \frac{\pi}{3} - \frac{\pi}{6}$
+$\frac{\pi}{4} + \frac{2\pi}{3} - \frac{\pi}{6}$
+$\frac{3\pi + 8\pi - \pi}{12}$
+$\Rightarrow \frac{3\pi + 8\pi - \pi}{12}$
+$\Rightarrow \frac{660 - 120}{44} \Rightarrow \frac{44\pi}{72} \Rightarrow \frac{11\pi}{14}$
+Answer
+Question 14: 
+$A = \begin{bmatrix} 2 & 3 \\ 1 & 4 \end{bmatrix}$ $B = \begin{bmatrix} 1 & -2 \\ 3 & 0 \end{bmatrix}$
+$\Rightarrow$ multiplication $\Rightarrow$
+$AB \Rightarrow \begin{bmatrix} 2 + 9 & -4 + 0 \\ 1 + 12 & -2 + 0 \end{bmatrix} \Rightarrow \begin{bmatrix} 11 & -4 \\ 13 & -2 \end{bmatrix}$
+Ans
+Question 15: 
+vector: $\vec{a} = 2\hat{i} + 3\hat{j} + 2\hat{k}$
+$\vec{b} = \hat{i} + 2\hat{j} + \hat{k}$
+scalar projection
+$\vec{a} \cdot \vec{b} \Rightarrow \vec{a} \cdot \vec{b}\cos\theta$
+$\vec{a} \cdot \vec{b} \Rightarrow \frac{\vec{a} \cdot \vec{b}}{|\vec{a}| |\vec{b}|}$
+$\Rightarrow 2\hat{i} + 5\hat{j} + 2\hat{k}$
+Answer
+Question 16: 
+point $(1, -2, 3)$
+parallel vector $3\hat{i} + 2\hat{j} - 2\hat{k}$
+Ans
+Question 17: 
+$\tan^{-1}\left(\frac{1}{2}\right) + \tan^{-1}\left(\frac{1}{3}\right) = \frac{2\pi}{4}$
+$\tan\left(\frac{\pi}{2}\right) = 1$
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: 
+$A = \begin{bmatrix} 2 & 0 & 1 \\ 2 & 1 & 3 \\ 1 & -1 & 0 \end{bmatrix}$
+$\Rightarrow A^2 \Rightarrow$
+$\begin{bmatrix} 2 & 0 & 1 \\ 2 & 1 & 3 \\ 1 & -1 & 0 \end{bmatrix} \begin{bmatrix} 2 & 0 & 1 \\ 2 & 1 & 3 \\ 1 & -1 & 0 \end{bmatrix}$
+$\Rightarrow \begin{bmatrix} 4 + 0 + 1 & 0 + 0 - 1 & 2 + 0 + 0 \\ 4 + 2 + 3 & 0 + 1 - 3 & 2 + 3 + 0 \\ 2 - 2 + 0 & 0 - 1 + 0 & 1 - 3 - 0 \end{bmatrix}$
+$\Rightarrow \begin{bmatrix} 5 & -1 & 2 \\ 9 & -2 & 5 \\ 0 & -1 & -2 \end{bmatrix}$
+$\Rightarrow 5A \Rightarrow \begin{bmatrix} 10 & 0 & 5 \\ 10 & 5 & 15 \\ 5 & -5 & 0 \end{bmatrix}$
+$\Rightarrow 6I \Rightarrow \begin{bmatrix} 6 & 0 & 0 \\ 0 & 6 & 0 \\ 0 & 0 & 6 \end{bmatrix}$
+$A^2 - 5A + 6I$
+$\Rightarrow \begin{bmatrix} 5 & -1 & 2 \\ 9 & -2 & 5 \\ 0 & -1 & -2 \end{bmatrix} - \begin{bmatrix} 10 & 0 & 5 \\ 10 & 5 & 15 \\ 5 & -5 & 0 \end{bmatrix} + \begin{bmatrix} 6 & 0 & 0 \\ 0 & 6 & 0 \\ 0 & 0 & 6 \end{bmatrix}$
+$\Rightarrow \begin{bmatrix} -5 & -1 & -3 \\ -1 & 3 & -10 \\ -5 & 4 & -2 \end{bmatrix} + \begin{bmatrix} 6 & 0 & 0 \\ 0 & 6 & 0 \\ 0 & 0 & 6 \end{bmatrix}$
+$\Rightarrow \begin{bmatrix} 1 & -1 & -3 \\ -1 & 9 & -10 \\ -5 & 4 & 4 \end{bmatrix}$
+Answer
+Question 22: 
+$A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$
+$A(\text{adj } A) = (\text{adj } A)A = |A|I$ also $A^{-1}$
+$\Rightarrow A^{-1} = \frac{1}{|A|} \times \text{adjoint of } A$
+$\Rightarrow |A| \Rightarrow 4 - 6 = -2$
+$\Rightarrow \text{for adjoint of } A: \Rightarrow$
+Minors $\Rightarrow$
+$M_{11} \Rightarrow 4$
+$M_{12} \Rightarrow 3$
+$M_{21} \Rightarrow 2$
+$M_{22} \Rightarrow 1$
+Co-factors $\left((-1)^{i+j} \times M_{ij}\right)$
+$C_{11} \Rightarrow 4$
+$C_{12} \Rightarrow -3$
+$C_{21} \Rightarrow -2$
+$C_{22} \Rightarrow 1$
+Co-factors: $\begin{bmatrix} 4 & -3 \\ -2 & 1 \end{bmatrix}$
+Transpose of co-factors leads to adjoint $\Rightarrow$
+$\begin{bmatrix} 4 & -3 \\ -2 & 1 \end{bmatrix}^T \Rightarrow \begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix}$
+$\Rightarrow A^{-1} = \frac{1}{-2} \begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix}$
+$\Rightarrow \begin{bmatrix} -2 & 1 \\ 3/2 & 1/-2 \end{bmatrix}$
+$\rightarrow$ now proving, $A(\text{adj } A) = (\text{adj } A)A = |A|I$
+$\Rightarrow \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix} \begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix} \Rightarrow \begin{bmatrix} 4 & -2 \\ -3 & 1 \end{bmatrix} \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix} \Rightarrow -2 \times \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}$
+$\Rightarrow \begin{bmatrix} 4 - 6 & -2 + 2 \\ 12 - 12 & -6 + 4 \end{bmatrix} \Rightarrow \begin{bmatrix} 4 - 6 & 8 - 8 \\ -3 + 3 & -6 + 4 \end{bmatrix} \Rightarrow \begin{bmatrix} -2 & 0 \\ 0 & -2 \end{bmatrix}$
+$\Rightarrow \begin{bmatrix} -2 & 0 \\ 0 & -2 \end{bmatrix} \Rightarrow \begin{bmatrix} -2 & 0 \\ 0 & -2 \end{bmatrix} \Rightarrow \begin{bmatrix} -2 & 0 \\ 0 & -2 \end{bmatrix}$
+Ans
+Question 23: NO ANSWER PROVIDED
+Question 24: 
+Maximize $Z = 3x + 2y$
+$x + 2y \le 10$, $3x + y \le 15$, $x \ge 0, y \ge 0$
+$\Rightarrow x + 2y = 10$
+$3x + y = 15$
+[Table 1: x: 10, 0; y: 0, 5]
+[Table 2: x: 5, 0; y: 0, 15]
+graphs $\Rightarrow$
+[Graph drawn with feasible region shaded in the first quadrant, vertices $(0,0)$, $(5,0)$, $(4,3)$, $(0,5)$]
+according to zero test rule shading will be inwards & in 1st quadrant due to $x \ge 0$ & $y \ge 0$
+Maximize $Z \Rightarrow 3x + 2y$
+at $(4,3)$
+$Z \Rightarrow 18$ (max)
+Answer
+Question 25: 
+i) $3 \times 3$ determinant formula for the area of $\triangle ABC$
+$\Rightarrow \frac{1}{2} \begin{vmatrix} x & y & 1 \\ a & b & c \end{vmatrix}$
+$\Rightarrow \frac{1}{2} \begin{vmatrix} x & y & 1 \\ a & b & 1 \\ c & d & 1 \end{vmatrix}$
+ii) $\Rightarrow \frac{1}{2} \begin{vmatrix} 2 & 7 & 1 \\ 1 & 1 & 1 \\ 10 & 8 & 1 \end{vmatrix}$
+$\Rightarrow \frac{1}{2} [2(1 - 7) - 7(1 - 9) + 1(-2)]$  *(Note: student wrote $2(6-7)$ later adjusted in next step)*
+$\Rightarrow \frac{1}{2} [-4 + 63 - 2]$
+$\Rightarrow \frac{1}{2} [57]$
+$\Rightarrow \frac{57}{2}$ sq feet
+Ans
+Question 26: 
+i) resultant force vector:
+$\vec{F} = \vec{F}_1 + \vec{F}_2$
+$\Rightarrow \vec{F} = 4\hat{i} - 2\hat{j} 5\hat{k}$  *(Note: $4\hat{k}$ intended)*
+ii) magnitude $\Rightarrow \sqrt{(a)^2 + (b)^2 + (c)^2}$
+$\Rightarrow \sqrt{(4)^2 + (-2)^2 + (4)^2}$
+$\Rightarrow \sqrt{16 + 4 + 16}$
+$\Rightarrow \sqrt{38}$
+Ans

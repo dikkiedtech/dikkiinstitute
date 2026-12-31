@@ -1,0 +1,191 @@
+Question 1: (b)
+Question 2: (c), $\frac{2\pi}{3}$
+Question 3: (c)
+Question 4: (b)
+Question 5: (a)
+Question 6: (d) (a)
+Question 7: (b)
+Question 8: (C)
+Question 9: (d)(C), not defined
+Question 10: (a)
+Question 11: (b)
+Question 12: (a)
+Question 13: (b)
+Question 14: (d) (a)
+Question 15: (d) (C)
+Question 16: (C)
+Question 17: (b)
+Question 18: (b)
+Question 19: (A)
+Question 20: (A)
+Question 21: $\tan^{-1}(\sqrt{3}) - \sec^{-1}(-2)$
+$= \tan^{-1}\left(\tan\frac{\pi}{3}\right) - \left(\pi - \frac{\pi}{6}\right)$
+$= \frac{\pi}{3} - \frac{5\pi}{6}$
+$= \frac{2\pi - 5\pi}{6} = \frac{-3\pi}{6} = -\frac{\pi}{2}$ Aus
+Question 22: $y = \sin^{-1}\left(\frac{2x}{1+x^2}\right)$
+Let $x = \tan\theta$
+$y = \sin^{-1}\left(\frac{2\tan\theta}{1+\tan^2\theta}\right)$
+$= \sin^{-1}(\sin 2\theta)$
+$y = 2\theta$
+$y = 2\tan^{-1}x$
+$\frac{dy}{dx} = \frac{2}{1+x^2}$ As
+Question 23: Given,
+$\frac{dr}{dt} = 0.7\,\text{cm s}^{-1}$ and $r = 5\,\text{cm}$
+$\frac{dA}{dt} = 2\pi r \cdot \frac{dr}{dt}$
+$= 2 \times \pi \times 5 \times 0.7$
+$= \frac{2 \times \pi \times 5 \times 7}{10}$
+$\frac{dA}{dt} = 7\pi\,\text{cm}^2/\text{s}$ Ans
+Question 24: $\vec{a} = 2\hat{i} + 3\hat{j} + 2\hat{k}$
+$\vec{b} = \hat{i} + 2\hat{j} + \hat{k}$
+$\vec{a} \times \vec{b} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 2 & 3 & 2 \\ 1 & 2 & 1 \end{vmatrix}$
+$= (3-4)\hat{i} - (2-2)\hat{j} + (4-3)\hat{k}$
+$= -\hat{i} + \hat{k}$
+$\vec{a} \cdot \vec{b} = 2 + 6 + 2 = 10$
+$|\vec{a}| = \sqrt{4+9+4} = \sqrt{17}$
+$|\vec{b}| = \sqrt{1+4+1} = \sqrt{6}$
+$\cos\theta = \frac{\vec{a} \times \vec{b}}{|\vec{a}||\vec{b}|}$  *(Note: student's notation uses cross product in formula, but proceeds with dot product/vector values)*
+$\cos\theta = \frac{\hat{i} + \hat{k}}{\sqrt{17} \times \sqrt{6}}$
+$\cos\theta = \frac{-\hat{i} + \hat{k}}{102}$
+$\theta = \cos^{-1}\left(\frac{-\hat{i} + \hat{k}}{102}\right)$ As
+Question 25: Total case $= 36$
+Sample space $\to \{(1,5), (2,4), (3,3), (4,2), (5,1)\}$
+$= 5$
+$P(4\text{ appear at least once}) = \frac{2}{36} = \frac{1}{18}$
+Or
+$\to \frac{2}{5}$ Ans
+Question 26: $A = \begin{bmatrix} 3 & 5 \\ 1 & -1 \end{bmatrix}$
+$A^T = \begin{bmatrix} 3 & 1 \\ 5 & -1 \end{bmatrix}$
+let,
+$P = \frac{A+A^T}{2}$ (for symmetric)
+$Q = \frac{A-A^T}{2}$ (for skew symmetric)
+Now,
+$P = \begin{bmatrix} 3 & 5 \\ 1 & -1 \end{bmatrix} + \begin{bmatrix} 3 & 1 \\ 5 & -1 \end{bmatrix}$
+$P = \begin{bmatrix} 9 & 6 \\ 6 & -2 \end{bmatrix}$
+$Q = \begin{bmatrix} 3 & 5 \\ 1 & -1 \end{bmatrix} - \begin{bmatrix} 3 & 1 \\ 5 & -1 \end{bmatrix}$
+$= \begin{bmatrix} 0 & \dots \\ \dots & \dots \end{bmatrix}$ *(incomplete)*
+Question 27: $I = \int_{0}^{\pi/2} \frac{\sqrt{\sin x}}{\sqrt{\sin x} + \sqrt{\cos x}} \cdot dx$
+let,
+$I = f(x) = f(a-x)$
+$I = \int_{0}^{\pi/2} \frac{\sqrt{\sin(\pi/2 - x)}}{\sqrt{\sin(\pi/2 - x)} + \sqrt{\cos(\pi/2 - x)}}$
+$= \int_{0}^{\pi/2} \frac{\sqrt{\cos x}}{\sqrt{\cos x} + \sqrt{\sin x}}$
+Adding both:
+$2I = \int_{0}^{\pi/2} \frac{(\sqrt{\sin x} + \sqrt{\cos x})}{(\sqrt{\sin x} + \sqrt{\cos x})} \cdot dx$
+$2I = \int_{0}^{\pi/2} 1 \cdot dx$
+$2I = [x]_{0}^{\pi/2}$
+$2I = \frac{\pi}{2}$
+$I = \frac{\pi}{4}$ Ans
+Question 28: $\int x^2 \cdot \log x \, dx$
+let
+$f(x) = \log x$, $g(x) = x^2$
+$f'(x) = \frac{1}{x}$; $\int g(x) = \frac{x^3}{3}$
+$\frac{x^3}{3}\log x - \frac{1}{3}\int x^2 \cdot dx$
+$\Rightarrow \frac{x^3}{3}\log x - \frac{1}{3} \times \frac{x^3}{3}$
+$\Rightarrow \frac{x^3}{3}\log x - \frac{x^3}{9} + C$ Ans
+Question 29: $\frac{dy}{dx} + y\cot x = 2x + x^2\cot x$
+$\text{I.F.} = e^{\int \cot x \, dx}$
+$\text{I.F.} = e^{\ln(\operatorname{cosec} x + \cot x)}$
+$\text{I.F.} = \operatorname{cosec} x + \cot x$
+$y(\operatorname{cosec} x + \cot x) = \int (2x + x^2\cot x)(\operatorname{cosec} x + \cot x)\, dx$
+Question 30: $f(x) = 2x^3 - 3x^2 - 36x + 7$
+$f'(x) = 6x^2 - 6x - 36$
+Now, $f'(x) = 0$
+$6x^2 - 6x - 36 = 0$
+$x^2 - x - 6 = 0$
+$x^2 - 3x + 2x - 6 = 0$
+$x(x-3) + 2(x-3) = 0$
+$(x+2)(x-3) = 0$
+$x = -2, 3$
+$----\oplus----\stackrel{-2}{(-)}----\ominus----\stackrel{3}{(+)}----\oplus----\rightarrow +\infty$
+Strictly inc$^n$ at $(-\infty, -2) \cup (3, \infty)$
+$\text{Dec}^n$ at $(-2, 3)$ Ans
+Question 31: $\frac{x-8}{3} = \frac{y+19}{-16} = \frac{z-10}{7}$
+and $\frac{x-15}{3} = \frac{y-29}{8} = \frac{z-5}{-5}$  *(crossed out)*
+Question 31 (alternative/collinear): $A(1,2,7) \quad B(2,6,3) \quad C(3,10,-1)$
+$\vec{AB} = (2-1)\hat{i} + (6-2)\hat{j} + (3-7)\hat{k}$
+$= \hat{i} + 4\hat{j} - 4\hat{k}$
+$\vec{BC} = \hat{i} + 4\hat{j} + 4\hat{k}$ *(Note: arithmetic slip in student work)*
+$\vec{CA} = 2\hat{i} + 8\hat{j} - 8\hat{k}$
+$\vec{CA} = 2(\hat{i} + 4\hat{j} - 4\hat{k})$
+Here, $\vec{AB} = \vec{BC}$ *(based on student's written steps)*
+So, It is a collinear points
+Proved
+Question 32: $2x + 3y + 3z = 5$
+$x - 2y + z = -4$
+$3x - y - 2z = 3$
+$\begin{bmatrix} 2 & 3 & 3 \\ 1 & -2 & 1 \\ 3 & -1 & -2 \end{bmatrix} \begin{bmatrix} x \\ y \\ z \end{bmatrix} = \begin{bmatrix} 5 \\ -4 \\ 3 \end{bmatrix}$
+$A X = B$
+$X = A^{-1} B$
+$M_{11} = 4+1 = 5 \quad M_{32} = \frac{2-3}{2-1}$
+$M_{12} = -5 \quad M_{33} = \frac{2-4-3}{2-1}$
+$M_{13} = -1+6 = 5$
+$M_{21} = -6+3 = -3$
+$M_{22} = 2-4-9 = -13$
+$M_{23} = 2-2-9 = -11$
+$M_{31} = 2\,3\,7\,6 = 9$ *(notation per student)*
+$C_{11} = +5$
+$C_{12} = +5$
+$C_{13} = 5$
+$C_{21} = +3$
+$C_{22} = -13$
+$C_{23} = +11$
+$C_{31} = 9$
+$C_{32} = 2+1$
+$C_{33} = 2-7$
+$\operatorname{adj} A = \begin{bmatrix} 5 & 3 & 9 \\ 5 & -13 & 1 \\ 5 & 11 & -7 \end{bmatrix}$
+$|A| = 2(5) - 3(-5) + 3(5)$
+$|A| = 10 + 15 + 15$
+$|A| = 40$
+$A^{-1} = \frac{1}{40} \begin{bmatrix} 5 & 3 & 9 \\ 5 & -13 & 1 \\ 5 & 11 & -7 \end{bmatrix}$
+$X = A^{-1} B$
+$= \frac{1}{40} \begin{bmatrix} 5 & 3 & 9 \\ 5 & -13 & 1 \\ 5 & 11 & -7 \end{bmatrix} \begin{bmatrix} 5 \\ -4 \\ 3 \end{bmatrix}$
+$X = \frac{1}{40} \begin{bmatrix} 25-12+27 \\ 25+52+3 \\ 25-44-21 \end{bmatrix}$
+$X = \frac{1}{40} \begin{bmatrix} 40 \\ 80 \\ -40 \end{bmatrix}$
+$\begin{bmatrix} x \\ y \\ z \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ -1 \end{bmatrix}$
+$x = 1,\; y = 2,\; z = -1$
+Question 33: $\frac{x^2}{16} + \frac{y^2}{9} = 1$
+$\frac{y^2}{9} = 1 - \frac{x^2}{16}$
+$\frac{y^2}{9} = \frac{16-x^2}{16}$
+$y^2 = \frac{9}{16}(16-x^2)$
+$y = \frac{3}{4}\sqrt{16-x^2}$
+Now,
+Area of ellipse $= \int y \cdot dx$
+$= \frac{3}{4}\int \sqrt{(4)^2 - x^2} \cdot dx$
+$= \frac{3}{4} \left[\frac{x^2}{2}\sqrt{16-x^2} + 8\sin^{-1}\frac{x}{4}\right] + C$ Ans
+Question 34: $x + 2y \le 10$
+$x | 0 | 10$
+$y | 5 | 0$
+$3x + y \le 15$
+$x | 0 | 5$
+$y | 15 | 0$
+*(Graph plotted with vertices and shaded feasible region)*
+$z = 3x + 2y$
+$(0,5) \Rightarrow z \to 10$
+$(10,10) \Rightarrow z \to 30$  *(Note: point $(4,3)$ evaluated as $(10,10)$ or similar)*
+$(0,15) \Rightarrow z \to 30$
+$(5,0) \Rightarrow z = 15$
+Maximise at $(10,0)$ and $(0,15)$ *(Note: student evaluation)*
+Question 35: $\vec{r}_1 = (\hat{i}+2\hat{j}+\hat{k}) + \lambda(\hat{i}-\hat{j}+\hat{k})$
+$\vec{a}_1 = (2\hat{i}-\hat{j}-\hat{k}) + \mu(2\hat{i}+\hat{j}+2\hat{k})$ *(Note: student mixes labels)*
+$\vec{a}_2 = 2\hat{i}-\hat{j}-\hat{k}$
+$\vec{a}_2 - \vec{a}_1 = \vec{u} - 3\hat{j} - 2\hat{k} = 1 - 3 - 2 = 1 - 5 = -4$
+$\vec{b}_1 \times \vec{b}_2 \to \dots$ *(Incomplete)*
+Question 36: $R = \{(a,b): \text{student } a \text{ and } b \text{ belong to same city}\}$
+(i) $R$ is reflexive
+$\{a-a\} = 0$
+$a \in R$
+So, It is a reflexive rel$^n$
+(ii) $R$ is symmetric :-
+$\{a-b\} = \{b-a\}$
+Here, $(a,b) \in R$
+Yet, It is a symmetric rel$^n$
+(iii) $R$ is transitive :-
+Question 37: (i) $V = 32\,\text{m}^3$
+volum of cuboid $= l \times b \times h$
+$32 = x^2 h$
+$h = \frac{32}{x^2}$
+(ii) $\text{T.S.A} = 4 h x^2 = 4 \times \frac{32}{x^2} \times x^2 = 128$  *(student scratch)*
+Question 38: (i) $P(A) = \frac{1}{2} = 0.5$, $P(B) = \frac{30}{100} = 0.3$
+$P(C) = 0.2$
+(ii) $P(D/A) = \frac{0.02}{0.5}$
+$P(D/B) = \frac{0.03}{0.3}$
+$P(D/C) = \frac{0.05}{0.2}$

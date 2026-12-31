@@ -1,0 +1,56 @@
+Question 1: (b) Mole
+Question 2: (c) Electron
+Question 3: (b) 6
+Question 4: (c) Fluorine
+Question 5: (c) Tetrahedral
+Question 6: (c) 3
+Question 7: (d) Volume
+Question 8: (b) Negative (< 0)
+Question 9: (c) +6
+Question 10: (a) Propan-1-ol
+Question 11: (c) Free radical
+Question 12: (b) Bromine water (Br2/H2O)
+Question 13: (a) Both A and R are true and R is the correct explanation of A
+Question 14: (a) A is false but R is true
+Question 15: (a) Both A and R are true and R is the correct explanation of A
+Question 16: (a) A is false but R is true
+Question 17: Molar Mass = 2X1 + 31 + 4X16 = 2 + 32 + 64 = 2 + 96 = 98 g/mol  
+Number of moles = $\frac{49}{98}$ = 2 moles
+Question 18: $\lambda = \frac{v}{c}$ (crossed out / modified)  
+$\lambda = \frac{c}{v}$  
+$\lambda = \frac{3 \times 10^8}{6 \times 10^{14}}$  
+$\lambda = \frac{1}{2} \times 10^{8-14}$  
+$\lambda = 0.5 \times 10^{-6}$ (corrected as: $\lambda = 2 \times 10^{14-8} = 2 \times 10^6$ m - student's calculation)  
+$\lambda = 2 \times 10^9$ nm
+Question 19: Ionisation energy enthalpy is the energy required by an atom to attract the shared pair of electrons towards itself and form ions.  
+(a) Ionisation enthalpy increase across a period because effective nuclear charge increases across a period and tendency to gain electrons also increases.  
+(b) Ionisation enthalpy decreases down a group because atomic size increases and nuclear charge decreases down a group.
+Question 20: Oxidising Agent = Zn, Oxidation = Gain of electrons, Reducing Agent = Cu, Reduction = (repeated at bottom: Oxidising Agent - Zn, Reducing Agent - Cu)
+Question 21: NO ANSWER PROVIDED
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: (a) Cation is smaller than its parent atom because it loses electrons.  
+(b) Because nitrogen has a smaller atomic size as compared to oxygen and greater tendency to gain electrons than oxygen and oxygen forms weaker bond than nitrogen.  
+(c) Modern Periodic Law states that physical and chemical properties are periodic function of their atomic numbers.
+Question 25: [Drawings of BeCl2 with Cl-Be-Cl linear structure and BF3 trigonal planar structure]
+Question 26: First law of thermodynamics states that energy can neither be created nor destroyed, but it can be transformed from one form to another.  
+$\Delta U = 500\text{J} - 200\text{J}$  
+$\Delta U = 300\text{J}$
+Question 27: $\text{Fe}^{2+} + \text{MnO}_4^- + \text{H}^+ \rightarrow \text{Fe}^{3+} + \text{Mn}^{2+} + 4\text{H}_2\text{O}$
+Question 28: Markovnikov's Rule states that when double bond (CH2) is formed then element with more hydrogen stem will gain hydrogen atom and other other atom (like Br)  
+$\text{CH}_3-\text{CH}=\text{CH}_2 + \text{HBr} \rightarrow \text{CH}_3-\text{CH}-\text{CH}_3$  
+$\vert$  
+$\text{Br}$
+Question 29: (a) magnetic spin  
+(b) 1, 2
+Question 30: (a) Inductive effect is the effect in which electron displacement occurs permanently.  
+(b) $3^\circ > 2^\circ > 1^\circ$
+Question 31: (a) Bond order = $\frac{1}{2} \times (N_b - N_a) = 3$ (crossed out)  
+(b) Because $\text{NH}_3$ and $\text{CH}_4$ have more hydrogen atom than $\text{H}_2\text{O}$.
+Question 32: (a) $\Delta G = \Delta H - T\Delta\text{S}$  
+(b) $\Delta G = 40 + 120$  
+$\Delta G = 160$
+Question 33: (a) Benzene is aromatic because $n=1$ and it is an cyclic compound. (crossed out)  
+(b) (i) $[\text{Benzene structure}] + \text{NO}_2 \rightarrow [\text{Nitrobenzene structure}]$  
+(ii) $[\text{Benzene structure}] + \text{Cl}_2 \rightarrow [\text{Chlorobenzene structure}]$  
+(iii) $[\text{Benzene structure}] + \text{SO}_4 \rightarrow [\text{Benzenesulfonic acid structure}]$

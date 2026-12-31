@@ -1,0 +1,249 @@
+Question 1: (b) $\text{Nm}^2\text{c}^{-1}$
+Question 2: (c) Farad(F)
+Question 3: (c) $\Omega\text{m}^{-1}$
+Question 4: (d) $0^\circ\text{ or }180^\circ$
+Question 5: (c) Diamagnetic
+Question 6: (c) energy.
+Question 7: (a) Leads the voltage by $90^\circ$ (is in phase voltage crossed out)
+Question 8: (d) Gamma $(\gamma)\text{ rays}$
+Question 9: (b) dioptre (D)
+Question 10: (a) polarisation interference (polarisation ticked)
+Question 11: (a) $\frac{1}{n^2}$
+Question 12: (c) atomic no $(z)$
+Question 13: (a)
+Question 14: (a)
+Question 15: (a)
+Question 16: (a)
+Question 17: 
+$\frac{1}{Ceq} = \frac{1}{6} + \frac{1}{3}$
+
+$\frac{1+2}{6} = \frac{3}{6} = \frac{1}{2}$
+
+$\text{Ceq} = 2\mu\text{F}$
+
+$\text{Voltage} = 100\text{V}$
+
+$E = \frac{1}{2}CV^2$
+$\frac{1}{\not{2}} \times 100^2 \times \not{2} = 10000\text{J}$
+Question 18: 
+$\frac{\mu_0 \times I}{2\ R} = \text{magnetic field at centre}$
+
+$\frac{\mu_0 \times 5}{2 \times 0.1}$
+$\mu_0 = 4\pi \times 10^{-7}\text{Tm}\text{A}^{-1}$
+
+$\frac{4\pi \times 10^{-7} \times 5 \times 10}{\not{2} \times 1}$
+$100 \times 10^{-7} = 10^{-5}\text{Tm}\text{A}^{-1}$
+$\text{10 turns}$
+$10^{-5} \times 10 = 10^{-4}$
+Question 19: 
+\begin{tabular}{|l|l|}
+\hline
+diamagnetic & ferromagnetic \\
+\hline
+- weakly repelled & - Strong repelled \\
+  by the magnet &   by the magnet \\
+\hline
+- Zero magnetic & - large magnetic \\
+  susceptibility &   susceptibility \\
+\hline
+eg: Bismuth & eg: Iron \\
+\hline
+\end{tabular}
+Question 20: 
+$\frac{1}{\sqrt{\mu_0 \varepsilon_0}} = c$
+$\frac{1}{\sqrt{\mu_0 \mu_r \varepsilon_0}} = c$
+$\frac{1}{\sqrt{\mu_0 \mu_r k \varepsilon_0}} = c$
+
+Two practical uses of microwaves
+- Uses in kitchen tool microwaves to hot out the food.
+Question 21: 
+Mass defect :- Mass defect is the difference b/w the actual mass of the nucleus and the sum of the electrons and neutrons present.
+
+binding energy :- binding energy is the actual energy to bind out the nucleus.
+Question 22: 
+Coulomb law :- Coulomb law of electrostatic can be defined as the force is directly proportional to the product of charges and inversely proportional to the distance b/w them
+
+$F \propto \frac{q_1 q_2}{r^2}$
+
+$F = \frac{1}{4\pi\varepsilon_0} \frac{q_1 q_2}{r^2}$
+
+given $q_1 = 2\mu\text{C} = 2 \times 10^{-7}$ (corrected: $2 \times 10^{-6}$)
+$q_2 = 3\mu\text{C} = 3 \times 10^{-7}$ (corrected: $3 \times 10^{-6}$)
+$\text{distance} = 0.3\text{m}$
+
+$F = \frac{9 \times 10^9 \times 2 \times 10^{-7} \times 3 \times 10^{-7} \times 10}{\not{3}}$ (partially crossed out)
+
+$F = 18 \times 10^6\text{C}$
+$F = 1.8 \times 10^5\text{C}$
+Question 23: 
+$R_1 = 6\ \Omega \quad R_2 = 12\ \Omega \quad R_3 = 4\ \Omega$
+$V = 12\text{V}$
+
+equivalent resistance $= \frac{1}{6} + \frac{1}{12} + 4$ (left side column)
+$\frac{2+1}{12} + 4$
+$\frac{3}{12} + 4 \implies \frac{1}{4} + 4$
+$\frac{1+16}{4} = \frac{17}{4}\ \Omega$
+
+(Right side column):
+$R_p = \frac{1}{6} + \frac{1}{12}$
+$\frac{1+2}{12} = \frac{3}{12} = \frac{1}{4}$
+$R_p = 4$
+$R_s = 4$
+$R_{\text{eq}} = 4 + 4 = 8\ \Omega$
+
+(ii) Current drawn from the battery
+$V = I \times R$
+$12 = I \times 8$
+$\frac{12}{8} = I$
+$\frac{6}{4} = I \implies 1.5\text{A} = I$
+
+(c) Total power $= \frac{1}{C} = \frac{1}{8} = 0.1\text{D}$
+Question 24: 
+An induced emf is produced in a closed coil only when the magnetic flux linked with it changes. According to Faraday's law, the magnitude of induced emf is directly proportional to the rate of change of magnetic flux
+
+$\text{Rate of change of mangetic flux} = \frac{0.5\text{ Wb} - 0.1\text{ Wb}}{0.2}$
+$= 0.4\text{ Wb}$ (wait, $\frac{0.4}{0.2} = 2$)
+
+$\text{magnitude of induced emf} = \frac{0.4}{0.2} = 2\text{ Wbs}^{-1}$
+Question 25: 
+$L = 1\text{H}, \quad C = 100\mu\text{F}, \quad R = 20\ \Omega$
+$V = 200\text{V AC}$
+
+(a) resonant angular frequency $(\omega_0) = \frac{1 \times 100 \times 20}{\dots}$ (calculations) $= 10\text{ H}\mu\text{F}\ \Omega\text{V}$
+(b) resonant frequency $f_0 = \frac{1}{\omega_0} = \frac{1}{10} = 0.1$
+(c) $\text{rms} = 1 / \sqrt{R}$
+Question 26: 
+$\lambda = \frac{1.227}{\sqrt{V}}\text{ nm}$
+
+$\lambda = \frac{1.227}{\sqrt{100}}$
+
+$\lambda = \frac{1.227}{10}$
+
+$\lambda = 0.1227\text{ nm}$
+
+If the accelerating potential increase the value of $\lambda$ decrease.
+Question 27: 
+$E_n = \frac{-13.6}{n^2}$
+
+when $n = 2$
+$E_n = \frac{-13.6}{2^2}$
+$E_n = \frac{-13.6}{4}$
+$E_n = -3.4\text{ ev}$
+
+when $n = 3$
+$E_n = \frac{-13.6}{3^2}$
+$E_n = \frac{-13.6}{9}$
+$E_n = -1.51\text{ ev}$
+
+$-1.51 - (-3.4)$
+$-1.51 + 3.4 = 1.89\text{ ev}$ $\left[\text{energy of photons emitted}\right]$
+Question 28: 
+given $m_p = 1.0073\text{ u}$
+$m_n = 1.0087\text{ u}$
+$m(\text{He}) = 4.0015\text{ u}$
+$1\text{u} = 931.5\text{ Me}\text{V}/c^2$
+
+$\text{mass defect} = m_n - m_p$
+$1.0087 - 1.0073 = 0.0014\text{ u}$
+
+$\text{binding energy} = 931.5 - 4.0015\text{ u}$ (crossed out/adjusted)
+$931.5 - 4.0015$
+$927.4985\text{ u}\text{Me}\text{V}/c^2$
+Question 29: 
+$f = +20\text{cm}$
+$u = -30\text{cm}$
+
+(a) $\frac{1}{f} = \frac{1}{v} + \frac{1}{u}$ (crossed out plus, corrected to minus: $\frac{1}{f} = \frac{1}{v} - \frac{1}{u}$)
+
+(b) $\Phi = \frac{1}{f}$
+$\frac{1}{20\text{m}} = -0.50\text{D}$
+
+(c) $\frac{1}{f} = \frac{1}{v} + \frac{1}{u}$
+$-\frac{1}{20} = \frac{1}{v} - \frac{1}{30}$
+
+$-\frac{1}{20} + \frac{1}{30} = \frac{1}{v}$
+$\frac{-3 + 2}{60} = \frac{1}{v}$
+$-60\text{cm} = v$
+
+$\text{nature of image formed} \to \text{real and inverted}$
+Question 30: 
+(a) Coherent Sources :- Coherent Sources are the sources which emits same frequency and has same phase difference.
+
+(b) fringe width $\to \frac{\lambda D}{d}$
+
+(c) (i) If screen distance $1200\text{ nm}$ or $d$ is double than the fringe width...
+(ii) If slit distance doubled it increase...
+Question 31: 
+(a) Equitorial Surfaces :- Equitorial surfaces are surfaces which has same potential throught the surface
+
+Two properties
+- Work done = 0
+- Electric field is perpendicular.
+
+(b) (i) Series
+$Q = \frac{Q}{C_1} + \frac{Q}{C_2}$
+$V = \frac{Q}{C_1} + \frac{C_2}{\dots}$ (scribbled/crossed out derivations)
+$Ceq = \frac{1}{C_1} + \frac{1}{C_2}$
+
+(ii) parallel
+$Q = C_1 V + C_2 V$
+$Q = V(C_1 + C_2)$
+$\frac{Q}{V} = C_1 + C_2$
+$Ceq = C_1 + C_2$
+
+(i) Series (re-attempt below)
+$Q = \frac{V}{C_1} + \frac{V}{C_2}$
+$\frac{Q}{V} = \frac{1}{C_1} + \frac{1}{C_2}$
+$\frac{1}{Ceq} = \frac{1}{C_1} + \frac{1}{C_2}$
+Question 32: 
+[Diagram with rays A, B, C, D, E, angles $i$ and $r$]
+
+$\sin i = \frac{BC}{EC}$
+
+$\sin r = \frac{ED}{EC}$
+
+$\frac{\sin i}{\sin r} = \frac{BC}{EC}$ (wait, $\frac{BC}{ED}$)
+
+$\frac{\sin i}{\sin c} = \frac{V_1}{V_2} = \frac{\mu_2}{\mu_1} = \mu_{21}$
+
+critical angle :- critical angle is the angle b/w the incidence ray and the reflected ray. (corrected to refracted ray conceptually)
+
+Total internal reflection :- Total internal reflection on the surface is called total internal reflection
+
+condition for TIR
+- Angle Critical angle is greater than the refractive incidence angle.
+
+Application for TIR
+- use in telescopes
+Question 33: 
+(a) 
+\begin{tabular}{|l|l|}
+\hline
+intersic & extrnsic \\
+\hline
+- pure semiconductor & - Impurities are \\
+                       added to the \\
+                       semiconductor \\
+\hline
+- number of electron & - Number of electrons \\
+  and holes are        and holes are \\
+  equal                unequal \\
+\hline
+eg: Silicon & eg: P type Semiconductor \\
+            & - n type Semiconductor \\
+\hline
+\end{tabular}
+
+(b) 
+\begin{tabular}{|l|l|l|}
+\hline
+dopant & p-type pentavalent valancy impurities are added & n-type trivalent impurities are added \\
+\hline
+majority carries & Holes are majority carries & Electrons are majority carries \\
+\hline
+minority carries & Electrons are minority carries & Holes are minority carries \\
+\hline
+\end{tabular}
+Question 30 (Case Study): 
+(c) (i) decrease by $\frac{1}{2}$
+(ii) Increase $2\text{ times}$
