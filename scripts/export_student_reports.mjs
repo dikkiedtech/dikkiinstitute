@@ -534,6 +534,8 @@ const feeDuesStmt = db.prepare(`
 // Prepared statement for per-student Attendance + lecture subject/topic + daily teacher comment (`note`) + `left_early`
 const attendanceStmt = db.prepare(`
   SELECT a.date, a.status, a.left_early, a.note,
+         COALESCE(a.check_in_time, '') AS check_in_time,
+         COALESCE(a.check_out_time, '') AS check_out_time,
          l.subject AS lecture_subject, l.topic AS lecture_topic, l.summary AS lecture_summary
   FROM attendance a
   LEFT JOIN lectures l ON l.id = a.lecture_id
@@ -581,6 +583,8 @@ function buildAttendanceSummary(rows, enrolledSubjects = []) {
     date: r.date,
     status: String(r.status || 'present').toLowerCase(),
     leftEarly: Boolean(r.left_early),
+    checkInTime: String(r.check_in_time || '').trim(),
+    checkOutTime: String(r.check_out_time || '').trim(),
     note: String(r.note || '').trim(),
     subject: r.lecture_subject ? resolveLectureSubject(r.lecture_subject, enrolledSubjects) : '',
     topic: String(r.lecture_topic || '').trim(),
@@ -592,13 +596,15 @@ function buildAttendanceSummary(rows, enrolledSubjects = []) {
     const present = list.filter((x) => x.status === 'present').length;
     const late = list.filter((x) => x.status === 'late').length;
     const absent = list.filter((x) => x.status === 'absent').length;
+    const leave = list.filter((x) => x.status === 'leave').length;
     const leftEarly = list.filter((x) => x.leftEarly).length;
     const attended = present + late;
-    const pct = total > 0 ? Math.round((attended / total) * 100) : null;
+    const effectiveTotal = Math.max(0, total - leave);
+    const pct = effectiveTotal > 0 ? Math.round((attended / effectiveTotal) * 100) : total > 0 ? 100 : null;
     const comments = list
       .filter((x) => x.note)
-      .map((x) => ({ date: x.date, subject: x.subject, status: x.status, leftEarly: x.leftEarly, note: x.note }));
-    return { total, present, late, absent, leftEarly, attended, pct, comments };
+      .map((x) => ({ date: x.date, subject: x.subject, status: x.status, leftEarly: x.leftEarly, checkInTime: x.checkInTime, checkOutTime: x.checkOutTime, note: x.note }));
+    return { total, present, late, absent, leave, leftEarly, attended, pct, comments };
   };
 
   const weeklyMap = new Map();
@@ -1056,20 +1062,25 @@ for (const s of students) {
   const attTotal = attRows.length;
   const attPresent = attRows.filter((a) => a.status === 'present' || a.status === 'late' || a.status === 'left_early').length;
   const attAbsent = attRows.filter((a) => a.status === 'absent').length;
+  const attLeave = attRows.filter((a) => a.status === 'leave').length;
   const attLate = attRows.filter((a) => a.status === 'late').length;
   const attLeftEarly = attRows.filter((a) => Boolean(a.left_early) || a.status === 'left_early').length;
+  const effAttTotal = Math.max(0, attTotal - attLeave);
   const attendanceSummary = {
     total: attTotal,
     present: attPresent,
     absent: attAbsent,
+    leave: attLeave,
     late: attLate,
     leftEarly: attLeftEarly,
-    pct: attTotal > 0 ? Math.round((attPresent / attTotal) * 100) : 0,
+    pct: effAttTotal > 0 ? Math.round((attPresent / effAttTotal) * 100) : attTotal > 0 ? 100 : 0,
   };
   const attendanceLog = attRows.map((a) => ({
     date: a.date,
     status: a.status === 'left_early' ? 'present' : a.status,
     leftEarly: Boolean(a.left_early) || a.status === 'left_early',
+    checkInTime: String(a.check_in_time || '').trim(),
+    checkOutTime: String(a.check_out_time || '').trim(),
     note: a.note ? String(a.note).trim() : '',
   }));
 
@@ -1139,9 +1150,13 @@ for (const s of students) {
       }))
     : [];
 
+  const subjectModes = safeJson(s.subject_modes_json, {});
+  const batchTimingRow = db.prepare("SELECT COALESCE(start_time,'') AS startTime, COALESCE(end_time,'') AS endTime FROM batches WHERE id = ?").get(s.batch_id) || { startTime: '', endTime: '' };
   const payload = {
     classLevel: s.cls,
     subjects: subjList,
+    subjectModes,
+    batchTiming: batchTimingRow,
     updatedAt: new Date().toISOString().slice(0, 10),
     classRank,
     classRankPeriod,
