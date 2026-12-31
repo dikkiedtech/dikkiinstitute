@@ -52,7 +52,7 @@
         "$[ML^{2}T^{-1}]$"
       ],
       "correct": 0,
-      "explanation": "Concept: From Stokes' law $F = 6\\pi\\eta rv$, $[\\eta] = [F]/([L][v])$. Fast Method: $[MLT^{-2}]/([L][LT^{-1}]) = [ML^{-1}T^{-1}]$. Trap Alert: $[ML^{-1}T^{-2}]$ is pressure/stress, a common power-of-T mistake."
+      "explanation": "Concept: Viscosity measures a fluid's internal resistance to flow; by Stokes' law, the viscous drag on a sphere of radius $r$ moving at speed $v$ is $F = 6\\pi\\eta rv$. Steps: (1) Rearrange for $\\eta$: $\\eta = \\dfrac{F}{6\\pi r v}$. (2) Drop the dimensionless constant $6\\pi$. (3) Substitute dimensions: $[F] = [MLT^{-2}]$, $[r] = [L]$, $[v] = [LT^{-1}]$. (4) Simplify: $[\\eta] = \\dfrac{[MLT^{-2}]}{[L][LT^{-1}]} = \\dfrac{[MLT^{-2}]}{[L^2T^{-1}]} = [ML^{-1}T^{-1}]$. Fast Method: Remember the SI unit $\\text{Pa}\\cdot\\text{s} = \\text{kg m}^{-1}\\text{s}^{-1} \\Rightarrow [ML^{-1}T^{-1}]$. Trap Alert: $[ML^{-1}T^{-2}]$ is pressure or stress (differs by one factor of $T$)."
     },
     {
       "id": 2,
@@ -77,7 +77,7 @@
         "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)"
       ],
       "correct": 1,
-      "explanation": "Concept: Express each quantity in base SI dimensions. Fast Method: Surface tension $F/L=[MT^{-2}]$, angular momentum $mvr=[ML^2T^{-1}]$, torque $Fr=[ML^2T^{-2}]$, pressure gradient $P/L=[ML^{-2}T^{-2}]$. Trap Alert: Option A swaps angular momentum and torque because both contain $ML^2$."
+      "explanation": "Concept: Convert each physical quantity into base SI dimensions ($M, L, T$) using its defining formula. Steps: (1) Surface tension $S = F/L \\Rightarrow [S] = [MLT^{-2}]/[L] = [MT^{-2}]$ → matches (ii). (2) Angular momentum $L = mvr \\Rightarrow [L] = [M][LT^{-1}][L] = [ML^2T^{-1}]$ → matches (iii). (3) Torque $\\tau = F \\times r \\Rightarrow [\\tau] = [MLT^{-2}][L] = [ML^2T^{-2}]$ → matches (i). (4) Pressure gradient $= P/L \\Rightarrow [ML^{-1}T^{-2}]/[L] = [ML^{-2}T^{-2}]$ → matches (iv). Fast Method: Only option B pairs (b)-(iii) and (c)-(i) correctly. Trap Alert: Option A swaps angular momentum and torque because both contain $ML^2$."
     },
     {
       "id": 3,
@@ -102,7 +102,7 @@
         "$2.37\\text{ cm}$"
       ],
       "correct": 2,
-      "explanation": "Concept: True reading = Observed reading − Zero error, where Observed = MSR + (VSD × LC). Fast Method: $\\text{LC} = 0.1 - 0.09 = 0.01\\text{ cm}$; $\\text{Obs} = 2.4 + 6(0.01) = 2.46\\text{ cm}$; $\\text{True} = 2.46 - 0.03 = 2.43\\text{ cm}$. Trap Alert: Adding $+0.03\\text{ cm}$ gives $2.49\\text{ cm}$ (wrong sign for positive zero error).",
+      "explanation": "Concept: For a Vernier callipers, $\\text{True Reading} = \\text{Observed Reading} - \\text{Zero Error}$. A positive zero error means the instrument already reads above zero when jaws touch, so it must be subtracted. Steps: (1) Find least count: $10\\text{ VSD} = 9\\text{ MSD} \\Rightarrow 1\\text{ VSD} = 0.9\\text{ mm}$; $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD} = 1 - 0.9 = 0.1\\text{ mm} = 0.01\\text{ cm}$. (2) Read MSR (mark just left of Vernier zero): $2.4\\text{ cm}$. (3) Read coinciding VSD (red line): $6\\text{th}$ division. (4) Observed reading $= \\text{MSR} + (\\text{VSD} \\times \\text{LC}) = 2.4 + (6 \\times 0.01) = 2.46\\text{ cm}$. (5) True diameter $= 2.46 - (+0.03) = 2.43\\text{ cm}$. Fast Method: $\\text{LC} = 1\\text{ MSD}/N = 0.1/10 = 0.01\\text{ cm}$; subtract $+0.03$ directly. Trap Alert: Adding $+0.03\\text{ cm}$ gives $2.49\\text{ cm}$ (wrong sign for positive zero error).",
       "svg": "<svg viewBox=\"0 0 360 118\" style=\"max-width:100%;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"18\" width=\"320\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"20\" y=\"54\" width=\"320\" height=\"34\" fill=\"#eef2ff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><g stroke=\"#0f172a\" stroke-width=\"1.2\"><line x1=\"35\" y1=\"54\" x2=\"35\" y2=\"34\"/><text x=\"35\" y=\"30\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" fill=\"#0f172a\">2</text><line x1=\"49\" y1=\"54\" x2=\"49\" y2=\"44\"/><line x1=\"63\" y1=\"54\" x2=\"63\" y2=\"44\"/><line x1=\"77\" y1=\"54\" x2=\"77\" y2=\"44\"/><line x1=\"91\" y1=\"54\" x2=\"91\" y2=\"44\"/><line x1=\"105\" y1=\"54\" x2=\"105\" y2=\"39\"/><line x1=\"119\" y1=\"54\" x2=\"119\" y2=\"44\"/><line x1=\"133\" y1=\"54\" x2=\"133\" y2=\"44\"/><line x1=\"147\" y1=\"54\" x2=\"147\" y2=\"44\"/><line x1=\"161\" y1=\"54\" x2=\"161\" y2=\"44\"/><line x1=\"175\" y1=\"54\" x2=\"175\" y2=\"34\"/><text x=\"175\" y=\"30\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" fill=\"#0f172a\">3</text><line x1=\"189\" y1=\"54\" x2=\"189\" y2=\"44\"/><line x1=\"203\" y1=\"54\" x2=\"203\" y2=\"44\"/><line x1=\"217\" y1=\"54\" x2=\"217\" y2=\"44\"/><line x1=\"231\" y1=\"54\" x2=\"231\" y2=\"44\"/><line x1=\"245\" y1=\"54\" x2=\"245\" y2=\"39\"/><line x1=\"259\" y1=\"54\" x2=\"259\" y2=\"44\"/><line x1=\"273\" y1=\"54\" x2=\"273\" y2=\"44\"/><line x1=\"287\" y1=\"54\" x2=\"287\" y2=\"44\"/><line x1=\"301\" y1=\"54\" x2=\"301\" y2=\"44\"/><line x1=\"315\" y1=\"54\" x2=\"315\" y2=\"34\"/><text x=\"315\" y=\"30\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" fill=\"#0f172a\">4 cm</text></g><g stroke=\"#1d4ed8\" stroke-width=\"1.3\"><line x1=\"99.4\" y1=\"54\" x2=\"99.4\" y2=\"74\"/><text x=\"99.4\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" font-family=\"sans-serif\" fill=\"#1d4ed8\">0</text><line x1=\"112.0\" y1=\"54\" x2=\"112.0\" y2=\"66\"/><line x1=\"124.6\" y1=\"54\" x2=\"124.6\" y2=\"66\"/><line x1=\"137.2\" y1=\"54\" x2=\"137.2\" y2=\"66\"/><line x1=\"149.8\" y1=\"54\" x2=\"149.8\" y2=\"66\"/><line x1=\"162.4\" y1=\"54\" x2=\"162.4\" y2=\"70\"/><text x=\"162.4\" y=\"84\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">5</text><line x1=\"175.0\" y1=\"54\" x2=\"175.0\" y2=\"74\" stroke=\"#dc2626\" stroke-width=\"1.9\"/><line x1=\"187.6\" y1=\"54\" x2=\"187.6\" y2=\"66\"/><line x1=\"200.2\" y1=\"54\" x2=\"200.2\" y2=\"66\"/><line x1=\"212.8\" y1=\"54\" x2=\"212.8\" y2=\"66\"/><line x1=\"225.4\" y1=\"54\" x2=\"225.4\" y2=\"74\"/><text x=\"225.4\" y=\"84\" text-anchor=\"middle\" font-size=\"10.5\" font-family=\"sans-serif\" fill=\"#1d4ed8\">10</text></g><text x=\"180\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" font-family=\"sans-serif\" fill=\"#334155\">10 VSD = 9 MSD (1 MSD = 1 mm) | Coinciding mark highlighted in red (6th)</text></svg>"
     },
     {
@@ -128,7 +128,7 @@
         "$6.36\\text{ mm}$"
       ],
       "correct": 3,
-      "explanation": "Concept: $\\text{LC} = \\text{Pitch}/N = 1/100 = 0.01\\text{ mm}$; True = Observed − (Negative zero error). Fast Method: $\\text{Obs} = 6 + 32(0.01) = 6.32\\text{ mm}$; $\\text{True} = 6.32 - (-0.04) = 6.36\\text{ mm}$. Trap Alert: Subtracting $0.04\\text{ mm}$ instead of adding gives $6.28\\text{ mm}$.",
+      "explanation": "Concept: For a screw gauge, $\\text{True Reading} = \\text{Observed Reading} - \\text{Zero Error}$. Subtracting a negative zero error effectively adds its magnitude. Steps: (1) Least count: $\\text{LC} = \\dfrac{\\text{Pitch}}{\\text{CSD}} = \\dfrac{1\\text{ mm}}{100} = 0.01\\text{ mm}$. (2) Main scale reading (last visible mark on sleeve): $\\text{MSR} = 6\\text{ mm}$. (3) Circular scale reading (red reference line): $\\text{CSD} = 32$. (4) Observed reading $= 6 + (32 \\times 0.01) = 6.32\\text{ mm}$. (5) True diameter $= 6.32 - (-0.04) = 6.32 + 0.04 = 6.36\\text{ mm}$. Fast Method: Remember 'Positive Subtract, Negative Add'. Trap Alert: Subtracting $0.04\\text{ mm}$ gives $6.28\\text{ mm}$ (wrong sign for negative zero error).",
       "svg": "<svg viewBox=\"0 0 340 120\" style=\"max-width:100%;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"25\" y=\"42\" width=\"160\" height=\"36\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"25\" y1=\"60\" x2=\"185\" y2=\"60\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><g stroke=\"#0f172a\" stroke-width=\"1.3\"><line x1=\"45\" y1=\"60\" x2=\"45\" y2=\"48\"/><text x=\"45\" y=\"45\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\">0</text><line x1=\"67\" y1=\"60\" x2=\"67\" y2=\"51\"/><line x1=\"89\" y1=\"60\" x2=\"89\" y2=\"51\"/><line x1=\"111\" y1=\"60\" x2=\"111\" y2=\"51\"/><line x1=\"133\" y1=\"60\" x2=\"133\" y2=\"51\"/><line x1=\"155\" y1=\"60\" x2=\"155\" y2=\"48\"/><text x=\"155\" y=\"45\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\">5</text><line x1=\"177\" y1=\"60\" x2=\"177\" y2=\"51\"/></g><polygon points=\"185,42 205,22 300,22 300,98 205,98 185,78\" fill=\"#eef2ff\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><g stroke=\"#1d4ed8\" stroke-width=\"1.2\"><line x1=\"196\" y1=\"60\" x2=\"220\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"1.8\"/><text x=\"226\" y=\"64\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"#dc2626\">32</text><line x1=\"201\" y1=\"45\" x2=\"218\" y2=\"45\"/><text x=\"226\" y=\"49\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">35</text><line x1=\"201\" y1=\"75\" x2=\"218\" y2=\"75\"/><text x=\"226\" y=\"79\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">29</text><line x1=\"205\" y1=\"31\" x2=\"220\" y2=\"31\"/><text x=\"226\" y=\"35\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">38</text><line x1=\"205\" y1=\"89\" x2=\"220\" y2=\"89\"/><text x=\"226\" y=\"93\" font-size=\"10\" font-family=\"sans-serif\" fill=\"#1d4ed8\">26</text></g><text x=\"170\" y=\"113\" text-anchor=\"middle\" font-size=\"10.5\" font-family=\"sans-serif\" fill=\"#334155\">Main scale in mm (last visible mark = 6 mm) | Pitch = 1 mm, 100 CSD</text></svg>"
     },
     {
@@ -154,7 +154,7 @@
         "$19\\%$"
       ],
       "correct": 0,
-      "explanation": "Concept: In products/quotients, fractional errors **always add** weighted by the magnitude of each exponent. Fast Method: $3(1) + \\frac{1}{2}(2) + 1(3) + 2(4) = 3 + 1 + 3 + 8 = 15\\%$. Trap Alert: Subtracting denominator errors yields $3+1-3-8=-7\\%$, which ignores worst-case error stacking."
+      "explanation": "Concept: In multiplication and division, the maximum fractional (percentage) error equals the sum of fractional errors of every variable multiplied by the magnitude of its exponent. Steps: (1) Given $Z = A^3 B^{1/2} C^{-1} D^{-2}$. (2) Error rule: $\\dfrac{\\Delta Z}{Z} = 3\\dfrac{\\Delta A}{A} + \\dfrac{1}{2}\\dfrac{\\Delta B}{B} + 1\\dfrac{\\Delta C}{C} + 2\\dfrac{\\Delta D}{D}$. (3) Substitute percentage errors: $\\%Z = 3(1\\%) + \\frac{1}{2}(2\\%) + 1(3\\%) + 2(4\\%)$. (4) Add: $3\\% + 1\\% + 3\\% + 8\\% = 15\\%$. Fast Method: Ignore minus signs on denominator powers — errors always stack in the worst case. Trap Alert: Subtracting denominator errors gives $3 + 1 - 3 - 8 = -7\\%$, which is physically impossible for maximum error."
     },
     {
       "id": 6,
@@ -179,7 +179,7 @@
         "Both Statement I and Statement II are false"
       ],
       "correct": 1,
-      "explanation": "Concept: Dimensional consistency is a necessary but not sufficient condition for physical correctness. Fast Method: $s = \\frac{1}{2}at^2$ and $s = 5at^2$ are both dimensionally valid, so Statement I is false; torque and work share $[ML^2T^{-2}]$, so Statement II is true. Trap Alert: Students confuse 'always dimensionally valid' with 'always physically true'."
+      "explanation": "Concept: Dimensional consistency is a necessary condition for a physical formula, but NOT a sufficient condition. Steps: (1) Check Statement I: Consider $s = 5at^2$ or $v = 2u + 3at$. Both are dimensionally homogeneous ($[L]$ and $[LT^{-1}]$), yet both are physically WRONG because the numerical constants are incorrect. So Statement I is **false**. (2) Check Statement II: Torque $\\tau = rF$ has dimension $[ML^2T^{-2}]$ and work $W = Fs$ also has $[ML^2T^{-2}]$. Dimensional analysis cannot tell them apart. So Statement II is **true**. Fast Method: Counterexample $s = 99at^2$ instantly kills Statement I. Trap Alert: Students often assume 'dimensionally correct = physically correct'."
     },
     {
       "id": 7,
@@ -204,7 +204,7 @@
         "Power"
       ],
       "correct": 2,
-      "explanation": "Concept: Only quantities with identical dimensions can be added or subtracted. Fast Method: $[a] = [PV^2]$ and $[b] = [V]$, so $[a/b] = [PV^2]/[V] = [PV] = [ML^2T^{-2}]$ (energy/work). Trap Alert: Option A ($[P]$) forgets the extra factor of $V$ left in $a/b$."
+      "explanation": "Concept: By the Principle of Homogeneity, only quantities with identical dimensions can be added to or subtracted from each other. Steps: (1) Since $a/V^2$ is added to pressure $P$: $[a/V^2] = [P] \\Rightarrow [a] = [PV^2]$. (2) Since $b$ is subtracted from volume $V$: $[b] = [V]$. (3) Divide: $\\left[\\dfrac{a}{b}\\right] = \\dfrac{[PV^2]}{[V]} = [PV]$. (4) Recall pressure $\\times$ volume $= (\\text{Force}/\\text{Area}) \\times (\\text{Area} \\times \\text{Length}) = \\text{Force} \\times \\text{Length} = [ML^2T^{-2}]$, which is **Energy** (or Work). Fast Method: $[PV] = [RT] = \\text{Energy}$ directly from the ideal gas law! Trap Alert: Option A (Pressure) forgets the extra factor of $V$ left in $a/b$."
     },
     {
       "id": 8,
@@ -229,7 +229,7 @@
         "$0.072\\text{ N m}^{-1}$"
       ],
       "correct": 3,
-      "explanation": "Concept: Use $1\\text{ dyne} = 10^{-5}\\text{ N}$ and $1\\text{ cm} = 10^{-2}\\text{ m}$. Fast Method: $72 \\times \\frac{10^{-5}}{10^{-2}} = 72 \\times 10^{-3} = 0.072\\text{ N m}^{-1}$. Trap Alert: Multiplying by $10^{-2}$ instead of dividing gives $0.72$ or $7.2$."
+      "explanation": "Concept: To convert from CGS to SI, express each base unit using $1\\text{ dyne} = 10^{-5}\\text{ N}$ and $1\\text{ cm} = 10^{-2}\\text{ m}$. Steps: (1) Given $S = 72\\text{ dyne cm}^{-1} = 72 \\times \\dfrac{1\\text{ dyne}}{1\\text{ cm}}$. (2) Substitute SI equivalents: $S = 72 \\times \\dfrac{10^{-5}\\text{ N}}{10^{-2}\\text{ m}}$. (3) Simplify powers of 10: $10^{-5} / 10^{-2} = 10^{-5 - (-2)} = 10^{-3}$. (4) Therefore $S = 72 \\times 10^{-3}\\text{ N m}^{-1} = 0.072\\text{ N m}^{-1}$. Fast Method: $1\\text{ N m}^{-1} = 1000\\text{ dyne cm}^{-1}$, so divide by $1000$. Trap Alert: Multiplying by $10^{-2}$ instead of dividing gives $0.72$ or $7.2$."
     },
     {
       "id": 9,
@@ -254,7 +254,7 @@
         "$1.9 \\times 10^{9}$"
       ],
       "correct": 0,
-      "explanation": "Concept: $1\\text{ N} = 10^5\\text{ dyne}$ and $1\\text{ m}^2 = 10^4\\text{ cm}^2$. Fast Method: $1\\text{ N m}^{-2} = 10^5/10^4 = 10\\text{ dyne cm}^{-2}$, so $1.9 \\times 10^{11} \\to 1.9 \\times 10^{12}$. Trap Alert: Forgetting the square on $\\text{m}^{-2}$ leads to $10^{14}$ or $10^{10}$."
+      "explanation": "Concept: Young's modulus has units of pressure (stress/strain). Convert $\\text{N} \\to \\text{dyne}$ and $\\text{m}^2 \\to \\text{cm}^2$. Steps: (1) $1\\text{ N} = 10^5\\text{ dyne}$. (2) $1\\text{ m} = 10^2\\text{ cm} \\Rightarrow 1\\text{ m}^2 = (10^2)^2\\text{ cm}^2 = 10^4\\text{ cm}^2$. (3) Convert the unit: $1\\text{ N m}^{-2} = \\dfrac{10^5\\text{ dyne}}{10^4\\text{ cm}^2} = 10\\text{ dyne cm}^{-2}$. (4) Multiply: $1.9 \\times 10^{11} \\times 10 = 1.9 \\times 10^{12}\\text{ dyne cm}^{-2}$. Fast Method: Remember $1\\text{ Pa} = 10\\text{ dyne cm}^{-2}$ (just add $+1$ to the exponent). Trap Alert: Forgetting to square $10^2$ when converting $\\text{m}^2$ gives $10^{14}$ or $10^{10}$."
     },
     {
       "id": 10,
@@ -279,7 +279,7 @@
         "A is false, but R is true"
       ],
       "correct": 1,
-      "explanation": "Concept: Significant figures depend on measurement precision, not unit scale. Fast Method: $2.5\\text{ m} = 250\\text{ cm} = 0.0025\\text{ km}$ all retain 2 sig figs (A is true). Leading zeros are **never** significant (R is false). Trap Alert: Confusing trailing zeros after a decimal point with leading zeros."
+      "explanation": "Concept: Significant figures reflect the precision of the measuring instrument, not the choice of unit. Leading zeros only locate the decimal point. Steps: (1) Check Assertion (A): $2.5\\text{ m} = 250\\text{ cm} = 0.0025\\text{ km}$ (written as $2.5 \\times 10^2\\text{ cm}$ and $2.5 \\times 10^{-3}\\text{ km}$). All three have exactly **2 significant figures** → A is **true**. (2) Check Reason (R): In $0.0025$, the three leading zeros are NOT significant (they vanish in scientific notation) → R is **false**. Fast Method: Convert to scientific notation $a \\times 10^n$ to count sig figs instantly. Trap Alert: Confusing **leading zeros** (never significant) with **trailing zeros after a decimal** (always significant)."
     },
     {
       "id": 11,
@@ -304,7 +304,7 @@
         "$5\\%$"
       ],
       "correct": 2,
-      "explanation": "Concept: $\\rho = \\frac{m}{\\pi r^2 l}$, so $\\%\\rho = \\%m + 2(\\%r) + \\%l$. Fast Method: $\\frac{0.2}{20} = 1\\%$, $\\frac{0.02}{2} = 1\\%$, $\\frac{0.1}{10} = 1\\%$; total $= 1 + 2(1) + 1 = 4\\%$. Trap Alert: Treating $r^2$ with weight $1$ instead of $2$ gives $3\\%$."
+      "explanation": "Concept: Density of a solid cylinder is $\\rho = \\dfrac{\\text{mass}}{\\text{volume}} = \\dfrac{m}{\\pi r^2 l}$. Constants like $\\pi$ contribute zero error. Steps: (1) Write error formula: $\\%\\rho = \\%m + 2(\\%r) + \\%l$. (2) Compute each individual percentage error: $\\%m = \\dfrac{0.2}{20.0}\\times 100 = 1\\%$; $\\%r = \\dfrac{0.02}{2.00}\\times 100 = 1\\%$; $\\%l = \\dfrac{0.1}{10.0}\\times 100 = 1\\%$. (3) Substitute: $\\%\\rho = 1\\% + 2(1\\%) + 1\\% = 4\\%$. Fast Method: All three relative errors equal $1\\%$, so simply sum the exponents: $1 + 2 + 1 = 4\\%$. Trap Alert: Forgetting to double $\\%r$ (since radius is squared) gives $3\\%$."
     },
     {
       "id": 12,
@@ -329,7 +329,7 @@
         "$3.6\\text{ m}$"
       ],
       "correct": 3,
-      "explanation": "Concept: In addition/subtraction, retain the **least number of decimal places** (not least sig figs). Fast Method: $2.345 + 1.2 + 0.0082 = 3.5532\\text{ m}$. $1.2$ has 1 decimal place, so round to **$3.6\\text{ m}$**. Trap Alert: Rounding down to $3.5\\text{ m}$ drops the $.0532 > .05$ digit."
+      "explanation": "Concept: In **addition and subtraction**, the final result must be rounded to the **least number of decimal places** among the given values (NOT the least number of significant figures). Steps: (1) Add the raw numbers: $2.345 + 1.2 + 0.0082 = 3.5532\\text{ m}$. (2) Count decimal places: $2.345$ (3 dp), $1.2$ (**1 dp** — least!), $0.0082$ (4 dp). (3) Round $3.5532$ to 1 decimal place: the digit after $5$ is $532$ ($> 500$), so round up to **$3.6\\text{ m}$**. Fast Method: Line up the decimal points vertically and cut off after the shortest column. Trap Alert: Rounding down to $3.5\\text{ m}$ ignores the $.0532 > .05$ tail."
     },
     {
       "id": 13,
@@ -354,7 +354,7 @@
         "Gravitational potential and field"
       ],
       "correct": 3,
-      "explanation": "Concept: Compare base dimensions carefully for closely named pairs. Fast Method: Impulse/momentum ($[MLT^{-1}]$), angular velocity/frequency ($[T^{-1}]$), work/energy ($[ML^2T^{-2}]$). Gravitational potential is $[L^2T^{-2}]$ while field intensity is $[LT^{-2}]$. Trap Alert: Both gravitational terms look similar, differing by one factor of length $L$."
+      "explanation": "Concept: Compare the dimensional formulas of both quantities in each pair carefully. Steps: (1) Option A: Impulse $= F\\cdot t = [MLT^{-1}]$ and momentum $= mv = [MLT^{-1}]$ (same). (2) Option B: Angular velocity $= \\theta/t = [T^{-1}]$ and frequency $= 1/T = [T^{-1}]$ (same). (3) Option C: Work $= Fs = [ML^2T^{-2}]$ and torque $= rF = [ML^2T^{-2}]$ (same). (4) Option D: Gravitational potential $= W/m = [L^2T^{-2}]$, whereas gravitational field intensity $= F/m = [LT^{-2}]$ (**different** by one factor of $L$!). Fast Method: Potential = Field $\\times$ Distance, so they can never share the same dimensions. Trap Alert: Similar names make students skip checking the power of $L$."
     },
     {
       "id": 14,
@@ -379,7 +379,7 @@
         "$c^{3/2} h^{1/2} G^{-1/2}$"
       ],
       "correct": 0,
-      "explanation": "Concept: Write $[M] = [c]^a [h]^b [G]^c$ and equate exponents of $M, L, T$. Fast Method: $-c+b=1$, $a+2b+3c=0$, $-a-b-2c=0 \\Rightarrow a=\\frac{1}{2}, b=\\frac{1}{2}, c=-\\frac{1}{2}$. Trap Alert: Flipping the sign of $G$'s exponent mixes up Planck mass with Planck length."
+      "explanation": "Concept: Assume $[M] = [c]^a [h]^b [G]^c$ and match the exponents of $M, L,$ and $T$ on both sides. Steps: (1) Write base dimensions: $[c] = [LT^{-1}]$, $[h] = [ML^2T^{-1}]$, $[G] = [M^{-1}L^3T^{-2}]$. (2) Combine RHS: $[M^{b-c} L^{a+2b+3c} T^{-a-b-2c}] = [M^1 L^0 T^0]$. (3) Equate exponents: (i) $b - c = 1$, (ii) $a + 2b + 3c = 0$, (iii) $-a - b - 2c = 0$. (4) Add (ii) and (iii) to eliminate $a$: $b + c = 0 \\Rightarrow c = -b$. (5) Substitute into (i): $b - (-b) = 1 \\Rightarrow 2b = 1 \\Rightarrow b = \\frac{1}{2}$, so $c = -\\frac{1}{2}$. (6) Substitute into (iii): $a = -b - 2c = -\\frac{1}{2} - 2(-\\frac{1}{2}) = +\\frac{1}{2}$. (7) Therefore $[M] = [c^{1/2} h^{1/2} G^{-1/2}]$ (Planck mass). Fast Method: Check $[hc/G]$: $[ML^2T^{-1}][LT^{-1}]/[M^{-1}L^3T^{-2}] = [M^2] \\Rightarrow \\sqrt{hc/G}$. Trap Alert: Flipping $G$'s sign confuses Planck mass with Planck length."
     },
     {
       "id": 15,
@@ -404,7 +404,7 @@
         "Dimensional analysis cannot derive numerical constants like $2\\pi$."
       ],
       "correct": 1,
-      "explanation": "Concept: Plane angle (radian) and solid angle (steradian) are **dimensionless yet have SI units**. Fast Method: Therefore 'a quantity having a unit can never be dimensionless' is **false**. Trap Alert: Reading quickly misses the bold **NOT** in the stem."
+      "explanation": "Concept: Read the bold word **NOT** carefully. A physical quantity is dimensionless when it is a ratio of two identical quantities, even if it carries a named supplementary SI unit. Steps: (1) Option A: Plane angle $\\theta = \\text{arc}/\\text{radius}$ is dimensionless ($[M^0L^0T^0]$) yet has the SI unit **radian** (and solid angle has **steradian**). So Option A is **true**. (2) Option B claims 'a quantity having a unit can never be dimensionless' — directly contradicted by radian and steradian! So Option B is **false**. (3) Options C and D are standard facts of dimensional analysis (both **true**). Fast Method: Think 'radian' immediately whenever you see 'unitless vs dimensionless'. Trap Alert: Missing the bold **NOT** causes students to pick Option A."
     },
     {
       "id": 16,
@@ -429,7 +429,7 @@
         "$2.88\\text{ mm}$"
       ],
       "correct": 2,
-      "explanation": "Concept: Pitch = distance/rotations $= 2.0/4 = 0.5\\text{ mm}$; $\\text{LC} = 0.5/50 = 0.01\\text{ mm}$. Zero mark above reference line means **negative zero error**. Fast Method: Zero error $= -(50-45)\\times 0.01 = -0.05\\text{ mm}$; $\\text{Obs} = 2.5 + 0.28 = 2.78\\text{ mm}$; $\\text{True} = 2.78 - (-0.05) = 2.83\\text{ mm}$. Trap Alert: Taking zero error as $+45\\times 0.01$ or $+0.05$ gives the wrong offset."
+      "explanation": "Concept: Pitch is the axial distance moved in one complete rotation. When the zero mark lies *above* the reference line, the gauge has a **negative zero error** whose magnitude equals the divisions *missing* from the full scale ($N - \\text{div}$). Steps: (1) Pitch $= \\dfrac{2.0\\text{ mm}}{4} = 0.5\\text{ mm}$. (2) Least count $\\text{LC} = \\dfrac{0.5\\text{ mm}}{50} = 0.01\\text{ mm}$. (3) Negative zero error $= -(50 - 45) \\times 0.01 = -0.05\\text{ mm}$. (4) Observed reading $= 2.5 + (28 \\times 0.01) = 2.78\\text{ mm}$. (5) True diameter $= 2.78 - (-0.05) = 2.83\\text{ mm}$. Fast Method: 'Above = Negative (add the gap to 50)'. Trap Alert: Using $+45\\times 0.01$ or subtracting $0.05$ gives $2.73\\text{ mm}$ instead of $2.83\\text{ mm}$."
     },
     {
       "id": 17,
@@ -454,7 +454,7 @@
         "Six"
       ],
       "correct": 2,
-      "explanation": "Concept: Ratios of identical physical quantities and angles are dimensionless. Fast Method: (i) Strain, (ii) Refractive index, (iii) Poisson's ratio, (iv) Solid angle, and (vi) $\\mu_r$ are dimensionless (**5**). Only $R$ has $[ML^2T^{-2}K^{-1}\\text{mol}^{-1}]$. Trap Alert: Students wrongly exclude solid angle because it has unit steradian."
+      "explanation": "Concept: Check each listed quantity to see whether it is a pure ratio of same-dimension quantities (dimensionless) or carries base dimensions. Steps: (1) Strain $= \\Delta L/L \\to$ dimensionless (YES). (2) Refractive index $= c/v \\to$ dimensionless (YES). (3) Poisson's ratio $= \\text{lateral strain}/\\text{longitudinal strain} \\to$ dimensionless (YES). (4) Solid angle $= \\text{Area}/r^2 \\to$ dimensionless (YES, despite unit steradian). (5) Universal gas constant $R = PV/(nT) \\to [ML^2T^{-2}K^{-1}\\text{mol}^{-1}]$ (NO). (6) Relative permeability $\\mu_r = \\mu/\\mu_0 \\to$ dimensionless (YES). Total dimensionless $= \\mathbf{5}$. Fast Method: Only $R$ has units built from energy, temperature, and moles. Trap Alert: Students mistakenly drop solid angle because it has the unit steradian."
     },
     {
       "id": 18,
@@ -479,7 +479,7 @@
         "Both Statement I and Statement II are false"
       ],
       "correct": 1,
-      "explanation": "Concept: Precision measures resolution/repeatability; accuracy measures closeness to the true value. Fast Method: Smaller least count increases precision (I true), but a biased/zero-error instrument can be highly precise yet inaccurate (II false). Trap Alert: Treating precision and accuracy as synonyms."
+      "explanation": "Concept: **Precision** describes how finely/repeatably an instrument measures (determined by least count). **Accuracy** describes how close the reading is to the true value (affected by systematic/zero errors). Steps: (1) Statement I: Smaller least count gives finer resolution, so the measurement is more **precise** → **true**. (2) Statement II: Imagine a screw gauge with a huge uncorrected zero error of $+2.00\\text{ mm}$ and $\\text{LC} = 0.01\\text{ mm}$. Readings are super precise ($\\pm 0.01\\text{ mm}$) yet completely **inaccurate** → **false**. Fast Method: Precision = closeness of readings to each other; Accuracy = closeness to the true value. Trap Alert: Treating precision and accuracy as interchangeable synonyms."
     },
     {
       "id": 19,
@@ -504,7 +504,7 @@
         "$12\\%$"
       ],
       "correct": 0,
-      "explanation": "Concept: $V = a^3 \\Rightarrow \\%V = 3(\\%a)$ and $A = 6a^2 \\Rightarrow \\%A = 2(\\%a)$. Fast Method: $\\%a = 6\\%/3 = 2\\%$, so $\\%A = 2 \\times 2\\% = 4\\%$. Trap Alert: Multiplying $6\\%$ directly by $2$ gives $12\\%$."
+      "explanation": "Concept: Both volume and surface area of a cube depend on its side length $a$. Find $\\%a$ from volume first, then compute $\\%A$. Steps: (1) Volume $V = a^3 \\Rightarrow \\%V = 3(\\%a)$. (2) Given $\\%V = 6\\% \\Rightarrow \\%a = \\dfrac{6\\%}{3} = 2\\%$. (3) Surface area $A = 6a^2 \\Rightarrow \\%A = 2(\\%a)$ (constant $6$ has zero error). (4) Substitute: $\\%A = 2 \\times 2\\% = 4\\%$. Fast Method: Ratio of exponents: $\\%A / \\%V = 2/3 \\Rightarrow \\frac{2}{3}(6\\%) = 4\\%$. Trap Alert: Multiplying $6\\%$ directly by $2$ gives $12\\%$."
     },
     {
       "id": 20,
@@ -529,7 +529,7 @@
         "$[L^0 T^0]$"
       ],
       "correct": 1,
-      "explanation": "Concept: Arguments of exponential ($e^{-\\alpha t}$) and trigonometric ($\\sin(\\beta t + \\gamma)$) functions must be **dimensionless**. Fast Method: $[\\alpha] = [T^{-1}]$, $[\\beta] = [T^{-1}]$, $[\\gamma] = [1]$; hence $[\\alpha\\beta/\\gamma] = [T^{-2}]$. Trap Alert: Assigning $[L]$ to $\\gamma$ breaks dimensionless phase addition."
+      "explanation": "Concept: Arguments of exponential ($e^u$), trigonometric ($\\sin v$), and logarithmic functions must always be **dimensionless**. Steps: (1) From $e^{-\\alpha t}$: $[\\alpha t] = [1] \\Rightarrow [\\alpha] = [T^{-1}]$. (2) From $\\sin(\\beta t + \\gamma)$: both added terms must be dimensionless, so $[\\beta t] = [1] \\Rightarrow [\\beta] = [T^{-1}]$, and $[\\gamma] = [1]$. (3) Combine: $\\left[\\dfrac{\\alpha\\beta}{\\gamma}\\right] = \\dfrac{[T^{-1}][T^{-1}]}{[1]} = [T^{-2}]$. Fast Method: Both $\\alpha$ and $\\beta$ have dimensions of inverse time while $\\gamma$ is pure phase. Trap Alert: Assigning $[L]$ to $\\gamma$ breaks dimensionless phase addition."
     },
     {
       "id": 21,
@@ -554,7 +554,7 @@
         "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)"
       ],
       "correct": 2,
-      "explanation": "Concept: Use $[V]=[W]/[q]=[ML^2T^{-3}A^{-1}]$, $[R]=[V]/[A]$, $[C]=[q]/[V]$, $[L]=[V][T]/[A]$. Fast Method: Only option C matches $V\\to$(iii) and $C\\to$(i) with $R\\to$(ii) and $L\\to$(iv). Trap Alert: Notice $R$ and $L$ differ by just one factor of $T$ ($T^{-3}$ vs $T^{-2}$)."
+      "explanation": "Concept: Derive every electrical dimension starting from electric potential $V = W/q$ and current $I = q/t$ ($[q] = [AT]$). Steps: (1) $[V] = \\dfrac{[ML^2T^{-2}]}{[AT]} = [ML^2T^{-3}A^{-1}]$ → (d)-(iii). (2) $[R] = [V]/[I] = [ML^2T^{-3}A^{-2}]$ → (a)-(ii). (3) $[C] = [q]/[V] = \\dfrac{[AT]}{[ML^2T^{-3}A^{-1}]} = [M^{-1}L^{-2}T^4A^2]$ → (b)-(i). (4) From $V = L(dI/dt)$: $[L] = [V][T]/[A] = [ML^2T^{-2}A^{-2}]$ → (c)-(iv). Fast Method: Only Option C has (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii). Trap Alert: Notice $R$ and $L$ differ by just one power of $T$ ($T^{-3}$ vs $T^{-2}$)."
     },
     {
       "id": 22,
@@ -579,7 +579,7 @@
         "$10\\%$"
       ],
       "correct": 2,
-      "explanation": "Concept: Since $R = V/I$, $\\%R = \\%V + \\%I$. Fast Method: $\\%V = \\frac{5}{100}\\times 100 = 5\\%$, $\\%I = \\frac{0.2}{10}\\times 100 = 2\\%$; total $= 7\\%$. Trap Alert: Subtracting $5\\% - 2\\% = 3\\%$ underestimates maximum error."
+      "explanation": "Concept: By Ohm's law $R = V/I$. In division, maximum percentage errors **add**. Steps: (1) Given $V = (100 \\pm 5)\\text{ V}$ and $I = (10.0 \\pm 0.2)\\text{ A}$. (2) $\\%V = \\dfrac{\\Delta V}{V}\\times 100 = \\dfrac{5}{100}\\times 100 = 5\\%$. (3) $\\%I = \\dfrac{\\Delta I}{I}\\times 100 = \\dfrac{0.2}{10.0}\\times 100 = 2\\%$. (4) Maximum $\\%R = \\%V + \\%I = 5\\% + 2\\% = 7\\%$. Fast Method: Always add fractional errors for quotients. Trap Alert: Subtracting $5\\% - 2\\% = 3\\%$ gives the minimum cancellation, not the maximum error."
     },
     {
       "id": 23,
@@ -604,7 +604,7 @@
         "$4\\%$"
       ],
       "correct": 3,
-      "explanation": "Concept: Rearrange first to solve for $g = 4\\pi^2 L / T^2$. Fast Method: $\\%g = \\%L + 2(\\%T) = 2\\% + 2(1\\%) = 4\\%$. Trap Alert: Leaving $T$ inside $\\sqrt{T}$ gives $2 + 0.5 = 2.5\\%$, or forgetting the square gives $3\\%$."
+      "explanation": "Concept: Always isolate the unknown variable ($g$) **before** taking percentage errors. Steps: (1) Given $T = 2\\pi\\sqrt{L/g}$. (2) Square both sides: $T^2 = 4\\pi^2 L/g$. (3) Rearrange: $g = \\dfrac{4\\pi^2 L}{T^2}$. (4) Apply error rule (drop constant $4\\pi^2$): $\\%g = \\%L + 2(\\%T)$. (5) Substitute $\\%L = 2\\%$ and $\\%T = 1\\%$: $\\%g = 2\\% + 2(1\\%) = 4\\%$. Fast Method: Square removes the root and doubles $T$'s error weight. Trap Alert: Forgetting to square gives $2\\% + 1\\% = 3\\%$ (or $2.5\\%$)."
     },
     {
       "id": 24,
@@ -629,7 +629,7 @@
         "$10^{6}\\text{ kg}$"
       ],
       "correct": 0,
-      "explanation": "Concept: From Newton's 2nd Law, $F = MLT^{-2} \\Rightarrow M = FT^2/L$. Fast Method: $M = \\frac{100 \\times (100)^2}{10} = 10^5\\text{ kg}$. Trap Alert: Dividing by $T^2$ instead of multiplying gives $10^{-3}\\text{ kg}$."
+      "explanation": "Concept: Express mass $M$ in terms of the new base units $F, L,$ and $T$ using Newton's second law. Steps: (1) $[F] = [MLT^{-2}]$. (2) Rearrange for $M$: $M = \\dfrac{F T^2}{L}$. (3) Substitute $F = 100\\text{ N}$, $T = 100\\text{ s}$, $L = 10\\text{ m}$: $M = \\dfrac{100 \\times (100)^2}{10} = \\dfrac{100 \\times 10^4}{10} = 10^5\\text{ kg}$. Fast Method: Powers of 10: $10^2 \\times 10^4 / 10^1 = 10^{2+4-1} = 10^5\\text{ kg}$. Trap Alert: Dividing by $T^2$ instead of multiplying gives $10^{-3}\\text{ kg}$."
     },
     {
       "id": 25,
@@ -654,7 +654,7 @@
         "$0.02\\text{ cm}$"
       ],
       "correct": 1,
-      "explanation": "Concept: $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD}$. Fast Method: $1\\text{ VSD} = \\frac{19}{20}\\text{ mm} \\Rightarrow \\text{LC} = \\frac{1}{20}\\text{ mm} = 0.05\\text{ mm} = 0.005\\text{ cm}$. Trap Alert: Reporting $0.05$ without converting **mm to cm** selects Option A."
+      "explanation": "Concept: Least count is the difference between one main scale division and one Vernier scale division: $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD}$. Steps: (1) Given $20\\text{ VSD} = 19\\text{ MSD} \\Rightarrow 1\\text{ VSD} = \\dfrac{19}{20}\\text{ MSD}$. (2) $\\text{LC} = 1 - \\dfrac{19}{20} = \\dfrac{1}{20}\\text{ MSD}$. (3) Since $1\\text{ MSD} = 1\\text{ mm}$: $\\text{LC} = \\dfrac{1}{20}\\text{ mm} = 0.05\\text{ mm}$. (4) Convert **mm to cm** (divide by $10$): $\\text{LC} = 0.005\\text{ cm}$. Fast Method: General shortcut $\\text{LC} = \\text{MSD}/N = 0.1\\text{ cm}/20 = 0.005\\text{ cm}$. Trap Alert: Selecting $0.05\\text{ cm}$ (Option A) forgets to convert mm to cm."
     },
     {
       "id": 26,
@@ -679,7 +679,7 @@
         "$120\\text{ m}$ and $126\\text{ m}$"
       ],
       "correct": 2,
-      "explanation": "Concept: Displacement = algebraic area under $v$–$t$ graph; Distance = sum of absolute areas. Fast Method: Positive trapezoid $(0\\to 14\\text{ s}) = \\frac{1}{2}(14+6)(12) = 120\\text{ m}$; negative triangle $(14\\to 16\\text{ s}) = \\frac{1}{2}(2)(6) = 6\\text{ m}$. Displacement $= 120-6 = 114\\text{ m}$; Distance $= 120+6 = 126\\text{ m}$. Trap Alert: Option B swaps displacement and distance.",
+      "explanation": "Concept: On a $v$–$t$ graph, **Displacement** = signed (algebraic) area, while **Distance** = sum of absolute (unsigned) areas. Steps: (1) Positive trapezoid ($t = 0$ to $14\\text{ s}$): parallel sides are $14\\text{ s}$ (bottom) and $10 - 4 = 6\\text{ s}$ (top), height $= 12\\text{ m/s}$. Area $= \\frac{1}{2}(14 + 6)(12) = 10 \\times 12 = +120\\text{ m}$. (2) Negative triangle ($t = 14$ to $16\\text{ s}$): base $= 2\\text{ s}$, depth $= 6\\text{ m/s}$. Area $= \\frac{1}{2}(2)(6) = 6\\text{ m}$ (signed $-6\\text{ m}$). (3) Displacement $= 120 - 6 = 114\\text{ m}$. (4) Distance $= 120 + 6 = 126\\text{ m}$. Fast Method: Distance is always $\\ge$ Displacement, eliminating Option B immediately. Trap Alert: Option B swaps the two values ($126$ and $114$).",
       "svg": "<svg viewBox=\"0 0 340 168\" style=\"max-width:100%;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"154\" x2=\"45\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"110\" x2=\"318\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"38\" x2=\"105\" y2=\"38\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/><polygon points=\"45,110 105,38 195,38 255,110\" fill=\"#dbeafe\" fill-opacity=\"0.5\"/><polygon points=\"255,110 285,146 285,110\" fill=\"#fee2e2\" fill-opacity=\"0.6\"/><polyline points=\"45,110 105,38 195,38 255,110 285,146\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><line x1=\"45\" y1=\"146\" x2=\"285\" y2=\"146\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/><text x=\"38\" y=\"42\" text-anchor=\"end\" font-size=\"10.5\" font-family=\"sans-serif\">12</text><text x=\"38\" y=\"114\" text-anchor=\"end\" font-size=\"10.5\" font-family=\"sans-serif\">0</text><text x=\"38\" y=\"150\" text-anchor=\"end\" font-size=\"10.5\" font-family=\"sans-serif\">-6</text><text x=\"105\" y=\"125\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\">4</text><text x=\"195\" y=\"125\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\">10</text><text x=\"255\" y=\"125\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\">14</text><text x=\"285\" y=\"103\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\">16</text><text x=\"318\" y=\"103\" text-anchor=\"end\" font-size=\"10.5\" font-family=\"sans-serif\" font-weight=\"bold\">t (s)</text><text x=\"51\" y=\"25\" font-size=\"10.5\" font-family=\"sans-serif\" font-weight=\"bold\">v (m/s)</text></svg>"
     },
     {
@@ -705,7 +705,7 @@
         "Zero at $P$, negative at $Q$"
       ],
       "correct": 3,
-      "explanation": "Concept: Instantaneous velocity $v = dx/dt$ equals the slope of the tangent to the $x$–$t$ curve. Fast Method: Point $P$ is a local peak (horizontal tangent $\\Rightarrow v=0$); at $Q$ the curve slopes downward ($v < 0$). Trap Alert: Students confuse the lowest curve height at $t_2$ with zero velocity instead of checking slope.",
+      "explanation": "Concept: On an $x$–$t$ graph, the **instantaneous velocity** $v = dx/dt$ equals the **slope of the tangent** at that point. Steps: (1) At point **$P$** ($t_1$), the curve reaches its exact peak — the tangent line (red dashed) is perfectly horizontal, so slope $= 0 \\Rightarrow v = 0$. (2) At point **$Q$** ($t_2$), the curve is moving downward as $t$ increases — the tangent slopes downward, so slope $< 0 \\Rightarrow v < 0$ (negative). Fast Method: Going up = $+v$, flat peak = $0$, going down = $-v$. Trap Alert: Do not confuse the curve's positive position value ($x > 0$) at $Q$ with positive velocity!",
       "svg": "<svg viewBox=\"0 0 320 155\" style=\"max-width:100%;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"128\" x2=\"295\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><line x1=\"45\" y1=\"128\" x2=\"45\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.8\"/><path d=\"M45,118 Q135,-42 225,118\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><line x1=\"108\" y1=\"38\" x2=\"162\" y2=\"38\" stroke=\"#dc2626\" stroke-width=\"1.2\" stroke-dasharray=\"3,2\"/><circle cx=\"135\" cy=\"38\" r=\"3.8\" fill=\"#dc2626\"/><line x1=\"135\" y1=\"38\" x2=\"135\" y2=\"128\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><text x=\"135\" y=\"142\" text-anchor=\"middle\" font-size=\"10.5\" font-family=\"sans-serif\">t₁</text><text x=\"135\" y=\"30\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#dc2626\" font-family=\"sans-serif\">P</text><circle cx=\"189\" cy=\"66.8\" r=\"3.8\" fill=\"#059669\"/><line x1=\"189\" y1=\"66.8\" x2=\"189\" y2=\"128\" stroke=\"#64748b\" stroke-dasharray=\"3,3\"/><text x=\"189\" y=\"142\" text-anchor=\"middle\" font-size=\"10.5\" font-family=\"sans-serif\">t₂</text><text x=\"200\" y=\"64\" font-size=\"10.5\" font-weight=\"bold\" fill=\"#059669\" font-family=\"sans-serif\">Q</text><text x=\"295\" y=\"142\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"bold\" font-family=\"sans-serif\">t</text><text x=\"38\" y=\"25\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"bold\" font-family=\"sans-serif\">x</text></svg>"
     },
     {
@@ -731,7 +731,7 @@
         "$11\\text{ m s}^{-1}$"
       ],
       "correct": 0,
-      "explanation": "Concept: Area under the $a$–$t$ graph equals the **change in velocity** $\\Delta v = v - u$. Fast Method: $\\Delta v = (+4)(3) + 0(2) + (-2)(4) = 12 - 8 = +4\\text{ m s}^{-1}$, so $v(9) = 3 + 4 = 7\\text{ m s}^{-1}$. Trap Alert: Forgetting the initial velocity $u = +3\\text{ m s}^{-1}$ gives $4\\text{ m s}^{-1}$ (Option B).",
+      "explanation": "Concept: The area under an acceleration–time ($a$–$t$) graph gives the **change in velocity** $\\Delta v = v_f - u$ (NOT the final velocity directly). Steps: (1) Interval $0\\text{–}3\\text{ s}$: rectangle $(+4)(3) = +12\\text{ m/s}$. (2) Interval $3\\text{–}5\\text{ s}$: $a = 0 \\Rightarrow 0\\text{ m/s}$. (3) Interval $5\\text{–}9\\text{ s}$: rectangle $(-2)(4) = -8\\text{ m/s}$. (4) Net change $\\Delta v = 12 + 0 - 8 = +4\\text{ m/s}$. (5) Add initial velocity $u = +3\\text{ m/s}$: $v(9) = u + \\Delta v = 3 + 4 = 7\\text{ m/s}$. Fast Method: Always write $v = u + \\text{Area}$ before plugging numbers. Trap Alert: Reporting just $\\Delta v = 4\\text{ m/s}$ (Option B) forgets $u = +3\\text{ m/s}$.",
       "svg": "<svg viewBox=\"0 0 330 155\" style=\"max-width:100%;height:auto;display:block;margin:8px auto;\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"88\" x2=\"305\" y2=\"88\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"140\" x2=\"45\" y2=\"18\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><rect x=\"45\" y=\"38\" width=\"75\" height=\"50\" fill=\"#dbeafe\" fill-opacity=\"0.5\"/><rect x=\"170\" y=\"88\" width=\"100\" height=\"25\" fill=\"#fee2e2\" fill-opacity=\"0.6\"/><polyline points=\"45,38 120,38 120,88 170,88 170,113 270,113\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><text x=\"38\" y=\"42\" text-anchor=\"end\" font-size=\"10.5\" font-family=\"sans-serif\">+4</text><text x=\"38\" y=\"92\" text-anchor=\"end\" font-size=\"10.5\" font-family=\"sans-serif\">0</text><text x=\"38\" y=\"117\" text-anchor=\"end\" font-size=\"10.5\" font-family=\"sans-serif\">-2</text><text x=\"120\" y=\"102\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\">3</text><text x=\"170\" y=\"102\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\">5</text><text x=\"270\" y=\"102\" text-anchor=\"middle\" font-size=\"10\" font-family=\"sans-serif\">9</text><text x=\"305\" y=\"82\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"bold\" font-family=\"sans-serif\">t (s)</text><text x=\"51\" y=\"25\" font-size=\"10.5\" font-weight=\"bold\" font-family=\"sans-serif\">a (m/s²)</text></svg>"
     },
     {
@@ -757,7 +757,7 @@
         "$-12\\text{ m s}^{-2}$ and $+12\\text{ m s}^{-2}$"
       ],
       "correct": 1,
-      "explanation": "Concept: $v = dx/dt$ and $a = dv/dt$. Fast Method: $v = 6t^2 - 18t + 12 = 6(t-1)(t-2) = 0$ at $t=1\\text{ s}, 2\\text{ s}$. Then $a = 12t - 18$, giving $a(1) = -6\\text{ m s}^{-2}$ and $a(2) = +6\\text{ m s}^{-2}$. Trap Alert: Assuming acceleration must be zero whenever velocity is zero is a classic trap."
+      "explanation": "Concept: Instantaneous velocity is $v = dx/dt$ and instantaneous acceleration is $a = dv/dt$. Steps: (1) Differentiate $x(t) = 2t^3 - 9t^2 + 12t + 5$: $v(t) = 6t^2 - 18t + 12$. (2) Set $v(t) = 0$: divide by $6 \\Rightarrow t^2 - 3t + 2 = 0 \\Rightarrow (t-1)(t-2) = 0$, so $t = 1\\text{ s}$ and $t = 2\\text{ s}$. (3) Differentiate again: $a(t) = dv/dt = 12t - 18$. (4) Plug in both instants: $a(1) = 12(1) - 18 = -6\\text{ m s}^{-2}$; $a(2) = 12(2) - 18 = +6\\text{ m s}^{-2}$. Fast Method: Velocity zeros are turning points, so acceleration flips sign across them. Trap Alert: Assuming $a = 0$ whenever $v = 0$ is a classic kinematics trap."
     },
     {
       "id": 30,
@@ -782,7 +782,7 @@
         "$50\\text{ km h}^{-1}$ and $50\\text{ km h}^{-1}$"
       ],
       "correct": 2,
-      "explanation": "Concept: Equal-distance average speed is the **harmonic mean**; round-trip displacement is zero. Fast Method: $v_{\\text{avg}} = \\frac{2(40)(60)}{40+60} = 48\\text{ km h}^{-1}$; avg velocity $= 0/t = 0$. Trap Alert: Taking arithmetic mean $(40+60)/2 = 50$ gives Option A."
+      "explanation": "Concept: Average speed $= \\dfrac{\\text{total distance}}{\\text{total time}}$; average velocity $= \\dfrac{\\text{total displacement}}{\\text{total time}}$. Steps: (1) Let one-way distance be $d$. Time forward $t_1 = d/40$, return time $t_2 = d/60$. (2) Total distance $= 2d$; total time $= d\\left(\\dfrac{1}{40} + \\dfrac{1}{60}\\right) = d\\left(\\dfrac{5}{120}\\right) = \\dfrac{d}{24}$. (3) Average speed $= \\dfrac{2d}{d/24} = 48\\text{ km h}^{-1}$. (4) Since the car returns to its starting point, displacement $= 0 \\Rightarrow$ average velocity $= 0$. Fast Method: Equal-distance round trip always uses harmonic mean $\\dfrac{2v_1v_2}{v_1+v_2} = \\dfrac{2(40)(60)}{100} = 48$. Trap Alert: Arithmetic mean $(40+60)/2 = 50$ applies only to equal *time* intervals, not equal distances."
     },
     {
       "id": 31,
@@ -807,7 +807,7 @@
         "$5\\text{ m}$"
       ],
       "correct": 3,
-      "explanation": "Concept: Time to reach highest point is $t_{\\text{top}} = u/g = 3\\text{ s}$. So the $4\\text{th}$ second ($t=3\\to 4\\text{ s}$) is purely the **first second of free fall** downward! Fast Method: $d = \\frac{1}{2}g(1)^2 = 5\\text{ m}$. Trap Alert: Plugging directly into $S_4 = 30 - 5(7) = -5\\text{ m}$ works here, but confuses distance with displacement if it straddles the turning point."
+      "explanation": "Concept: Always check the turning point $t_{\\text{top}} = u/g$ before finding distance travelled during a specific second! Steps: (1) Time to reach highest point: $t_{\\text{top}} = \\dfrac{30}{10} = 3\\text{ s}$ (so $v = 0$ at $t = 3\\text{ s}$). (2) The $4\\text{th}$ second runs from $t = 3\\text{ s}$ to $t = 4\\text{ s}$ — purely the **first second of downward free fall** from rest. (3) Distance fallen in $1\\text{ s}$: $d = \\frac{1}{2}gt^2 = \\frac{1}{2}(10)(1)^2 = 5\\text{ m}$. Fast Method: Distance in the second just before or just after the peak is always $g/2 = 5\\text{ m}$. Trap Alert: Plugging into $S_n$ blindly gives displacement ($-5\\text{ m}$); when a question asks *distance*, always take magnitude and split at the turning point."
     },
     {
       "id": 32,
@@ -832,7 +832,7 @@
         "Both Statement I and Statement II are false"
       ],
       "correct": 0,
-      "explanation": "Concept: Acceleration depends on the **rate of change of velocity vector**, not its instantaneous value. Fast Method: At the peak of a vertical throw, $v=0$ while $a=-g$ (I true). In 1D straight-line motion with constant speed (no reversal), $\\vec{v}$ is constant so $a=0$ (II true). Trap Alert: Confusing straight-line motion with circular motion."
+      "explanation": "Concept: Acceleration is the rate of change of the **velocity vector**, not whether velocity is non-zero right now. Steps: (1) Check Statement I: At the highest point of a vertical throw, instantaneous velocity is $v = 0$, yet gravity still acts so $a = -g = -10\\text{ m s}^{-2} \\ne 0$ → **true**. (2) Check Statement II: In strictly straight-line (1D) motion without turning around, constant speed means both magnitude and direction of $\\vec{v}$ are constant, so $a = 0$ → **true**. Fast Method: Both are classic NCERT conceptual facts. Trap Alert: Confusing 1D straight-line motion with uniform circular motion (where constant speed still has centripetal acceleration)."
     },
     {
       "id": 33,
@@ -857,7 +857,7 @@
         "$25\\text{ m}$"
       ],
       "correct": 1,
-      "explanation": "Concept: Distance in $n$th second from rest: $S_n = \\frac{1}{2}g(2n-1)$. Fast Method: $S_5 = 5(2\\times 5 - 1) = 5 \\times 9 = 45\\text{ m}$. Trap Alert: $125\\text{ m}$ is total distance in $5\\text{ s}$, not just the $5$th second."
+      "explanation": "Concept: For uniformly accelerated motion starting from rest ($u = 0$), the distance covered solely in the $n\\text{th}$ second is $S_n = u + \\dfrac{a}{2}(2n - 1)$. Steps: (1) Given $u = 0$, $a = g = 10\\text{ m s}^{-2}$, $n = 5$. (2) Substitute: $S_5 = 0 + \\dfrac{10}{2}(2\\times 5 - 1) = 5 \\times 9 = 45\\text{ m}$. (3) Cross-check: $S(5\\text{ s}) - S(4\\text{ s}) = \\frac{1}{2}(10)(25) - \\frac{1}{2}(10)(16) = 125 - 80 = 45\\text{ m}$. Fast Method: Odd-number pattern: $5, 15, 25, 35, 45\\text{ m}$. Trap Alert: $125\\text{ m}$ is total distance over all $5\\text{ s}$, not just the $5\\text{th}$ second."
     },
     {
       "id": 34,
@@ -882,7 +882,7 @@
         "$25\\text{ m}$"
       ],
       "correct": 2,
-      "explanation": "Concept: Stopping distance $s = u^2/(2a) \\propto u^2$ for constant braking deceleration. Fast Method: Speed triples ($54/18 = 3$), so distance scales by $3^2 = 9$: $s' = 9 \\times 5 = 45\\text{ m}$. Trap Alert: Scaling linearly ($3 \\times 5 = 15\\text{ m}$) is the top distractor."
+      "explanation": "Concept: From $v^2 = u^2 - 2as$ with final velocity $v = 0$, stopping distance is $s = \\dfrac{u^2}{2a}$. For the same braking deceleration $a$, $s \\propto u^2$. Steps: (1) Take ratio of speeds: $\\dfrac{u_2}{u_1} = \\dfrac{54\\text{ km h}^{-1}}{18\\text{ km h}^{-1}} = 3$ (no unit conversion needed in a ratio!). (2) Apply square scaling: $\\dfrac{s_2}{s_1} = \\left(\\dfrac{u_2}{u_1}\\right)^2 = 3^2 = 9$. (3) Compute: $s_2 = 9 \\times 5\\text{ m} = 45\\text{ m}$. Fast Method: Speed $\\times 3 \\Rightarrow$ stopping distance $\\times 9$. Trap Alert: Scaling linearly ($3 \\times 5 = 15\\text{ m}$) is the most common wrong choice."
     },
     {
       "id": 35,
@@ -907,7 +907,7 @@
         "$11.7\\text{ m s}^{-1}$"
       ],
       "correct": 3,
-      "explanation": "Concept: Equate flight times with a $1\\text{ s}$ lag. Fast Method: Stone 1: $80 = 5t^2 \\Rightarrow t = 4\\text{ s}$. Stone 2 travels for $3\\text{ s}$: $80 = 3u + 5(3)^2 = 3u + 45 \\Rightarrow u = 35/3 \\approx 11.7\\text{ m s}^{-1}$. Trap Alert: Dividing $80/3$ ignores gravity's contribution ($45\\text{ m}$)."
+      "explanation": "Concept: Both stones cover the same vertical height $h = 80\\text{ m}$ downward, but the second stone has **$1\\text{ s}$ less** travel time. Steps: (1) Stone 1 (dropped, $u_1 = 0$): $h = \\frac{1}{2}gt_1^2 \\Rightarrow 80 = 5t_1^2 \\Rightarrow t_1^2 = 16 \\Rightarrow t_1 = 4\\text{ s}$. (2) Stone 2 leaves $1\\text{ s}$ later, so its flight time is $t_2 = 4 - 1 = 3\\text{ s}$. (3) Apply $h = u_2 t_2 + \\frac{1}{2}gt_2^2$: $80 = 3u_2 + 5(3)^2 = 3u_2 + 45$. (4) Solve: $3u_2 = 35 \\Rightarrow u_2 = \\dfrac{35}{3} \\approx 11.7\\text{ m s}^{-1}$. Fast Method: Compute $t_1 = \\sqrt{2h/g} = 4\\text{ s}$ first, subtract $1\\text{ s}$, then plug $t_2 = 3\\text{ s}$. Trap Alert: Simply computing $80/3 = 26.7$ ignores gravity's $45\\text{ m}$ drop."
     },
     {
       "id": 36,
@@ -932,7 +932,7 @@
         "$15\\text{ s}$"
       ],
       "correct": 0,
-      "explanation": "Concept: Total relative distance $= L_1 + L_2$; opposite speeds add. Fast Method: $72\\text{ km h}^{-1} = 20\\text{ m s}^{-1}$, $36\\text{ km h}^{-1} = 10\\text{ m s}^{-1}$. $t = (120+180)/(20+10) = 300/30 = 10\\text{ s}$. Trap Alert: Subtracting speeds ($20-10=10$) gives $30\\text{ s}$ (same-direction error)."
+      "explanation": "Concept: For two trains crossing in **opposite directions**, total relative distance is $L_1 + L_2$ and relative speed is $v_1 + v_2$. Convert $\\text{km h}^{-1}$ to $\\text{m s}^{-1}$ by multiplying by $5/18$. Steps: (1) $v_1 = 72 \\times \\frac{5}{18} = 20\\text{ m s}^{-1}$; $v_2 = 36 \\times \\frac{5}{18} = 10\\text{ m s}^{-1}$. (2) Relative speed $v_{\\text{rel}} = 20 + 10 = 30\\text{ m s}^{-1}$. (3) Total distance $d = 120 + 180 = 300\\text{ m}$. (4) Time $t = \\dfrac{300}{30} = 10\\text{ s}$. Fast Method: Opposite adds speeds; same direction subtracts. Trap Alert: Subtracting speeds ($20 - 10 = 10$) gives $30\\text{ s}$ (same-direction overtaking error)."
     },
     {
       "id": 37,
@@ -957,7 +957,7 @@
         "$5$"
       ],
       "correct": 1,
-      "explanation": "Concept: Work-energy/kinematics: $v^2 - u^2 = -2as$, so fractional KE lost per plank is $1 - (4/5)^2 = 9/25$. Fast Method: Minimum planks $n = \\lceil 25/9 \\rceil = \\lceil 2.78 \\rceil = 3$. Trap Alert: Rounding $2.78$ down to $2$ leaves the bullet still moving; dividing $1/(1/5) = 5$ uses $v$ instead of $v^2$."
+      "explanation": "Concept: Using $v^2 - u^2 = -2as$, the loss of $v^2$ (proportional to kinetic energy) across one plank of thickness $s$ is constant under constant retardation $a$. Steps: (1) After 1 plank, bullet loses $\\frac{1}{5}u$, so remaining speed is $v = \\frac{4}{5}u$. (2) Drop in $v^2$ per plank: $u^2 - \\left(\\frac{4}{5}u\\right)^2 = u^2\\left(1 - \\frac{16}{25}\\right) = \\frac{9}{25}u^2$. (3) Number of planks needed to drop all of $u^2$ to $0$: $n = \\dfrac{u^2}{(9/25)u^2} = \\dfrac{25}{9} \\approx 2.78$. (4) Since planks are whole objects, round **up** to **$3$ planks**. Fast Method: Shortcut $n = \\left\\lceil \\dfrac{x^2}{2x - 1} \\right\\rceil$ for losing $1/x$ velocity: $25/9 = 2.78 \\to 3$. Trap Alert: Rounding down to $2$ leaves the bullet still moving; writing $n = 5$ uses $v$ instead of $v^2$."
     },
     {
       "id": 38,
@@ -982,7 +982,7 @@
         "$15\\text{ m}$"
       ],
       "correct": 2,
-      "explanation": "Concept: When the 4th drop leaves, the 2nd drop has been falling for $2\\text{ s}$. Fast Method: Distance fallen by 2nd drop $= \\frac{1}{2}(10)(2)^2 = 20\\text{ m}$; height **above ground** $= 45 - 20 = 25\\text{ m}$. Trap Alert: Option A ($20\\text{ m}$) is distance **below the tap**, not height above the ground."
+      "explanation": "Concept: Count the exact time each drop has spent falling at the moment the $4\\text{th}$ drop leaves the tap. Steps: (1) Interval between consecutive drops $= 1\\text{ s}$. When the $4\\text{th}$ drop leaves ($t = 0$): $3\\text{rd}$ drop has fallen $1\\text{ s}$; **$2\\text{nd}$ drop has fallen $2\\text{ s}$**; $1\\text{st}$ drop has fallen $3\\text{ s}$. (2) Distance fallen by the $2\\text{nd}$ drop from the tap: $s = \\frac{1}{2}gt^2 = \\frac{1}{2}(10)(2)^2 = 20\\text{ m}$. (3) Height **above the ground**: $h = 45 - 20 = 25\\text{ m}$. Fast Method: Verify total time from tap to ground: $\\sqrt{2\\times 45/10} = 3\\text{ s}$, confirming 1st drop just hits ground! Trap Alert: Option A ($20\\text{ m}$) is the distance fallen *below the tap*, not height above ground."
     },
     {
       "id": 39,
@@ -1007,7 +1007,7 @@
         "$20\\text{ m s}^{-2}$"
       ],
       "correct": 3,
-      "explanation": "Concept: Use the chain rule $a = v\\dfrac{dv}{dx}$ when velocity is given as a function of $x$. Fast Method: $dv/dx = 2$, so $a = (2x+4)(2) = 2(10) = 20\\text{ m s}^{-2}$. Trap Alert: Taking just $dv/dx = 2$ ignores multiplying by $v$."
+      "explanation": "Concept: When velocity is expressed as a function of position $x$ rather than time $t$, use the chain rule $a = \\dfrac{dv}{dt} = \\dfrac{dv}{dx}\\cdot\\dfrac{dx}{dt} = v\\dfrac{dv}{dx}$. Steps: (1) Given $v = 2x + 4$. (2) Differentiate with respect to $x$: $\\dfrac{dv}{dx} = 2$. (3) Evaluate $v$ at $x = 3\\text{ m}$: $v(3) = 2(3) + 4 = 10\\text{ m s}^{-1}$. (4) Multiply: $a = v\\dfrac{dv}{dx} = 10 \\times 2 = 20\\text{ m s}^{-2}$. Fast Method: $a = v\\,dv/dx$ always multiplies by $v$. Trap Alert: Stopping at $dv/dx = 2$ (Option B) misses the factor of $v$."
     },
     {
       "id": 40,
@@ -1032,7 +1032,7 @@
         "$u = 6\\text{ m s}^{-1},\\; a = 4\\text{ m s}^{-2}$"
       ],
       "correct": 0,
-      "explanation": "Concept: $S_n = u + \\frac{a}{2}(2n-1)$, so $S_{n+k} - S_n = ka$. Fast Method: $S_7 - S_5 = 2a = 8 \\Rightarrow a = 4\\text{ m s}^{-2}$. Substitute in $S_5$: $26 = u + 2(9) \\Rightarrow u = 8\\text{ m s}^{-1}$. Trap Alert: Computing $S_7 - S_5 = a$ instead of $2a$ doubles $a$."
+      "explanation": "Concept: For uniform acceleration, $S_n = u + \\dfrac{a}{2}(2n - 1)$. Subtracting two $n\\text{th}$-second distances eliminates $u$ immediately. Steps: (1) For $n = 5$: $u + \\frac{9a}{2} = 26$. (2) For $n = 7$: $u + \\frac{13a}{2} = 34$. (3) Subtract (1) from (2): $\\frac{4a}{2} = 8 \\Rightarrow 2a = 8 \\Rightarrow a = 4\\text{ m s}^{-2}$. (4) Plug $a = 4$ back into (1): $u + 2(9) = 26 \\Rightarrow u + 18 = 26 \\Rightarrow u = 8\\text{ m s}^{-1}$. Fast Method: Always use $S_{n+k} - S_n = ka$ to find $a$ in 2 seconds. Trap Alert: Thinking $S_7 - S_5 = a$ instead of $2a$ doubles $a$ to $8$."
     },
     {
       "id": 41,
@@ -1057,7 +1057,7 @@
         "$120\\text{ m}$"
       ],
       "correct": 1,
-      "explanation": "Concept: For accelerate-then-brake motion, $v_{\\max} = \\frac{\\alpha\\beta}{\\alpha+\\beta}T$ and total distance $= \\frac{1}{2}v_{\\max}T$. Fast Method: $v_{\\max} = \\frac{2\\times 4}{2+4}(12) = 16\\text{ m s}^{-1}$; $d = \\frac{1}{2}(16)(12) = 96\\text{ m}$. Trap Alert: Forgetting the $\\frac{1}{2}$ (triangle area) gives $192$ or using $v_{\\text{avg}} = 12$ gives $144\\text{ m}$."
+      "explanation": "Concept: Draw a triangular $v$–$t$ graph rising with slope $+\\alpha$, peaking at $v_{\\max}$, and falling with slope $-\\beta$ over total time $T$. Steps: (1) Acceleration time $t_1 = v_{\\max}/\\alpha$; braking time $t_2 = v_{\\max}/\\beta$. (2) Total time $T = t_1 + t_2 = v_{\\max}\\left(\\dfrac{1}{\\alpha} + \\dfrac{1}{\\beta}\\right) \\Rightarrow v_{\\max} = \\dfrac{\\alpha\\beta}{\\alpha + \\beta}T$. (3) Substitute $\\alpha = 2, \\beta = 4, T = 12$: $v_{\\max} = \\dfrac{2\\times 4}{2+4}(12) = \\dfrac{8}{6}(12) = 16\\text{ m s}^{-1}$. (4) Total distance = area of $v$–$t$ triangle $= \\frac{1}{2} \\times T \\times v_{\\max} = \\frac{1}{2}(12)(16) = 96\\text{ m}$. Fast Method: Memorize $d = \\dfrac{\\alpha\\beta}{2(\\alpha+\\beta)}T^2$. Trap Alert: Forgetting the $\\frac{1}{2}$ triangle factor or using wrong $v_{\\max}$ gives $144\\text{ m}$ or $192\\text{ m}$."
     },
     {
       "id": 42,
@@ -1082,7 +1082,7 @@
         "$5\\text{ s}$"
       ],
       "correct": 2,
-      "explanation": "Concept: At release, the stone **inherits the balloon's upward velocity** ($u = +10\\text{ m s}^{-1}$). Fast Method: Taking upward positive, $-40 = 10t - 5t^2 \\Rightarrow t^2 - 2t - 8 = 0 \\Rightarrow (t-4)(t+2)=0 \\Rightarrow t = 4\\text{ s}$. Trap Alert: Setting $u=0$ gives $\\sqrt{8} \\approx 2.8\\text{ s}$."
+      "explanation": "Concept: When an object is simply released from a moving vehicle/balloon, it **keeps the vehicle's instantaneous velocity** at the moment of release. Steps: (1) Take **upward** as positive ($+$). Initial position $y_0 = +40\\text{ m}$, ground $y = 0 \\Rightarrow$ displacement $s = -40\\text{ m}$. (2) Initial velocity $u = +10\\text{ m s}^{-1}$, acceleration $a = -g = -10\\text{ m s}^{-2}$. (3) Plug into $s = ut + \\frac{1}{2}at^2$: $-40 = 10t - 5t^2$. (4) Rearrange & divide by $5$: $t^2 - 2t - 8 = 0 \\Rightarrow (t - 4)(t + 2) = 0$. (5) Reject negative time $t = -2\\text{ s} \\Rightarrow t = 4\\text{ s}$. Fast Method: Check displacement at $t=4$: $10(4) - 5(16) = 40 - 80 = -40\\text{ m}$. Trap Alert: Taking $u = 0$ assumes the balloon was stationary, giving $\\sqrt{8} \\approx 2.8\\text{ s}$."
     },
     {
       "id": 43,
@@ -1107,7 +1107,7 @@
         "Both A and R are true, and R correctly explains A"
       ],
       "correct": 3,
-      "explanation": "Concept: Reversing direction along a line changes velocity by $\\Delta v = -5 - 5 = -10\\text{ m s}^{-1}$. Fast Method: Both statements are true and R directly explains A. Trap Alert: Thinking magnitude $|v|=5$ unchanged means $\\Delta v = 0$."
+      "explanation": "Concept: Velocity is a vector (magnitude + direction). Reversing direction along a line creates a large change in velocity even when speed $|v|$ stays constant. Steps: (1) Compute $\\Delta v = v_f - v_i = (-5) - (+5) = -10\\text{ m s}^{-1} \\ne 0$. Since $\\Delta v \\ne 0$, acceleration $a = \\Delta v / \\Delta t$ must be non-zero → **Assertion (A) is true**. (2) Acceleration is defined strictly as the rate of change of **velocity** (vector), not speed (scalar) → **Reason (R) is true** and directly explains why A holds. Fast Method: Always subtract vectors with signs when direction reverses. Trap Alert: Thinking $|v| = 5$ unchanged implies zero acceleration."
     },
     {
       "id": 44,
@@ -1132,7 +1132,7 @@
         "$15\\text{ s}$"
       ],
       "correct": 0,
-      "explanation": "Concept: Set $x_{\\text{police}} = x_{\\text{thief}}$: $\\frac{1}{2}(2)t^2 = 50 + 10t$. Fast Method: $t^2 - 10t - 50 = 0 \\Rightarrow t = \\frac{10 + \\sqrt{100+200}}{2} = 5 + 5\\sqrt{3}\\text{ s}$. Trap Alert: Writing $-50$ as $+50$ changes the discriminant to $100 - 200 < 0$."
+      "explanation": "Concept: Both start moving at $t = 0$. Catching happens when the policeman's position equals the thief's position ($x_p = x_t$). Steps: (1) Thief (constant speed, $50\\text{ m}$ head start): $x_t = 50 + 10t$. (2) Policeman (starts from rest, $a = 2\\text{ m s}^{-2}$): $x_p = 0 + \\frac{1}{2}(2)t^2 = t^2$. (3) Equate: $t^2 = 50 + 10t \\Rightarrow t^2 - 10t - 50 = 0$. (4) Apply quadratic formula: $t = \\dfrac{10 \\pm \\sqrt{(-10)^2 - 4(1)(-50)}}{2} = \\dfrac{10 \\pm \\sqrt{300}}{2} = \\dfrac{10 \\pm 10\\sqrt{3}}{2}$. (5) Take the positive root: $t = 5 + 5\\sqrt{3}\\text{ s}$. Fast Method: Factor $\\sqrt{300} = 10\\sqrt{3}$ quickly. Trap Alert: Writing $+50$ instead of $-50$ makes the discriminant negative."
     },
     {
       "id": 45,
@@ -1157,7 +1157,7 @@
         "$19\\text{ m s}^{-1}$"
       ],
       "correct": 1,
-      "explanation": "Concept: Combine equal-distance harmonic mean inside equal-time arithmetic mean. Fast Method: 2nd half avg $= \\frac{2(20)(30)}{20+30} = 24\\text{ m s}^{-1}$; overall avg $= \\frac{10 + 24}{2} = 17\\text{ m s}^{-1}$. Trap Alert: Simple average $(10+20+30)/3 = 20\\text{ m s}^{-1}$ ignores the time weights."
+      "explanation": "Concept: Handle equal-distance segments with the **harmonic mean** first, then combine equal-time halves with the **arithmetic mean**. Steps: (1) In the second half of time, the two remaining distance halves are covered at $20$ and $30\\text{ m s}^{-1}$. Their average speed is $v_2 = \\dfrac{2(20)(30)}{20 + 30} = \\dfrac{1200}{50} = 24\\text{ m s}^{-1}$. (2) Now both halves of the *total time* have speeds $v_1 = 10\\text{ m s}^{-1}$ and $v_2 = 24\\text{ m s}^{-1}$. (3) Overall average speed $= \\dfrac{v_1 + v_2}{2} = \\dfrac{10 + 24}{2} = 17\\text{ m s}^{-1}$. Fast Method: Work from the inside segment outward. Trap Alert: Taking the naive 3-speed average $(10+20+30)/3 = 20\\text{ m s}^{-1}$ ignores the unequal time durations."
     },
     {
       "id": 46,
@@ -1182,7 +1182,7 @@
         "Inversely proportional to $\\sqrt{x}$"
       ],
       "correct": 2,
-      "explanation": "Concept: Square the relation to compare with $v^2 = 2ax$, or use $a = v\\,dv/dx$. Fast Method: $v^2 = \\alpha^2 x \\Rightarrow 2a = \\alpha^2 \\Rightarrow a = \\alpha^2/2$ (constant). Trap Alert: Differentiating $\\sqrt{x}$ carelessly gives $1/(2\\sqrt{x})$ (Option D)."
+      "explanation": "Concept: Use $a = v\\dfrac{dv}{dx}$ (or square both sides and compare to $v^2 = u^2 + 2ax$). Steps: (1) Given $v = \\alpha\\sqrt{x}$. (2) Square both sides: $v^2 = \\alpha^2 x$. (3) Compare directly with the constant-acceleration equation $v^2 = 0 + 2ax$. (4) Equate coefficients of $x$: $2a = \\alpha^2 \\Rightarrow a = \\dfrac{\\alpha^2}{2}$ (constant, independent of $x$ and $t$). Fast Method: Check via calculus: $a = (\\alpha\\sqrt{x})\\left(\\dfrac{\\alpha}{2\\sqrt{x}}\\right) = \\dfrac{\\alpha^2}{2}$ (the $\\sqrt{x}$ cancels!). Trap Alert: Differentiating $\\sqrt{x}$ alone without multiplying by $v$ gives $\\propto 1/\\sqrt{x}$ (Option D)."
     },
     {
       "id": 47,
@@ -1207,7 +1207,7 @@
         "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)"
       ],
       "correct": 3,
-      "explanation": "Concept: Differentiation = slope moving down ($x \\to v \\to a$); integration = area moving up ($a \\to v \\to x$). Fast Method: (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i). Trap Alert: Option A swaps area under $v$–$t$ (displacement) with area under $a$–$t$ (change in velocity)."
+      "explanation": "Concept: Along the chain $x \\xrightarrow{\\text{slope}} v \\xrightarrow{\\text{slope}} a$, moving *down* uses slope (differentiation) and moving *up* uses area (integration). Steps: (1) Slope of $x$–$t$ graph $= dx/dt =$ **Instantaneous velocity** → (a)-(iv). (2) Area under $v$–$t$ graph $= \\int v\\,dt =$ **Displacement** → (b)-(iii). (3) Slope of $v$–$t$ graph $= dv/dt =$ **Acceleration** → (c)-(ii). (4) Area under $a$–$t$ graph $= \\int a\\,dt =$ **Change in velocity** → (d)-(i). Fast Method: Only Option D lists (iv), (iii), (ii), (i). Trap Alert: Option A swaps displacement with change in velocity."
     },
     {
       "id": 48,
@@ -1232,7 +1232,7 @@
         "$1 : 3 : 7$"
       ],
       "correct": 0,
-      "explanation": "Concept: Galileo's law of odd numbers holds for **any** equal consecutive time intervals starting from rest. Fast Method: Distances end at $2, 4, 6\\text{ s} \\propto 1^2, 2^2, 3^2 = 1, 4, 9$. Differences: $1 : (4-1) : (9-4) = 1 : 3 : 5$. Trap Alert: $1 : 4 : 9$ is cumulative distance from $t=0$, not interval distance."
+      "explanation": "Concept: From rest with uniform acceleration, total distance $s = \\frac{1}{2}at^2 \\propto t^2$. Consecutive equal time intervals always follow Galileo's law of odd numbers. Steps: (1) Let $a = 2\\text{ m s}^{-2}$ for easy checking. (2) Cumulative distance at $t = 2, 4, 6\\text{ s}$: $s(2) = 4\\text{ m}$, $s(4) = 16\\text{ m}$, $s(6) = 36\\text{ m}$. (3) Distance in each $2\\text{ s}$ interval: 1st $= 4\\text{ m}$; 2nd $= 16 - 4 = 12\\text{ m}$; 3rd $= 36 - 16 = 20\\text{ m}$. (4) Ratio $= 4 : 12 : 20 = 1 : 3 : 5$. Fast Method: Any equal time block starting from rest gives $1 : 3 : 5 : 7 \\dots$. Trap Alert: $1 : 4 : 9$ is cumulative distance from $t = 0$, not interval-by-interval distance."
     },
     {
       "id": 49,
@@ -1257,7 +1257,7 @@
         "$2\\alpha \\beta v^3$"
       ],
       "correct": 1,
-      "explanation": "Concept: Differentiate with respect to $x$: $dt/dx = 1/v = 2\\alpha x + \\beta$. Fast Method: Differentiate again with respect to $t$: $-\\frac{1}{v^2}\\frac{dv}{dt} = 2\\alpha \\frac{dx}{dt} = 2\\alpha v \\Rightarrow a = -2\\alpha v^3$. Thus retardation $= 2\\alpha v^3$. Trap Alert: Missing the $dx/dt = v$ factor gives $2\\alpha v^2$ (Option C)."
+      "explanation": "Concept: Since $t$ is written as a function of $x$, differentiate first with respect to $x$ to get $1/v$, then differentiate with respect to $t$ using the chain rule. Steps: (1) Given $t = \\alpha x^2 + \\beta x$. (2) Differentiate w.r.t. $x$: $\\dfrac{dt}{dx} = 2\\alpha x + \\beta \\Rightarrow \\dfrac{1}{v} = 2\\alpha x + \\beta$. (3) Differentiate both sides w.r.t. $t$: $-\\dfrac{1}{v^2}\\dfrac{dv}{dt} = 2\\alpha\\dfrac{dx}{dt} = 2\\alpha v$. (4) Multiply both sides by $-v^2$: $a = \\dfrac{dv}{dt} = -2\\alpha v^3$. (5) Since the question asks for **retardation** (magnitude of deceleration), the answer is $2\\alpha v^3$. Fast Method: Memorize the standard relation $t = \\alpha x^2 + \\beta x \\Rightarrow a = -2\\alpha v^3$. Trap Alert: Dropping the $dx/dt = v$ factor gives $2\\alpha v^2$ (Option C)."
     },
     {
       "id": 50,
@@ -1282,7 +1282,7 @@
         "$4\\text{ s}$"
       ],
       "correct": 2,
-      "explanation": "Concept: Solve $15 = 20t - 5t^2$ for the two roots $t_1, t_2$. Fast Method: $t^2 - 4t + 3 = 0 \\Rightarrow t = 1\\text{ s}, 3\\text{ s}$; interval $\\Delta t = 3 - 1 = 2\\text{ s}$. Trap Alert: Reporting the larger root ($3\\text{ s}$) or total flight time ($4\\text{ s}$) instead of their difference."
+      "explanation": "Concept: A vertically thrown ball passes every height below its maximum height twice — once going up ($t_1$) and once coming down ($t_2$). Steps: (1) Take upward positive: $s = +15\\text{ m}$, $u = +20\\text{ m s}^{-1}$, $a = -10\\text{ m s}^{-2}$. (2) Substitute into $s = ut + \\frac{1}{2}at^2$: $15 = 20t - 5t^2$. (3) Rearrange and divide by $5$: $t^2 - 4t + 3 = 0 \\Rightarrow (t - 1)(t - 3) = 0$. (4) The two crossing times are $t_1 = 1\\text{ s}$ and $t_2 = 3\\text{ s}$. (5) Time interval between crossings: $\\Delta t = t_2 - t_1 = 3 - 1 = 2\\text{ s}$. Fast Method: Difference of quadratic roots $\\Delta t = \\sqrt{b^2 - 4ac}/a = \\sqrt{16-12}/1 = 2\\text{ s}$. Trap Alert: Choosing $3\\text{ s}$ gives the second crossing time, not the interval between the two."
     }
   ]
 }
