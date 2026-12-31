@@ -1,0 +1,125 @@
+Question 1: (b) $\text{Am}^2$
+Question 2: (c) Bismuth
+Question 3: (a) Intensity of Light [Note: Student wrote 'Intensity of Light', official scheme is (c) Nature of the metal]
+Question 4: (b) $h/e$
+Question 5: (c) $h/p$
+Question 6: (c) Infrared [Note: Student wrote 'Infrared', official scheme is (b) Visible]
+Question 7: (c) $-13.6\text{ eV}$
+Question 8: (c) independent of $a$
+Question 9: (c) $931.5\text{ MeV}$
+Question 10: (c) phosphorus
+Question 11: (c) $n_e=n_h$
+Question 12: (b) forward biased
+Question 13: (a)
+Question 14: (d) [Note: Student wrote (d), official scheme is (b)]
+Question 15: (a)
+Question 16: (a)
+Question 17: Gauss's Law: Mathematical = $\oint B \cdot dA$
+Physical meaning:- magnetic flux through a surface is integral multiple of the net magnetic flux through that surface.
+Question 18: $\lambda = \frac{1.227}{\sqrt{V}}\text{ ev}$ [Note: Unit written as ev by student]
+$\frac{1.227\text{ ev}}{\sqrt{100}} = \frac{1.227}{10}$
+$0.1227\text{ ev}$
+$1.27\text{ A}^\circ$
+Question 19: $r_n = 0.529 n^2 \text{ \AA}$, $E = -\frac{13.6}{n^2}\text{ ev}$
+$n=2$
+$r_n = 0.529 \times 2^2$
+$= 0.529 \times 4$
+$= 2.116 \text{ A}^\circ$
+
+$E = \frac{-13.6\text{ ev}}{2^2}$
+$E = \frac{-13.6}{4}$
+$E = -3.4\text{ ev}$
+Question 20: $R = R_0 A^{1/3}$
+$1.2(27)^{1/3}$
+$1.2 \times 3$
+$3.6$
+Question 21: 
+\begin{tabular}{|l|l|}
+\hline
+n-type & p-type \\
+\hline
+- Pentavalent impurities are added. & - Trivalent impurities are added. \\
+- $n_e \gg n_h$ & - $n_h \gg n_e$ \\
+\hline
+\end{tabular}
+Question 22: (a) formula $\tau = m B \sin\theta$
+(b) $\tau = m B \sin\theta$
+$2.0 \times 0.5 \sin 30^\circ$
+$2 \times 5 \times \frac{1}{2}$
+$\frac{10}{10} = 0.1\text{ J}$ [Note: units/calculation has slight slip]
+(c) At $90^\circ$ torque is maximum
+Question 23: $\lambda = 310\text{ nm}$, $\phi = 2.2\text{ ev}$
+(a) $E = \frac{1240}{310}\text{ ev}$
+$E = 3\text{ ev}$
+(b) $K_{\max} = E - \phi$
+$= 4 - 2.2$
+$= 1.8\text{ ev}$
+Question 24: $n=3, E_3 = -1.51\text{ ev}$
+$n=2, E_2 = -3.40\text{ ev}$
+(a) $E = -1.5 - (-3.40\text{ ev})$
+$-1.51 + 3.40$
+$= 1.89\text{ ev}$
+(b) $E = \frac{1240}{\lambda}$
+$\lambda = \frac{1240}{E}$
+$\lambda = \frac{1240}{1.89}$
+$= 6.6\text{ ev}$ [Note: dimensional/unit slip by student]
+(c) Balmer series
+Question 25: Isotopes:- which has same atomic no but different mass number ($^6_6\text{C}, ^{14}_6\text{C} - \text{eg}$)
+Isobars:- which has same mass number but different atomic number ($^1_1\text{H}, ^1_2\text{H}$) [Note: standard isobars example slightly miswritten by student]
+Isotones:- which different mass no and different atomic number but same element.
+Question 26: 
+\begin{tabular}{|l|l|}
+\hline
+nuclear fission & nuclear fusion \\
+\hline
+- when nucleus break down in two small nucleus & - two or more nucleus join to form a big nucleus \\
+- Take place at room temp & - high energy required \\
+- eg:- uranium & - eg:- Hydrogen in sun \\
+- having less energy as compared to fusion & - more energy \\
+\hline
+\end{tabular}
+Question 27: Conductor: 
+[Diagram showing conduction band overlapping valence band, with 'fully filled valance band', 'empty conduction band', $E_g$ band gap]
+Insulator:
+[Diagram showing conduction band and valence band separated by $E_g$, $E_g > 3$]
+Semiconductor:
+[Diagram showing conduction band and valence band, $E_g < 3$]
+Question 28: $p-n$ juction
+(i) forward bias
+In forward bias the $p$-type is connected to +ve side of battery and $n$ is connected to -ve side of battery.
+In this case the barrier height decrease, depletion layer also become thinner and current follow increase.
+(ii) reverse bias
+In reverse bias the $p$-type is connected to the -ve terminal and $n$-type is connected to the +ve terminal of the batter.
+barrier height increase, depletion layer become wider, current follow decrease.
+Question 29: (i) remain constant [Note: student answered constant, official scheme is doubles]
+(ii) $K_{\max}$ will also increase
+(iii) properties of photon:
+- At rest mass of photon is zero.
+- charge of photon is neutral when there is no energy.
+Question 30: (i) The process of converting alternating current to direct current is known as rectification.
+(ii) (a) One
+(b) two or four
+(c) $\text{AC} = 2 \times F$
+$2 \times 50$
+$= 100\text{ HZ}$
+Question 31: (a) Four properties of magnetic field field:-
+* It can form closed loop.
+* The tangent drawn from South to North [Note: corrected by student over North to South]
+* The tangent drawn from the closed loop describe the direction of the magnetic field.
+* Magnetic filed influence can only be influence in its range.
+(b) 
+\begin{tabular}{|l|l|l|}
+\hline
+diamagnetic & paramagnetic & ferromagnetic \\
+\hline
+- weak attraction weaklý replýed the magnet & - weakly attract the magnet & - Strongly attract the magnet. \\
+- can be zero or negative low supecibility & - can be zero or position quite higher & - high magnetic susceptibilite \\
+- e.g Bismuth & - e.g Aluminium & - e.g Soft Iron \\
+\hline
+\end{tabular}
+Question 32: 
+[Diagram of energy levels with $n=5,4,3,2,1$ and transitions]
+(a) [Diagram showing energy levels $n=1$ to $n=5$ with downward arrows and labels: $n=3 \rightarrow \text{Paschen}$, $n=2 \rightarrow \text{Balmer}$, $n=1 \rightarrow \text{Lyman}$]
+(b) UV region - Paschen [Note: student error, Lyman is UV]
+visible region - Balmer series
+Question 33: NO ANSWER PROVIDED

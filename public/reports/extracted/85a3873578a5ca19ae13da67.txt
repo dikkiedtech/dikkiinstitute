@@ -1,0 +1,119 @@
+Question 1: (b)
+Question 2: (c)
+Question 3: (c)
+Question 4: (b)
+Question 5: (c)
+Question 6: (b)
+Question 7: (b)
+Question 8: (c)
+Question 9: (c)
+Question 10: (c)
+Question 11: (c)
+Question 12: (b)
+Question 13: (a)
+Question 14: (b)
+Question 15: (a)
+Question 16: (a)
+Question 17: NO ANSWER PROVIDED
+Question 18: (b) Threshold Frequency ($\nu_0$)
+The minimum frequency at which the electron moves outwards from the surface of metal plate is called threshold frequency.
+$\phi = h\nu_0$
+$$\nu_0 = \frac{\phi}{h}$$
+
+Stopping Potential ($V_0$)
+It is the $-Ve$ potential at which it resists to the electron coming at the maximum speed to the collector plate.
+Question 19: ($r_n = 0.529n^2\,\text{\AA}$, $E_n = \frac{-13.6}{n^2}\,\text{eV}$)
+$r_n = 0.529 \times 2^2$
+$= 0.529 \times 4$
+$= 2.116\,\text{\AA}$
+
+$E_n = \frac{-13.6}{n^2}\,\text{eV}$
+
+$E_n = \frac{-13.6}{(2)^2}\,\text{eV}$
+
+$E_n = \frac{-13.6}{4} = (-2.7\,\text{eV})\,\text{Ans}$  *(Note: student calculation shows -2.7 eV due to arithmetic slip)*
+Question 20: NO ANSWER PROVIDED
+Question 21: 
+[n-type] | [p-type]
+(i) It is consists of pentavalent impurity such as Phosphorus | (i) It consists of trivalent impurity such as (silicon) *(Note: silicon written incorrectly as trivalent in student paper)*
+(ii) In n-type semiconductor number of electrons is greater than number of holes | (ii) In p-type semiconductor number of holes is greater than number of electrons
+Question 22: 
+$M = 2.0\,\text{T}^{-1}$, $\theta = 30^\circ$, $B = 0.5\,\text{T}$
+(a) $\vec{\tau} = \vec{M} \times \vec{B}$ origin magnitude
+$\tau = mB\sin\theta$
+(b) $\tau = 2.0 \times 0.5 \times \sin 30^\circ = 1 \times 0.5 = 0.5\,\text{Nm}$
+(c) Angle for non torque = $90^\circ$ *(Note: student wrote non torque instead of maximum torque)*
+Question 23: (a) $\lambda = 310\,\text{nm}$, $\phi_0 = 2.2\,\text{eV}$
+$E = \frac{1240}{\lambda(\text{nm})}\,\text{eV}$
+$E = \frac{12\tilde{4}0^4}{3\tilde{1}0^1}$, $E = 4\,\text{eV}\,\text{Ans}$
+
+(b) $K_{\max} = \dots$
+$E = \phi + K\cdot E$ (Einstein photoelectric equation)
+$K\cdot E = E - \phi$
+$K\cdot E = 4 - 2.2$
+$= 1.8\,\text{eV}\,\text{Ans}$
+Question 24: $n=3$ ($E_3 = -1.51\,\text{eV}$), $n=2$ ($E_2 = -3.40\,\text{eV}$)
+(a) $\Delta E = \frac{-13.6}{n^2}\,\text{eV}$
+$\Delta E = E_3 - E_2$
+$\Delta E = -1.51 - (-3.40)$
+$\Delta E = -1.51 + 3.40$
+$= (2.89\,\text{eV})$
+(b) Balmer series *(Note: written on page 4)*
+(b) $\lambda = \frac{1240}{E}$
+$\lambda = \frac{1240}{2.89}^{40.9}$
+$\lambda = 40.9\,\text{m}\,\text{Ans}$ *(Note: student wrote m instead of nm)*
+Question 25: NO ANSWER PROVIDED
+Question 26: 
+[Nuclear fission] | [Nuclear fusion]
+$\star$ A heavy nucleus splits into two higher nucleus | $\star$ Two or more light nuclei combine to form nucleon.
+$\star$ Occurs at room temperature | $\star$ Occurs at high temperature
+Question 27: [Energy band diagram of Conductor]
+[Conduction band: $e^- e^- e^- e^- e^-$]
+[Valence band: $e^- e^- e^- e^- e^-$]
+The gap b/w Conduction band and Valence band in conductor is very small. There electron can easily move from Valence band to Conduction band.
+
+[Energy band diagram of insulator]
+[Conduction band]
+(Vertical double-headed arrows crossing large gap)
+[Valence band]
+The gap b/w Valence band & Conduction band is too much. Electron cannot move from Conduction band to Valence band. They need a lot of high energy to move an electron.
+
+[Energy gap of semiconductor]
+[Conduction band]
+(Vertical double-headed arrows crossing small gap)
+[Valence band]
+The gap b/w Conduction band and Valence band is placed at a very minimum gap so the electron can easily move from Valence to Conduction in a very less amount of energy.
+Question 28: P-n Junction
+(a) {forward bias}
+When electrons moves from 'n' to 'p' and now holes moves from 'p' to 'n' the layer b/w p-n junction is formed this layer is known as depletion layer or depletion region.
+$\rightarrow$ Current flow in forward bias is too high.
+$\rightarrow$ Depletion layer is very small.
+$\rightarrow$ Barrier height is too small.
+
+(b) Reverse bias
+$\rightarrow$ Current flow in reverse bias is too low.
+$\rightarrow$ Depletion layer is very big / large.
+$\rightarrow$ Barrier height is too big.
+Question 29: (i) When intensity of incident light is doubled then photoelectric current is also doubled.
+intensity of light $\propto$ Photoelectric current
+(ii) When the frequency of incident light is increased the maximum Kinetic energy is also increased
+(iii) 
+(a) Photons having rest mass zero
+(b) Photons are electrically neutral
+(c) Photons having energy equal to $E = h\nu$
+Question 30: (i) Rectification is the process when we converts the AC to DC.
+(ii) Half-wave rectifier contains only one diode
+Full wave rectifier contains two diode
+(iii) Output ripple frequency of full wave rectifier
+$= 2 \times 50\text{Hz} = 100\text{Hz}$
+Question 31: NO ANSWER PROVIDED
+Question 32: [Bohr's Postulates]
+(a)
+(i) The electron revolve around the nucleus in a fixed energy orbits they do not radiate their energy while revolving in circular loop.
+(ii) $E = \frac{n h}{2\pi}$ *(Note: formula for angular momentum $L$ written as $E$)*
+(iii) NO ANSWER PROVIDED
+
+(b) (Limitations of Bohr's Model)
+$\star$ They only talk about the hydrogen like atom.
+$\star$ They failed to explain the discovery of other atoms.
+Question 33: NO ANSWER PROVIDED

@@ -1,0 +1,146 @@
+Question 1: (b)
+Question 2: (c)
+Question 3: (c)
+Question 4: (b)
+Question 5: (C)
+Question 6: (b)
+Question 7: (b)
+Question 8: (c)
+Question 9: (C)
+Question 10: (C)
+Question 11: (C)
+Question 12: (C)
+Question 13: (A)
+Question 14: (B)
+Question 15: (A)
+Question 16: (A)
+Question 17: Gauss law for Magnetism :-
+This law states that the line integral of magnetic field is equal to $\frac{1}{\varepsilon_0}$ times the total net enclosed.
+Mathematical form:-
+$\oint \vec{B} \cdot d\vec{l} = \frac{1}{\varepsilon_0} \times$
+Question 18: Threshold frequency :- The minimum frequency required for an electron to escape from the metal surface is called threshold frequency. It is denoted by $\nu_0$.
+
+Stopping potential :- The negative potential to stop the frequency.
+- Denoted by $V_0$.
+Question 19: Given $n = 2$ orbit
+$r_n \Rightarrow 0.0529 n^2 \text{ A}^0$
+$r_2 \Rightarrow 0.0529 \times 4 \text{ A}^0$
+$\Rightarrow 0.2116 \text{ A}^0 \text{ ans}$
+
+$E_n \Rightarrow \frac{-13.6}{n^2} \text{ eV}$
+
+$E_2 \Rightarrow \frac{-13.6}{4} \text{ eV}$
+$\Rightarrow -3.4 \text{ eV} \text{ ans}$
+Question 20: Given $R = R_0 (A)^{1/3}$
+${}_{13}^{27}\text{Al} \quad A = 27$
+Now,
+$R = 1.2 (27)^{1/3} \text{ fm}$
+$R \Rightarrow 1.2 \times 3 \text{ fm}$
+$R \Rightarrow 3.6 \text{ fm} \text{ Ans}$
+Question 21: 
+| n-type | p-type |
+|---|---|
+| (i) when a pentavalent impurity is added to pure semiconductor it is known as n-type. | (i) when a trivalent impurity is added to a pure semiconductor it is known as p-type. |
+| (ii) Electrons are majority carriers | (ii) Holes are majority carriers. |
+| (iii) Holes are minority carriers | (iii) Electrons are minority carriers. |
+
+Section - C
+Question 22: (a) Formula for torque :-
+$\tau = m B \sin\theta$
+(b) $\tau = 2.0 \times 0.5 \times \frac{1}{2}$
+$\tau = 0.5 \text{ J}$
+(c) At $\theta = 90^\circ$ the torque is maximum.
+$\therefore \tau = +MB$
+Question 23: Given :-
+$\lambda = 310 \text{ nm}$
+$\phi_0 = 2.2 \text{ eV}$
+Now, $E = \frac{1240 \text{ eV}}{\lambda (\text{nm})}$
+$\Rightarrow \frac{1240}{310} \text{ eV}$
+$\Rightarrow 4 \text{ eV}$
+
+(b) $K_{\max} = \frac{hc}{\lambda} - \phi_0$
+$\Rightarrow \frac{6.626 \times 10^{-34} \times 3 \times 10^8}{310 \times 10^{-9}}$
+$K_{\max} = 4 \text{ eV} - 2.2 \text{ eV}$
+$K_{\max} \Rightarrow 1.8 \text{ eV} \text{ Ans}$
+Question 24: Given :- $E_3 = -1.51 \text{ eV}$, $E_2 = -3.40 \text{ eV}$
+(a) $\Delta E = |E_3 - E_2|$
+$\Rightarrow |-1.51 + 3.40|$
+$\Rightarrow 1.89 \text{ eV}$
+(b) $\lambda = \frac{1240 \text{ eV}}{1.89}$
+(c) It belongs to Balmer series.
+Question 25: Isotopes:- The elements having same atomic number but different mass no. is called isotopes.
+E.g:- Protium, Deuterium and Tritium.
+${}^1_1\text{He}$ ${}^2_1\text{He}$ ${}^3_1\text{He}$ *(Note: Student wrote He for hydrogen isotopes)*
+Isobars:- The elements having same mass no. but diff. atomic no. is called isobars.
+E.g:- ${}^{40}_{19}\text{K}$, ${}^{40}_{18}\text{Ar}$, ${}^{40}_{20}\text{Ca}$
+Argon & potassium and calcium.
+Isotones:- The elements having same no. of neutrons is called isotones.
+Question 26: 
+| Nuclear Fission | Nuclear Fusion |
+|---|---|
+| 1- Fission of heavy nuclei | 1- For light nuclei. |
+Question 27: 
+- For Conductors :- Valence band conduction band overlap.
+- Band gap = 0
+*(Includes diagram showing overlapping conduction and valence bands)*
+
+- For Insulators :- Band gap is very high in insulators.
+*(Includes diagram showing conduction band and valence band with a large band gap)*
+Question 28: *(continued from page 8)*
+- for semiconductors :- there are some small band gap.
+*(Includes diagram showing conduction band and valence band with a small band gap)*
+
+(a) Forward Bias :-
+-> When P-side is connected to the positive terminal of battery and n-side is connected to the negative terminal then it is said to be in forward bias.
+(i) Depletion layer becomes thinner.
+(ii) Barrier potential decreases.
+(iii) Resistance of diode becomes very low.
+(iv) Very high current flows.
+*(Includes circuit diagram of forward biased p-n junction)*
+Question 29: (b) Reverse Bias :-
+-> When p-side is connected to the -ve terminal of the battery and n-side is connected to the +ve terminal of the battery then it is said to be in reverse biased.
+Important points :-
+1. Depletion layer becomes wider.
+2. Barrier potential increases.
+3. Resistance of Diode becomes very high.
+4. Very small amount of reverse current flows.
+*(Includes circuit diagram of reverse biased p-n junction)*
+Question 30: Section - D
+(i) Photoelectric current increases.
+(ii) $K_{\max}$ becomes +ve as frequency of incident light increases.
+(iii) (i) Photons emits light.
+(ii) It has energy $E = h\nu$.
+Question 31: (i) Rectification :- The process of converting of AC into DC using the unidirectional conducting property of a p-n junction.
+(ii) (a) half wave rectifier has one diode.
+(b) full wave rectifier has two diodes.
+(iii) Input AC : 50 Hz
+Output $\rightarrow 2 \times 50$
+$\Rightarrow 100 \text{ Hz}$
+Question 32: Section - E
+Postulates of Bohr's model :-
+1. An atom consists of small heavily positively charged nucleus.
+2. The electrons revolves around the nucleus in a circular path called orbit.
+3. The angular momentum is given by :-
+$L \Rightarrow mvr = \frac{nh}{2\pi}$
+4. Each electron has definite Energy, $E = \frac{-13.6 Z^2}{n^2} \text{ eV}$
+5. Energy of an electron never changes.
+Limitations :- 1. It could not explain the Zeeman effect.
+2. It failed to explain the Stark effect.
+3. It violates the Heisenberg's uncertainty principle.
+Question 33: (a) Properties of magnetic field lines.
+1. Magnetic field lines start from north pole and ends at south pole.
+2. Magnetic field lines never intersect each other.
+3. If magnetic field lines intersect there would be two dim$^n$ at the point of intersection which is not possible.
+Or
+(b) Magnetisation :- It is the ratio of magnetic moment and volume.
+$M = \frac{M.M}{V}$
+Magnetic Susceptibility ($\chi$) :- It is the ratio of magnetisation (M) to magnetic field (H)
+$\chi = \frac{M}{H}$
+Question 34: Section - C
+*(Duplicates section header and question 26 response from earlier)*
+Nuclear Fission. | Nuclear Fusion.
+1- Fission of heavy nuclei | 1- For light nuclei.
+
+Section - D
+*(Duplicates question number 33)*
+*(Includes a hand-drawn Binding Energy per nucleon vs mass number curve labelled with H, F, and Ur)*

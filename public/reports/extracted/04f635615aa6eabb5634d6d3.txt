@@ -1,0 +1,111 @@
+Question 1: (d)
+Question 2: (c)
+Question 3: (A)
+Question 4: (d)
+Question 5: (C)
+Question 6: (d)
+Question 7: (b)
+Question 8: (b)
+Question 9: <strike>(a)</strike> (C)
+Question 10: (C)
+Question 11: (A)
+Question 12: (b)
+Question 13: (A)
+Question 14: (A)
+Question 15: (A)
+Question 16: (A)
+Question 17: Gauss Law of magnetism -> It states that the magnetic flux of a magnetic field around any closed loop is always zero (0). The monopole of magnetic substances or magnets can't be possible as two poles north & south remains always same doesn't matter we cut it in <strike>two</strike> vertical or horizontally. Only the poles become weaker in some cases. Ans
+Question 18: de-broglie wavelength (In A) Threshhold frequency -) It is the minimum frequency in which photoelectric effect can occur without it or lower then it photoelectric emission / effect can't be possible
+
+stopping potential :- It is the potential to stop the further photoelectric emission 
+Ans
+Question 19: given (<math><msub><mrow><mi>r</mi></mrow><mrow><mi>n</mi></mrow></msub><mo>=</mo><mn>0</mn><mo>.</mo><mn>529</mn><msup><mrow><mi>n</mi></mrow><mrow><mn>2</mn></mrow></msup><mi mathvariant="math">&#x212b;</mi><mo>,</mo><msub><mrow><mi>E</mi></mrow><mrow><mi>n</mi></mrow></msub><mo>=</mo><mfrac><mrow><mo>-</mo><mn>13</mn><mo>.</mo><mn>6</mn><mi>&nbsp;</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">V</mi></mrow><mrow><msup><mrow><mi>n</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math>)
+we have to calculate the radius & energy of the $n=2$ orbit
+<math><msub><mrow><mi>E</mi></mrow><mrow><mi>n</mi></mrow></msub><mo>=</mo><mo>)</mo><mfrac><mrow><mo>-</mo><mn>13</mn><mo>.</mo><mn>6</mn><mi>&nbsp;</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">V</mi></mrow><mrow><mo>(</mo><mn>2</mn><msup><mrow><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mo>)</mo><mfrac><mrow><mo>-</mo><mn>13</mn><mo>.</mo><mn>6</mn><mi>&nbsp;</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">V</mi></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mo>-</mo><mn>3</mn><mo>.</mo><mn>4</mn><mi>&nbsp;</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">V</mi></math>
+
+<math><mn>0</mn><mo>.</mo><mn>529</mn><mo>&#xd7;</mo><mo>-</mo><mn>3</mn><mo>.</mo><mn>4</mn><mo>=</mo><mo>)</mo><mfrac><mrow><mn>529</mn></mrow><mrow><mn>1000</mn></mrow></mfrac><mo>&#xd7;</mo><mfrac><mrow><mo>-</mo><mn>34</mn></mrow><mrow><mn>10</mn></mrow></mfrac><mo>=</mo><mo>)</mo><mo>-</mo><mn>1</mn><mo>.</mo><mn>7986</mn><msup><mrow><mi>n</mi></mrow><mrow><mn>2</mn></mrow></msup><mi mathvariant="normal">&#x212b;</mi></math>
+Ans
+Question 20: nuclear radius => 3.6 fermi of <math><msubsup><mrow><mi>&nbsp;</mi></mrow><mrow><mn>13</mn></mrow><mrow><mn>27</mn></mrow></msubsup><mi mathvariant="normal">A</mi><mi mathvariant="normal">l</mi></math>
+by formula $R = R_0 A^{1/3}$
+$R_0 = \text{constant which has a value of } 1.2\text{ fermi}$
+It is fully correct H.P
+Answer
+Question 21: n-type semiconductors :-
+1) These are the semiconductors which have more electrons as compare to holes.
+2) Type of dopants :- Pantavalent dopants like arsenic.
+3) They have high mobility as compare to p-type
+
+p-type semiconductors :-
+1) These are the semiconductors which have more holes as compare to electrons.
+2) Type of dopants :- Trivalent or Tetravalent dopants like boron.
+3) They have <strike>low</strike> <low>low mobility as compare to n-type</low>
+Question 22: (a) $\tau = B \cdot m \cos\theta$
+(b) $\tau = - B \cdot m$
+$= -0.5\text{ T} \times 0.0\text{ J T}^{-1}$
+$= -10\text{ J T}$
+(c) $-B \cdot m \cos\theta$
+Answer.
+Question 23: We know that $E = \frac{1240\text{ eV}}{\lambda (\text{nm})}$
+Given wavelength of light $\rightarrow 310\text{ nm}$
+<math><mi>&#x3bb;</mi><mo>=</mo><mn>310</mn><mi>&nbsp;</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">m</mi></math>
+<math><mi>E</mi><mo>=</mo><mfrac><mrow><mi>h</mi><mi>c</mi></mrow><mrow><mi>&#x3bb;</mi></mrow></mfrac><mo>=</mo><mo>)</mo><mfrac><mrow><mn>6</mn><mo>.</mo><mn>63</mn><mo>&#xd7;</mo><mn>1</mn><msup><mrow><mn>0</mn></mrow><mrow><mo>-</mo><mn>34</mn></mrow></msup><mo>&#xd7;</mo><mn>3</mn><mo>&#xd7;</mo><mn>1</mn><msup><mrow><mn>0</mn></mrow><mrow><mn>8</mn></mrow></msup></mrow><mrow><mn>310</mn><mi>&nbsp;</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">m</mi></mrow></mfrac></math>
+<math><mo>=</mo><mo>)</mo><mfrac><mrow><mn>663</mn><mo>&#xd7;</mo><mn>1</mn><msup><mrow><mn>0</mn></mrow><mrow><mo>-</mo><mn>26</mn></mrow></msup></mrow><mrow><mn>100</mn></mrow></mfrac><mo>&#xd7;</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>310</mn></mrow></mfrac></math>
+<math><mo>=</mo><mo>)</mo><mfrac><mrow><mn>1989</mn><mo>&#xd7;</mo><mn>1</mn><msup><mrow><mn>0</mn></mrow><mrow><mo>-</mo><mn>26</mn></mrow></msup></mrow><mrow><mn>31000</mn></mrow></mfrac></math> Ans
+
+(a) kinetic energy
+<math><mo>=</mo><mo>)</mo><mn>2</mn><mo>&#xd7;</mo><mn>4</mn><mo>=</mo><mn>8</mn></math> <strike><math><mi mathvariant="normal">o</mi><mi mathvariant="normal">r</mi><mfrac><mrow><mn>2</mn><mo>&#xd7;</mo><mn>1989</mn><mo>&#xd7;</mo><mn>1</mn><msup><mrow><mn>0</mn></mrow><mrow><mo>-</mo><mn>26</mn></mrow></msup></mrow><mrow><mn>31000</mn></mrow></mfrac></math></strike>
+Question 24: (c) Balmer
+(b) wavelength $(\lambda) = \frac{1240}{E}$
+(A) $E = \frac{hc}{\lambda} \text{ or } E, \frac{1240}{\lambda}$
+(B) $\lambda = \frac{1240}{E}$
+Ans
+Question 25: Isotopes :- In this same atm
+25. Isotopes :- In this same atomic no & different mass no. can be seen.
+2) Isobars :- In this same mass no & different atomic no. can be seen.
+3) Isotones :- In this same no. of neutrons can be seen.
+Answer
+Question 26: nuclear fusion :- It is the fusion of neutron & proton to make a very hard nucleus. fusion of nucleon => strong nucleus.
+2) nuclear fission :- It is the fission & breakdown of a nucleus into neutron & proton after getting hit by external properties or nucleons.
+Question 27: conductors :- [Diagram showing Energy level vs C.B (conduction band), Band gap = 0, V.B (valance band) with electrons jumping between bands]
+electrons can easily jump into C.B through valence band.
+Semi-conductors :- [Diagram showing Energy level vs C.B, Band gap $E_g \le 3.00$, V.B with electrons]
+Small band gap is it here but $e^-$ can jump easily.
+Insulators :- [Diagram showing Energy level vs C.B, Band gap $E_g > 3.00$, V.B with electrons]
+Band gap :- A band gap is a gap between V.B & C.B
+It attains the maximum band gap $e^-$ can't jump from V.B to C.B
+Question 28: (A) According to Forward Bias :-
+1) P-n junction behaves under forward bias in terms of barrier potential/height or depletion region & current flow.
+i) barrier potential or height :- It gets thinner & get reduced as there is no repulsion but only attraction between the holes with -ve terminal & electrons with +ve terminal.
+ii) depletion layer or width :- It gets also reduced & thin as attraction occurs between the carriers & terminals.
+iii) current flow :- When the depletion layer gets reduced between the n-type & p-type current starts to flow between them.
+
+(b) Reverse biasing :-
+i) barrier potential/height :- It gets increasing in reverse biasing, as repulsion occurs between the holes & +ve terminal of the battery & electrons & -ve terminal of the battery.
+ii) depletion layer width :- It will also get wider & bigger due to repulsion between the carriers & terminal.
+iii) current flow :- Only minimal flow of current called minimal reverse saturation current. minimal only
+Question 29: Sec - Q
+Q29 i) It will also get double
+ii) It will get doubled
+iii) formula = <math><mfrac><mrow><mi>E</mi><mi>c</mi></mrow><mrow><mi>&#x3bb;</mi></mrow></mfrac></math>
+Answer
+Question 30: (30) i) rectification :- when a rectifier converts AC current into DC current, it rectifies the current <strike>do change</strike> to change it into DC.
+ii) (a) There are 2 diodes
+(b) There are 2 diodes
+(iii) It will get doubled (<math><mn>2</mn><mo>&#xd7;</mo></math>) 100 hz
+Question 31: Sec - E
+(31) a) 4 magnetic field lines property :-
+1) They never intersect
+2) They begin from N to S outside & S to N inside of a magnet
+3) They are parallel to each other
+4) They move in circular path
+
+(b) Diamagnetic substances :- :) They repel from external magnetic field (they do repulsion)
+ii) Magnetic susceptibility :- always lower & negative in nature
+iii) E.g. -> Water, Bismuth etc
+Paramagnetic substances :- 1) They get weakly attracted from external magnetic field
+ii) Magnetic susceptibility :- in positive but lower as compare to ferromagnetic.
+iii) E.g. -> oxygen.
+Ferromagnetic substances :- 1) They get strongly attracted from external magnetic field
+ii) Magnetic susceptibility :- Always positive but always higher
+iii) E.g. -> Iron, nickel etc
+Question 32: (32) b) i) Do not prove ray scattering

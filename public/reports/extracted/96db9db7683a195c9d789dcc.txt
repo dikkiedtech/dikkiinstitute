@@ -1,0 +1,45 @@
+Question 1: option B
+Question 2: option C
+Question 3: ~~option A~~ option C
+Question 4: option B
+Question 5: ~~option B~~ option C
+Question 6: option B
+Question 7: option B
+Question 8: option C
+Question 9: option C
+Question 10: option C
+Question 11: option C
+Question 12: option B
+Question 13: option A\n-> Both A and R are true and R is the correct explanation of A.
+Question 14: option B\n-> Both A and R are true but R is not the correct explanation of A.
+Question 15: option A\n-> Both A and R are true and R is the correct explanation of A.
+Question 16: option A\n-> Both A and R are true and R is the correct explanation of A.
+Question 17: Gauss law\n$\oint \vec{B} \cdot d\vec{A} = 0$\nthe net magnetic flux through any closed surface is always zero. Implies that isolated magnetic monopoles not exist. Magnetic poles always exist in north-south pair.
+Question 18: Accelerating potential $V = 100\text{V}$.\n$\lambda = \frac{12.27}{\sqrt{V}} \text{ \AA}$\n- calculation\n$\lambda = \frac{12.27}{\sqrt{100}} = \frac{12.27}{10} = \cancel{\text{calculation}}\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }\text{ }$\n$= 1.227\text{ \AA}$
+Question 19: Given\n$r_0 = 0.529\text{ \AA}$, $E_n = \frac{-13.6}{n^2}\text{ eV}$, $n=2$\n- Radius\n$r_n = r_1 \cdot n^2 \implies n^2 = 0.529 \times 2^2$\n$\phantom{r_n = r_1 \cdot n^2} = 0.529 \times 4$\n$\phantom{r_n = r_1 \cdot n^2} = 2.116\text{ \AA}$\n- Energy\n$E_2 = \frac{-13.6}{2^2} = \frac{-13.6}{4} = -3.4\text{ eV}$
+Question 20: Mass number $A=27$, $R_0 = 1.2\text{ fm}$\n$R = R_0 A^{1/3}$\n$R = 1.2 \times (27)^{1/3} = 1.2 \times 3 = 3.6\text{ fm}$
+Question 21: \begin{tabular}{c|c}
+N-type & P-type \\
+\hline
+- Pentavalent impurity & - Trivalent impurity \\
+- eg - phosphorus, Arsenic & - eg - Boron, Aluminium \\
+- electron ($n_e \gg n_h$) & - electron ($n_h \gg n_e$)
+\end{tabular}
+Question 22: Given $M = 2.0\text{ J T}^{-1}$, $\theta = 30^\circ$, $B = 0.5\text{ T}$\n- formula\na) $\vec{\tau} = \vec{M} \times \vec{B}$\n$\tau = \cancel{MB \sin Q}\text{ }MB \sin\theta$\nb) $\tau = 2.0 \times 0.5 \times \sin 30^\circ = 1.0 \times 0.5 = 0.5\text{ Nm}$\nc) Angle for maximum torque = $\theta = 90^\circ$\n$\sin 90^\circ = 1$
+Question 23: Given $\lambda = 310\text{ nm}$, $\Phi_0 = 2.2\text{ eV}$\na) Energy of each incident photon\n$E = \frac{1240}{\lambda(\text{nm})} = \frac{1240}{310} = 4.0\text{ eV}$\nb) Maximum kinetic energy -\n$K_{\max} = E - \Phi_0 = 4.0\text{ eV} - 2.2\text{ eV} = 1.8\text{ eV}$
+Question 24: Given $E_3 = -1.51\text{ eV}$, $E_2 = -3.40\text{ eV}$\na) Energy of the emitted photon\n$E = E_3 - E_2 = -1.51 - (-3.40) = 1.89\text{ eV}$\nb) Wavelength\n$\lambda = \frac{1240}{E} = \frac{1240}{1.89} \approx 656.08\text{ nm}$\nc) Spectral series = Balmer series
+Question 25: Given $\Delta m = 0.03\text{ u}$, $1\text{ u} = 931.5\text{ MeV}$\nMass number = 4\na) Total binding energy\n$\text{BE} = \Delta m \times 931.5\text{ MeV} = 0.03 \times 931.5 = 27.945\text{ MeV}$\nb) Binding energy per nucleon -\n$\text{BE per nucleon} = \frac{\text{total BE}}{A} = \frac{27.945}{4} = 6.986\text{ MeV}$
+Question 26: \begin{tabular}{l|l}
+Nuclear fission & Nuclear fusion \\
+\hline
+- A heavy nucleus splits into two or more lighter nuclei. & - Two or more light nuclei combine to form a heavy nucleus. \\
+- Occurs at room temperature upon neutron bombardment. & - Require extremely high temperature and pressure. \\
+- less energy released per unit mass compared to fusion. & - much higher energy released per unit mass.
+\end{tabular}
+Question 27: NO ANSWER PROVIDED
+Question 28: a) forward bias\n- Barrier height = decreases ($V_0 - V$)\n- Depletion layer width = decreases\n- current flow = large current\n- diffusion flow due to the \xcancel{diffusion} \xcancel{current} of majority charge carriers across the junction.\nb) Reverse bias:\n- Barrier height = increase ($V_0 + V$)\n- Depletion layer width = increases\n- = Negligible current flows due to the drift of minority charge carriers.
+Question 29: a) The photoelectric currents get doubled (photoelectric current is directly proportional to the intensity of incident light).\nb) the maximum kinetic energy ($K_{\max}$) increases linearly with frequency.\nsince, $K_{\max} = h\nu - \Phi_0$\nc) Two properties of a photon\n- A photon has zero rest mass\n- It is electrically neutral and is not deflected by electric or magnetic field.
+Question 30: a) Rectification - the process of converting Alternating current (AC) into Direct current (DC).\nb) Half wave rectifier - 1 diode\nCentre-tap-full wave rectifier - 2 diode\nc) output ripple frequency\n$= 2 \times 50\text{ Hz}$\n$= 100\text{ Hz}$
+Question 31: a) Four properties of Magnetic field lines -\n- They form continuous closed loop from North to South outside magnetic and South to North inside.\n- the tangent to the field line at any point gives the direction of the net magnetic field at that point.\n- two magnetic field lines never intersect each other.\n- the closeness of field lines indicates the relative strength of the magnetic field.
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED

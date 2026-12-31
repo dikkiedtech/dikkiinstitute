@@ -1,0 +1,51 @@
+Question 1: (b) Am²
+Question 2: (c) Bismuth
+Question 3: (c) Nature of the metal
+Question 4: (b) h/e
+Question 5: (c) $\lambda = h/p$
+Question 6: (b) Visible
+Question 7: (b) -13.6 ev
+Question 8: (C) Independent of A
+Question 9: (c) 931.5 MeV
+Question 10: (c) Phosphorus
+Question 11: (c) $n_e = n_h$
+Question 12: (b) forward biased
+Question 13: (a) Both A & R are true & R is the correct exp. of A.
+Question 14: (b) Both A & R are true but R is not the correct exp. of A.
+Question 15: (a) Both A & R are true & R is the correct exp. of A.
+Question 16: (a) Both A & R are true & R is the correct exp. of A.
+Question 17: The net magnetic flux through any closed surface is zero. This implies that isolated magnetic monopoles do not exist, magnetic poles always exist in north-south pairs.
+Mathematically $\implies \oint B \cdot dA = 0$
+Question 18: NO ANSWER PROVIDED
+Question 19: Given $r_1 = 0.529 \text{ \AA}$, $E_n = \frac{-13.6}{n^2} \text{ eV}$, $n=2$
+$r_n = r_1 \cdot n^2 \implies r^2 = 0.529 \times 2^2 = 0.529 \times 4 = 2.116 \text{ \AA}$
+Energy, $E_2 = \frac{-13.6}{n^2} = \frac{-13.6}{4} = -3.4 \text{ eV}$
+Question 20: Mass no. $A = 27$, $R_0 = 1.2 \text{ fm}$
+Formula: $R = R_0 A^{1/3}$
+$R = 1.2 \times (27)^{1/3} = 1.2 \times 3 = 3.6 \text{ fm}$
+Question 21: $n$-type semiconductors
+(1) $n$-type semiconductor pentavalent impurity
+(2) It's majority charge carriers Electrons ($n_e \gg n_h$)
+
+$p$-type semiconductors
+(1) $p$-type semiconductor trivalent impurity
+(2) It's majority charge carriers Holes ($n_h \gg n_e$)
+Question 22: NO ANSWER PROVIDED
+Question 23: NO ANSWER PROVIDED
+Question 24: NO ANSWER PROVIDED
+Question 25: NO ANSWER PROVIDED
+Question 26: NO ANSWER PROVIDED
+Question 27: NO ANSWER PROVIDED
+Question 28: NO ANSWER PROVIDED
+Question 29: (i) The photoelectric current gets doubled
+(ii) The maximum kinetic energy increases linearly with frequency.
+(iii) Two properties of a photon:
+1. A photon has zero rest mass
+2. It is electrically neutral and is not deflected by electric or magnetic fields.
+Question 30: (i) The process of convert AC into DC
+(ii) (a) A half-wave rectifier: 1 diode
+(b) Centre-tap full wave rectifier: 2 diodes
+(iii) Output ripple frequency: $2 \times 50 \text{ Hz} = 100 \text{ Hz}$
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED

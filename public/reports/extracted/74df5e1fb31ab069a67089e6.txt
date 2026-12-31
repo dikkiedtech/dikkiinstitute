@@ -1,0 +1,184 @@
+Question 1: (B)
+Question 2: (C)
+Question 3: (C)
+Question 4: (B)
+Question 5: (C)
+Question 6: (B)
+Question 7: (B)
+Question 8: (C)
+Question 9: (C)
+Question 10: (C)
+Question 11: (C)
+Question 12: (B)
+Question 13: (A)
+Question 14: (B)
+Question 15: (A)
+Question 16: (A)
+Question 17: Gauss's Law of Magnetism :-
+It states that the total magnetic flux is equals to zero.
+-> Because magnetic monopoles do not exist.
+-> It's Mathematical expression :- $\phi = \oint \vec{B}.\vec{d\text{A}} = \text{zero}$
+Question 18: NO ANSWER PROVIDED
+Question 19: NO ANSWER PROVIDED
+Question 20: NO ANSWER PROVIDED
+Question 21: 
+$$\begin{array}{|c|c|}
+\hline
+\text{$n$-type semiconductor} & \text{$p$-type semiconductor} \\
+\hline
+\bullet \text{ Their majority carriers} & \bullet \text{ Their majority carriers} \\
+\text{ are electrons.} & \text{ are holes.} \\
+\hline
+\bullet \text{ Their minority carriers} & \bullet \text{ Their minority} \\
+\text{ are holes.} & \text{ carriers are electrons.} \\
+\hline
+\end{array}$$
+Question 22: (a) The formula for torque acting on the magnet :-
+$\vec{\tau} = \vec{B} \cdot \vec{M}$
+$\tau = B \cdot M \sin\theta$
+(b) $\tau = 0.5 \times 2.0 \times \sin 30^{\circ}$
+$= 0.5 \times 2 \times \frac{1}{2}$
+$\tau = 0.5$
+The magnitude of torque is $0.5$.
+(c) At $90^{\circ}$ torque will be maximum.
+Question 23: $\lambda = 310\text{ nm}$
+$\phi_0 = 2.2\text{ eV}$
+(a) The energy of each incident photon in $\text{eV}$ :-
+$E = \frac{1240}{310}\text{ eV}$
+$E = 4\text{ eV}$
+(b) The maximum kinetic energy :-
+$K_{\max} = h\nu - \phi_0$
+$= 4 - 2.2$
+$K_{\max} = 1.8\text{ eV}$.
+Question 24: 
+(*) (C) $n_1 = 1 \quad \text{Lyman series}$
+$n_2 = 2 \quad \text{Balmer series}$
+$n_3 = 3 \quad \text{Paschen series}$
+(a) The energy of emitted photon in $\text{eV}$ :-
+$E = E_3 - E_2$
+$= -1.51 - (-3.40)$
+$= -1.51 + 3.40$
+$E = 1.89\text{ eV}$
+(b) Its wavelength :-
+$\lambda = \frac{1240}{E}$
+$\lambda = \frac{1240}{1.89}$
+Question 25: Isotopes :-
+They have same $Z$ (no. of protons) but different $A$ (Total no. of nucleons).
+Isobars :-
+They have same $A$ (Total no. of nucleons) but different $Z$ (no. of protons).
+-> Isotones :-
+They have same $N$ (no. of neutrons) but different $Z$ (no. of protons).
+Question 26: 
+$$\begin{array}{|c|c|}
+\hline
+\text{nuclear Fission} & \text{nuclear Fusion} \\
+\hline
+\bullet \text{ When small nucleous} & \bullet \text{ When large $\&$ nucleous} \\
+\text{ gets binds into} & \text{ gets divided into small} \\
+\text{ large nucleous,} & \text{ nucleous, that is} \\
+\text{ that is known as} & \text{ known as fusion.} \\
+\text{ fission.} & \\
+\hline
+\bullet \text{ Energy is not} & \bullet \text{ Energy is released.} \\
+\text{ released.} & \\
+\hline
+\end{array}$$
+Question 27: Energy Band Gap Diagrams :-
+-> Conductors :-
+$$\begin{array}{|c|}
+\hline
+\text{Conduction} \\
+\text{Band} \\
+\hline
+\text{Valence} \\
+\text{Band} \\
+\hline
+\end{array} \quad \begin{array}{l}
+\text{NO Band} \\
+\text{Gap} \\
+\text{Electrons can} \\
+\text{easily move}
+\end{array}$$
+Conduction Band and Valence Band Both overlap ($E_g = 0$).
+-> Insulators :-
+$$\begin{array}{|c|}
+\hline
+\text{Conduction} \\
+\text{Band} \\
+\hline
+\text{Valence} \\
+\text{Band} \\
+\hline
+\end{array} \quad \begin{array}{l}
+\uparrow \text{ Large band Gap} \\
+\text{ electrons can move}
+\end{array}$$
+-> Semiconductors :-
+$$\begin{array}{|c|}
+\hline
+\text{Conduction} \\
+\text{Band} \\
+\hline
+\text{Valence} \\
+\text{Band} \\
+\hline
+\end{array} \quad \begin{array}{l}
+\uparrow \text{ small band Gap} \\
+\text{ some electrons can jump}
+\end{array}$$
+Question 28: $p$-$n$ junction behaves as:
+(a) Forward bias :-
+-> When $p$-type semiconductor is connected to positive terminal of the circuit and $n$-type semiconductor is connected to negative terminal of the circuit.
+-> The width of the depletion region decreases under forward bias.
+-> Diagram :-
+$$\begin{array}{|cc|}
+\hline
+\text{p-type} & \text{n-type} \\
++ \left|\begin{array}{ccc} 0 & 0 & - \\ e^- & e^- & - \\ 0 & 0 & 0 \end{array}\right| & \left|\begin{array}{cc} e^- & e^- \\ e^- & e^- \\ e^- & e^- \end{array}\right| - \\
+\hline
+\end{array}$$
+[Circuit diagram showing battery + | - connected across]
+-> Current flow is not opposite.
+(b) Reverse bias :-
+-> When $p$-type semiconductor is connected to negative terminal of the circuit, and $n$-type semiconductor is connected to the positive terminal of the circuit.
+-> The width of the depletion region increases under reverse bias.
+-> Diagram :-
+$$\begin{array}{|cc|}
+\hline
+\text{p-type} & \text{n-type} \\
+- \left|\begin{array}{ccc} 0 & 0 & - \\ e^- & e^- & - \\ 0 & 0 & 0 \end{array}\right| & \left|\begin{array}{cc} e^- & e^- \\ e^- & e^- \\ e^- & e^- \end{array}\right| + \\
+\hline
+\end{array}$$
+[Circuit diagram showing battery - | + connected across]
+-> Current flow becomes opposite.
+Question 29: (i) The photoelectric current is also doubled when the intensity of incident light is doubled.
+(ii) The maximum kinetic energy ($K_{\max}$) is increased when the frequency of incident light is increased.
+(iii) Two properties of a photon are :-
+- They are positively charged ($+ve$).
+- Each photon has a energy of $E = h\nu$.
+Question 30: (i) Rectification :-
+It is the process in which a rectifier converts alternating current (AC) into direct current (DC) using the unidirectional conducting property of a $p$-$n$ junction diode.
+(ii)(a) One $p$-$n$ diode is used in a half-wave rectifier and,
+(b) Two diodes and a centre-tap transformer is used in centre-tap full-wave rectifier.
+(iii) If the input AC frequency is $50\text{ Hz}$, the output ripple frequency of a full-wave rectifier will be $100\text{ Hz}$.
+Question 31: (a) Four properties of magnetic field lines are :-
+[Diagram of a bar magnet with magnetic field loops originating from N to S outside and S to N inside]
+- They do not intersect each other.
+- They enter from north pole and exit from south pole of a magnet.
+- Inside the magnet their direction is from north to south and Outside the magnet their direction is from south to north pole.
+- They form closed loops.
+(b) -> Diamagnetic materials :-
+- The materials who are weakly repelled by the magnets.
+- They are small and negative.
+- Their magnetic susceptibility is $\chi < 0$.
+-> Paramagnetic materials :-
+- The materials who are weakly attracted by the magnets are known as paramagnetic material.
+- They are small and positive.
+- Their magnetic susceptibility is $\chi > 0$.
+-> Ferromagnetic materials :-
+- The materials who are strongly attracted by the magnets.
+- They are large and positive.
+- Their magnetic susceptibility is $\chi \gg 0$.
+Question 32: (a) Bohr's model postulates :-
+- Electrons always revolve around the atoms.
+Question 33: NO ANSWER PROVIDED

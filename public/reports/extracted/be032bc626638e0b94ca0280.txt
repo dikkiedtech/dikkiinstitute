@@ -1,0 +1,92 @@
+Question 1: (b)
+Question 2: (c)
+Question 3: (c)
+Question 4: (b)
+Question 5: (c)
+Question 6: (b)
+Question 7: (b)
+Question 8: (c)
+Question 9: (c)
+Question 10: (c)
+Question 11: (c)
+Question 12: (b)
+Question 13: (a)
+Question 14: (b)
+Question 15: (a)
+Question 16: (a)
+Question 17: Mathematical form: $\oint \vec{B} \cdot d\vec{A} = 0$
+Physical meaning: The net magnetic flux through any closed surface is zero. This implies that isolated magnetic monopoles do not exist: magnetic poles always exist in north-south pairs.
+Question 18: Given: Accelerating potential $V = 100\text{ V}$
+Formula: $\lambda = \frac{12.27}{\sqrt{V}}\text{ \AA}$
+Calculation:
+$\lambda = \frac{12.27}{\sqrt{100}} = \frac{12.27}{10} = 1.227\text{ \AA}$
+Question 19: Given: $r_1 = 0.529\text{ \AA}$, $E_n = \frac{-13.6}{n^2}\text{ eV}$, $n = 2$
+Radius:
+$r_n = r_1 \cdot n^2 \Rightarrow r^2 = 0.529 \times 2^2 = 0.529 \times 4 = 2.116\text{ \AA}$
+Energy: $\implies E_2 = \frac{-13.6}{n^2} = \frac{-13.6}{4} = -3.4\text{ eV}$
+Question 20: Given: Mass number $A = 27$, $R_0 = 1.2\text{ fm}$
+Formula: $R = R_0 A^{1/3}$
+$R = 1.2 \times (27)^{1/3} = 1.2 \times 3 = 3.6\text{ fm}$
+Question 21: 
+| Feature | $n$-type semiconductor | $p$-type semiconductor |
+| :--- | :--- | :--- |
+| Type of Dopant | Pentavalent impurity | Trivalent impurity |
+| Majority charge carriers | electrons ($n_e \gg n_h$) | holes ($n_h \gg n_e$) |
+Question 22: Given: $M = 2.0\text{ J T}^{-1}$, $\theta = 30^\circ$, $B = 0.5\text{ T}$
+a) Formula: $\vec{\tau} = \vec{M} \times \vec{B}$ or in magnitude $\tau = MB\sin\theta$
+b) $\tau = 2.0 \times 0.5 \times \sin 30^\circ = 1.0 \times 0.5 = 0.5\text{ Nm}$
+c) Angle for max. torque: $\theta = 90^\circ$
+Question 23: Photoelectric effect:
+Given: $\lambda = 310\text{ nm}$, $\phi_0 = 2.2\text{ eV}$
+a) $E = \frac{1240}{\lambda(\text{nm})} = \frac{1240}{310} = 4.0\text{ eV}$
+b) Max K.E. energy ($k_{max}$):
+$k_{max} = E - \phi_0 = 4.0\text{ eV} - 2.2\text{ eV} = 1.8\text{ eV}$
+Question 24: ($n = 3 \to n = 2$)
+Given: $E_3 = -1.51\text{ eV}$, $E_2 = -3.40\text{ eV}$
+a) $E = E_3 - E_2 = -1.51 - (-3.40) = 1.89\text{ eV}$
+b) $\lambda = \frac{1240}{E} = \frac{1240}{1.89} \approx 656.08\text{ nm}$
+c) Spectral series: Balmer series
+Question 25: Given: $\Delta m = 0.03\text{ u}$, $1\text{ u} = 931.5\text{ MeV}$, Mass no. $A = 4$
+a) $BE = \Delta m \times 931.5\text{ MeV} = 0.03 \times 931.5 = 27.945\text{ MeV}$
+b) $BE\text{ per nucleon} = \frac{\text{Total } BE}{A} = \frac{27.945}{4} = 6.986\text{ MeV}$
+Question 26: 
+| Point of diff. | Nuclear fission | Nuclear fusion |
+| :--- | :--- | :--- |
+| Process | A heavy nucleus splits into two or more lighter nuclei | Two or more light nuclei combine to form a heavier nucleus |
+| Conditions required | Occurs at room temp. upon neutron bombardment | Req. extremely high temp. and pressure |
+| Energy per-nucleon | Less energy released per unit mass compared to fusion | Much higher energy released per unit mass |
+Question 27: NO ANSWER PROVIDED
+Question 28: 
+a) Forward Bias ($p$-side to $+\text{ve}$, $n\text{-side to }-\text{ve}$)
+- Barrier height: Decrease ($V_0 - V$)
+- Depletion layer width: Decreases
+- Current flow: Large current flows due to the diffusion of majority charge carriers across the junction
+b) Reverse Bias ($n$-side to $-\text{ve}$, $p\text{-side to }+\text{ve}$)
+- Barrier height: increases ($V_0 + V$)
+- Depletion layer width: Increases (Become wider)
+- Current flow: Negligible current flows due to drift of minority charge carriers.
+Question 29: 
+i) The photoelectric current get doubled
+ii) The max. kinetic energy increases linearly with frequency
+iii) Two properties of a photon
+1) A photon has zero rest mass
+2) It is electrically neutral and is not deflected by electric or magnetic fields
+Question 30: 
+i) Rectification: The process of easily converting AC into DC
+ii) a) Half-wave rectifier: $1\text{ diode}$
+b) Centre-tap full-wave rectifier: $2\text{ diodes}$
+iii) Output ripple frequency: $2 \times 50\text{ Hz} = 100\text{ Hz}$
+Question 31: 
+a)
+1) They form continuous closed loop
+2) The tangent to field line at any point gives the direction of the magnetic field at that point
+3) Two magnetic field lines never intersect each other
+4) The closeness of field lines indicate the relative strength of magnetic field
+b)
+| Property | Diamagnetic | Paramagnetic | Ferromagnetic |
+| :--- | :--- | :--- | :--- |
+| Behaviour in external field | Weakly repelled tends to move from stronger to weaker field regions | Weakly attracted; tends to move from weaker to stronger field regions | Strongly attracted moves quickly from weaker to stronger field regions |
+| Magnetic susceptibility ($\chi$) | Small and $-\text{ve}$ ($-1 \le \chi < 0$) | Small and $+\text{ve}$ ($\chi > 0$) | Very large and $+\text{ve}$ ($\chi \gg 1$) |
+| Example | Bismuth, copper, water | Aluminium, sodium, oxygen | Iron, Nickel, cobalt |
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED

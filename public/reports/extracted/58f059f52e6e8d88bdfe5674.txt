@@ -1,0 +1,92 @@
+Question 1: (b)
+Question 2: (c)
+Question 3: (c)
+Question 4: (b)
+Question 5: (c)
+Question 6: (b)
+Question 7: (b)
+Question 8: (c)
+Question 9: (c)
+Question 10: (c)
+Question 11: (c)
+Question 12: (b)
+Question 13: (a)
+Question 14: (b)
+Question 15: (a)
+Question 16: (a)
+Question 17: Gauss's law for Magnetism
+Question 18: Accelerating potential $V = 100\text{ V}$
+$\lambda = \frac{12.27}{\sqrt{V}} \text{ \AA}$
+
+$V = \frac{12.27}{\sqrt{100}} = \frac{12.27}{10} = 1.227 \text{ \AA}$
+Question 19: $n = 0.529 \text{ \AA}$, $E_n = \frac{-13.6}{n^2} \text{ eV}$, $n = 2$
+
+$\underline{\text{Radius}}$
+$r_n = r_1 \cdot n^2 \Rightarrow r_2 = 0.529 \times 2^2$
+$= 0.529 \times 4$
+$= 2.116 \text{ \AA}$
+
+$\underline{\text{energy}}$
+$E_2 = \frac{-13.6}{2^2} = \frac{-13.6}{4} = -3.4\text{ eV}$
+Question 20: $\text{Mass no.} = A = 27$, $R_0 = 1.2\text{ fm}$
+- $R = R_0 A^{1/3}$
+
+$R = 1.2 \times (27)^{1/3} = 1.2 \times 3 = 3.6\text{ fm}$
+Question 21: 
+$$\begin{array}{c|c}
+\text{\underline{N-type}} & \text{\underline{P-type}} \\
+\hline
+\text{- pentavalent impurity} & \text{- trivalent impurity} \\
+\text{- eg - phosphorus, Arsenic} & \text{- eg - Boron, Aluminium} \\
+\text{- electron } (n_e > n_h) & \text{- electron } (n_h > n_e)
+\end{array}$$
+Question 22: $\text{Given} = M = 2.0\text{ J T}^{-1}$, $\theta = 30^\circ$, $B = 0.5\text{ T}$
+
+a) $\vec{\tau} = \vec{M} \times \vec{B}$
+$\tau = MB\sin\theta$
+
+b) $\tau = 2.0 \times 0.5 \times \sin 30^\circ = 1.0 \times 0.5 = 0.5\text{ N m}$
+
+c) $\text{Angle for max}^m \text{ torque} = \theta = 90^\circ$
+Question 23: $\text{Given} = \lambda = 310\text{ nm}$, $\Phi_0 = 2.2\text{ eV}$
+
+a) $E = \frac{1240}{\lambda (\text{nm})} = \frac{1240}{310} = 4.0\text{ ev}$
+
+b) $K_{max} = E - \Phi_0 = 4.0\text{ ev} - 2.2\text{ ev} = 1.8\text{ ev}$
+Question 24: 
+a) $E = E_3 - E_2 = -1.51 - (-3.40) = 1.89\text{ eV}$
+
+b) $\lambda = \frac{1240}{E} = \frac{1240}{1.89} = 656.08\text{ nm}$
+
+c) $\text{Balmer series}$
+Question 25: $\text{Given} = \Delta m = 0.03\text{ u}$, $1\text{ u} = 931.5\text{ MeV}$, $\text{mass no} = 4$
+
+a) $\text{BE} = \Delta m \times 931.5\text{ mev} = 0.03 \times 931.5 = 27.945\text{ mev}$
+
+b) $\text{BE per nucleon} = \frac{\text{total BE}}{A} = \frac{27.945}{4} = 6.986\text{ mev}$
+Question 26: 
+$$\begin{array}{p{5cm}|p{5cm}}
+\text{\underline{Nuclear fission}} & \text{\underline{Nuclear fusion}} \\
+\hline
+\text{- A heavy nucleus splits into two or more lighter nuclei} & \text{- Two or More light nuclei combine to form a heavy nucleus} \\
+\text{- occurs at room temperature upon neutron bombardment} & \text{- Require extremely high temperature and pressure} \\
+\text{- less energy released per unit mass compared to fusion.} & \text{- Much higher energy released per unit Mass.}
+\end{array}$$
+Question 27: NO ANSWER PROVIDED
+Question 28: $\text{P-n Junction:-}$
+(a) $\text{Forward bias} \Rightarrow \text{The width of the depletion region decreases under forward bias. It opposes the built-in potential barrier of the p-n Junction. It is also conducts heavily when it is A p-n Junction diode.}$
+Question 29: a) $\text{the photoelectric currents get doubled}$
+
+b) $\text{the max}^m\text{ kinetic energy increases linearly with frequency.}$
+
+c) $\text{A photon has zero rest mass. It is electrically neutral and is not defeted by electric or magnetic field.}$
+Question 30: a) $\text{the process of converting AC into DC.}$
+
+b) $1\text{ diode}$
+$2\text{ diodes}$
+
+c) $= 2 \times 50\text{ Hz}$
+$= 100\text{ Hz}$
+Question 31: NO ANSWER PROVIDED
+Question 32: NO ANSWER PROVIDED
+Question 33: NO ANSWER PROVIDED

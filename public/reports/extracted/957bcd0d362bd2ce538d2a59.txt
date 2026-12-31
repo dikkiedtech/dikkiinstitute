@@ -1,0 +1,33 @@
+Question 1: (a) J T
+Question 2: (c) Bismuth.
+Question 3: (b) frequency of light
+Question 4: (d) $h\nu_0$ (b) $h/e$
+Question 5: (c) $\lambda = h/p$.
+Question 6: (b) Visible.
+Question 7: (b) $-13.6\text{ ev}$
+Question 8: (c) Independent of $A$
+Question 9: (c) $931.5\text{ MeV}$
+Question 10: (c) Phosphorous
+Question 11: (c) $n_e = n_h$
+Question 12: (b) Forward biased.
+Question 13: (a) Both (A) and (R) are true and R is the correct explanation of A.
+Question 14: (a) Both (A) and (R) are true and (R) is the correct explanation of (A).
+Question 15: (a) Both (A) and (R) are true and (R) is the correct explanation of (A).
+Question 16: (b) Both (A) and (R) are true but R is not the correct explanation of A.
+Question 17: Gauss's law: Gauss's law is defined as the net electric field is equal to the area vector $S$ is zero: $\phi = \vec{E} \cdot \vec{ds}$, $\phi = 0$. Magnetic monopoles do not exist in nature
+Question 18: $\lambda = \frac{1.227}{\sqrt{V}}\text{ nm}$, Potential difference $= 100\text{ V}$, $\lambda = \frac{1.227}{\sqrt{100}}\text{ nm}$, $\lambda = \frac{1.227}{10}\text{ nm}$, $\lambda = 0.1227\text{ nm}$
+Question 19: • Radius $= r_2 = 0.529(2)^2\text{ \AA}$, $r_2 = 0.529 \times 4$, $r_2 = 2.116\text{ \AA}$ • Energy $= E_2 = \frac{-13.6}{(2)^2}\text{ ev}$, $E_2 = \frac{-13.6}{4}\text{ ev}$, $E_2 = -3.4\text{ ev}$
+Question 20: $R = R_0 A^{1/3}$, $R_0 = 1.2\text{ fm}$, $R = 1.2 \times (27)^{1/3}$, $R = 1.56\text{ fm}$
+Question 21: Distinguish between $n$-type and $p$-type semiconductors: • $n$-type: (i) $n$-type semiconductors are pentavalent impurity. (ii) Majority charge carriers of $n$-type is electrons. • $p$-type: (i) $p$-type semiconductors are trivalent impurity. (ii) Majority charge carriers of $p$-type is holes.
+Question 22: (a) formula $= \tau = -m \times B$, (b) $\tau = -m B \sin\theta$, $\tau = -2.0 \times 0.5 \times \sin 30^\circ$, $\tau = -2.0 \times 0.5 \times \frac{1}{2}$, $\tau = 0.5$, (c) Torque is maximum at the angle $\theta$ is $0^\circ$.
+Question 23: (a) Energy of each incident photon: $E = \frac{hc}{\lambda}$, $hc = 1240$, $\lambda = 310\text{ nm}$, $E = \frac{1240}{310\text{ nm}}$, $E = 4\text{ ev}$
+Question 24: (a) $\Delta E = E_2 - E_3$, $\Delta E = -3.40 - (-1.51)$, $\Delta E = -3.40 + 1.51$, $\Delta E = -1.99\text{ ev}$ (b) $\lambda = \frac{1240}{E}$, $\lambda = \frac{1240}{1.99}$, $\lambda = $ (c) This line belongs to Balmer and Paschen series.
+Question 25: • Isotopes: Same $Z$, different $A$ • Isobars: Same $A$, different $Z$ • Isotones: Same no. of neutrons $N = A - Z$
+Question 26: • Nuclear fission: (i) In which one heavy nuclei splits into two lighter nuclei. (ii) Example: Uranium. • Nuclear fusion: (i) In which two light nuclei fuse into one heavier nuclei. (ii) Example: Hydrogen.
+Question 27: NO ANSWER PROVIDED
+Question 28: (a) Forward bias: (i) Barrier height in forward bias remains same. (ii) Depletion layer width in forward bias decreases. (iii) Current flow in forward bias from $n$-side to $p$-side. (b) Reverse bias: (i) Barrier height in reverse bias increase. (ii) Depletion layer width in reverse bias increases. (iii) Current flow in reverse bias is $p$-side to $n$-side.
+Question 29: (i) Photoelectric current increases when the intensity of incident radiation is doubled. (ii) Maximum kinetic energy is increase. (iii) Two properties: (i) Rest mass is zero in the photons. (ii) Energy of the photon is $E = h\nu$ and momentum $= \lambda/p$.
+Question 30: (i) NO ANSWER PROVIDED (ii) (a) Half-wave rectifier has one Diode. (b) Full-wave rectifier has two Diodes. (iii) Input frequency $= 50\text{ Hz}$, Output frequency $= 2 \times \text{Input frequency} = 2 \times 50 = 100\text{ Hz}$ Ans
+Question 31: (a) (i) Magnetic field lines never intersect each other. (ii) Magnetic field lines form closed loops. (iii) Magnetic field lines (b) [Table transcribed as text]: Feature | Nature | Magnetic Susceptibility | Permeability | Diamagnetic | Weakly repelled | Small and negative | $\mu < \mu_0$ | Paramagnetic | Weakly attracted | Small and positive | $\mu \ll \mu_0$ | Ferromagnetic | Strongly attracted | Large and Positive | $\mu \gg \mu_0$ • Magnetisation: Magnetisation is defined as the net magnetic moment per volume. $M = \frac{m_{\text{net}}}{V}$, Its unit is $\text{Am}^{-1}$. • Magnetic Susceptibility ($\chi$): Magnetic susceptibility ($\chi$) (chii) is a dimensionless quantity.
+Question 32: (a) Bohr's postulates: (i) Electrons revolving around the nucleus in an orbit. (ii) According to Bohr's model, an electron revolving in a stationary orbit does not radiate energy. (iii) Its angular momentum is quantised as an integral multiple of $\frac{h}{2\pi}$. (b) NO ANSWER PROVIDED
+Question 33: (a) [Graph drawn: Binding energy per nucleon (BE) vs Mass Number (A) showing curve with peaks at He, Al, Ur] (b) (i) In Nuclear fission for heavy nuclei Uranium, in fission a heavy nuclei Uranium splits into two nuclei has normal energy. (ii) In Nuclear fusion for light nuclei hydrogen, in fusion, a light nuclei hydrogen fuses with nuclei to become high energy
