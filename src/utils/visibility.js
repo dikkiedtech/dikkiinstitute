@@ -16,7 +16,9 @@ export function normalizeStudyMode(student) {
 }
 
 export function extractDateISO(item) {
-  const cand = String(item?.date || item?.testDate || item?.dateGenerated || item?.createdAt || '').trim();
+  const cand = String(
+    item?.availableFrom || item?.config?.availableFrom || item?.date || item?.testDate || item?.dateGenerated || item?.createdAt || ''
+  ).trim();
   const m = cand.match(/\b(\d{4}-\d{2}-\d{2})\b/);
   return m ? m[1] : '';
 }
@@ -74,7 +76,7 @@ export function isItemVisibleToStudent(item, student) {
 
   const itemDate = extractDateISO(item);
   const startCutoff = String(student.accessFromDate || student.access_from_date || student.doj || '').trim().slice(0, 10);
-  if (startCutoff && itemDate && itemDate < startCutoff) {
+  if (startCutoff && (!itemDate || itemDate < startCutoff)) {
     return false;
   }
 

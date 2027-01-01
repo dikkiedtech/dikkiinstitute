@@ -32,8 +32,8 @@
     "level": "JEE Mains",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2027-01-01",
-    "audience": "online"
+    "createdAt": "2026-12-30",
+    "audience": "offline"
   },
   {
     "id": "cbse-class11-math-sets-v2",
@@ -43,8 +43,8 @@
     "level": "CBSE / School Practice",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2027-01-01",
-    "audience": "online"
+    "createdAt": "2026-12-30",
+    "audience": "offline"
   },
   {
     "id": "cbse-class11-phy-mechanical-properties-of-solids-easy",
@@ -54,8 +54,8 @@
     "level": "CBSE / School Practice",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2027-01-01",
-    "audience": "online"
+    "createdAt": "2026-12-30",
+    "audience": "offline"
   },
   {
     "id": "cbse-class11-chem-5ch-set-b",
@@ -65,8 +65,8 @@
     "level": "CBSE / School Practice",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2027-01-01",
-    "audience": "online"
+    "createdAt": "2026-12-28",
+    "audience": "offline"
   },
   {
     "id": "class12-chem-solutions-board",
@@ -77,7 +77,7 @@
     "questionCount": 45,
     "timeMinutes": 60,
     "createdAt": "2026-12-24",
-    "audience": "online"
+    "audience": "offline"
   },
   {
     "id": "jee-class12-chem-coordination-compounds",
@@ -87,8 +87,8 @@
     "level": "JEE Mains",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2027-01-01",
-    "audience": "online"
+    "createdAt": "2026-12-24",
+    "audience": "offline"
   },
   {
     "id": "cbse-class11-chem-some-basic-concepts",
@@ -98,8 +98,8 @@
     "level": "CBSE / School Practice",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2027-01-01",
-    "audience": "online"
+    "createdAt": "2026-12-24",
+    "audience": "offline"
   },
   {
     "id": "jee-class11-chem-some-basic-concepts",
@@ -109,8 +109,8 @@
     "level": "JEE Mains",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2027-01-01",
-    "audience": "online"
+    "createdAt": "2026-12-24",
+    "audience": "offline"
   },
   {
     "id": "cbse-class10-math-ch-1-real-numbers",
@@ -120,7 +120,7 @@
     "level": "CBSE / School Practice",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2027-01-01",
-    "audience": "online"
+    "createdAt": "2026-12-24",
+    "audience": "offline"
   }
 ]
