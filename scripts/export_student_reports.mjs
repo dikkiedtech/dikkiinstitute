@@ -624,14 +624,15 @@ function buildAttendanceSummary(rows, enrolledSubjects = []) {
     const late = list.filter((x) => x.status === 'late').length;
     const absent = list.filter((x) => x.status === 'absent').length;
     const leave = list.filter((x) => x.status === 'leave').length;
+    const holiday = list.filter((x) => x.status === 'holiday').length;
     const leftEarly = list.filter((x) => x.leftEarly).length;
     const attended = present + late;
-    const effectiveTotal = Math.max(0, total - leave);
+    const effectiveTotal = Math.max(0, total - leave - holiday);
     const pct = effectiveTotal > 0 ? Math.round((attended / effectiveTotal) * 100) : total > 0 ? 100 : null;
     const comments = list
       .filter((x) => x.note)
       .map((x) => ({ date: x.date, subject: x.subject, status: x.status, leftEarly: x.leftEarly, checkInTime: x.checkInTime, checkOutTime: x.checkOutTime, note: x.note }));
-    return { total, present, late, absent, leave, leftEarly, attended, pct, comments };
+    return { total, present, late, absent, leave, holiday, leftEarly, attended, pct, comments };
   };
 
   const weeklyMap = new Map();
@@ -889,12 +890,21 @@ for (const s of students) {
   }
   subjList = [...new Set(subjList)];
 
+  // Derive Class 11-12 competitive stream cleanly without changing existing fields
+  const isSenior = /11|12/.test(String(s.cls || ''));
+  const hasMath = subjList.some((x) => /math/i.test(x));
+  const hasBio = subjList.some((x) => /bio/i.test(x));
+  const derivedStream = !isSenior
+    ? null
+    : (hasMath && hasBio ? 'PCMB' : hasMath ? 'PCM' : hasBio ? 'PCB' : null);
+
   // Unguessable per-student report file key (uses roll + full name hash)
   const reportKey = sha24(`dikki_rep:${roll}:${full}`);
   activeReportKeys.add(reportKey);
   rosterOut[roll] = {
     c: s.cls,
     s: subjList,
+    st: derivedStream,
     h: [...new Set(hashes)],
     r: reportKey,
   };
@@ -1201,6 +1211,7 @@ for (const s of students) {
   const payload = {
     classLevel: s.cls,
     subjects: subjList,
+    stream: derivedStream,
     subjectModes,
     studyMode,
     doj,

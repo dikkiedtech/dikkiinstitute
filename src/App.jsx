@@ -34,6 +34,16 @@ import MathText from './components/MathText.jsx';
 import MarkdownReportModal from './components/MarkdownReportModal.jsx';
 import StudyHub from './components/StudyHub.jsx';
 import {
+  NTA_BLUEPRINTS,
+  SCOPE_OPTIONS,
+  deriveStudentStream,
+  getDefaultMockTrack,
+  getDefaultMockScope,
+  loadPoolForTrackScope,
+  evaluateReadinessFromManifest,
+  assemblePracticeMock,
+} from './utils/autoAssembleMock.js';
+import {
   isItemVisibleToStudent,
   isSubscriptionExpired,
   normalizeStudyMode,
@@ -66,6 +76,8 @@ function normalizeTest(raw) {
     id: q.id ?? i + 1,
     question: q.text || q.question || '',
     pyqTag: q.pyqTag || '',
+    questionType: (q.questionType || 'mcq').toLowerCase(),
+    subject: q.subject || '',
   }));
   return {
     ...raw,
@@ -74,10 +86,38 @@ function normalizeTest(raw) {
     positiveMarks,
     negativeMarks: negSigned,
     allowInstantCheck,
+    numericalTolerance: cfg.numericalTolerance ?? raw.numericalTolerance ?? 0.01,
     availableFrom: raw.availableFrom || cfg.availableFrom || '',
     availableUntil: raw.availableUntil || cfg.availableUntil || '',
     questions,
   };
+}
+
+function isNumericalQ(q) {
+  return (q?.questionType || '').toLowerCase() === 'numerical';
+}
+
+function isQuestionAnswered(q, picked) {
+  if (picked === undefined || picked === null) return false;
+  if (isNumericalQ(q)) return String(picked).trim() !== '';
+  return true;
+}
+
+function isQuestionCorrect(q, picked, testData) {
+  if (!isQuestionAnswered(q, picked)) return false;
+  if (isNumericalQ(q)) {
+    const val = parseFloat(String(picked).trim());
+    const expected = parseFloat(String(q.correct).trim());
+    if (!Number.isFinite(val) || !Number.isFinite(expected)) return false;
+    const tol = Number(q.tolerance ?? testData?.numericalTolerance ?? 0.01);
+    return Math.abs(val - expected) <= tol;
+  }
+  return picked === q.correct;
+}
+
+function getCbtAutoSaveKey(testId, roll) {
+  const r = String(roll || 'guest').trim().toUpperCase().replace(/[^A-Z0-9]+/g, '') || 'GUEST';
+  return `dikki_cbt_autosave_${testId || 'unknown'}_${r}`;
 }
 
 function getTestScheduleState(item, nowMs = Date.now()) {
@@ -142,6 +182,8 @@ export default function App() {
 
   // Quiz workspace state
   const [currentIdx, setCurrentIdx] = useState(0);
+  const [activeSubject, setActiveSubject] = useState('');
+  const [resumedBanner, setResumedBanner] = useState(false);
   const [answers, setAnswers] = useState({});
   const [marked, setMarked] = useState({});
   const [visited, setVisited] = useState({});
@@ -154,6 +196,17 @@ export default function App() {
   const [syncStatus, setSyncStatus] = useState('idle'); // idle | saved | local
   const [reviewFilter, setReviewFilter] = useState('all'); // all | correct | incorrect | unattempted
   const [topicFilter, setTopicFilter] = useState('all');
+  const [mockTrack, setMockTrack] = useState('JEE_MAIN'); // JEE_MAIN | NEET_UG
+  const [mockScope, setMockScope] = useState('CLASS_11'); // CLASS_11 | CLASS_12 | FULL_11_12
+  const [bankReadinessJson, setBankReadinessJson] = useState(null);
+  const [loadingMockPool, setLoadingMockPool] = useState(false);
+  const isAdminView = useMemo(() => {
+    try {
+      return new URLSearchParams(window.location.search).get('admin') === '1';
+    } catch {
+      return false;
+    }
+  }, []);
   const [rosterMap, setRosterMap] = useState(null);
   const [verifyError, setVerifyError] = useState('');
   const [verifiedStudent, setVerifiedStudent] = useState(() => {
@@ -490,6 +543,7 @@ export default function App() {
       classLevel: rec.c || studentClass,
       rollNo: rNorm,
       subjects: Array.isArray(rec.s) ? rec.s.map(normSubj) : [],
+      stream: deriveStudentStream(rec.c || studentClass, Array.isArray(rec.s) ? rec.s.map(normSubj) : [], rec.st || null),
       reportKey: rec.r || '',
     };
     setVerifiedStudent(verified);
@@ -556,6 +610,7 @@ export default function App() {
   };
 
   const canShuffleOptions = (q) => {
+    if (isNumericalQ(q)) return false;
     if (!Array.isArray(q.options) || q.options.length !== 4) return false;
     const joined = q.options.join(' ').toLowerCase();
     if (
@@ -633,6 +688,8 @@ export default function App() {
     setMarked({});
     setVisited(activeData?.questions?.length ? { [activeData.questions[0].id]: true } : {});
     setCurrentIdx(0);
+    setActiveSubject(activeData?.questions?.[0]?.subject || '');
+    setResumedBanner(false);
     setStarted(false);
     setSubmitted(false);
     setSecondsLeft((activeData?.timeMinutes || 0) * 60);
@@ -644,11 +701,48 @@ export default function App() {
     setTopicFilter('all');
   };
 
+  // 3-Hour Crash-Safe Auto-Save: persist exam state to localStorage on every change
+  useEffect(() => {
+    if (!started || submitted || !testData) return;
+    const key = getCbtAutoSaveKey(testData.id, rollNo);
+    try {
+      localStorage.setItem(
+        key,
+        JSON.stringify({
+          answers,
+          marked,
+          visited,
+          remainingSeconds: secondsLeft,
+          elapsedSeconds,
+          activeSubject,
+          currentIndex: currentIdx,
+          savedAt: Date.now(),
+        })
+      );
+    } catch {
+      // Ignore quota / privacy errors
+    }
+  }, [started, submitted, testData, rollNo, answers, marked, visited, secondsLeft, elapsedSeconds, activeSubject, currentIdx]);
+
+  const subjectOrder = useMemo(() => {
+    if (!testData?.questions?.length) return [];
+    const seen = [];
+    testData.questions.forEach((q) => {
+      const s = (q.subject || '').trim();
+      if (s && !seen.includes(s)) seen.push(s);
+    });
+    return seen.length >= 2 ? seen : [];
+  }, [testData]);
+
   const goToQuestion = (idx) => {
     if (!testData) return;
     const clamped = Math.max(0, Math.min(testData.questions.length - 1, idx));
     setCurrentIdx(clamped);
-    const qid = testData.questions[clamped].id;
+    const targetQ = testData.questions[clamped];
+    if (targetQ?.subject && subjectOrder.length >= 2) {
+      setActiveSubject(targetQ.subject);
+    }
+    const qid = targetQ.id;
     setVisited((prev) => ({ ...prev, [qid]: true }));
     setPaletteOpen(false);
   };
@@ -669,7 +763,7 @@ export default function App() {
     let notVisited = 0;
     let visitedUnanswered = 0;
     testData.questions.forEach((q) => {
-      const isAns = answers[q.id] !== undefined;
+      const isAns = isQuestionAnswered(q, answers[q.id]);
       const isMark = Boolean(marked[q.id]);
       const isVis = Boolean(visited[q.id]);
       if (isAns) answered += 1;
@@ -692,6 +786,7 @@ export default function App() {
     let wrong = 0;
     let unattempted = 0;
     const byTopic = new Map();
+    const bySubject = new Map();
     const wrongQuestions = [];
     const unattemptedQuestions = [];
     const OPT_LABELS = ['A', 'B', 'C', 'D'];
@@ -699,51 +794,89 @@ export default function App() {
     testData.questions.forEach((q) => {
       const entry = byTopic.get(q.topic) || { topic: q.topic, total: 0, correct: 0, wrong: 0, skipped: 0 };
       entry.total += 1;
+      const sKey = (q.subject || '').trim() || 'General';
+      const sEntry = bySubject.get(sKey) || { subject: sKey, total: 0, correct: 0, wrong: 0, skipped: 0 };
+      sEntry.total += 1;
       const picked = answers[q.id];
-      if (picked === undefined) {
+      const isAns = isQuestionAnswered(q, picked);
+      const isNum = isNumericalQ(q);
+      if (!isAns) {
         unattempted += 1;
         entry.skipped += 1;
-        const origCorrectIdx = Array.isArray(q.optionOrigIndex)
-          ? q.optionOrigIndex[q.correct] ?? q.origCorrect ?? q.correct
-          : q.correct;
-        unattemptedQuestions.push({
-          id: q.id,
-          topic: q.topic,
-          pyqTag: q.pyqTag || '',
-          correct: OPT_LABELS[origCorrectIdx] || String(origCorrectIdx),
-          correctText: q.options?.[q.correct] || '',
-        });
-      } else if (picked === q.correct) {
+        sEntry.skipped += 1;
+        if (isNum) {
+          unattemptedQuestions.push({
+            id: q.id,
+            topic: q.topic,
+            pyqTag: q.pyqTag || '',
+            correct: String(q.correct),
+            correctText: String(q.correct),
+          });
+        } else {
+          const origCorrectIdx = Array.isArray(q.optionOrigIndex)
+            ? q.optionOrigIndex[q.correct] ?? q.origCorrect ?? q.correct
+            : q.correct;
+          unattemptedQuestions.push({
+            id: q.id,
+            topic: q.topic,
+            pyqTag: q.pyqTag || '',
+            correct: OPT_LABELS[origCorrectIdx] || String(origCorrectIdx),
+            correctText: q.options?.[q.correct] || '',
+          });
+        }
+      } else if (isQuestionCorrect(q, picked, testData)) {
         correct += 1;
         entry.correct += 1;
+        sEntry.correct += 1;
       } else {
         wrong += 1;
         entry.wrong += 1;
-        const origPickedIdx = Array.isArray(q.optionOrigIndex) ? q.optionOrigIndex[picked] ?? picked : picked;
-        const origCorrectIdx = Array.isArray(q.optionOrigIndex)
-          ? q.optionOrigIndex[q.correct] ?? q.origCorrect ?? q.correct
-          : q.correct;
-        wrongQuestions.push({
-          id: q.id,
-          topic: q.topic,
-          pyqTag: q.pyqTag || '',
-          chosen: OPT_LABELS[origPickedIdx] || String(origPickedIdx),
-          correct: OPT_LABELS[origCorrectIdx] || String(origCorrectIdx),
-          chosenText: q.options?.[picked] || '',
-          correctText: q.options?.[q.correct] || '',
-        });
+        sEntry.wrong += 1;
+        if (isNum) {
+          wrongQuestions.push({
+            id: q.id,
+            topic: q.topic,
+            pyqTag: q.pyqTag || '',
+            chosen: String(picked).trim(),
+            correct: String(q.correct),
+            chosenText: String(picked).trim(),
+            correctText: String(q.correct),
+          });
+        } else {
+          const origPickedIdx = Array.isArray(q.optionOrigIndex) ? q.optionOrigIndex[picked] ?? picked : picked;
+          const origCorrectIdx = Array.isArray(q.optionOrigIndex)
+            ? q.optionOrigIndex[q.correct] ?? q.origCorrect ?? q.correct
+            : q.correct;
+          wrongQuestions.push({
+            id: q.id,
+            topic: q.topic,
+            pyqTag: q.pyqTag || '',
+            chosen: OPT_LABELS[origPickedIdx] || String(origPickedIdx),
+            correct: OPT_LABELS[origCorrectIdx] || String(origCorrectIdx),
+            chosenText: q.options?.[picked] || '',
+            correctText: q.options?.[q.correct] || '',
+          });
+        }
       }
       byTopic.set(q.topic, entry);
+      bySubject.set(sKey, sEntry);
     });
 
     const attempted = correct + wrong;
     const maxMarks = testData.questions.length * testData.positiveMarks;
+    const negativeMarksLost = Math.abs(wrong * testData.negativeMarks);
     const score = correct * testData.positiveMarks + wrong * testData.negativeMarks;
     const percentage = maxMarks > 0 ? Math.max(0, Math.round((score / maxMarks) * 1000) / 10) : 0;
     const accuracy = attempted > 0 ? Math.round((correct / attempted) * 1000) / 10 : 0;
     const topicStats = Array.from(byTopic.values()).map((t) => ({
       ...t,
       accuracy: t.correct + t.wrong > 0 ? Math.round((t.correct / (t.correct + t.wrong)) * 100) : 0,
+    }));
+    const subjectStats = Array.from(bySubject.values()).map((s) => ({
+      ...s,
+      score: s.correct * testData.positiveMarks + s.wrong * testData.negativeMarks,
+      maxMarks: s.total * testData.positiveMarks,
+      accuracy: s.correct + s.wrong > 0 ? Math.round((s.correct / (s.correct + s.wrong)) * 100) : 0,
     }));
 
     return {
@@ -753,17 +886,59 @@ export default function App() {
       attempted,
       score,
       maxMarks,
+      negativeMarksLost,
       percentage,
       accuracy,
       topicStats,
+      subjectStats,
       wrongQuestions,
       unattemptedQuestions,
     };
   }, [testData, answers]);
 
+  // Auto-default Full-Length Mock track & scope on login / student change
+  useEffect(() => {
+    if (!verifiedStudent) return;
+    const st = deriveStudentStream(verifiedStudent.classLevel, verifiedStudent.subjects, verifiedStudent.stream || null);
+    setMockTrack(getDefaultMockTrack(st));
+    setMockScope(getDefaultMockScope(verifiedStudent.classLevel));
+  }, [verifiedStudent?.rollNo, verifiedStudent?.classLevel]);
+
+  // Zero-waterfall: fetch ONLY the tiny precomputed bank-readiness.json (~3 KB) on login
+  useEffect(() => {
+    if (!verifiedStudent || !/11|12/.test(String(verifiedStudent.classLevel || ''))) return;
+    if (bankReadinessJson !== null) return;
+    fetch(`/tests/bank-readiness.json?t=${Date.now()}`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => setBankReadinessJson(data || { sources: [], counts: {} }))
+      .catch(() => setBankReadinessJson({ sources: [], counts: {} }));
+  }, [verifiedStudent, bankReadinessJson]);
+
+  const handleStartInstantMock = async (onlySubject = null) => {
+    if (!bankReadinessJson || !verifiedStudent) return;
+    setLoadingMockPool(true);
+    try {
+      const pool = await loadPoolForTrackScope(bankReadinessJson, mockTrack, mockScope, onlySubject);
+      const assembled = assemblePracticeMock(pool, mockTrack, mockScope, new Set(), onlySubject);
+      if (!assembled) return;
+      const data = shuffleExam(normalizeTest(assembled));
+      setTestData(data);
+      resetExamState(data, false);
+    } finally {
+      setLoadingMockPool(false);
+    }
+  };
+
   const handleFinalSubmit = () => {
     setShowSubmitModal(false);
     setSubmitted(true);
+    if (testData) {
+      try {
+        localStorage.removeItem(getCbtAutoSaveKey(testData.id, rollNo));
+      } catch {
+        // ignore
+      }
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
 
     const reportPayload = testData && results ? {
@@ -771,6 +946,15 @@ export default function App() {
       testTitle: testData.title,
       subject: testData.subject,
       examType: testData.examType || testData.level || '',
+      test_category: testData.test_category || 'REGULAR',
+      exam_track: testData.exam_track || '',
+      syllabus_scope: testData.syllabus_scope || '',
+      is_auto_assembled: Boolean(testData.is_auto_assembled),
+      is_challenge_mode: Boolean(
+        testData.test_category === 'COMPETITIVE_FULL_MOCK' &&
+        /11/.test(String(studentClass || '')) &&
+        (testData.syllabus_scope === 'CLASS_12' || testData.syllabus_scope === 'FULL_11_12')
+      ),
       studentName: studentName.trim(),
       studentClass: studentClass.trim(),
       rollNo: rollNo.trim() || 'Not assigned',
@@ -790,6 +974,13 @@ export default function App() {
       submittedAt: new Date().toISOString(),
     } : null;
 
+    if (testData?.is_auto_assembled) {
+      try {
+        localStorage.setItem(`dikki_auto_snap_${testData.id}`, JSON.stringify(testData));
+      } catch {
+        // Ignore quota errors on very large mocks
+      }
+    }
     if (reportPayload) {
       const rKey = `dikki_test_history_${normRoll(reportPayload.rollNo)}`;
       try {
@@ -817,11 +1008,21 @@ export default function App() {
   const openPastReport = (rep) => {
     if (!rep?.testId) return;
     setLoadingTest(true);
-    fetch(`/tests/${rep.testId}.json`)
-      .then((r) => {
+    const loadRaw = (() => {
+      if (rep.is_auto_assembled || String(rep.testId).startsWith('auto-')) {
+        try {
+          const snap = localStorage.getItem(`dikki_auto_snap_${rep.testId}`);
+          if (snap) return Promise.resolve(JSON.parse(snap));
+        } catch {
+          // fall through to fetch
+        }
+      }
+      return fetch(`/tests/${rep.testId}.json`).then((r) => {
         if (!r.ok) throw new Error('Test file not found');
         return r.json();
-      })
+      });
+    })();
+    loadRaw
       .then((raw) => {
         const data = normalizeTest(raw);
         const OPT = { A: 0, B: 1, C: 2, D: 3 };
@@ -885,6 +1086,7 @@ export default function App() {
 
     const studentTests = activeStudent
       ? catalog.filter((t) => {
+          if (t.test_category === 'COMPETITIVE_FULL_MOCK') return false;
           if (t.classLevel !== activeStudent.classLevel) return false;
           if (!isItemVisibleToStudent(t, activeStudent)) return false;
           if (activeStudent.subjects.length > 0) {
@@ -896,6 +1098,29 @@ export default function App() {
           return true;
         })
       : [];
+
+    const isSeniorStudent = activeStudent && /11|12/.test(String(activeStudent.classLevel || ''));
+    const studentStream = isSeniorStudent
+      ? deriveStudentStream(activeStudent.classLevel, activeStudent.subjects, activeStudent.stream || null)
+      : null;
+    const curatedFullMocks = isSeniorStudent
+      ? catalog.filter((t) => {
+          if (t.test_category !== 'COMPETITIVE_FULL_MOCK') return false;
+          if (!isItemVisibleToStudent(t, activeStudent)) return false;
+          if (t.exam_track && t.exam_track !== mockTrack) return false;
+          if (t.syllabus_scope && t.syllabus_scope !== mockScope) return false;
+          return true;
+        })
+      : [];
+    const mockBlueprint = NTA_BLUEPRINTS[mockTrack] || NTA_BLUEPRINTS.JEE_MAIN;
+    const isChallengeMode =
+      isSeniorStudent &&
+      /11/.test(String(activeStudent.classLevel || '')) &&
+      (mockScope === 'CLASS_12' || mockScope === 'FULL_11_12');
+    const mockReadiness =
+      isSeniorStudent && bankReadinessJson !== null
+        ? evaluateReadinessFromManifest(bankReadinessJson, mockTrack, mockScope)
+        : null;
 
     const studentWorksheets = activeStudent
       ? worksheets.filter((w) => {
@@ -1937,6 +2162,164 @@ export default function App() {
                     );
                   })() : homeTab === 'tests' ? (
                     <div className="space-y-6">
+                      {/* Full-Length Competitive Mocks (JEE Main / NEET UG) — Class 11 & 12 ONLY */}
+                      {isSeniorStudent && (
+                        <div className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50/70 via-white to-slate-50 p-4 sm:p-5 space-y-4">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <div className="flex items-center gap-2">
+                              <Sparkles className="w-4 h-4 text-indigo-600" />
+                              <h3 className="text-sm font-extrabold text-indigo-950">Full-Length Mocks (JEE Main / NEET UG)</h3>
+                              {studentStream && (
+                                <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-800 border border-indigo-200">
+                                  {studentStream}
+                                </span>
+                              )}
+                            </div>
+                            <span className="px-2.5 py-1 rounded-full text-[10.5px] font-bold bg-slate-900 text-white">
+                              {mockBlueprint.shortLabel}: {mockBlueprint.bannerText}
+                            </span>
+                          </div>
+
+                          {/* Track Switcher + 3-Scope Pills */}
+                          <div className="flex flex-wrap items-center justify-between gap-2.5">
+                            <div className="inline-flex rounded-xl bg-slate-200/70 p-1 gap-1">
+                              {['JEE_MAIN', 'NEET_UG'].map((trk) => (
+                                <button
+                                  key={trk}
+                                  type="button"
+                                  onClick={() => setMockTrack(trk)}
+                                  className={`px-3.5 py-1.5 rounded-lg text-xs font-extrabold transition cursor-pointer ${
+                                    mockTrack === trk
+                                      ? 'bg-indigo-600 text-white shadow-sm'
+                                      : 'text-slate-700 hover:bg-white/70'
+                                  }`}
+                                >
+                                  {trk === 'JEE_MAIN' ? 'JEE Main' : 'NEET UG'}
+                                </button>
+                              ))}
+                            </div>
+
+                            <div className="flex flex-wrap items-center gap-1.5">
+                              {SCOPE_OPTIONS.map((sc) => (
+                                <button
+                                  key={sc.id}
+                                  type="button"
+                                  onClick={() => setMockScope(sc.id)}
+                                  className={`px-3 py-1.5 rounded-full text-xs font-bold border transition cursor-pointer ${
+                                    mockScope === sc.id
+                                      ? 'bg-slate-900 text-white border-slate-900'
+                                      : 'bg-white text-slate-700 border-slate-300 hover:border-indigo-400'
+                                  }`}
+                                >
+                                  {sc.label}
+                                </button>
+                              ))}
+                            </div>
+                          </div>
+
+                          {isChallengeMode && (
+                            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-300 text-amber-900 text-[11px] font-bold">
+                              <AlertTriangle className="w-3.5 h-3.5 text-amber-600" />
+                              Challenge Mode · Includes Class 12 (tracked separately from Class 11 mastery)
+                            </div>
+                          )}
+
+                          {/* Generate Instant Practice Mock (Zero-Waterfall + Clean Student UX) */}
+                          <div className="rounded-xl border border-indigo-200 bg-white p-3.5 space-y-2.5">
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                              <div>
+                                <div className="text-xs font-extrabold text-slate-900">
+                                  {mockReadiness?.ready
+                                    ? (mockReadiness.isNtaGrade ? 'Start NTA-Grade Instant Mock' : 'Start Foundation Practice Mock')
+                                    : 'Curated Full Mock Coming Soon'}
+                                </div>
+                                <div className="text-[11px] text-slate-500">
+                                  {mockReadiness?.ready
+                                    ? 'Round-robin balanced across chapters · saved locally for full solution review'
+                                    : 'Our faculty is completing the full-syllabus bank for this track. Practice available Subject Mocks below.'}
+                                </div>
+                              </div>
+                              {mockReadiness?.ready && (
+                                <button
+                                  type="button"
+                                  disabled={loadingMockPool}
+                                  onClick={() => handleStartInstantMock(null)}
+                                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-200 disabled:text-slate-500 text-white text-xs font-bold transition cursor-pointer"
+                                >
+                                  <Play className="w-3.5 h-3.5" /> {loadingMockPool ? 'Assembling...' : 'Start Instant Mock'}
+                                </button>
+                              )}
+                            </div>
+
+                            {mockReadiness && mockReadiness.summary.some((r) => r.ready) && (
+                              <div className="flex flex-wrap items-center gap-1.5 pt-1">
+                                <span className="text-[10.5px] font-bold text-slate-500 mr-1">Ready Subject Mocks:</span>
+                                {mockReadiness.summary.filter((r) => r.ready).map((row) => (
+                                  <button
+                                    key={`subj-mock-${row.subject}`}
+                                    type="button"
+                                    disabled={loadingMockPool}
+                                    onClick={() => handleStartInstantMock(row.subject)}
+                                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 transition cursor-pointer"
+                                  >
+                                    <Play className="w-3 h-3" /> {row.subject} ({row.mcqReq + row.nvtReq}Q{row.compReady ? '' : ' · Foundation'})
+                                  </button>
+                                ))}
+                              </div>
+                            )}
+
+                            {/* Admin-Only Bank Deficit Diagnostics (?admin=1) */}
+                            {isAdminView && mockReadiness && (
+                              <div className="pt-2 border-t border-dashed border-slate-200 space-y-1.5">
+                                <div className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">Admin Diagnostics (?admin=1)</div>
+                                <div className="flex flex-wrap gap-1.5">
+                                  {mockReadiness.summary.map((row) => (
+                                    <span
+                                      key={row.subject}
+                                      className={`px-2 py-0.5 rounded-md text-[10.5px] font-bold border ${
+                                        row.ready
+                                          ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                                          : 'bg-rose-50 text-rose-800 border-rose-200'
+                                      }`}
+                                    >
+                                      {row.subject}: {row.mcqHave}/{row.mcqReq} MCQ
+                                      {row.nvtReq > 0 ? ` · ${row.nvtHave}/${row.nvtReq} NVT` : ''}
+                                      {` (comp: ${row.compMcqHave}M+${row.compNvtHave}N)`}
+                                    </span>
+                                  ))}
+                                </div>
+                                {!mockReadiness.ready && (
+                                  <div className="text-[11px] text-rose-700 font-semibold">
+                                    {mockReadiness.deficits.join(' · ')}
+                                  </div>
+                                )}
+                              </div>
+                            )}
+                          </div>
+
+                          {/* Curated Full-Length Mocks */}
+                          {curatedFullMocks.length > 0 && (
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                              {curatedFullMocks.map((t) => (
+                                <button
+                                  key={t.id}
+                                  onClick={() => loadTest(t.id)}
+                                  className="text-left p-4 rounded-xl border border-indigo-200 bg-white hover:border-indigo-500 hover:shadow-sm transition cursor-pointer"
+                                >
+                                  <div className="flex items-center justify-between gap-2 mb-1">
+                                    <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">
+                                      Curated Full Mock
+                                    </span>
+                                    <span className="text-[11px] font-semibold text-slate-500">{t.questionCount} Qs · {t.timeMinutes} min</span>
+                                  </div>
+                                  <div className="font-bold text-sm text-slate-900">{t.title}</div>
+                                </button>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      )}
+
                       {/* Upcoming / Available Online Tests */}
                       <div className="space-y-3">
                         <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
@@ -3748,7 +4131,38 @@ export default function App() {
         setVerifyError(`You are not enrolled in ${testData.subject} (your subjects: ${verified.subjects.join(', ')}).`);
         return;
       }
-      setVisited({ [testData.questions[0].id]: true });
+      // Resume crash-saved attempt if present
+      let restored = false;
+      try {
+        const savedRaw = localStorage.getItem(getCbtAutoSaveKey(testData.id, verified.rollNo));
+        if (savedRaw) {
+          const saved = JSON.parse(savedRaw);
+          const hasValidTime = testData.timeMinutes === 0 || (Number(saved?.remainingSeconds) > 0);
+          if (saved && typeof saved === 'object' && hasValidTime) {
+            setAnswers(saved.answers || {});
+            setMarked(saved.marked || {});
+            setVisited(saved.visited || { [testData.questions[0].id]: true });
+            if (testData.timeMinutes > 0 && Number.isFinite(Number(saved.remainingSeconds))) {
+              setSecondsLeft(Number(saved.remainingSeconds));
+            }
+            if (Number.isFinite(Number(saved.elapsedSeconds))) {
+              setElapsedSeconds(Number(saved.elapsedSeconds));
+            }
+            const safeIdx = Math.max(0, Math.min(testData.questions.length - 1, Number(saved.currentIndex) || 0));
+            setCurrentIdx(safeIdx);
+            setActiveSubject(saved.activeSubject || testData.questions[safeIdx]?.subject || '');
+            setResumedBanner(true);
+            restored = true;
+          }
+        }
+      } catch {
+        // ignore malformed cache
+      }
+      if (!restored) {
+        setVisited({ [testData.questions[0].id]: true });
+        setActiveSubject(testData.questions[0]?.subject || '');
+        setResumedBanner(false);
+      }
       setStarted(true);
     };
 
@@ -3938,9 +4352,11 @@ export default function App() {
     const filteredQuestions = testData.questions.filter((q) => {
       if (topicFilter !== 'all' && q.topic !== topicFilter) return false;
       const picked = answers[q.id];
-      if (reviewFilter === 'correct') return picked === q.correct;
-      if (reviewFilter === 'incorrect') return picked !== undefined && picked !== q.correct;
-      if (reviewFilter === 'unattempted') return picked === undefined;
+      const isAns = isQuestionAnswered(q, picked);
+      const isCorr = isQuestionCorrect(q, picked, testData);
+      if (reviewFilter === 'correct') return isCorr;
+      if (reviewFilter === 'incorrect') return isAns && !isCorr;
+      if (reviewFilter === 'unattempted') return !isAns;
       return true;
     });
 
@@ -4033,9 +4449,40 @@ export default function App() {
                 <span>Attempted: <strong className="text-slate-900">{results.attempted}</strong></span>
                 <span>Unattempted: <strong className="text-slate-900">{results.unattempted}</strong></span>
                 <span>Time Taken: <strong className="text-slate-900">{formatTime(elapsedSeconds)}</strong></span>
+                {results.negativeMarksLost > 0 && (
+                  <span className="px-2.5 py-0.5 rounded-full bg-rose-50 text-rose-800 border border-rose-200 font-bold">
+                    Marks Lost to Negative Marking: −{results.negativeMarksLost}
+                  </span>
+                )}
               </div>
             </div>
           </div>
+
+          {/* Subject-Wise Score Breakdown (Full-Length & Multi-Subject Tests) */}
+          {results.subjectStats && results.subjectStats.length >= 2 && (
+            <div className="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-4">
+              <h2 className="text-lg font-bold text-slate-900 flex items-center gap-2">
+                <Award className="w-5 h-5 text-indigo-600" /> Subject-Wise Score Breakdown
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                {results.subjectStats.map((s) => (
+                  <div key={s.subject} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-1.5">
+                    <div className="text-xs font-bold uppercase tracking-wider text-indigo-800">{s.subject}</div>
+                    <div className="text-2xl font-extrabold text-slate-900">
+                      {s.score}
+                      <span className="text-sm font-semibold text-slate-500"> / {s.maxMarks}</span>
+                    </div>
+                    <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+                      <span className="text-emerald-700">{s.correct}C</span>
+                      <span className="text-rose-700">{s.wrong}W</span>
+                      <span className="text-slate-500">{s.skipped}S</span>
+                      <span className="px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-100">{s.accuracy}% acc</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* Topic-Wise Performance Breakdown */}
           <div className="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-5">
@@ -4122,8 +4569,8 @@ export default function App() {
             <div className="space-y-4">
               {filteredQuestions.map((q) => {
                 const picked = answers[q.id];
-                const isUn = picked === undefined;
-                const isCorr = picked === q.correct;
+                const isUn = !isQuestionAnswered(q, picked);
+                const isCorr = isQuestionCorrect(q, picked, testData);
                 const statusBadge = isUn
                   ? { text: 'Unattempted 0', cls: 'bg-slate-100 text-slate-600 border-slate-200' }
                   : isCorr
@@ -4162,7 +4609,24 @@ export default function App() {
                       )}
                       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
                         <div className="space-y-2">
-                          {q.options.map((opt, idx) => {
+                          {isNumericalQ(q) ? (
+                            <div className="space-y-2.5">
+                              <div className={`px-4 py-3 rounded-xl border text-sm flex items-center justify-between ${
+                                isUn
+                                  ? 'bg-slate-50 border-slate-200 text-slate-600'
+                                  : isCorr
+                                    ? 'bg-emerald-50 border-emerald-400 text-emerald-900 font-semibold'
+                                    : 'bg-rose-50 border-rose-400 text-rose-900 font-semibold'
+                              }`}>
+                                <span>Your Numerical Answer:</span>
+                                <span className="font-mono text-base font-extrabold">{isUn ? '—' : String(picked).trim()}</span>
+                              </div>
+                              <div className="px-4 py-3 rounded-xl border border-emerald-300 bg-emerald-50/70 text-emerald-900 text-sm flex items-center justify-between">
+                                <span className="font-semibold">Correct Value (±{q.tolerance ?? testData.numericalTolerance ?? 0.01}):</span>
+                                <span className="font-mono text-base font-extrabold">{String(q.correct)}</span>
+                              </div>
+                            </div>
+                          ) : q.options.map((opt, idx) => {
                             const rightOpt = idx === q.correct;
                             const wrongPicked = picked === idx && idx !== q.correct;
                             return (
@@ -4220,7 +4684,10 @@ export default function App() {
   // ==================== SCREEN 2: 70/30 CBT QUIZ WORKSPACE ====================
   const q = testData.questions[currentIdx];
   const picked = answers[q.id];
+  const isNumQ = isNumericalQ(q);
+  const isPickedAns = isQuestionAnswered(q, picked);
   const isMarked = Boolean(marked[q.id]);
+  const currentSubjectTab = subjectOrder.length >= 2 ? (activeSubject || q.subject || subjectOrder[0]) : '';
   const lowTime = testData.timeMinutes > 0 && secondsLeft < 600;
   const overallPct = testData.questions.length > 0
     ? Math.round((liveCounts.answered / testData.questions.length) * 100)
@@ -4246,11 +4713,31 @@ export default function App() {
     return Array.from(map.values());
   })();
 
+  const subjectTabStats = (() => {
+    if (subjectOrder.length < 2) return [];
+    const map = new Map();
+    subjectOrder.forEach((s) => map.set(s, { subject: s, firstIdx: -1, total: 0, done: 0 }));
+    testData.questions.forEach((item, idx) => {
+      const k = (item.subject || '').trim();
+      const s = map.get(k);
+      if (!s) return;
+      if (s.firstIdx < 0) s.firstIdx = idx;
+      s.total += 1;
+      if (isQuestionAnswered(item, answers[item.id])) s.done += 1;
+    });
+    return Array.from(map.values());
+  })();
+
+  const paletteQuestions = testData.questions
+    .map((item, idx) => ({ item, idx }))
+    .filter(({ item }) => !currentSubjectTab || (item.subject || '').trim() === currentSubjectTab);
+
   const paletteContent = (
     <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 space-y-4">
       <div className="flex items-center justify-between">
         <h3 className="text-sm font-bold text-slate-900 flex items-center gap-1.5">
-          <LayoutGrid className="w-4 h-4 text-indigo-600" /> Question Palette
+          <LayoutGrid className="w-4 h-4 text-indigo-600" />
+          {currentSubjectTab ? `${currentSubjectTab} Palette` : 'Question Palette'}
         </h3>
         <button
           onClick={() => setPaletteOpen(false)}
@@ -4262,9 +4749,9 @@ export default function App() {
       </div>
 
       <div className="grid grid-cols-5 gap-2">
-        {testData.questions.map((item, idx) => {
+        {paletteQuestions.map(({ item, idx }) => {
           const isCurr = idx === currentIdx;
-          const isAns = answers[item.id] !== undefined;
+          const isAns = isQuestionAnswered(item, answers[item.id]);
           const isM = Boolean(marked[item.id]);
           const isVis = Boolean(visited[item.id]);
 
@@ -4364,6 +4851,45 @@ export default function App() {
         />
       </div>
 
+      {/* NTA Subject Switcher Tabs (Auto-shown when test has >= 2 subjects) */}
+      {subjectTabStats.length >= 2 && (
+        <div className="bg-indigo-950 text-white border-b border-indigo-900">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex items-center gap-2 overflow-x-auto">
+            {subjectTabStats.map((st) => {
+              const active = currentSubjectTab === st.subject;
+              return (
+                <button
+                  key={st.subject}
+                  onClick={() => {
+                    setActiveSubject(st.subject);
+                    if (st.firstIdx >= 0) goToQuestion(st.firstIdx);
+                  }}
+                  className={`shrink-0 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition cursor-pointer ${
+                    active
+                      ? 'bg-white text-indigo-950 shadow-sm'
+                      : 'bg-indigo-900/70 text-indigo-100 hover:bg-indigo-800'
+                  }`}
+                >
+                  <span>{st.subject}</span>
+                  <span className={`px-1.5 py-0.5 rounded-full text-[11px] font-extrabold tabular-nums ${
+                    active ? 'bg-indigo-100 text-indigo-900' : 'bg-white/15 text-white'
+                  }`}>
+                    {st.done}/{st.total}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {resumedBanner && (
+        <div className="bg-emerald-50 border-b border-emerald-200 px-4 py-1.5 text-xs font-semibold text-emerald-800 flex items-center justify-center gap-2">
+          <CheckCircle2 className="w-3.5 h-3.5" /> Resumed your auto-saved attempt. Answers &amp; timer are backed up continuously.
+          <button onClick={() => setResumedBanner(false)} className="ml-2 underline cursor-pointer">Dismiss</button>
+        </div>
+      )}
+
       {/* Section / Topic Progress Strip (Jump Between Sections & See Done/Total) */}
       <div className="bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex items-center gap-2 overflow-x-auto">
@@ -4451,7 +4977,47 @@ export default function App() {
             )}
 
             <div className="space-y-3">
-              {q.options.map((opt, idx) => {
+              {isNumQ ? (
+                <div className="rounded-2xl border-2 border-indigo-200 bg-indigo-50/40 p-5 space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="text-xs font-bold uppercase tracking-wider text-indigo-800">
+                      Section B · Numerical Value Type (Mandatory)
+                    </span>
+                    <span className="text-[11px] font-semibold text-slate-600">
+                      Supports negative &amp; decimal values (tolerance ±{q.tolerance ?? testData.numericalTolerance ?? 0.01})
+                    </span>
+                  </div>
+                  <div className="flex items-center gap-2.5">
+                    <input
+                      type="text"
+                      inputMode="decimal"
+                      value={picked ?? ''}
+                      onChange={(e) => {
+                        const raw = e.target.value;
+                        if (raw === '' || /^-?\d*\.?\d*$/.test(raw)) {
+                          setAnswers((prev) => ({ ...prev, [q.id]: raw }));
+                        }
+                      }}
+                      placeholder="Enter answer (e.g. -2.5 or 42)"
+                      className="flex-1 px-4 py-3.5 rounded-xl border-2 border-indigo-300 bg-white focus:border-indigo-600 focus:outline-none text-lg font-mono font-bold text-slate-900"
+                    />
+                    <button
+                      type="button"
+                      disabled={!isPickedAns}
+                      onClick={() =>
+                        setAnswers((prev) => {
+                          const next = { ...prev };
+                          delete next[q.id];
+                          return next;
+                        })
+                      }
+                      className="px-4 py-3.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 disabled:opacity-40 text-xs font-bold text-slate-700 cursor-pointer"
+                    >
+                      Clear
+                    </button>
+                  </div>
+                </div>
+              ) : q.options.map((opt, idx) => {
                 const selected = picked === idx;
                 return (
                   <button
@@ -4480,17 +5046,21 @@ export default function App() {
               })}
             </div>
 
-            {testData.allowInstantCheck && picked !== undefined && (
+            {testData.allowInstantCheck && isPickedAns && (
               <div
                 className={`rounded-xl border p-4 text-sm ${
-                  picked === q.correct
+                  isQuestionCorrect(q, picked, testData)
                     ? 'bg-emerald-50 border-emerald-200 text-emerald-900'
                     : 'bg-rose-50 border-rose-200 text-rose-900'
                 }`}
               >
                 <div className="font-bold mb-1 flex items-center gap-1.5">
-                  {picked === q.correct ? <CheckCircle2 className="w-4 h-4" /> : <XCircle className="w-4 h-4" />}
-                  {picked === q.correct ? 'Correct Answer!' : `Incorrect — Correct Option: ${LETTERS[q.correct]}`}
+                  {isQuestionCorrect(q, picked, testData) ? <CheckCircle2 className="w-4 h-4" /> : <XCircle className="w-4 h-4" />}
+                  {isQuestionCorrect(q, picked, testData)
+                    ? 'Correct Answer!'
+                    : isNumQ
+                      ? `Incorrect — Correct Value: ${q.correct}`
+                      : `Incorrect — Correct Option: ${LETTERS[q.correct]}`}
                 </div>
                 <div className="text-slate-700 leading-relaxed"><MathText text={q.explanation} /></div>
               </div>
@@ -4508,7 +5078,7 @@ export default function App() {
                 <ChevronLeft className="w-4 h-4" /> Previous
               </button>
               <button
-                disabled={picked === undefined}
+                disabled={!isPickedAns}
                 onClick={() =>
                   setAnswers((prev) => {
                     const next = { ...prev };

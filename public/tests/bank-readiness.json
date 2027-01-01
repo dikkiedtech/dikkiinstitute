@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "generated_by": "build_bank_readiness.py",
+  "sources": [
+    {
+      "id": "neet-class11-phy-units-and-measurements-medium",
+      "class_num": "11",
+      "subject": "Physics",
+      "exam_level": "NEET UG",
+      "is_competitive": true,
+      "mcq_count": 50,
+      "nvt_count": 0,
+      "botany_count": 0,
+      "zoology_count": 0
+    },
+    {
+      "id": "cbse-class11-math-sets-v2",
+      "class_num": "11",
+      "subject": "Mathematics",
+      "exam_level": "CBSE / School Practice",
+      "is_competitive": false,
+      "mcq_count": 50,
+      "nvt_count": 0,
+      "botany_count": 0,
+      "zoology_count": 0
+    },
+    {
+      "id": "cbse-class11-phy-mechanical-properties-of-solids-easy",
+      "class_num": "11",
+      "subject": "Physics",
+      "exam_level": "CBSE / School Practice",
+      "is_competitive": false,
+      "mcq_count": 50,
+      "nvt_count": 0,
+      "botany_count": 0,
+      "zoology_count": 0
+    },
+    {
+      "id": "cbse-class11-chem-5ch-set-b",
+      "class_num": "11",
+      "subject": "Chemistry",
+      "exam_level": "CBSE / School Practice",
+      "is_competitive": false,
+      "mcq_count": 50,
+      "nvt_count": 0,
+      "botany_count": 0,
+      "zoology_count": 0
+    },
+    {
+      "id": "class12-chem-solutions-board",
+      "class_num": "12",
+      "subject": "Chemistry",
+      "exam_level": "CBSE Board",
+      "is_competitive": false,
+      "mcq_count": 45,
+      "nvt_count": 0,
+      "botany_count": 0,
+      "zoology_count": 0
+    },
+    {
+      "id": "jee-class12-chem-coordination-compounds",
+      "class_num": "12",
+      "subject": "Chemistry",
+      "exam_level": "JEE Mains",
+      "is_competitive": true,
+      "mcq_count": 50,
+      "nvt_count": 0,
+      "botany_count": 0,
+      "zoology_count": 0
+    },
+    {
+      "id": "cbse-class11-chem-some-basic-concepts",
+      "class_num": "11",
+      "subject": "Chemistry",
+      "exam_level": "CBSE / School Practice",
+      "is_competitive": false,
+      "mcq_count": 50,
+      "nvt_count": 0,
+      "botany_count": 0,
+      "zoology_count": 0
+    },
+    {
+      "id": "jee-class11-chem-some-basic-concepts",
+      "class_num": "11",
+      "subject": "Chemistry",
+      "exam_level": "JEE Mains",
+      "is_competitive": true,
+      "mcq_count": 50,
+      "nvt_count": 0,
+      "botany_count": 0,
+      "zoology_count": 0
+    }
+  ],
+  "counts": {
+    "11": {
+      "Physics": {
+        "mcq": 100,
+        "nvt": 0,
+        "competitive_mcq": 50,
+        "competitive_nvt": 0
+      },
+      "Chemistry": {
+        "mcq": 150,
+        "nvt": 0,
+        "competitive_mcq": 50,
+        "competitive_nvt": 0
+      },
+      "Mathematics": {
+        "mcq": 50,
+        "nvt": 0,
+        "competitive_mcq": 0,
+        "competitive_nvt": 0
+      },
+      "Botany": {
+        "mcq": 0,
+        "nvt": 0,
+        "competitive_mcq": 0,
+        "competitive_nvt": 0
+      },
+      "Zoology": {
+        "mcq": 0,
+        "nvt": 0,
+        "competitive_mcq": 0,
+        "competitive_nvt": 0
+      }
+    },
+    "12": {
+      "Physics": {
+        "mcq": 0,
+        "nvt": 0,
+        "competitive_mcq": 0,
+        "competitive_nvt": 0
+      },
+      "Chemistry": {
+        "mcq": 95,
+        "nvt": 0,
+        "competitive_mcq": 50,
+        "competitive_nvt": 0
+      },
+      "Mathematics": {
+        "mcq": 0,
+        "nvt": 0,
+        "competitive_mcq": 0,
+        "competitive_nvt": 0
+      },
+      "Botany": {
+        "mcq": 0,
+        "nvt": 0,
+        "competitive_mcq": 0,
+        "competitive_nvt": 0
+      },
+      "Zoology": {
+        "mcq": 0,
+        "nvt": 0,
+        "competitive_mcq": 0,
+        "competitive_nvt": 0
+      }
+    },
+    "11-12": {
+      "Physics": {
+        "mcq": 100,
+        "nvt": 0,
+        "competitive_mcq": 50,
+        "competitive_nvt": 0
+      },
+      "Chemistry": {
+        "mcq": 245,
+        "nvt": 0,
+        "competitive_mcq": 100,
+        "competitive_nvt": 0
+      },
+      "Mathematics": {
+        "mcq": 50,
+        "nvt": 0,
+        "competitive_mcq": 0,
+        "competitive_nvt": 0
+      },
+      "Botany": {
+        "mcq": 0,
+        "nvt": 0,
+        "competitive_mcq": 0,
+        "competitive_nvt": 0
+      },
+      "Zoology": {
+        "mcq": 0,
+        "nvt": 0,
+        "competitive_mcq": 0,
+        "competitive_nvt": 0
+      }
+    }
+  }
+}
