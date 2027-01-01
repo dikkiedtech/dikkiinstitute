@@ -804,5 +804,6 @@
       "correct": 2,
       "explanation": "$$\\beta_4 = K_1 K_2 K_3 K_4 = 10^{4+3+2+1} = 10^{10} \\implies \\log_{10} \\beta_4 = 10$$"
     }
-  ]
+  ],
+  "audience": "offline"
 }

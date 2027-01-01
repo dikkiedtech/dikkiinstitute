@@ -851,5 +851,6 @@
       "correct": 0,
       "explanation": "For G.P., $6^2 = x \\cdot 18 \\Rightarrow 36 = 18x \\Rightarrow \\mathbf{x = 2}$."
     }
-  ]
+  ],
+  "audience": "offline"
 }

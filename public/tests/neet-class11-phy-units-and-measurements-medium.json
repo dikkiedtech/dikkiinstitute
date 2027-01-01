@@ -1284,5 +1284,6 @@
       "correct": 2,
       "explanation": "Concept: A vertically thrown ball passes every height below its maximum height twice — once going up ($t_1$) and once coming down ($t_2$). Steps: (1) Take upward positive: $s = +15\\text{ m}$, $u = +20\\text{ m s}^{-1}$, $a = -10\\text{ m s}^{-2}$. (2) Substitute into $s = ut + \\frac{1}{2}at^2$: $15 = 20t - 5t^2$. (3) Rearrange and divide by $5$: $t^2 - 4t + 3 = 0 \\Rightarrow (t - 1)(t - 3) = 0$. (4) The two crossing times are $t_1 = 1\\text{ s}$ and $t_2 = 3\\text{ s}$. (5) Time interval between crossings: $\\Delta t = t_2 - t_1 = 3 - 1 = 2\\text{ s}$. Fast Method: Difference of quadratic roots $\\Delta t = \\sqrt{b^2 - 4ac}/a = \\sqrt{16-12}/1 = 2\\text{ s}$. Trap Alert: Choosing $3\\text{ s}$ gives the second crossing time, not the interval between the two."
     }
-  ]
+  ],
+  "availableUntil": "2027-02-28T18:00:00+05:30"
 }

@@ -604,5 +604,6 @@
       "correct": 3,
       "explanation": "Lowest freezing point means largest ΔTf = i·Kf·m. For glucose/urea i = 1; NaCl i = 2; BaCl₂ → Ba²⁺ + 2Cl⁻ has i = 3 (largest)."
     }
-  ]
+  ],
+  "audience": "offline"
 }

@@ -841,5 +841,6 @@
       "correct": 3,
       "explanation": "**Heat ($q$) and Work ($w$)** depend on the path taken during a change, so they are **path functions** ($U, H, S, G$ are state functions)."
     }
-  ]
+  ],
+  "audience": "offline"
 }

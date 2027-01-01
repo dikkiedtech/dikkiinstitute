@@ -846,5 +846,6 @@
       "correct": 1,
       "explanation": "Setting $\\frac{1}{2}k(A^2 - x^2) = \\frac{1}{2}kx^2 \\Rightarrow 2x^2 = A^2 \\Rightarrow \\mathbf{x = \\pm A/\\sqrt{2}}$."
     }
-  ]
+  ],
+  "audience": "offline"
 }

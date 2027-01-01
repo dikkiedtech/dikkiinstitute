@@ -844,5 +844,6 @@
       "correct": 2,
       "explanation": "The prime numbers on a die are $\\{2, 3, 5\\}$ ($3$ outcomes out of $6$), so $P = \\dfrac{3}{6} = \\dfrac{1}{2}$ — Assertion (A) is true. **$1$ is NOT a prime number**, so Reason (R) is false."
     }
-  ]
+  ],
+  "audience": "offline"
 }

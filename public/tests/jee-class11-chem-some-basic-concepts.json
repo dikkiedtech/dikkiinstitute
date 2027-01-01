@@ -803,5 +803,6 @@
       "correct": 3,
       "explanation": "Ionisation enthalpy decreases down Group 1 due to increasing size and shielding; **Caesium ($\\text{Cs}$)** has the lowest $IE_1$ among non-radioactive elements."
     }
-  ]
+  ],
+  "audience": "offline"
 }

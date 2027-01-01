@@ -124,22 +124,25 @@ function getCbtAutoSaveKey(testId, roll) {
   return `dikki_cbt_autosave_${testId || 'unknown'}_${r}`;
 }
 
-function getTestScheduleState(item, nowMs = Date.now()) {
+let __serverTimeOffsetMs = 0;
+
+function getTestScheduleState(item, nowMs) {
+  const effectiveNow = typeof nowMs === 'number' ? nowMs + __serverTimeOffsetMs : Date.now() + __serverTimeOffsetMs;
   const fromRaw = item?.availableFrom || item?.config?.availableFrom || '';
   const untilRaw = item?.availableUntil || item?.config?.availableUntil || '';
   const fromMs = fromRaw ? Date.parse(fromRaw) : NaN;
   const untilMs = untilRaw ? Date.parse(untilRaw) : NaN;
-  if (Number.isFinite(fromMs) && nowMs < fromMs) {
-    return { status: 'upcoming', fromMs, untilMs: Number.isFinite(untilMs) ? untilMs : null, remainingMs: fromMs - nowMs };
+  if (Number.isFinite(fromMs) && effectiveNow < fromMs) {
+    return { status: 'upcoming', fromMs, untilMs: Number.isFinite(untilMs) ? untilMs : null, remainingMs: fromMs - effectiveNow };
   }
-  if (Number.isFinite(untilMs) && nowMs > untilMs) {
+  if (Number.isFinite(untilMs) && effectiveNow > untilMs) {
     return { status: 'closed', fromMs: Number.isFinite(fromMs) ? fromMs : null, untilMs, remainingMs: 0 };
   }
   return {
     status: 'open',
     fromMs: Number.isFinite(fromMs) ? fromMs : null,
     untilMs: Number.isFinite(untilMs) ? untilMs : null,
-    remainingMs: Number.isFinite(untilMs) ? Math.max(0, untilMs - nowMs) : null,
+    remainingMs: Number.isFinite(untilMs) ? Math.max(0, untilMs - effectiveNow) : null,
   };
 }
 
@@ -172,6 +175,7 @@ function formatCountdown(ms) {
 
 export default function App() {
   const [catalog, setCatalog] = useState([]);
+  const [assignmentsMap, setAssignmentsMap] = useState(null);
   const [loadingCatalog, setLoadingCatalog] = useState(true);
   const [testData, setTestData] = useState(null);
   const [loadingTest, setLoadingTest] = useState(false);
@@ -472,6 +476,13 @@ export default function App() {
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => { if (data) setRosterMap(data); })
       .catch(() => {});
+    fetch(`/tests/assignments.json?t=${bust}`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (data && typeof data === 'object') setAssignmentsMap(data);
+      })
+      .catch(() => {});
+
     fetch(`/tests/index.json?t=${bust}`, { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
       .then((list) => {
@@ -518,40 +529,31 @@ export default function App() {
   const verifyStudentIdentity = async () => {
     setVerifyError('');
     const rNorm = normRoll(rollNo);
-    const nNorm = normText(studentName);
-    const fNorm = nNorm.split(' ')[0] || nNorm;
-    if (!nNorm || !studentClass.trim() || !rNorm) {
-      setVerifyError('Please enter your Name, Class, and Roll Number.');
+    if (!rNorm) {
+      setVerifyError('Please enter your Roll Number (e.g., C1203, CON1101, or TS1201).');
       return null;
     }
-    if (!rosterMap) return { name: studentName.trim(), classLevel: studentClass, rollNo: rNorm, subjects: [] };
-    const rec = rosterMap[rNorm];
-    if (!rec) {
-      setVerifyError(`Roll Number "${rNorm}" was not found in Dikki Institute records. Check your Roll Number (e.g., C1203).`);
+    const assignRec = assignmentsMap ? assignmentsMap[rNorm] : null;
+    const rec = rosterMap ? rosterMap[rNorm] : null;
+    if (!assignRec && !rec && (assignmentsMap || rosterMap)) {
+      setVerifyError(`Roll Number "${rNorm}" was not found in Dikki Institute records. Check your Roll Number (e.g., C1203, CON1101, TS1201).`);
       return null;
     }
-    if (rec.c && rec.c !== studentClass) {
-      setVerifyError(`Roll Number "${rNorm}" belongs to ${rec.c}, not ${studentClass}. Please select the correct Class.`);
-      return null;
-    }
-    const sha24 = async (txt) => {
-      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(txt));
-      return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 24);
-    };
-    const hFull = await sha24(`${rNorm}:${nNorm}`);
-    const hFirst = await sha24(`${rNorm}:${fNorm}`);
-    if (!rec.h.includes(hFull) && !rec.h.includes(hFirst)) {
-      setVerifyError(`Name "${studentName.trim()}" does not match Roll Number "${rNorm}". Please enter your registered name.`);
-      return null;
-    }
+    const cls = assignRec?.classLevel || rec?.c || studentClass || 'Class 11';
+    const subjects = Array.isArray(rec?.s) ? rec.s.map(normSubj) : [];
     const verified = {
-      name: studentName.trim(),
-      classLevel: rec.c || studentClass,
+      name: assignRec?.firstName || studentName.trim() || rNorm,
+      classLevel: cls,
       rollNo: rNorm,
-      subjects: Array.isArray(rec.s) ? rec.s.map(normSubj) : [],
-      stream: deriveStudentStream(rec.c || studentClass, Array.isArray(rec.s) ? rec.s.map(normSubj) : [], rec.st || null),
-      reportKey: rec.r || '',
+      studyMode: assignRec?.studyMode || 'OFFLINE_CLASS',
+      assignedSlugs: Array.isArray(assignRec?.assignedSlugs) ? assignRec.assignedSlugs : [],
+      customWindows: assignRec?.customWindows || {},
+      subjects,
+      stream: deriveStudentStream(cls, subjects, rec?.st || null),
+      reportKey: rec?.r || '',
     };
+    setStudentName(verified.name);
+    setStudentClass(verified.classLevel);
     setVerifiedStudent(verified);
     try { localStorage.setItem('dikki_verified_student', JSON.stringify(verified)); } catch {}
     setCatalogSubject('all');
@@ -560,6 +562,13 @@ export default function App() {
 
   useEffect(() => {
     const bust = Date.now();
+    fetch(`/tests/assignments.json?t=${bust}`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (data && typeof data === 'object') setAssignmentsMap(data);
+      })
+      .catch(() => {});
+
     fetch(`/tests/index.json?t=${bust}`, { cache: 'no-store' })
       .then((r) => r.json())
       .then((list) => {
@@ -658,6 +667,23 @@ export default function App() {
     });
     return { ...data, questions: shuffledQuestions };
   };
+
+  useEffect(() => {
+    let active = true;
+    fetch('/tests/index.json', { method: 'HEAD', cache: 'no-store' })
+      .then((res) => {
+        const hdr = res.headers.get('Date');
+        const srvMs = hdr ? Date.parse(hdr) : NaN;
+        if (active && Number.isFinite(srvMs)) {
+          __serverTimeOffsetMs = srvMs - Date.now();
+          setNowMs(Date.now());
+        }
+      })
+      .catch(() => {
+        // Offline or missing header: safe fallback to 0 offset
+      });
+    return () => { active = false; };
+  }, []);
 
   useEffect(() => {
     const hasUpcoming =
@@ -1083,10 +1109,7 @@ export default function App() {
 
   // ==================== CATALOG HOME ====================
   if (!testData) {
-    const canVerifyHome =
-      studentName.trim().length > 0 &&
-      studentClass.trim().length > 0 &&
-      rollNo.trim().length > 0;
+    const canVerifyHome = rollNo.trim().length > 0;
 
     const activeStudent = verifiedStudent
       ? {
@@ -1200,59 +1223,31 @@ export default function App() {
               <p className="text-slate-300 text-xs sm:text-sm mt-1">
                 {verifiedStudent
                   ? `${verifiedStudent.classLevel} · Roll No ${verifiedStudent.rollNo}`
-                  : 'Enter your registered Name, Class & Roll Number to view your assigned Class and Subject tests.'}
+                  : 'Enter ONLY your Roll Number to view your assigned tests, solutions & reports.'}
               </p>
             </div>
 
             <div className="p-3.5 sm:p-7 space-y-4 sm:space-y-6">
               {!verifiedStudent ? (
-                <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 sm:p-6 space-y-4">
+                <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 sm:p-6 space-y-4 max-w-xl mx-auto">
                   <div className="text-sm font-bold text-slate-900 flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-indigo-600" />
-                    Student Verification (Required to View Tests)
+                    Roll Number Login
                   </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                    <label className="block space-y-1.5">
-                      <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
-                        <User className="w-3.5 h-3.5 text-slate-400" /> Student Full Name <span className="text-rose-500">*</span>
-                      </span>
-                      <input
-                        type="text"
-                        value={studentName}
-                        onChange={(e) => { setStudentName(e.target.value); setVerifyError(''); }}
-                        placeholder="e.g., Jasmeet"
-                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
-                      />
-                    </label>
-                    <label className="block space-y-1.5">
-                      <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
-                        <GraduationCap className="w-3.5 h-3.5 text-slate-400" /> Class <span className="text-rose-500">*</span>
-                      </span>
-                      <select
-                        value={studentClass}
-                        onChange={(e) => { setStudentClass(e.target.value); setVerifyError(''); }}
-                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
-                      >
-                        <option value="">Select Class</option>
-                        <option value="Class 9">Class 9</option>
-                        <option value="Class 10">Class 10</option>
-                        <option value="Class 11">Class 11</option>
-                        <option value="Class 12">Class 12</option>
-                      </select>
-                    </label>
-                    <label className="block space-y-1.5">
-                      <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
-                        <Hash className="w-3.5 h-3.5 text-slate-400" /> Roll Number <span className="text-rose-500">*</span>
-                      </span>
-                      <input
-                        type="text"
-                        value={rollNo}
-                        onChange={(e) => { setRollNo(e.target.value); setVerifyError(''); }}
-                        placeholder="e.g., C1203"
-                        className="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 uppercase focus:outline-none focus:ring-2 focus:ring-indigo-500"
-                      />
-                    </label>
-                  </div>
+                  <label className="block space-y-1.5">
+                    <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
+                      <Hash className="w-3.5 h-3.5 text-slate-400" /> Roll Number <span className="text-rose-500">*</span>
+                    </span>
+                    <input
+                      type="text"
+                      value={rollNo}
+                      onChange={(e) => { setRollNo(e.target.value.toUpperCase()); setVerifyError(''); }}
+                      onKeyDown={(e) => { if (e.key === 'Enter' && canVerifyHome) verifyStudentIdentity(); }}
+                      placeholder="e.g., C1203 · CON1101 · TS1201"
+                      autoFocus
+                      className="w-full px-4 py-3.5 rounded-xl border border-slate-300 bg-white text-base font-mono font-bold text-slate-900 uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                    />
+                  </label>
                   {verifyError && (
                     <div className="flex items-start gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-800">
                       <AlertTriangle className="w-4 h-4 shrink-0 text-rose-600 mt-0.5" />
@@ -1265,7 +1260,7 @@ export default function App() {
                     className="w-full inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold text-base py-3.5 rounded-2xl shadow-lg transition cursor-pointer"
                   >
                     <ShieldCheck className="w-5 h-5" />
-                    {canVerifyHome ? 'Verify & View My Tests' : 'Enter Name, Class & Roll Number'}
+                    {canVerifyHome ? 'View My Assigned Tests' : 'Enter Your Roll Number'}
                   </button>
                 </div>
               ) : (

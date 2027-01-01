@@ -22,7 +22,8 @@
     "timeMinutes": 120,
     "audience": "online",
     "createdAt": "2026-12-31",
-    "availableFrom": "2027-01-01T09:00:00+05:30"
+    "availableFrom": "2027-01-01T09:00:00+05:30",
+    "availableUntil": "2027-02-28T18:00:00+05:30"
   },
   {
     "id": "jee-class10-eng_comm-grammar-tenses-modals-subject-verb-concord",
