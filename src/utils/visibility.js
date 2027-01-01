@@ -19,7 +19,7 @@ export function extractDateISO(item) {
   const cand = String(
     item?.availableFrom || item?.config?.availableFrom || item?.date || item?.testDate || item?.dateGenerated || item?.createdAt || ''
   ).trim();
-  const m = cand.match(/\b(\d{4}-\d{2}-\d{2})\b/);
+  const m = cand.match(/(\d{4}-\d{2}-\d{2})/);
   return m ? m[1] : '';
 }
 
