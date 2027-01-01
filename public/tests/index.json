@@ -1,5 +1,18 @@
 [
   {
+    "id": "neet-class11-bio-cell-the-unit-of-life",
+    "title": "Class 11 Biology — Cell, Cell Cycle & Body Fluids (NEET UG)",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "level": "NEET UG",
+    "questionCount": 50,
+    "timeMinutes": 120,
+    "audience": "online",
+    "createdAt": "2027-01-01",
+    "availableFrom": "2027-01-04T12:00:00+05:30",
+    "availableUntil": "2027-02-28T18:00:00+05:30"
+  },
+  {
     "id": "neet-class11-phy-units-and-measurements-medium",
     "title": "Class 11 Physics — Units & Measurements + Motion in a Straight Line (NEET UG Medium)",
     "classLevel": "Class 11",
@@ -19,7 +32,8 @@
     "level": "JEE Mains",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2026-12-30"
+    "createdAt": "2027-01-01",
+    "audience": "online"
   },
   {
     "id": "cbse-class11-math-sets-v2",
@@ -29,7 +43,8 @@
     "level": "CBSE / School Practice",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2026-12-30"
+    "createdAt": "2027-01-01",
+    "audience": "online"
   },
   {
     "id": "cbse-class11-phy-mechanical-properties-of-solids-easy",
@@ -39,7 +54,8 @@
     "level": "CBSE / School Practice",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2026-12-30"
+    "createdAt": "2027-01-01",
+    "audience": "online"
   },
   {
     "id": "cbse-class11-chem-5ch-set-b",
@@ -49,7 +65,8 @@
     "level": "CBSE / School Practice",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2026-12-28"
+    "createdAt": "2027-01-01",
+    "audience": "online"
   },
   {
     "id": "class12-chem-solutions-board",
@@ -59,7 +76,8 @@
     "level": "CBSE Board",
     "questionCount": 45,
     "timeMinutes": 60,
-    "createdAt": "2026-12-24"
+    "createdAt": "2026-12-24",
+    "audience": "online"
   },
   {
     "id": "jee-class12-chem-coordination-compounds",
@@ -69,7 +87,8 @@
     "level": "JEE Mains",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2026-12-24"
+    "createdAt": "2027-01-01",
+    "audience": "online"
   },
   {
     "id": "cbse-class11-chem-some-basic-concepts",
@@ -79,7 +98,8 @@
     "level": "CBSE / School Practice",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2026-12-24"
+    "createdAt": "2027-01-01",
+    "audience": "online"
   },
   {
     "id": "jee-class11-chem-some-basic-concepts",
@@ -89,7 +109,8 @@
     "level": "JEE Mains",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2026-12-24"
+    "createdAt": "2027-01-01",
+    "audience": "online"
   },
   {
     "id": "cbse-class10-math-ch-1-real-numbers",
@@ -99,6 +120,7 @@
     "level": "CBSE / School Practice",
     "questionCount": 50,
     "timeMinutes": 120,
-    "createdAt": "2026-12-24"
+    "createdAt": "2027-01-01",
+    "audience": "online"
   }
 ]

@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import StructuredSolution from './components/StructuredSolution.jsx';
 import {
   Award,
   BookOpen,
@@ -33,6 +34,9 @@ import {
 import MathText from './components/MathText.jsx';
 import MarkdownReportModal from './components/MarkdownReportModal.jsx';
 import StudyHub from './components/StudyHub.jsx';
+import AdaptivePractice from './components/AdaptivePractice.jsx';
+import MistakeReview from './components/MistakeReview.jsx';
+import MasteryDashboard from './components/MasteryDashboard.jsx';
 import {
   NTA_BLUEPRINTS,
   SCOPE_OPTIONS,
@@ -198,8 +202,10 @@ export default function App() {
   const [topicFilter, setTopicFilter] = useState('all');
   const [mockTrack, setMockTrack] = useState('JEE_MAIN'); // JEE_MAIN | NEET_UG
   const [mockScope, setMockScope] = useState('CLASS_11'); // CLASS_11 | CLASS_12 | FULL_11_12
+  const [lmsSubTab, setLmsSubTab] = useState('tests'); // tests | adaptive | review | mastery
   const [bankReadinessJson, setBankReadinessJson] = useState(null);
   const [loadingMockPool, setLoadingMockPool] = useState(false);
+  const [holidays, setHolidays] = useState([]);
   const isAdminView = useMemo(() => {
     try {
       return new URLSearchParams(window.location.search).get('admin') === '1';
@@ -914,6 +920,15 @@ export default function App() {
       .catch(() => setBankReadinessJson({ sources: [], counts: {} }));
   }, [verifiedStudent, bankReadinessJson]);
 
+  // Fetch institute holidays for live student notification banner
+  useEffect(() => {
+    const bust = Date.now();
+    fetch(`/tests/holidays.json?t=${bust}`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((data) => setHolidays(Array.isArray(data) ? data : []))
+      .catch(() => setHolidays([]));
+  }, []);
+
   const handleStartInstantMock = async (onlySubject = null) => {
     if (!bankReadinessJson || !verifiedStudent) return;
     setLoadingMockPool(true);
@@ -1500,6 +1515,69 @@ export default function App() {
                                   UPI ID is copied automatically. After paying, share the screenshot on WhatsApp — your dashboard updates to <strong>PAID</strong> once verified.
                                 </p>
                               </div>
+                            </div>
+                          );
+                        })()}
+
+                        {/* Institute Holiday Notification Banner (Today & Upcoming 14 Days) */}
+                        {(() => {
+                          if (!Array.isArray(holidays) || holidays.length === 0) return null;
+                          const nowD = new Date();
+                          const todayIso = `${nowD.getFullYear()}-${String(nowD.getMonth() + 1).padStart(2, '0')}-${String(nowD.getDate()).padStart(2, '0')}`;
+                          const stuClsNum = (String(verifiedStudent?.classLevel || '').match(/\d+/) || [''])[0];
+                          const matchCls = (h) => {
+                            const target = String(h.appliesToClass || 'ALL').trim().toUpperCase();
+                            if (!target || target === 'ALL') return true;
+                            if (!stuClsNum) return false;
+                            return target.split(/[,/\s]+/).some((tok) => tok.replace(/[^0-9]/g, '') === stuClsNum);
+                          };
+                          const relevant = holidays.filter((h) => h.date && matchCls(h));
+                          const todayHol = relevant.filter((h) => h.date === todayIso);
+                          const cutoff = new Date(nowD.getTime() + 14 * 86400000);
+                          const cutoffIso = `${cutoff.getFullYear()}-${String(cutoff.getMonth() + 1).padStart(2, '0')}-${String(cutoff.getDate()).padStart(2, '0')}`;
+                          const upcomingHol = relevant
+                            .filter((h) => h.date > todayIso && h.date <= cutoffIso)
+                            .sort((a, b) => a.date.localeCompare(b.date));
+                          if (todayHol.length === 0 && upcomingHol.length === 0) return null;
+                          return (
+                            <div className="space-y-2">
+                              {todayHol.map((h) => (
+                                <div
+                                  key={`hol-today-${h.id || h.date}`}
+                                  className="w-full rounded-2xl border border-amber-300 bg-gradient-to-r from-amber-50 via-orange-50/70 to-amber-50 px-4 py-3 flex items-start gap-3 shadow-xs"
+                                >
+                                  <span className="mt-0.5 p-1.5 rounded-xl bg-amber-200/80 text-amber-900 shrink-0">
+                                    <Calendar className="w-4 h-4" />
+                                  </span>
+                                  <div className="min-w-0">
+                                    <div className="flex flex-wrap items-center gap-2">
+                                      <span className="text-xs sm:text-sm font-black text-amber-950">
+                                        Holiday Today — {h.title || 'Institute Holiday'}
+                                      </span>
+                                      <span className="px-2 py-0.5 rounded-full text-[9.5px] font-extrabold bg-amber-200 text-amber-900 uppercase tracking-wide">
+                                        {fmtShortDate(h.date)}
+                                      </span>
+                                    </div>
+                                    <p className="text-[11.5px] text-amber-900/90 mt-0.5 leading-snug">
+                                      No regular offline classes today. Online tests, worksheets &amp; Study Hub remain open!
+                                    </p>
+                                  </div>
+                                </div>
+                              ))}
+                              {upcomingHol.map((h) => (
+                                <div
+                                  key={`hol-up-${h.id || h.date}`}
+                                  className="w-full rounded-xl border border-sky-200 bg-sky-50/80 px-3.5 py-2 flex items-center justify-between gap-2 text-xs text-sky-900"
+                                >
+                                  <span className="flex items-center gap-2 font-semibold truncate">
+                                    <Calendar className="w-3.5 h-3.5 text-sky-600 shrink-0" />
+                                    <span className="truncate">Upcoming Holiday: <strong>{h.title || 'Institute Holiday'}</strong></span>
+                                  </span>
+                                  <span className="shrink-0 px-2 py-0.5 rounded-full bg-white border border-sky-200 text-[10.5px] font-bold text-sky-800">
+                                    {fmtShortDate(h.date)}
+                                  </span>
+                                </div>
+                              ))}
                             </div>
                           );
                         })()}
@@ -2162,6 +2240,40 @@ export default function App() {
                     );
                   })() : homeTab === 'tests' ? (
                     <div className="space-y-6">
+                      {/* Adaptive LMS Sub-Switcher (Tests | Adaptive Drill | Mistake Review | Mastery) */}
+                      <div className="flex flex-wrap items-center gap-1.5 bg-slate-100 p-1 rounded-xl w-fit">
+                        {[
+                          ['tests', 'Tests & Mocks'],
+                          ['adaptive', 'Adaptive Arena'],
+                          ['review', 'Mistake Review'],
+                          ['mastery', 'Mastery'],
+                        ].map(([id, label]) => (
+                          <button
+                            key={id}
+                            type="button"
+                            onClick={() => setLmsSubTab(id)}
+                            className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                              lmsSubTab === id ? 'bg-white text-indigo-900 shadow-xs' : 'text-slate-600 hover:text-slate-900'
+                            }`}
+                          >
+                            {label}
+                          </button>
+                        ))}
+                      </div>
+
+                      {lmsSubTab === 'adaptive' ? (
+                        <AdaptivePractice
+                          studentId={verifiedStudent?.rollNo || 'GUEST'}
+                          classLevel={verifiedStudent?.classLevel || 'Class 11'}
+                          subjects={verifiedStudent?.subjects || []}
+                          onOpenStudyHub={() => setHomeTab('study-hub')}
+                        />
+                      ) : lmsSubTab === 'review' ? (
+                        <MistakeReview studentId={verifiedStudent?.rollNo || 'GUEST'} />
+                      ) : lmsSubTab === 'mastery' ? (
+                        <MasteryDashboard studentId={verifiedStudent?.rollNo || 'GUEST'} />
+                      ) : (
+                        <>
                       {/* Full-Length Competitive Mocks (JEE Main / NEET UG) — Class 11 & 12 ONLY */}
                       {isSeniorStudent && (
                         <div className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50/70 via-white to-slate-50 p-4 sm:p-5 space-y-4">
@@ -2442,6 +2554,8 @@ export default function App() {
                           );
                         })()}
                       </div>
+                      </>
+                      )}
                     </div>
                   ) : (
                     /* OFFLINE TESTS & PERFORMANCE VIEW (split cleanly so Offline Tests never shows long reports above it!) */
@@ -4660,7 +4774,7 @@ export default function App() {
                             <Sparkles className="w-3.5 h-3.5 text-indigo-600" /> Step-by-Step Explanation
                           </div>
                           <div className="bg-white border border-indigo-100 rounded-lg p-3.5 text-sm text-slate-700 leading-relaxed flex-1">
-                            <MathText text={q.explanation} />
+                            <StructuredSolution question={q} MathText={MathText} />
                           </div>
                         </div>
                       </div>
@@ -5062,7 +5176,7 @@ export default function App() {
                       ? `Incorrect — Correct Value: ${q.correct}`
                       : `Incorrect — Correct Option: ${LETTERS[q.correct]}`}
                 </div>
-                <div className="text-slate-700 leading-relaxed"><MathText text={q.explanation} /></div>
+                <div className="text-slate-700 leading-relaxed"><StructuredSolution question={q} MathText={MathText} /></div>
               </div>
             )}
           </div>
