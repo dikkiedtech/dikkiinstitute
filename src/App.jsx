@@ -528,18 +528,31 @@ export default function App() {
 
   const verifyStudentIdentity = async () => {
     setVerifyError('');
+    const nNorm = studentName.trim().toLowerCase().replace(/\s+/g, ' ');
+    const cTrim = studentClass.trim();
     const rNorm = normRoll(rollNo);
-    if (!rNorm) {
-      setVerifyError('Please enter your Roll Number (e.g., C1203, CON1101, or TS1201).');
+    if (!nNorm || !cTrim || !rNorm) {
+      setVerifyError('Please enter your Full Name, Class, and Roll Number.');
       return null;
     }
     const assignRec = assignmentsMap ? assignmentsMap[rNorm] : null;
     const rec = rosterMap ? rosterMap[rNorm] : null;
     if (!assignRec && !rec && (assignmentsMap || rosterMap)) {
-      setVerifyError(`Roll Number "${rNorm}" was not found in Dikki Institute records. Check your Roll Number (e.g., C1203, CON1101, TS1201).`);
+      setVerifyError('Details did not match Dikki Institute records. Please check your entries or contact your teacher.');
       return null;
     }
-    const cls = assignRec?.classLevel || rec?.c || studentClass || 'Class 11';
+    const recClass = assignRec?.classLevel || rec?.c || '';
+    if (recClass && recClass !== cTrim) {
+      setVerifyError('Details did not match Dikki Institute records. Please check your entries or contact your teacher.');
+      return null;
+    }
+    const recName = String(assignRec?.firstName || '').trim().toLowerCase();
+    const recFull = String(rec?.n || '').trim().toLowerCase();
+    if ((recName || recFull) && !(nNorm === recName || nNorm === recFull || (recName && nNorm.startsWith(recName)) || (recFull && recFull.includes(nNorm)))) {
+      setVerifyError('Details did not match Dikki Institute records. Please check your entries or contact your teacher.');
+      return null;
+    }
+    const cls = recClass || cTrim;
     const subjects = Array.isArray(rec?.s) ? rec.s.map(normSubj) : [];
     const verified = {
       name: assignRec?.firstName || studentName.trim() || rNorm,
@@ -1109,7 +1122,10 @@ export default function App() {
 
   // ==================== CATALOG HOME ====================
   if (!testData) {
-    const canVerifyHome = rollNo.trim().length > 0;
+    const canVerifyHome =
+      studentName.trim().length > 0 &&
+      studentClass.trim().length > 0 &&
+      rollNo.trim().length > 0;
 
     const activeStudent = verifiedStudent
       ? {
@@ -1223,7 +1239,7 @@ export default function App() {
               <p className="text-slate-300 text-xs sm:text-sm mt-1">
                 {verifiedStudent
                   ? `${verifiedStudent.classLevel} · Roll No ${verifiedStudent.rollNo}`
-                  : 'Enter ONLY your Roll Number to view your assigned tests, solutions & reports.'}
+                  : 'Enter your Full Name, Class, and Roll Number to access your portal.'}
               </p>
             </div>
 
@@ -1232,22 +1248,53 @@ export default function App() {
                 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 sm:p-6 space-y-4 max-w-xl mx-auto">
                   <div className="text-sm font-bold text-slate-900 flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-indigo-600" />
-                    Roll Number Login
+                    Student Verification
                   </div>
-                  <label className="block space-y-1.5">
-                    <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
-                      <Hash className="w-3.5 h-3.5 text-slate-400" /> Roll Number <span className="text-rose-500">*</span>
-                    </span>
-                    <input
-                      type="text"
-                      value={rollNo}
-                      onChange={(e) => { setRollNo(e.target.value.toUpperCase()); setVerifyError(''); }}
-                      onKeyDown={(e) => { if (e.key === 'Enter' && canVerifyHome) verifyStudentIdentity(); }}
-                      placeholder="e.g., C1203 · CON1101 · TS1201"
-                      autoFocus
-                      className="w-full px-4 py-3.5 rounded-xl border border-slate-300 bg-white text-base font-mono font-bold text-slate-900 uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-indigo-500"
-                    />
-                  </label>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <label className="block space-y-1.5">
+                      <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
+                        <User className="w-3.5 h-3.5 text-slate-400" /> Full Name <span className="text-rose-500">*</span>
+                      </span>
+                      <input
+                        type="text"
+                        value={studentName}
+                        onChange={(e) => { setStudentName(e.target.value); setVerifyError(''); }}
+                        placeholder="Enter full name"
+                        autoComplete="off"
+                        className="w-full px-3.5 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                      />
+                    </label>
+                    <label className="block space-y-1.5">
+                      <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
+                        <GraduationCap className="w-3.5 h-3.5 text-slate-400" /> Class <span className="text-rose-500">*</span>
+                      </span>
+                      <select
+                        value={studentClass}
+                        onChange={(e) => { setStudentClass(e.target.value); setVerifyError(''); }}
+                        className="w-full px-3.5 py-3 rounded-xl border border-slate-300 bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                      >
+                        <option value="">Select Class</option>
+                        <option value="Class 9">Class 9</option>
+                        <option value="Class 10">Class 10</option>
+                        <option value="Class 11">Class 11</option>
+                        <option value="Class 12">Class 12</option>
+                      </select>
+                    </label>
+                    <label className="block space-y-1.5">
+                      <span className="text-xs font-semibold text-slate-600 flex items-center gap-1">
+                        <Hash className="w-3.5 h-3.5 text-slate-400" /> Roll Number <span className="text-rose-500">*</span>
+                      </span>
+                      <input
+                        type="text"
+                        value={rollNo}
+                        onChange={(e) => { setRollNo(e.target.value.toUpperCase()); setVerifyError(''); }}
+                        onKeyDown={(e) => { if (e.key === 'Enter' && canVerifyHome) verifyStudentIdentity(); }}
+                        placeholder="Enter roll number"
+                        autoComplete="off"
+                        className="w-full px-3.5 py-3 rounded-xl border border-slate-300 bg-white text-sm font-mono font-bold text-slate-900 uppercase tracking-wider focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                      />
+                    </label>
+                  </div>
                   {verifyError && (
                     <div className="flex items-start gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-800">
                       <AlertTriangle className="w-4 h-4 shrink-0 text-rose-600 mt-0.5" />
@@ -1260,7 +1307,7 @@ export default function App() {
                     className="w-full inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold text-base py-3.5 rounded-2xl shadow-lg transition cursor-pointer"
                   >
                     <ShieldCheck className="w-5 h-5" />
-                    {canVerifyHome ? 'View My Assigned Tests' : 'Enter Your Roll Number'}
+                    {canVerifyHome ? 'View My Portal' : 'Enter Name, Class & Roll Number'}
                   </button>
                 </div>
               ) : (
@@ -4369,7 +4416,7 @@ export default function App() {
                       type="text"
                       value={studentName}
                       onChange={(e) => setStudentName(e.target.value)}
-                      placeholder="e.g., Aarav Sharma"
+                      placeholder="Enter full name"
                       className="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
                     />
                   </label>
@@ -4397,7 +4444,7 @@ export default function App() {
                       type="text"
                       value={rollNo}
                       onChange={(e) => { setRollNo(e.target.value); setVerifyError(''); }}
-                      placeholder="e.g., C1203"
+                      placeholder="Enter roll number"
                       className="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 uppercase"
                     />
                   </label>
