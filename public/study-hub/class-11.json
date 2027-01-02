@@ -1,6 +1,6 @@
 {
   "classLevel": "Class 11",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-02",
   "subjects": {
     "Physics": {
       "subject": "Physics",
@@ -31,7 +31,20 @@
               "multiChapterCount": 7
             }
           ],
-          "tests": []
+          "tests": [
+            {
+              "id": "neet-class11-phy-units-and-measurements-medium",
+              "kind": "online_test",
+              "title": "Class 11 Physics — Units & Measurements + Motion in a Straight Line (NEET UG Medium)",
+              "date": "2026-12-31",
+              "level": "NEET UG",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "audience": "ONLINE",
+              "assignedRolls": [],
+              "multiChapterCount": 2
+            }
+          ]
         },
         {
           "id": "ch02-motion-in-a-straight-line",
@@ -40,7 +53,20 @@
           "notes": [],
           "assignments": [],
           "worksheets": [],
-          "tests": []
+          "tests": [
+            {
+              "id": "neet-class11-phy-units-and-measurements-medium",
+              "kind": "online_test",
+              "title": "Class 11 Physics — Units & Measurements + Motion in a Straight Line (NEET UG Medium)",
+              "date": "2026-12-31",
+              "level": "NEET UG",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "audience": "ONLINE",
+              "assignedRolls": [],
+              "multiChapterCount": 2
+            }
+          ]
         },
         {
           "id": "ch03-motion-in-a-plane",
@@ -55,7 +81,16 @@
           "id": "ch04-laws-of-motion",
           "index": 4,
           "title": "Laws of Motion",
-          "notes": [],
+          "notes": [
+            {
+              "id": "b3308ec69d8d8145cfbd0845",
+              "kind": "note",
+              "title": "Chapter 4: Laws of Motion — Detailed Board Notes",
+              "date": "2027-01-01",
+              "audience": "OFFLINE",
+              "filePath": "/study-hub/files/b3308ec69d8d8145cfbd0845.md"
+            }
+          ],
           "assignments": [],
           "worksheets": [],
           "tests": []
@@ -1603,7 +1638,20 @@
               "multiChapterCount": 9
             }
           ],
-          "tests": []
+          "tests": [
+            {
+              "id": "neet-class11-bio-cell-the-unit-of-life",
+              "kind": "online_test",
+              "title": "Class 11 Biology — Cell, Cell Cycle & Body Fluids (NEET UG)",
+              "date": "2027-01-01",
+              "level": "NEET UG",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "audience": "ONLINE",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            }
+          ]
         },
         {
           "id": "ch09-biomolecules",
@@ -1640,7 +1688,20 @@
               "multiChapterCount": 9
             }
           ],
-          "tests": []
+          "tests": [
+            {
+              "id": "neet-class11-bio-cell-the-unit-of-life",
+              "kind": "online_test",
+              "title": "Class 11 Biology — Cell, Cell Cycle & Body Fluids (NEET UG)",
+              "date": "2027-01-01",
+              "level": "NEET UG",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "audience": "ONLINE",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            }
+          ]
         },
         {
           "id": "ch11-photosynthesis-in-higher-plants",
@@ -1685,7 +1746,20 @@
           "notes": [],
           "assignments": [],
           "worksheets": [],
-          "tests": []
+          "tests": [
+            {
+              "id": "neet-class11-bio-cell-the-unit-of-life",
+              "kind": "online_test",
+              "title": "Class 11 Biology — Cell, Cell Cycle & Body Fluids (NEET UG)",
+              "date": "2027-01-01",
+              "level": "NEET UG",
+              "questionCount": 50,
+              "timeMinutes": 120,
+              "audience": "ONLINE",
+              "assignedRolls": [],
+              "multiChapterCount": 3
+            }
+          ]
         },
         {
           "id": "ch16-excretory-products-elimination",

@@ -1,0 +1,78 @@
+Question 1: A) $30^\circ$
+Question 2: B) $30\text{ m}$
+Question 3: A) $5\text{ m}$
+Question 4: B) $45^\circ$
+Question 5: C) $20\sqrt{3}\text{ m}$
+Question 6: A) Both A and R are true and R is the correct explanation of A.
+Question 7: D) A is false But R is true.
+Question 8: $\sin 30^\circ = \frac{h}{20}$
+$\frac{1}{2} = \frac{h}{20}$
+$h = 10\text{ m}$
+Question 9: $D = 30\text{ m}$, $\text{angle} = 30^\circ$
+$\tan 30^\circ = \frac{h}{30}$
+$\frac{1}{\sqrt{3}} = \frac{h}{30}$
+$h = 10\sqrt{3}\text{ m}$
+Question 10: $\text{Height of kite} = 60\text{ m}$
+$\text{angle} = 60^\circ$
+$\sin 60^\circ = \frac{60}{l}$
+$\frac{\sqrt{3}}{2} = \frac{60}{l}$
+$l = 40\sqrt{3}\text{ m}$
+Question 11: $\text{Distance} = 8\text{ m}$
+$\text{angle} = 30^\circ$
+$\tan 30^\circ = \frac{h}{8}$
+$h = \frac{8}{\sqrt{3}}$
+$\text{part} = e$
+$\cos 30^\circ = \frac{8}{l}$
+$l = \frac{16}{\sqrt{3}}$
+$\text{T.h} = M = h + l$
+$M = \frac{8}{\sqrt{3}} + \frac{16}{\sqrt{3}}$
+$M = 8\sqrt{3}$
+Question 12: $\text{Height of building} = 20\text{ m}$
+$\text{Angle of bottom of tower} = 45^\circ$
+$\text{Angle of top} = 60^\circ$
+$\text{distance} = x$
+$\tan 45^\circ = \frac{20}{x}$
+$x = 20$
+$\text{T.h} = 20\sqrt{3} - 20$
+$20(\sqrt{3} - 1)\text{ m}$
+Question 13: $\text{Statue} = 1.6\text{ m}$.
+$\text{top of pedestal} = 45^\circ$.
+Question 14: NO ANSWER PROVIDED
+Question 15: NO ANSWER PROVIDED
+Question 16:
+(i) In $\triangle ABC$
+$\tan 60^\circ = \frac{h}{x}$
+$h = x\sqrt{3}$
+(ii) In $\triangle ABC$
+$\tan 30^\circ = \frac{h}{x + 20}$
+$h = \frac{x + 20}{\sqrt{3}}$
+(iii) $x\sqrt{3} = \frac{x + 20}{\sqrt{3}}$
+$3x = x + 20$
+$2x = 20$
+$x = \frac{20}{2} = 10$
+$x = 10\text{ m}$
+$h = 10\sqrt{3}$
+$h = 17.32$
+Question 17:
+$\text{from the Top} = 7\text{ m}$
+$CD\text{ is} = 60^\circ$
+$\text{its foot } D\text{ is} = 45^\circ$
+(i) $\angle CAS = 60^\circ$
+$\angle EAD = 45^\circ$
+$\angle CAD = 60^\circ + 45^\circ$
+$\angle CAD = 105^\circ$
+(ii) In $\triangle ABC$
+$\tan 45^\circ = 1$
+$\tan 45^\circ = \frac{AB}{BD}$
+$1 = \frac{7}{BD}$
+$BD = 7\text{ m}$
+(iii) $(\sqrt{3} \approx 1.732)$
+In $\triangle AEC =$
+$\tan 60^\circ = \frac{CE}{AE}$
+$AE = BD = 7\text{ m}$
+$\sqrt{3} = \frac{CE}{7}$
+$CE = 7\sqrt{3}\text{ m}$
+$\text{T.h} = CD = CE + ED$
+$7\sqrt{3} + 7$
+$CD = 7(1 + \sqrt{3})\text{ m}$
+$CD = 19.12\text{ m}$

@@ -1,0 +1,120 @@
+Question 1: (A) $30^\circ$
+Question 2: (B) $30\text{ m}$
+Question 3: A) $5\text{ m}$
+Question 4: (B) $45^\circ$
+Question 5: (B)
+Question 6: (a)
+Question 7: (D)
+Question 8: Given - Length of $AC = 20\text{ m}$ and angle of elevation $= 30^\circ$
+To Find : $AB$
+Sol :-
+$\sin 30^\circ = \frac{AB}{AC}$
+$\frac{1}{2} = \frac{AB}{20}$
+$2AB = 20$
+$AB = \frac{20}{2}$
+$AB = 10$
+Question 9: Given - In $\triangle ABC$, $BC = 30\text{ m}$, angle of elevation is $30^\circ$
+To Find - $AB$
+Sol - $\tan 30^\circ = \frac{AB}{BC}$
+$\frac{1}{\sqrt{3}} = \frac{AB}{30}$
+$\sqrt{3} AB = 30$
+$AB = \frac{30}{\sqrt{3}}$
+$= \frac{30}{\sqrt{3}} \times \frac{\sqrt{3}}{\sqrt{3}}$
+$= \frac{30\sqrt{3}}{3}$
+$AB = 10\sqrt{3}$
+Question 10: Given - $\triangle ABC$ in which $AB = 60$ and angle of elevation is $30^\circ$
+To Find - $AC$
+Sol - $\sin 30^\circ = \frac{AB}{AC}$
+$\frac{1}{2} = \frac{60}{AC}$
+$AC = 2(60)$
+$AC = 120\text{ m}$
+Question 11: Given - $\triangle ABC$ and $AC = AD$, $AB$ extended to $D$ and $BC = 8\text{ m}$, angle of elevation is $30^\circ$
+To Find - $BD$
+Sol - $\tan 30^\circ = \frac{AB}{BC}$
+$\frac{1}{\sqrt{3}} = \frac{AB}{8}$
+$\sqrt{3} AB = 8$
+$AB = \frac{8}{\sqrt{3}}$
+$\cos 30^\circ = \frac{BC}{AC}$
+$\frac{\sqrt{3}}{2} = \frac{8}{AC}$
+$\sqrt{3} AC = 2(8)$
+$\sqrt{3} AC = 16$
+$AC = \frac{16}{\sqrt{3}}$
+$AB = AC \text{ (Given)}$
+$AB + AC = BD$
+$BD = \frac{8}{\sqrt{3}} + \frac{16}{\sqrt{3}}$
+$= \frac{24}{\sqrt{3}} \times \frac{\sqrt{3}}{\sqrt{3}}$
+$= \frac{24\sqrt{3}}{3}$
+$8\sqrt{3}\text{ Ans}$
+Question 12: $AD = 20\text{ m}$
+Both Angle of elevation $= 45^\circ$ and $60^\circ$
+$\tan 45^\circ = \frac{AB}{BC}$
+$1 = \frac{20}{BC}$
+$BC = 20\text{ m}$
+$\tan 60^\circ = \frac{BD}{BC}$
+$\sqrt{3} = \frac{BD}{20}$
+$BD = 20\sqrt{3}\text{ m}$
+$AB + AD = BD$
+$20 + AD = 20\sqrt{3}$
+$AD = 20\sqrt{3} - 20$
+Question 13: $AD = 60\text{ m}$
+angle of elevation $= 60^\circ$ and $30^\circ$
+Sol - $\tan 30^\circ = \frac{h}{x}$
+$\frac{1}{\sqrt{3}} = \frac{h}{x}$
+$x = \sqrt{3}h$
+$\tan 60^\circ = \frac{50+h}{x}$
+$\sqrt{3} = \frac{50+h}{\sqrt{3}h}$
+$\sqrt{3} \times \sqrt{3}h = 50+h$
+$3h = 50+h$
+$50+h - 3h = 0$
+$50 - 2h = 0$
+$2h = 50$
+$h = \frac{50}{2} = 25$
+Height of $AB = 25$
+Question 14: Given - $AD = ED$, let them both be $a$, let $DC = x$ and $CD = 80-x$
+Sol - $\tan 30^\circ = \frac{a}{x}$
+$\frac{1}{\sqrt{3}} = \frac{a}{x}$
+$\sqrt{3}a = x$
+$\tan 60^\circ = \frac{a}{80-x}$
+$\sqrt{3} = \frac{a}{80-x}$
+$80\sqrt{3} - \sqrt{3}x = a$
+$80\sqrt{3} - \sqrt{3}(\sqrt{3}a) = a$
+$80\sqrt{3} - 3a = a$
+$80\sqrt{3} - 3a - a = 0$
+$80\sqrt{3} - 4a = 0$
+$-4a = -80\sqrt{3}$
+$a = \frac{-80\sqrt{3}}{-4}$
+$a = 20\sqrt{3}$
+$\tan 30^\circ = \frac{a}{x}$
+$\frac{1}{\sqrt{3}} = \frac{20\sqrt{3}}{x}$
+$x = 20\sqrt{3} \times \sqrt{3} = 20 \times 3 = 60$
+$CD = 80 - 60 = 20$
+Question 15: Given - $BC = 30\text{ m}$
+Angle of elevation $= 30^\circ, 60^\circ$
+$\tan 30^\circ = \frac{CB}{AB}$
+$\frac{1}{\sqrt{3}} = \frac{30}{AB}$
+$AB = 30\sqrt{3}$
+$\tan 60^\circ = \frac{CB}{DB}$
+$\sqrt{3} = \frac{30}{DB}$
+$DB = \frac{30}{\sqrt{3}} \times \frac{\sqrt{3}}{\sqrt{3}} = \frac{30\sqrt{3}}{3}$
+$DB = 10\sqrt{3}$
+Distance walked $= AB - CD$ (Note: student wrote $AB - CD$, calculated as $30\sqrt{3} - 10\sqrt{3} = 20\text{ m}$ ans)
+Question 16:
+i) $\tan 30^\circ = \frac{h}{x} \implies \frac{1}{\sqrt{3}} = \frac{h}{x}$
+ii) $\sqrt{3}h = x \implies h = \frac{x}{\sqrt{3}}$
+iii) $\tan 60^\circ = \frac{AB}{BD}$
+Question 17:
+i) $\angle DAE$
+ii) $\tan 45^\circ = \frac{AB}{BD}$
+$1 = \frac{7}{BD}$
+$BD = 7$
+iii) If $BD = AE$
+$AE = 7$
+$\tan 60^\circ = \frac{CE}{AE}$
+$\sqrt{3} = \frac{CE}{7}$
+$7\sqrt{3} = CE$
+$AB = ED$
+$ED = 7$
+$CE + ED = 7\sqrt{3} + 7$
+$= 7(1.732) + 7$
+$= 12.124 + 7$
+$= 19.12\text{ m Ans}$

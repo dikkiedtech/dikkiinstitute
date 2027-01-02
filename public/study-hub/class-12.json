@@ -1,6 +1,6 @@
 {
   "classLevel": "Class 12",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-02",
   "subjects": {
     "Physics": {
       "subject": "Physics",
@@ -220,7 +220,16 @@
           "id": "ch07-alcohols-phenols-and-ethers",
           "index": 7,
           "title": "Alcohols, Phenols and Ethers",
-          "notes": [],
+          "notes": [
+            {
+              "id": "7d5fe6fabb3abfeab32e3296",
+              "kind": "note",
+              "title": "Chapter 11: Alcohols, Phenols and Ethers",
+              "date": "2026-12-31",
+              "audience": "OFFLINE",
+              "filePath": "/study-hub/files/7d5fe6fabb3abfeab32e3296.md"
+            }
+          ],
           "assignments": [],
           "worksheets": [],
           "tests": []
